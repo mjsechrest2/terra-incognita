@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+<Document>
+  <name>Terra Incognita v7.3 — Graded Orbital Anomalies (31 Entries)</name>
+  <Placemark>
+    <name>[A+] TI-B14A-001 — Burqu NW Qa'a Shoreline Multi-Cellular Basalt Jellyfish &amp; Enclosure Complex</name>
+    <description>Prehistoric Archaeology | Black Desert (Harrat al-Sham), Jordan | ~350 m complex (twin ~45–60 m jellyfish rings) · 660 m ASL · 2.6° · &gt;10 km wild · S2 | v7.2 S2-guided Basalt-Ring hit verified at z=17 and z=18 (0.50 m/px) &amp; ESA Sentinel-2 persistent: Dense ~350 m shoreline complex along a dark basalt promontory overlooking a pale qa'a mudflat with twin textbook petal-ringed ('jellyfish') cellular enclosures (~45–60 m), crescentic rooms, and rectilinear compounds. Zero web/APAAME/EAMENA hits.</description>
+    <Point><coordinates>37.853866,32.685177,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>[A+] TI-B15A-001 — Safawi East Qa'a Spoked Basalt Wheel &amp; Twin Multi-Cellular Jellyfish Complex</name>
+    <description>Prehistoric Archaeology | Al-Safawi East / Black Desert, Jordan | ~220 m complex (~50 m spoked wheel + ~45 m &amp; ~35 m jellyfish clusters) · 776 m ASL · 0.9° · &gt;10 km wild · S2 | v7.3 S2-guided Basalt-Ring hit verified at z=17 &amp; z=18 (0.50 m/px) and ESA Sentinel-2 persistent: Textbook ~50 m circular/ovoid partitioned basalt wheel with continuous dark dry-stone perimeter, central hub, and 3–4 radiating interior spokes, flanked NE (~45 m) and E (~35 m) by twin multi-cellular petal-ringed ('jellyfish') dry-stone clusters. Zero APAAME/EAMENA/lit hits.</description>
+    <Point><coordinates>37.774569,32.345823,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>[A+] TI-B15A-002 — Safawi SE Qa'a Shoreline Basalt Jellyfish Monument &amp; Triple Honeycomb Settlement Complex</name>
+    <description>Prehistoric Archaeology | Al-Safawi SE / Black Desert, Jordan | ~300 m complex (~55 m circular jellyfish + 3 interlocking ~70–100 m honeycomb clusters) · 657 m ASL · 1.0° · &gt;10 km wild · S2 | v7.3 S2-guided Basalt-Ring hit verified at z=17 &amp; z=18 (0.51 m/px) and ESA Sentinel-2 persistent: Unmistakable ~55 m circular basalt 'jellyfish' monument (dark stone core ringed by 12+ pale cleared perimeter petal cells) paired with three dense interlocking honeycomb multi-cellular dry-stone settlement clusters (~70–100 m each) along a basalt headland. Zero APAAME/EAMENA/lit hits.</description>
+    <Point><coordinates>37.321125,32.132349,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>[A+] TI-B2-001 — Azraq/Wisad Multi-Cell Basalt Stone Enclosure Complex</name>
+    <description>Prehistoric Archaeology | Black Desert, Jordan |  | </description>
+    <Point><coordinates>37.452307,31.949613,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>[A] TI-B13A-001 — Burqu South Qa'a Twin-Island Basalt Cellular Enclosure Complex</name>
+    <description>Prehistoric Archaeology | Black Desert (Harrat al-Sham), Jordan |  | </description>
+    <Point><coordinates>37.940179,32.491447,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>[A] TI-B14A-002 — Ruwayshid SW Basalt Island Cellular Complex &amp; Shoreline Ring Monument</name>
+    <description>Prehistoric Archaeology | Black Desert (Harrat al-Sham), Jordan | ~160 m basalt island complex + ~16 m ring · 719 m ASL · 8.0° · &gt;10 km wild · S2 | v7.2 S2-guided Basalt-Ring hit verified at z=17 and z=18 (0.51 m/px) &amp; ESA Sentinel-2 persistent: Dark basalt island jutting into a pale qa'a pan capped by honeycomb cellular compartments and a double-chambered tip enclosure, paired with a textbook ~16 m circular shoreline basalt ring and pale-ringed cairn clusters. Zero web/APAAME/EAMENA hits.</description>
+    <Point><coordinates>37.918904,32.148856,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>[A] TI-B15A-003 — Burqu North / Southern Syria Qa'a Multi-Chambered Basalt Enclosure Chain &amp; Ring Complex</name>
+    <description>Prehistoric Archaeology | Burqu North / Southern Syria Harrat al-Sham | ~240 m complex (~65 m enclosure chain + ~25 m lobed enclosure + ~12 m ring) · 691 m ASL · 2.3° · &gt;10 km wild · S2 | v7.3 S2-guided Basalt-Ring hit verified at z=17 &amp; z=18 (0.50 m/px) and ESA Sentinel-2 persistent: Crisp ~65 m chain of interconnected dry-stone basalt enclosures along the SE margin of a pale qa'a pan paired with a ~25 m lobed eastern enclosure and ~12 m northern circular ring. Zero APAAME/EAMENA/lit hits.</description>
+    <Point><coordinates>37.682344,32.780681,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>[A] TI-B3-001 — Wisad East Shoreline Keyhole &amp; Basalt Ring Monument</name>
+    <description>Prehistoric Archaeology | Black Desert, Jordan |  | </description>
+    <Point><coordinates>37.511015,31.928054,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>[A] TI-B4-001 — Burqu Badia Converging Desert-Kite Walls &amp; Basalt Enclosure</name>
+    <description>Prehistoric Archaeology | Eastern Jordan |  | </description>
+    <Point><coordinates>37.944803,32.617762,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>[A-] TI-B10-001 — Askja West Oxidized Volcanic Skylight / Fumarole Vent</name>
+    <description>Uncharted Caves &amp; Karst | Central Iceland |  | </description>
+    <Point><coordinates>-16.931477,65.054009,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>[A-] TI-B14A-003 — Burqu West Twin Circular Basalt Ring &amp; Wheel Enclosure Complex</name>
+    <description>Prehistoric Archaeology | Black Desert (Harrat al-Sham), Jordan | ~18 m ring + ~50 m wheel + ~70 m wall · 662 m ASL · 3.9° · &gt;10 km wild · S2 | v7.2 S2-guided Basalt-Ring hit verified at z=17 and z=18 (0.50 m/px) &amp; ESA Sentinel-2 persistent: Crisp ~18 m dark-walled circular basalt ring atop a knoll paired with a ~50 m circular wheel enclosure and ~70 m curving eastern wall. Zero web/APAAME/EAMENA hits.</description>
+    <Point><coordinates>37.860324,32.58205,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>[A-] TI-B14B-001 — Trolladyngja North Collapsed Lava-Tube Skylight Chain</name>
+    <description>Uncharted Caves &amp; Karst | Central Iceland | ~4.3–12 m pits along ~95 m tube axis · 927 m ASL · 2.0° · TPI -0.39 m · S2 | v7.2 BlackHatPit+DEM + z=17 optical zoom + Sentinel-2 discovery on the northern shield flank of Trolladyngja (&gt;2.4 km wild): Paired NW–SE chain of sharply bounded pitch-black pahoehoe roof-collapse skylight pits (RGB min 12) recessed along an inflated basaltic lava-tube ridge. Zero web/Icelandic speleology hits.</description>
+    <Point><coordinates>-17.354579,64.959168,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>[A-] TI-B15B-001 — Trolladyngja South Collapsed Lava-Tube Trench &amp; Skylight System</name>
+    <description>Uncharted Caves &amp; Karst | Central Iceland | ~4.4–14 m pitch-black trench along &gt;185 m sinuous axis · 1,046 m ASL · 1.4° · TPI -0.08 m · S2 | v7.3 DeepVoid+DEM + z=17 optical zoom (0.51 m/px) + ESA Sentinel-2 discovery on the southern shield flank of Trolladyngja (&gt;2.4 km wild): Razor-sharp, sinuous SW–NE collapsed lava-tube trench (trench RGB min 4, skylight throat RGB min 11) with intact basaltic roof bridges across dead-flat pahoehoe terrain. Zero web/Icelandic speleology hits.</description>
+    <Point><coordinates>-17.225833,64.801848,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>[A-] TI-B15C-001 — West Lago Poopo Fossilized Dry-Stone Canchon &amp; Terrace Complex</name>
+    <description>Prehistoric Archaeology | Oruro Altiplano (West of Lago Poopo), Bolivia | ~350×180 m multi-celled terraced dry-stone complex · 3,872 m ASL · 1.7° · TPI -1.26 m · &gt;2.4 km wild · S2 | v7.3 Andean structural hit &amp; ESA Sentinel-2 persistent: Dense, uncultivated fossilized complex of interconnected rectilinear dry-stone terraced enclosures (andenes/canchones) bounded by a curved containment wall between a stream valley and bedrock ridge flank at 3,872 m ASL. Matches regional Carangas/Oruro pre-Hispanic agricultural traditions; zero cataloged site hits.</description>
+    <Point><coordinates>-67.544857,-18.777362,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>[A-] TI-B2-002 — Dhofar Canyon Karst Collapse / Cave Alcove</name>
+    <description>Uncharted Caves &amp; Karst | Dhofar, Oman |  | </description>
+    <Point><coordinates>54.677871,17.284615,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>[A-] TI-B3-002 — Tarapaca Desert Compound &amp; Caravan Trail Nexus</name>
+    <description>Historic Ruins | Northern Chile |  | </description>
+    <Point><coordinates>-69.918451,-19.622781,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>[A-] TI-B4-002 — Odadahraun Lava-Tube Skylight Collapse Trench</name>
+    <description>Uncharted Caves &amp; Karst | Central Iceland |  | </description>
+    <Point><coordinates>-16.814994,65.078636,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>[A-] TI-B6-001 — Nullarbor South Doline &amp; Blowhole Cluster</name>
+    <description>Uncharted Caves &amp; Karst | South Australia |  | </description>
+    <Point><coordinates>128.868041,-31.532522,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>[A-] TI-B7-001 — Askja North Collapsed Lava-Tube Skylight Fissure</name>
+    <description>Uncharted Caves &amp; Karst | Central Iceland |  | </description>
+    <Point><coordinates>-16.731255,65.135299,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>[A-] TI-B9-001 — Wisad West Pan Linear Desert Wall &amp; Basalt Cairn Cluster</name>
+    <description>Prehistoric Archaeology | Black Desert, Jordan |  | </description>
+    <Point><coordinates>37.343903,31.948666,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>[A-] TI-B9-002 — Bardarbunga North Collapsed Volcanic Vent / Skylight Pit</name>
+    <description>Uncharted Caves &amp; Karst | Central Iceland |  | </description>
+    <Point><coordinates>-17.35666,64.853132,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>[B+] TI-B1-001 — Uwayrid Rectilinear Basalt Depression</name>
+    <description>Geological / Structural | Saudi Arabia |  | </description>
+    <Point><coordinates>37.642658,26.823171,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>[B+] TI-B13B-001 — Dyngjuhals Inflated-Pahoehoe Collapse Pit</name>
+    <description>Uncharted Caves &amp; Karst | SW Askja / Dyngjuhals, Central Iceland |  | </description>
+    <Point><coordinates>-17.188776,64.960003,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>[B+] TI-B14C-001 — Negreiros South Nitrate-Era Partitioned Compound &amp; Sunken Cistern Complex</name>
+    <description>Historic Ruins | Pampa del Tamarugal, Tarapaca, Northern Chile | ~70×55 m compound + ~35×35 m cistern (~180 m complex) · 1,148 m ASL · 0.6° · S2 | v7.2 Andean structural hit &amp; Sentinel-2 persistent: Historic oficina salitrera masonry/adobe ruin complex featuring a walled ~70×55 m rectilinear compound with parallel internal bays and an adjacent ~35×35 m sunken square cistern (batea basin). Zero exact-coordinate web hits; conservatively graded B+ due to unmapped mine haul road ~0.18 km N.</description>
+    <Point><coordinates>-69.84394,-19.865761,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>[B+] TI-B4-003 — Dhofar NE Stepped-Terrace Karst Sinkhole</name>
+    <description>Uncharted Caves &amp; Karst | Dhofar, Oman |  | </description>
+    <Point><coordinates>54.778819,17.334765,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>[B+] TI-B6-002 — Dhofar Highland Twin Stone Cistern &amp; Courtyard</name>
+    <description>Historic Ruins | Dhofar, Oman |  | </description>
+    <Point><coordinates>54.577675,17.233151,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>[B+] TI-B8-001 — Shubayka NW Basalt Shoreline Cairns &amp; Mudflat Earthwork</name>
+    <description>Prehistoric Archaeology | Black Desert, Jordan |  | </description>
+    <Point><coordinates>37.231293,32.427499,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>[B] TI-B2-003 — Yucatan Karst Pit &amp; Rectilinear Wall Complex</name>
+    <description>Uncharted Caves &amp; Karst | Yucatan, Mexico |  | </description>
+    <Point><coordinates>-89.309117,20.708061,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>[B] TI-B8-002 — Cocklebiddy North Karst Depression &amp; Doline Basin</name>
+    <description>Uncharted Caves &amp; Karst | Western Australia |  | </description>
+    <Point><coordinates>126.103821,-31.814563,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>[B-] TI-B1-002 — Tamarugal Linear Corridor &amp; Semicircular Earthwork</name>
+    <description>Historic Ruins | Northern Chile |  | </description>
+    <Point><coordinates>-69.504662,-20.277334,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>[D] TI-B1-CTRL — Harrat Khaybar White Tuff Ring &amp; Dark Plug</name>
+    <description>Calibration Control | Saudi Arabia |  | </description>
+    <Point><coordinates>39.933929,25.662881,0</coordinates></Point>
+  </Placemark>
+</Document>
+</kml>

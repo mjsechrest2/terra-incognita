@@ -1,0 +1,329 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+<Document>
+  <name>Terra Incognita — Orbital Anomaly Registry (v4.0)</name>
+  <Style id="grade_Aplus"><IconStyle><color>ff00d7ff</color><scale>1.2</scale><Icon><href>http://maps.google.com/mapfiles/kml/paddle/wht-stars.png</href></Icon></IconStyle></Style>
+  <Style id="grade_A"><IconStyle><color>ff34d399</color><scale>1.2</scale><Icon><href>http://maps.google.com/mapfiles/kml/paddle/wht-stars.png</href></Icon></IconStyle></Style>
+  <Style id="grade_Aminus"><IconStyle><color>ff38bdf8</color><scale>1.2</scale><Icon><href>http://maps.google.com/mapfiles/kml/paddle/wht-stars.png</href></Icon></IconStyle></Style>
+  <Style id="grade_Bplus"><IconStyle><color>fffb923c</color><scale>1.2</scale><Icon><href>http://maps.google.com/mapfiles/kml/paddle/wht-stars.png</href></Icon></IconStyle></Style>
+  <Style id="grade_B"><IconStyle><color>ffc084fc</color><scale>1.2</scale><Icon><href>http://maps.google.com/mapfiles/kml/paddle/wht-stars.png</href></Icon></IconStyle></Style>
+  <Style id="grade_Bminus"><IconStyle><color>ff94a3b8</color><scale>1.2</scale><Icon><href>http://maps.google.com/mapfiles/kml/paddle/wht-stars.png</href></Icon></IconStyle></Style>
+  <Style id="grade_C"><IconStyle><color>ff64748b</color><scale>1.2</scale><Icon><href>http://maps.google.com/mapfiles/kml/paddle/wht-stars.png</href></Icon></IconStyle></Style>
+  <Style id="grade_D"><IconStyle><color>ffef4444</color><scale>1.2</scale><Icon><href>http://maps.google.com/mapfiles/kml/paddle/wht-stars.png</href></Icon></IconStyle></Style>
+  <Folder>
+    <name>Grade A+ (1)</name>
+    <Placemark>
+      <name>[A+] TI-B2-001 — Azraq/Wisad Multi-Cell Basalt Stone Enclosure Complex</name>
+      <styleUrl>#grade_Aplus</styleUrl>
+      <LookAt>
+        <longitude>37.452307</longitude>
+        <latitude>31.949613</latitude>
+        <altitude>0</altitude>
+        <range>420</range>
+        <tilt>32</tilt>
+        <heading>0</heading>
+      </LookAt>
+      <description><![CDATA[<b>Category:</b> Prehistoric Archaeology<br/><b>Region:</b> Black Desert, Jordan<br/><b>Coordinates:</b> 31.949613, 37.452307<br/><b>Telemetry:</b> z=17, ~80-100 m clusters, CV 90.0<br/><b>Notes:</b> North &amp; South clusters of 6-8 interconnected basalt dry-stone enclosures on a pale mudflat rim.]]></description>
+      <Point><coordinates>37.452307,31.949613,0</coordinates></Point>
+    </Placemark>
+  </Folder>
+  <Folder>
+    <name>Grade A (3)</name>
+    <Placemark>
+      <name>[A] TI-B3-001 — Wisad East Shoreline Keyhole &amp; Basalt Ring Monument</name>
+      <styleUrl>#grade_A</styleUrl>
+      <LookAt>
+        <longitude>37.511015</longitude>
+        <latitude>31.928054</latitude>
+        <altitude>0</altitude>
+        <range>420</range>
+        <tilt>32</tilt>
+        <heading>0</heading>
+      </LookAt>
+      <description><![CDATA[<b>Category:</b> Prehistoric Archaeology<br/><b>Region:</b> Black Desert, Jordan<br/><b>Coordinates:</b> 31.928054, 37.511015<br/><b>Telemetry:</b> z=17, ~25 m keyhole + ~18 m ring, CV 95.0<br/><b>Notes:</b> Partitioned oval/keyhole basalt monument and ring on mudflat shore.]]></description>
+      <Point><coordinates>37.511015,31.928054,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A] TI-B4-001 — Burqu Badia Converging Desert-Kite Walls &amp; Basalt Enclosure</name>
+      <styleUrl>#grade_A</styleUrl>
+      <LookAt>
+        <longitude>37.944803</longitude>
+        <latitude>32.617762</latitude>
+        <altitude>0</altitude>
+        <range>420</range>
+        <tilt>32</tilt>
+        <heading>0</heading>
+      </LookAt>
+      <description><![CDATA[<b>Category:</b> Prehistoric Archaeology<br/><b>Region:</b> Eastern Jordan<br/><b>Coordinates:</b> 32.617762, 37.944803<br/><b>Telemetry:</b> z=17, ~160 m V-walls, CV 95.0<br/><b>Notes:</b> V-shaped converging guiding walls leading to apex basalt enclosure.]]></description>
+      <Point><coordinates>37.944803,32.617762,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A] TI-B13A-001 — Burqu South Qa'a Twin-Island Basalt Cellular Enclosure Complex</name>
+      <styleUrl>#grade_A</styleUrl>
+      <LookAt>
+        <longitude>37.940179</longitude>
+        <latitude>32.491447</latitude>
+        <altitude>0</altitude>
+        <range>420</range>
+        <tilt>32</tilt>
+        <heading>0</heading>
+      </LookAt>
+      <description><![CDATA[<b>Category:</b> Prehistoric Archaeology<br/><b>Region:</b> Black Desert (Harrat al-Sham), Jordan<br/><b>Coordinates:</b> 32.491447, 37.940179<br/><b>Telemetry:</b> z=17, ~86-96 m main (~180 m twin-island), 674.0 m ASL, 0.2 deg, TPI -0.13 m, &gt;2.4 km wild, S2-Verified<br/><b>Notes:</b> v7.1 Basalt-Ring Matched-Filter hit (~14 km S of Qasr Burqu): Dry-stone dark basalt perimeter walls subdividing contiguous circular/ovoid cleared pale-floor chambers across twin basalt islands. Zero web/APAAME/EAMENA hits.]]></description>
+      <Point><coordinates>37.940179,32.491447,0</coordinates></Point>
+    </Placemark>
+  </Folder>
+  <Folder>
+    <name>Grade A- (8)</name>
+    <Placemark>
+      <name>[A-] TI-B10-001 — Askja West Oxidized Volcanic Skylight / Fumarole Vent</name>
+      <styleUrl>#grade_Aminus</styleUrl>
+      <LookAt>
+        <longitude>-16.931477</longitude>
+        <latitude>65.054009</latitude>
+        <altitude>0</altitude>
+        <range>420</range>
+        <tilt>32</tilt>
+        <heading>0</heading>
+      </LookAt>
+      <description><![CDATA[<b>Category:</b> Uncharted Caves &amp; Karst<br/><b>Region:</b> Central Iceland<br/><b>Coordinates:</b> 65.054009, -16.931477<br/><b>Telemetry:</b> z=16, ~10.4 m pit, 1043.8 m ASL, 11.2 deg, TPI 0.19 m, &gt;2.4 km wild, S2-Verified<br/><b>Notes:</b> v6.1 PitDepth + DEM + Spectral + Sentinel-2 volcanic vent/skylight with rust-orange hydrothermal rim.]]></description>
+      <Point><coordinates>-16.931477,65.054009,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A-] TI-B9-001 — Wisad West Pan Linear Desert Wall &amp; Basalt Cairn Cluster</name>
+      <styleUrl>#grade_Aminus</styleUrl>
+      <LookAt>
+        <longitude>37.343903</longitude>
+        <latitude>31.948666</latitude>
+        <altitude>0</altitude>
+        <range>420</range>
+        <tilt>32</tilt>
+        <heading>0</heading>
+      </LookAt>
+      <description><![CDATA[<b>Category:</b> Prehistoric Archaeology<br/><b>Region:</b> Black Desert, Jordan<br/><b>Coordinates:</b> 31.948666, 37.343903<br/><b>Telemetry:</b> z=17, ~200+ m wall + cairns, 621.6 m ASL, 3.6 deg, OOD 2.80s, S2-Verified<br/><b>Notes:</b> v6.0 OOD-Rarity discovery (~10.2 km W of TI-B2-001): diagonal prehistoric desert wall + clustered basalt cairns.]]></description>
+      <Point><coordinates>37.343903,31.948666,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A-] TI-B9-002 — Bardarbunga North Collapsed Volcanic Vent / Skylight Pit</name>
+      <styleUrl>#grade_Aminus</styleUrl>
+      <LookAt>
+        <longitude>-17.356660</longitude>
+        <latitude>64.853132</latitude>
+        <altitude>0</altitude>
+        <range>420</range>
+        <tilt>32</tilt>
+        <heading>0</heading>
+      </LookAt>
+      <description><![CDATA[<b>Category:</b> Uncharted Caves &amp; Karst<br/><b>Region:</b> Central Iceland<br/><b>Coordinates:</b> 64.853132, -17.356660<br/><b>Telemetry:</b> z=16, ~12.4 m pit, 1052.3 m ASL, 6.7 deg, TPI -0.88 m, S2-Verified<br/><b>Notes:</b> v6.0 PitDepth + DEM + Sentinel-2 vertical collapse pit on rim of deep volcanic depression.]]></description>
+      <Point><coordinates>-17.356660,64.853132,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A-] TI-B7-001 — Askja North Collapsed Lava-Tube Skylight Fissure</name>
+      <styleUrl>#grade_Aminus</styleUrl>
+      <LookAt>
+        <longitude>-16.731255</longitude>
+        <latitude>65.135299</latitude>
+        <altitude>0</altitude>
+        <range>420</range>
+        <tilt>32</tilt>
+        <heading>0</heading>
+      </LookAt>
+      <description><![CDATA[<b>Category:</b> Uncharted Caves &amp; Karst<br/><b>Region:</b> Central Iceland<br/><b>Coordinates:</b> 65.135299, -16.731255<br/><b>Telemetry:</b> z=16, ~30x6.8 m, 841.6 m ASL, 10.7 deg, TPI 0.08 m, &gt;2.4 km wild<br/><b>Notes:</b> Adaptive Follow-the-Signal hit (~7.4 km NE of TI-B4-002): collapsed lava-tube skylight fissure.]]></description>
+      <Point><coordinates>-16.731255,65.135299,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A-] TI-B6-001 — Nullarbor South Doline &amp; Blowhole Cluster</name>
+      <styleUrl>#grade_Aminus</styleUrl>
+      <LookAt>
+        <longitude>128.868041</longitude>
+        <latitude>-31.532522</latitude>
+        <altitude>0</altitude>
+        <range>420</range>
+        <tilt>32</tilt>
+        <heading>0</heading>
+      </LookAt>
+      <description><![CDATA[<b>Category:</b> Uncharted Caves &amp; Karst<br/><b>Region:</b> South Australia<br/><b>Coordinates:</b> -31.532522, 128.868041<br/><b>Telemetry:</b> z=16, ~11.4 m pit, 110.0 m ASL, 0.2 deg, TPI -0.1 m<br/><b>Notes:</b> Cluster of circular limestone dolines on dead-flat karst plateau.]]></description>
+      <Point><coordinates>128.868041,-31.532522,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A-] TI-B4-002 — Odadahraun Lava-Tube Skylight Collapse Trench</name>
+      <styleUrl>#grade_Aminus</styleUrl>
+      <LookAt>
+        <longitude>-16.814994</longitude>
+        <latitude>65.078636</latitude>
+        <altitude>0</altitude>
+        <range>420</range>
+        <tilt>32</tilt>
+        <heading>0</heading>
+      </LookAt>
+      <description><![CDATA[<b>Category:</b> Uncharted Caves &amp; Karst<br/><b>Region:</b> Central Iceland<br/><b>Coordinates:</b> 65.078636, -16.814994<br/><b>Telemetry:</b> z=16, ~45x10 m trench, CV 68.2<br/><b>Notes:</b> Collapsed lava-tube skylight trench beside snow-patch.]]></description>
+      <Point><coordinates>-16.814994,65.078636,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A-] TI-B2-002 — Dhofar Canyon Karst Collapse / Cave Alcove</name>
+      <styleUrl>#grade_Aminus</styleUrl>
+      <LookAt>
+        <longitude>54.677871</longitude>
+        <latitude>17.284615</latitude>
+        <altitude>0</altitude>
+        <range>420</range>
+        <tilt>32</tilt>
+        <heading>0</heading>
+      </LookAt>
+      <description><![CDATA[<b>Category:</b> Uncharted Caves &amp; Karst<br/><b>Region:</b> Dhofar, Oman<br/><b>Coordinates:</b> 17.284615, 54.677871<br/><b>Telemetry:</b> z=16, ~50-65 m rim, CV 85.1<br/><b>Notes:</b> Karst collapse alcove ~15.2 km NE of Taiq Sinkhole.]]></description>
+      <Point><coordinates>54.677871,17.284615,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A-] TI-B3-002 — Tarapaca Desert Compound &amp; Caravan Trail Nexus</name>
+      <styleUrl>#grade_Aminus</styleUrl>
+      <LookAt>
+        <longitude>-69.918451</longitude>
+        <latitude>-19.622781</latitude>
+        <altitude>0</altitude>
+        <range>420</range>
+        <tilt>32</tilt>
+        <heading>0</heading>
+      </LookAt>
+      <description><![CDATA[<b>Category:</b> Historic Ruins<br/><b>Region:</b> Northern Chile<br/><b>Coordinates:</b> -19.622781, -69.918451<br/><b>Telemetry:</b> z=17, ~65x45 m compound, CV 95.0<br/><b>Notes:</b> Rectilinear desert compound with 4 aligned square foundations and caravan trail nexus.]]></description>
+      <Point><coordinates>-69.918451,-19.622781,0</coordinates></Point>
+    </Placemark>
+  </Folder>
+  <Folder>
+    <name>Grade B+ (5)</name>
+    <Placemark>
+      <name>[B+] TI-B13B-001 — Dyngjuhals Inflated-Pahoehoe Collapse Pit</name>
+      <styleUrl>#grade_Bplus</styleUrl>
+      <LookAt>
+        <longitude>-17.188776</longitude>
+        <latitude>64.960003</latitude>
+        <altitude>0</altitude>
+        <range>420</range>
+        <tilt>32</tilt>
+        <heading>0</heading>
+      </LookAt>
+      <description><![CDATA[<b>Category:</b> Uncharted Caves &amp; Karst<br/><b>Region:</b> SW Askja / Dyngjuhals, Central Iceland<br/><b>Coordinates:</b> 64.960003, -17.188776<br/><b>Telemetry:</b> z=16, ~5.5 m void, 944.9 m ASL, 3.1 deg, TPI +0.20 m, &gt;2.4 km wild, S2-Verified<br/><b>Notes:</b> v7.1 PitDepth + DEM + Sentinel-2 hit: Sharply bounded pitch-black sub-circular void (RGB min 2-4) recessed into a raised pahoehoe tumulus inflation lobe. Zero web hits.]]></description>
+      <Point><coordinates>-17.188776,64.960003,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[B+] TI-B8-001 — Shubayka NW Basalt Shoreline Cairns &amp; Mudflat Earthwork</name>
+      <styleUrl>#grade_Bplus</styleUrl>
+      <LookAt>
+        <longitude>37.231293</longitude>
+        <latitude>32.427499</latitude>
+        <altitude>0</altitude>
+        <range>420</range>
+        <tilt>32</tilt>
+        <heading>0</heading>
+      </LookAt>
+      <description><![CDATA[<b>Category:</b> Prehistoric Archaeology<br/><b>Region:</b> Black Desert, Jordan<br/><b>Coordinates:</b> 32.427499, 37.231293<br/><b>Telemetry:</b> z=17, ~90 m, 744.0 m ASL, 2.4 deg, OOD 2.40s, S2-Verified<br/><b>Notes:</b> v5.0 OOD-Rarity + Sentinel-2 verified basalt shoreline cairns/enclosures and mudflat earthworks.]]></description>
+      <Point><coordinates>37.231293,32.427499,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[B+] TI-B6-002 — Dhofar Highland Twin Stone Cistern &amp; Courtyard</name>
+      <styleUrl>#grade_Bplus</styleUrl>
+      <LookAt>
+        <longitude>54.577675</longitude>
+        <latitude>17.233151</latitude>
+        <altitude>0</altitude>
+        <range>420</range>
+        <tilt>32</tilt>
+        <heading>0</heading>
+      </LookAt>
+      <description><![CDATA[<b>Category:</b> Historic Ruins<br/><b>Region:</b> Dhofar, Oman<br/><b>Coordinates:</b> 17.233151, 54.577675<br/><b>Telemetry:</b> z=16, ~28x18 m + 20x20 m, 1016.2 m ASL, 9.6 deg<br/><b>Notes:</b> Dark walled cistern paired with pale rectilinear stone courtyard.]]></description>
+      <Point><coordinates>54.577675,17.233151,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[B+] TI-B4-003 — Dhofar NE Stepped-Terrace Karst Sinkhole</name>
+      <styleUrl>#grade_Bplus</styleUrl>
+      <LookAt>
+        <longitude>54.778819</longitude>
+        <latitude>17.334765</latitude>
+        <altitude>0</altitude>
+        <range>420</range>
+        <tilt>32</tilt>
+        <heading>0</heading>
+      </LookAt>
+      <description><![CDATA[<b>Category:</b> Uncharted Caves &amp; Karst<br/><b>Region:</b> Dhofar, Oman<br/><b>Coordinates:</b> 17.334765, 54.778819<br/><b>Telemetry:</b> z=16, ~13.5 m pit, CV 79.5<br/><b>Notes:</b> Stepped-terrace karst sinkhole ~25 km NE of Taiq Sinkhole.]]></description>
+      <Point><coordinates>54.778819,17.334765,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[B+] TI-B1-001 — Uwayrid Rectilinear Basalt Depression</name>
+      <styleUrl>#grade_Bplus</styleUrl>
+      <LookAt>
+        <longitude>37.642658</longitude>
+        <latitude>26.823171</latitude>
+        <altitude>0</altitude>
+        <range>420</range>
+        <tilt>32</tilt>
+        <heading>0</heading>
+      </LookAt>
+      <description><![CDATA[<b>Category:</b> Geological / Structural<br/><b>Region:</b> Saudi Arabia<br/><b>Coordinates:</b> 26.823171, 37.642658<br/><b>Telemetry:</b> z=16, ~75x75 m basin, CV 88.3<br/><b>Notes:</b> Square basaltic basin on Harrat Uwayrid lava field.]]></description>
+      <Point><coordinates>37.642658,26.823171,0</coordinates></Point>
+    </Placemark>
+  </Folder>
+  <Folder>
+    <name>Grade B (2)</name>
+    <Placemark>
+      <name>[B] TI-B8-002 — Cocklebiddy North Karst Depression &amp; Doline Basin</name>
+      <styleUrl>#grade_B</styleUrl>
+      <LookAt>
+        <longitude>126.103821</longitude>
+        <latitude>-31.814563</latitude>
+        <altitude>0</altitude>
+        <range>420</range>
+        <tilt>32</tilt>
+        <heading>0</heading>
+      </LookAt>
+      <description><![CDATA[<b>Category:</b> Uncharted Caves &amp; Karst<br/><b>Region:</b> Western Australia<br/><b>Coordinates:</b> -31.814563, 126.103821<br/><b>Telemetry:</b> z=16, ~182 m basin, 109.8 m ASL, TPI -0.50 m, S2-Verified<br/><b>Notes:</b> v5.0 OOD-Rarity + DEM + Sentinel-2 karst collapse basin with dark solution pits.]]></description>
+      <Point><coordinates>126.103821,-31.814563,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[B] TI-B2-003 — Yucatan Karst Pit &amp; Rectilinear Wall Complex</name>
+      <styleUrl>#grade_B</styleUrl>
+      <LookAt>
+        <longitude>-89.309117</longitude>
+        <latitude>20.708061</latitude>
+        <altitude>0</altitude>
+        <range>420</range>
+        <tilt>32</tilt>
+        <heading>0</heading>
+      </LookAt>
+      <description><![CDATA[<b>Category:</b> Uncharted Caves &amp; Karst<br/><b>Region:</b> Yucatan, Mexico<br/><b>Coordinates:</b> 20.708061, -89.309117<br/><b>Telemetry:</b> z=16, ~13 m pit, CV 74.9<br/><b>Notes:</b> Karst cenote pit adjacent to rectilinear forest walls.]]></description>
+      <Point><coordinates>-89.309117,20.708061,0</coordinates></Point>
+    </Placemark>
+  </Folder>
+  <Folder>
+    <name>Grade B- (1)</name>
+    <Placemark>
+      <name>[B-] TI-B1-002 — Tamarugal Linear Corridor &amp; Semicircular Earthwork</name>
+      <styleUrl>#grade_Bminus</styleUrl>
+      <LookAt>
+        <longitude>-69.504662</longitude>
+        <latitude>-20.277334</latitude>
+        <altitude>0</altitude>
+        <range>420</range>
+        <tilt>32</tilt>
+        <heading>0</heading>
+      </LookAt>
+      <description><![CDATA[<b>Category:</b> Historic Ruins<br/><b>Region:</b> Northern Chile<br/><b>Coordinates:</b> -20.277334, -69.504662<br/><b>Telemetry:</b> z=16, ~140 m arc, CV 57.8<br/><b>Notes:</b> Linear desert corridor and semicircular earthwork.]]></description>
+      <Point><coordinates>-69.504662,-20.277334,0</coordinates></Point>
+    </Placemark>
+  </Folder>
+  <Folder>
+    <name>Grade D (1)</name>
+    <Placemark>
+      <name>[D] TI-B1-CTRL — Harrat Khaybar White Tuff Ring &amp; Dark Plug</name>
+      <styleUrl>#grade_D</styleUrl>
+      <LookAt>
+        <longitude>39.933929</longitude>
+        <latitude>25.662881</latitude>
+        <altitude>0</altitude>
+        <range>420</range>
+        <tilt>32</tilt>
+        <heading>0</heading>
+      </LookAt>
+      <description><![CDATA[<b>Category:</b> Calibration Control<br/><b>Region:</b> Saudi Arabia<br/><b>Coordinates:</b> 25.662881, 39.933929<br/><b>Telemetry:</b> z=16, ~1.1 km ring, CV 89.8<br/><b>Notes:</b> Known white comendite volcanic tuff ring calibration control.]]></description>
+      <Point><coordinates>39.933929,25.662881,0</coordinates></Point>
+    </Placemark>
+  </Folder>
+</Document>
+</kml>

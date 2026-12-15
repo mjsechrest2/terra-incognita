@@ -1,0 +1,3263 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TERRA INCOGNITA — Orbital Reconnaissance &amp; Anomaly Hunter</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+  <style>
+    :root {
+      color-scheme: dark;
+    }
+    html, body {
+      margin: 0;
+      padding: 0;
+      height: 100%;
+      overflow: hidden;
+      background-color: #070b14;
+      color: #e2e8f0;
+      font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    }
+    .font-mono-tech {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    }
+    #workspace {
+      height: calc(100vh - 56px);
+      min-height: 520px;
+    }
+    #map-wrapper {
+      position: relative;
+      flex: 1 1 auto;
+      height: 100%;
+      min-height: 520px;
+      background: #050811;
+    }
+    #map {
+      width: 100%;
+      height: 100%;
+      min-height: 520px;
+      background: #050811;
+      z-index: 1;
+    }
+    /* Smooth filter transitions on satellite tiles only */
+    .leaflet-tile-pane {
+      transition: filter 160ms ease;
+    }
+    /* Custom Leaflet Dark Styling */
+    .leaflet-control-zoom {
+      border: 1px solid rgba(51, 65, 85, 0.8) !important;
+      border-radius: 10px !important;
+      overflow: hidden;
+      box-shadow: 0 8px 24px rgba(0,0,0,0.5) !important;
+    }
+    .leaflet-control-zoom a {
+      background: rgba(15, 23, 42, 0.92) !important;
+      color: #cbd5e1 !important;
+      border-bottom: 1px solid rgba(51, 65, 85, 0.6) !important;
+      width: 34px !important;
+      height: 34px !important;
+      line-height: 34px !important;
+    }
+    .leaflet-control-zoom a:hover {
+      background: rgba(30, 41, 59, 0.98) !important;
+      color: #22d3ee !important;
+    }
+    .leaflet-control-attribution {
+      background: rgba(7, 11, 20, 0.78) !important;
+      color: #94a3b8 !important;
+      font-size: 10px !important;
+      backdrop-filter: blur(6px);
+    }
+    .leaflet-control-attribution a {
+      color: #38bdf8 !important;
+    }
+    .leaflet-popup-content-wrapper {
+      background: rgba(15, 23, 42, 0.96) !important;
+      color: #e2e8f0 !important;
+      border: 1px solid rgba(34, 211, 238, 0.35);
+      border-radius: 12px !important;
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.65) !important;
+    }
+    .leaflet-popup-tip {
+      background: rgba(15, 23, 42, 0.96) !important;
+    }
+    .leaflet-popup-close-button {
+      color: #94a3b8 !important;
+    }
+    .leaflet-popup-close-button:hover {
+      color: #f8fafc !important;
+    }
+    /* Reticle crosshair */
+    #reticle {
+      pointer-events: none;
+      z-index: 450;
+    }
+    /* Custom thin scrollbars */
+    ::-webkit-scrollbar {
+      width: 6px;
+      height: 6px;
+    }
+    ::-webkit-scrollbar-track {
+      background: rgba(15, 23, 42, 0.4);
+    }
+    ::-webkit-scrollbar-thumb {
+      background: rgba(71, 85, 105, 0.7);
+      border-radius: 999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: rgba(100, 116, 139, 0.9);
+    }
+    /* Range slider polish */
+    input[type="range"] {
+      accent-color: #22d3ee;
+    }
+    /* Pulsing anomaly marker */
+    .anomaly-marker-dot {
+      width: 16px;
+      height: 16px;
+      border-radius: 9999px;
+      background: #f59e0b;
+      border: 2px solid #fffbeb;
+      box-shadow: 0 0 0 4px rgba(245, 158, 11, 0.35), 0 0 14px rgba(245, 158, 11, 0.85);
+    }
+    .catalog-marker-dot {
+      width: 14px;
+      height: 14px;
+      border-radius: 9999px;
+      background: #06b6d4;
+      border: 2px solid #ecfeff;
+      box-shadow: 0 0 0 3px rgba(6, 182, 212, 0.3), 0 0 10px rgba(6, 182, 212, 0.8);
+    }
+    .ai-marker-dot {
+      width: 16px;
+      height: 16px;
+      border-radius: 4px;
+      transform: rotate(45deg);
+      background: #ec4899;
+      border: 2px solid #fdf2f8;
+      box-shadow: 0 0 0 4px rgba(236, 72, 153, 0.35), 0 0 14px rgba(236, 72, 153, 0.9);
+    }
+    .cursor-crosshair-mode .leaflet-grab {
+      cursor: crosshair !important;
+    }
+  </style>
+</head>
+<body class="bg-[#070b14] text-slate-200 select-none">
+
+  <!-- TOP COMMAND BAR -->
+  <header class="h-14 bg-slate-950/95 border-b border-slate-800/90 px-3 sm:px-4 flex items-center justify-between gap-2 z-30 relative">
+    <div class="flex items-center gap-2.5 min-w-0">
+      <button id="btn-toggle-sidebar" title="Toggle Command Drawer" class="p-2 rounded-lg bg-slate-900 hover:bg-slate-800 border border-slate-800 text-slate-300 hover:text-cyan-300 transition">
+        <i data-lucide="panel-left" class="w-4 h-4"></i>
+      </button>
+      <div class="flex items-center gap-2 min-w-0">
+        <div class="w-8 h-8 rounded-lg bg-cyan-500/15 border border-cyan-400/40 flex items-center justify-center shrink-0">
+          <i data-lucide="radar" class="w-4 h-4 text-cyan-400"></i>
+        </div>
+        <div class="leading-tight truncate">
+          <h1 class="text-sm font-bold tracking-wider text-slate-100 uppercase truncate">Terra Incognita</h1>
+          <p class="text-[10px] text-cyan-400/90 font-mono-tech tracking-widest uppercase hidden sm:block">Orbital Anomaly Reconnaissance</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Coordinate Jump Bar (Desktop/Tablet) -->
+    <form id="form-coord-jump" class="hidden md:flex items-center gap-1.5 bg-slate-900/90 border border-slate-800 rounded-lg px-2 py-1 w-72 lg:w-80">
+      <i data-lucide="crosshair" class="w-3.5 h-3.5 text-slate-400 shrink-0"></i>
+      <input id="input-coord-jump" type="text" placeholder="Jump to lat, lng (e.g. 21.11, -11.39)" class="bg-transparent text-xs font-mono-tech text-slate-200 placeholder-slate-500 focus:outline-none w-full" />
+      <button type="submit" class="px-2 py-0.5 text-[11px] font-medium bg-cyan-500/20 hover:bg-cyan-500/30 text-cyan-300 rounded transition shrink-0">Go</button>
+    </form>
+
+    <!-- Action Controls -->
+    <div class="flex items-center gap-1.5 sm:gap-2">
+      <button id="btn-swarm-footprint" title="Toggle Global 380-Sector Swarm Coverage Footprint on Map" class="flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg bg-slate-900 hover:bg-slate-800 border border-amber-500/40 text-amber-300 text-xs font-semibold transition">
+        <i data-lucide="layers" class="w-3.5 h-3.5"></i>
+        <span class="hidden xl:inline">380 Sectors</span>
+      </button>
+
+      <button id="btn-live-scan" title="Run real-time in-browser Multi-Sensor Optical + DEM scan around current viewport" class="flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg bg-gradient-to-r from-emerald-600 to-cyan-600 hover:from-emerald-500 hover:to-cyan-500 text-white text-xs font-semibold shadow-lg shadow-emerald-950/50 transition">
+        <i data-lucide="radar" class="w-3.5 h-3.5"></i>
+        <span class="hidden sm:inline">Live Scan</span>
+      </button>
+
+      <button id="btn-3d-hologram" title="Launch Live Interactive 3D Satellite Terrain Hologram (ArcGIS + AWS Terrarium DEM)" class="flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg bg-gradient-to-r from-fuchsia-600 to-violet-600 hover:from-fuchsia-500 hover:to-violet-500 text-white text-xs font-semibold shadow-lg shadow-fuchsia-950/50 transition">
+        <i data-lucide="box" class="w-3.5 h-3.5"></i>
+        <span class="hidden sm:inline">3D Hologram</span>
+      </button>
+
+      <button id="btn-frontier-drop" title="Jump to a random remote frontier sector to search for the unknown" class="flex items-center gap-1.5 px-2.5 sm:px-3 py-1.5 rounded-lg bg-gradient-to-r from-cyan-600 to-teal-600 hover:from-cyan-500 hover:to-teal-500 text-white text-xs font-semibold shadow-lg shadow-cyan-950/50 transition">
+        <i data-lucide="compass" class="w-3.5 h-3.5"></i>
+        <span class="hidden sm:inline">Frontier Drop</span>
+      </button>
+
+      <button id="btn-api-modal" title="Connect Google Map Tiles API Key" class="flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg bg-slate-900 hover:bg-slate-800 border border-slate-700/80 text-xs font-medium text-slate-300 transition">
+        <span id="imagery-dot" class="w-2 h-2 rounded-full bg-emerald-400"></span>
+        <span id="imagery-badge-text" class="hidden lg:inline font-mono-tech text-[11px]">ARCGIS HI-RES</span>
+        <i data-lucide="key-round" class="w-3.5 h-3.5 text-slate-400"></i>
+      </button>
+
+      <a id="link-google-earth-top" href="https://earth.google.com/web/@21.114722,-11.394167,400a,35000d,35y,0h,0t,0r" target="_blank" rel="noopener noreferrer" title="Open current crosshair view in Google Earth 3D" class="flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg bg-slate-900 hover:bg-slate-800 border border-cyan-500/30 text-cyan-300 text-xs font-medium transition">
+        <i data-lucide="globe" class="w-3.5 h-3.5"></i>
+        <span class="hidden md:inline">Google Earth 3D</span>
+      </a>
+    </div>
+  </header>
+
+  <!-- MAIN WORKSPACE -->
+  <div id="workspace" class="flex relative overflow-hidden">
+
+    <!-- LEFT COMMAND SIDEBAR -->
+    <aside id="sidebar" class="w-80 sm:w-[360px] shrink-0 bg-slate-950/95 border-r border-slate-800/90 flex flex-col z-20 absolute md:relative inset-y-0 left-0 transform transition-transform duration-200 ease-out">
+      <!-- Navigation Tabs -->
+      <div class="grid grid-cols-4 border-b border-slate-800 bg-slate-900/50 p-1 gap-1">
+        <button data-tab="ai" class="tab-btn active flex items-center justify-center gap-1 py-2 px-1 rounded-md text-[10px] font-semibold whitespace-nowrap transition bg-pink-500/15 text-pink-300 border border-pink-500/40">
+          <i data-lucide="cpu" class="w-3 h-3 shrink-0"></i>
+          <span>AI Batches</span>
+        </button>
+        <button data-tab="catalog" class="tab-btn flex items-center justify-center gap-1 py-2 px-1 rounded-md text-[10px] font-semibold whitespace-nowrap transition text-slate-400 hover:text-slate-200 border border-transparent">
+          <i data-lucide="sparkles" class="w-3 h-3 shrink-0"></i>
+          <span>Rare Sites</span>
+        </button>
+        <button data-tab="scanner" class="tab-btn flex items-center justify-center gap-1 py-2 px-1 rounded-md text-[10px] font-semibold whitespace-nowrap transition text-slate-400 hover:text-slate-200 border border-transparent">
+          <i data-lucide="scan-line" class="w-3 h-3 shrink-0"></i>
+          <span>Scanner</span>
+        </button>
+        <button data-tab="log" class="tab-btn flex items-center justify-center gap-1 py-2 px-1 rounded-md text-[10px] font-semibold whitespace-nowrap transition text-slate-400 hover:text-slate-200 border border-transparent">
+          <i data-lucide="map-pin" class="w-3 h-3 shrink-0"></i>
+          <span>Field Log</span>
+          <span id="badge-log-count" class="px-1 rounded-full text-[9px] bg-amber-500/20 text-amber-300 font-mono-tech">0</span>
+        </button>
+      </div>
+
+      <!-- TAB 0: AI RESEARCH SHOWCASE & GRADED REGISTRY (BATCHES 1-3) -->
+      <section id="panel-ai" class="tab-panel flex-1 flex flex-col overflow-hidden">
+        <div class="p-3 border-b border-slate-800/80 bg-slate-900/40 space-y-2">
+          <div class="flex items-center justify-between">
+            <span class="text-[11px] font-bold uppercase tracking-wider text-pink-300">SWARM v7.9 · B1–B21</span>
+            <span class="font-mono-tech text-[10px] text-slate-400">50,302 opt · 5,301 DEM · 6,570 Civ · 1,041 S2 · 1,040 sec (63,214 fused)</span>
+          </div>
+          <div class="grid grid-cols-4 gap-1 text-center font-mono-tech">
+            <div class="bg-slate-950 border border-amber-500/40 rounded-lg py-1">
+              <div class="text-xs font-bold text-amber-300">21</div>
+              <div class="text-[8px] text-amber-400/90 uppercase">A+ / A / A-</div>
+            </div>
+            <div class="bg-slate-950 border border-slate-800 rounded-lg py-1">
+              <div class="text-xs font-bold text-pink-400">9</div>
+              <div class="text-[8px] text-slate-400 uppercase">B+ / B / B-</div>
+            </div>
+            <div class="bg-slate-950 border border-slate-800 rounded-lg py-1">
+              <div class="text-xs font-bold text-cyan-400">1</div>
+              <div class="text-[8px] text-slate-400 uppercase">Control (D)</div>
+            </div>
+            <div class="bg-slate-950 border border-slate-800 rounded-lg py-1">
+              <div class="text-xs font-bold text-slate-400">186</div>
+              <div class="text-[8px] text-slate-500 uppercase">Rejected</div>
+            </div>
+          </div>
+          <div class="flex items-center gap-1.5">
+            <button data-ai-filter="showcase" class="ai-filter-btn flex-1 py-1 rounded-md text-[10px] font-semibold bg-amber-500/20 text-amber-300 border border-amber-500/40 transition">Top Showcase (21)</button>
+            <button data-ai-filter="retained" class="ai-filter-btn flex-1 py-1 rounded-md text-[10px] font-medium bg-slate-900 text-slate-400 border border-slate-800 hover:text-slate-200 transition">All Graded (31)</button>
+            <button data-ai-filter="rejected" class="ai-filter-btn flex-1 py-1 rounded-md text-[10px] font-medium bg-slate-900 text-slate-400 border border-slate-800 hover:text-slate-200 transition">Rejected (186)</button>
+          </div>
+          <div id="ai-cat-filters" class="flex flex-wrap gap-1">
+            <button data-ai-cat="All" class="ai-cat-pill px-2 py-0.5 rounded-full text-[10px] font-medium bg-pink-500/20 text-pink-300 border border-pink-500/40 transition">All</button>
+            <button data-ai-cat="Prehistoric Archaeology" class="ai-cat-pill px-2 py-0.5 rounded-full text-[10px] font-medium bg-slate-900 text-slate-400 border border-slate-800 hover:text-slate-200 transition">Archaeology</button>
+            <button data-ai-cat="Uncharted Caves & Karst" class="ai-cat-pill px-2 py-0.5 rounded-full text-[10px] font-medium bg-slate-900 text-slate-400 border border-slate-800 hover:text-slate-200 transition">Caves &amp; Karst</button>
+            <button data-ai-cat="Historic Ruins" class="ai-cat-pill px-2 py-0.5 rounded-full text-[10px] font-medium bg-slate-900 text-slate-400 border border-slate-800 hover:text-slate-200 transition">Historic</button>
+            <button data-ai-cat="Geological / Structural" class="ai-cat-pill px-2 py-0.5 rounded-full text-[10px] font-medium bg-slate-900 text-slate-400 border border-slate-800 hover:text-slate-200 transition">Geo/Struct</button>
+          </div>
+        </div>
+        <div id="ai-list" class="flex-1 overflow-y-auto p-3 space-y-2.5">
+          <!-- Populated dynamically -->
+        </div>
+      </section>
+
+      <!-- TAB 1: RARE & ENIGMATIC SITES CATALOG -->
+      <section id="panel-catalog" class="tab-panel hidden flex-1 flex flex-col overflow-hidden">
+        <div class="p-3 border-b border-slate-800/80 space-y-2.5">
+          <div class="relative">
+            <i data-lucide="search" class="w-3.5 h-3.5 text-slate-400 absolute left-2.5 top-2.5"></i>
+            <input id="input-catalog-search" type="text" placeholder="Filter rare sites, regions, or features..." class="w-full bg-slate-900 border border-slate-800 rounded-lg pl-8 pr-3 py-1.5 text-xs text-slate-200 placeholder-slate-500 focus:outline-none focus:border-cyan-500/60" />
+          </div>
+          <div id="catalog-filters" class="flex flex-wrap gap-1.5">
+            <button data-cat="All" class="cat-pill px-2.5 py-1 rounded-full text-[11px] font-medium bg-cyan-500/20 text-cyan-300 border border-cyan-500/40 transition">All</button>
+            <button data-cat="Geological" class="cat-pill px-2.5 py-1 rounded-full text-[11px] font-medium bg-slate-900 text-slate-400 border border-slate-800 hover:text-slate-200 transition">Geological</button>
+            <button data-cat="Geoglyph" class="cat-pill px-2.5 py-1 rounded-full text-[11px] font-medium bg-slate-900 text-slate-400 border border-slate-800 hover:text-slate-200 transition">Geoglyph</button>
+            <button data-cat="Maritime" class="cat-pill px-2.5 py-1 rounded-full text-[11px] font-medium bg-slate-900 text-slate-400 border border-slate-800 hover:text-slate-200 transition">Maritime</button>
+            <button data-cat="Historic" class="cat-pill px-2.5 py-1 rounded-full text-[11px] font-medium bg-slate-900 text-slate-400 border border-slate-800 hover:text-slate-200 transition">Historic</button>
+            <button data-cat="Volcanic" class="cat-pill px-2.5 py-1 rounded-full text-[11px] font-medium bg-slate-900 text-slate-400 border border-slate-800 hover:text-slate-200 transition">Volcanic</button>
+          </div>
+        </div>
+        <div id="catalog-list" class="flex-1 overflow-y-auto p-3 space-y-2.5">
+          <!-- Populated dynamically -->
+        </div>
+      </section>
+
+      <!-- TAB 2: SPECTRAL ENHANCEMENT & SECTOR SWEEP SCANNER -->
+      <section id="panel-scanner" class="tab-panel hidden flex-1 overflow-y-auto p-3.5 space-y-4">
+        <!-- Spectral Enhancement Presets -->
+        <div class="bg-slate-900/70 border border-slate-800 rounded-xl p-3 space-y-2.5">
+          <div class="flex items-center justify-between">
+            <h2 class="text-xs font-semibold uppercase tracking-wider text-cyan-300 flex items-center gap-1.5">
+              <i data-lucide="aperture" class="w-3.5 h-3.5"></i>
+              Spectral Filters
+            </h2>
+            <button id="btn-reset-filters" class="text-[11px] text-slate-400 hover:text-cyan-300 transition">Reset</button>
+          </div>
+          <p class="text-[11px] text-slate-400 leading-relaxed">Enhance faint buried geometry, cropmarks, shoals, or mineral contrast on live tiles.</p>
+          <div id="spectral-presets" class="grid grid-cols-2 gap-1.5">
+            <button data-preset="natural" class="preset-btn px-2.5 py-2 rounded-lg text-[11px] font-medium text-left bg-cyan-500/20 text-cyan-300 border border-cyan-500/40 transition">Natural RGB</button>
+            <button data-preset="false_ir" class="preset-btn px-2.5 py-2 rounded-lg text-[11px] font-medium text-left bg-slate-950 text-slate-300 border border-slate-800 hover:border-slate-700 transition">False-Color IR</button>
+            <button data-preset="relief" class="preset-btn px-2.5 py-2 rounded-lg text-[11px] font-medium text-left bg-slate-950 text-slate-300 border border-slate-800 hover:border-slate-700 transition">Edge / Relief</button>
+            <button data-preset="panchromatic" class="preset-btn px-2.5 py-2 rounded-lg text-[11px] font-medium text-left bg-slate-950 text-slate-300 border border-slate-800 hover:border-slate-700 transition">Panchromatic</button>
+            <button data-preset="thermal" class="preset-btn px-2.5 py-2 rounded-lg text-[11px] font-medium text-left bg-slate-950 text-slate-300 border border-slate-800 hover:border-slate-700 transition">Thermal Shift</button>
+            <button data-preset="shadow_lift" class="preset-btn px-2.5 py-2 rounded-lg text-[11px] font-medium text-left bg-slate-950 text-slate-300 border border-slate-800 hover:border-slate-700 transition">Shadow Lift</button>
+          </div>
+
+          <div class="pt-2 space-y-2 border-t border-slate-800/80">
+            <div>
+              <div class="flex justify-between text-[11px] mb-1">
+                <span class="text-slate-400">Contrast</span>
+                <span id="val-contrast" class="font-mono-tech text-cyan-300">100%</span>
+              </div>
+              <input id="slider-contrast" type="range" min="50" max="250" value="100" class="w-full h-1.5 bg-slate-800 rounded-lg cursor-pointer" />
+            </div>
+            <div>
+              <div class="flex justify-between text-[11px] mb-1">
+                <span class="text-slate-400">Brightness</span>
+                <span id="val-brightness" class="font-mono-tech text-cyan-300">100%</span>
+              </div>
+              <input id="slider-brightness" type="range" min="50" max="180" value="100" class="w-full h-1.5 bg-slate-800 rounded-lg cursor-pointer" />
+            </div>
+            <div>
+              <div class="flex justify-between text-[11px] mb-1">
+                <span class="text-slate-400">Saturation</span>
+                <span id="val-saturate" class="font-mono-tech text-cyan-300">100%</span>
+              </div>
+              <input id="slider-saturate" type="range" min="0" max="300" value="100" class="w-full h-1.5 bg-slate-800 rounded-lg cursor-pointer" />
+            </div>
+            <div>
+              <div class="flex justify-between text-[11px] mb-1">
+                <span class="text-slate-400">Hue Shift</span>
+                <span id="val-hue" class="font-mono-tech text-cyan-300">0°</span>
+              </div>
+              <input id="slider-hue" type="range" min="0" max="360" value="0" class="w-full h-1.5 bg-slate-800 rounded-lg cursor-pointer" />
+            </div>
+          </div>
+        </div>
+
+        <!-- Sector Sweep Grid Controls -->
+        <div class="bg-slate-900/70 border border-slate-800 rounded-xl p-3 space-y-3">
+          <div class="flex items-center justify-between">
+            <h2 class="text-xs font-semibold uppercase tracking-wider text-cyan-300 flex items-center gap-1.5">
+              <i data-lucide="grid-3x3" class="w-3.5 h-3.5"></i>
+              Sector Sweep Grid
+            </h2>
+            <select id="select-grid-size" class="bg-slate-950 border border-slate-700 rounded-md px-2 py-0.5 text-[11px] font-mono-tech text-slate-200 focus:outline-none">
+              <option value="4">4 × 4 (16 cells)</option>
+              <option value="6">6 × 6 (36 cells)</option>
+            </select>
+          </div>
+          <p class="text-[11px] text-slate-400 leading-relaxed">Lock a search grid over the current view. Click cells on the map to cycle: <span class="text-slate-200">Unscanned</span> → <span class="text-emerald-400">Cleared</span> → <span class="text-amber-400">Flagged</span>.</p>
+          <div class="grid grid-cols-2 gap-2">
+            <button id="btn-deploy-grid" class="py-1.5 px-2.5 rounded-lg bg-cyan-500/20 hover:bg-cyan-500/30 border border-cyan-500/40 text-cyan-300 text-xs font-semibold transition">Deploy Grid Here</button>
+            <button id="btn-clear-grid" class="py-1.5 px-2.5 rounded-lg bg-slate-950 hover:bg-slate-800 border border-slate-700 text-slate-300 text-xs font-medium transition">Remove Grid</button>
+          </div>
+          <div class="space-y-1.5 pt-1">
+            <div class="flex justify-between text-[11px] font-mono-tech">
+              <span class="text-slate-400">Coverage: <strong id="grid-coverage-pct" class="text-slate-200">0%</strong></span>
+              <span class="text-emerald-400">Cleared: <strong id="grid-cleared-count">0</strong></span>
+              <span class="text-amber-400">Flagged: <strong id="grid-flagged-count">0</strong></span>
+            </div>
+            <div class="w-full h-2 bg-slate-950 rounded-full overflow-hidden border border-slate-800">
+              <div id="grid-progress-bar" class="h-full bg-gradient-to-r from-cyan-500 to-emerald-400 transition-all duration-300" style="width: 0%"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Map Overlays & Frontier Zones -->
+        <div class="bg-slate-900/70 border border-slate-800 rounded-xl p-3 space-y-2.5">
+          <h2 class="text-xs font-semibold uppercase tracking-wider text-cyan-300 flex items-center gap-1.5">
+            <i data-lucide="layers" class="w-3.5 h-3.5"></i>
+            Overlays &amp; Telemetry
+          </h2>
+          <label class="flex items-center justify-between text-xs text-slate-300 cursor-pointer py-1">
+            <span>Place Labels &amp; Boundaries</span>
+            <input id="toggle-labels" type="checkbox" class="w-4 h-4 accent-cyan-400 rounded cursor-pointer" />
+          </label>
+          <label class="flex items-center justify-between text-xs text-slate-300 cursor-pointer py-1">
+            <span>Center Target Reticle</span>
+            <input id="toggle-reticle" type="checkbox" checked class="w-4 h-4 accent-cyan-400 rounded cursor-pointer" />
+          </label>
+          <label class="flex items-center justify-between text-xs text-slate-300 cursor-pointer py-1">
+            <span>Show Catalog Site Pins</span>
+            <input id="toggle-catalog-pins" type="checkbox" checked class="w-4 h-4 accent-cyan-400 rounded cursor-pointer" />
+          </label>
+        </div>
+      </section>
+
+      <!-- TAB 3: ANOMALY FIELD LOG / REGISTRY -->
+      <section id="panel-log" class="tab-panel hidden flex-1 flex flex-col overflow-hidden">
+        <div class="p-3 border-b border-slate-800/80 space-y-2">
+          <div class="grid grid-cols-2 gap-1.5">
+            <button id="btn-log-crosshair" class="flex items-center justify-center gap-1.5 py-2 px-2.5 rounded-lg bg-amber-500/20 hover:bg-amber-500/30 border border-amber-500/40 text-amber-300 text-xs font-semibold transition">
+              <i data-lucide="plus-circle" class="w-3.5 h-3.5"></i>
+              <span>Log Crosshair</span>
+            </button>
+            <button id="btn-pin-mode-sidebar" class="flex items-center justify-center gap-1.5 py-2 px-2.5 rounded-lg bg-slate-900 hover:bg-slate-800 border border-slate-700 text-slate-200 text-xs font-medium transition">
+              <i data-lucide="map-pin-plus" class="w-3.5 h-3.5"></i>
+              <span>Click Map to Pin</span>
+            </button>
+          </div>
+          <div class="flex items-center gap-1.5">
+            <button id="btn-export-geojson" class="flex-1 py-1.5 px-2 rounded-md bg-slate-900 hover:bg-slate-800 border border-slate-800 text-[11px] text-slate-300 hover:text-cyan-300 transition flex items-center justify-center gap-1">
+              <i data-lucide="download" class="w-3 h-3"></i> GeoJSON
+            </button>
+            <button id="btn-export-csv" class="flex-1 py-1.5 px-2 rounded-md bg-slate-900 hover:bg-slate-800 border border-slate-800 text-[11px] text-slate-300 hover:text-cyan-300 transition flex items-center justify-center gap-1">
+              <i data-lucide="table" class="w-3 h-3"></i> CSV
+            </button>
+            <button id="btn-export-kml" title="Export All Graded Finds to Google Earth Pro 3D (.kml)" class="flex-1 py-1.5 px-2 rounded-md bg-amber-500/15 hover:bg-amber-500/25 border border-amber-500/40 text-[11px] text-amber-300 transition flex items-center justify-center gap-1">
+              <i data-lucide="globe" class="w-3 h-3"></i> 3D KML
+            </button>
+            <label class="flex-1 py-1.5 px-2 rounded-md bg-slate-900 hover:bg-slate-800 border border-slate-800 text-[11px] text-slate-300 hover:text-cyan-300 transition flex items-center justify-center gap-1 cursor-pointer">
+              <i data-lucide="upload" class="w-3 h-3"></i> Import
+              <input id="input-import-geojson" type="file" accept=".json,.geojson" class="hidden" />
+            </label>
+          </div>
+        </div>
+        <div id="anomaly-list" class="flex-1 overflow-y-auto p-3 space-y-2.5">
+          <!-- Populated dynamically -->
+        </div>
+      </section>
+    </aside>
+
+    <!-- MAP VIEWPORT -->
+    <main id="map-wrapper">
+      <div id="map"></div>
+
+      <!-- Center Target Reticle -->
+      <div id="reticle" class="absolute inset-0 flex items-center justify-center">
+        <div class="relative w-12 h-12">
+          <div class="absolute top-0 left-1/2 -translate-x-1/2 w-[1px] h-3.5 bg-cyan-400/80 shadow"></div>
+          <div class="absolute bottom-0 left-1/2 -translate-x-1/2 w-[1px] h-3.5 bg-cyan-400/80 shadow"></div>
+          <div class="absolute left-0 top-1/2 -translate-y-1/2 h-[1px] w-3.5 bg-cyan-400/80 shadow"></div>
+          <div class="absolute right-0 top-1/2 -translate-y-1/2 h-[1px] w-3.5 bg-cyan-400/80 shadow"></div>
+          <div class="absolute inset-3 rounded-full border border-cyan-400/70"></div>
+          <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-1 h-1 rounded-full bg-amber-400"></div>
+        </div>
+      </div>
+
+      <!-- Floating Map Tool Strip (Top Right) -->
+      <div class="absolute top-3 right-3 z-[500] flex flex-col gap-1.5">
+        <button id="btn-tool-pin" title="Pin Anomaly on Map" class="w-9 h-9 rounded-lg bg-slate-950/90 hover:bg-slate-900 border border-slate-700/80 text-slate-200 hover:text-amber-300 flex items-center justify-center shadow-lg backdrop-blur transition">
+          <i data-lucide="map-pin-plus" class="w-4 h-4"></i>
+        </button>
+        <button id="btn-tool-measure" title="Measure Distance & Bearing" class="w-9 h-9 rounded-lg bg-slate-950/90 hover:bg-slate-900 border border-slate-700/80 text-slate-200 hover:text-cyan-300 flex items-center justify-center shadow-lg backdrop-blur transition">
+          <i data-lucide="ruler" class="w-4 h-4"></i>
+        </button>
+        <button id="btn-tool-copy" title="Copy Crosshair Coordinates" class="w-9 h-9 rounded-lg bg-slate-950/90 hover:bg-slate-900 border border-slate-700/80 text-slate-200 hover:text-cyan-300 flex items-center justify-center shadow-lg backdrop-blur transition">
+          <i data-lucide="copy" class="w-4 h-4"></i>
+        </button>
+      </div>
+
+      <!-- Active Mode Banner (Pin / Measure) -->
+      <div id="mode-banner" class="hidden absolute top-3 left-1/2 -translate-x-1/2 z-[500] bg-slate-950/95 border border-cyan-500/50 rounded-full px-4 py-1.5 shadow-xl backdrop-blur flex items-center gap-3 text-xs">
+        <span id="mode-banner-text" class="text-cyan-200 font-medium"></span>
+        <button id="btn-mode-clear" class="hidden text-[11px] text-amber-300 hover:text-amber-200 font-semibold">Clear Points</button>
+        <button id="btn-mode-exit" class="text-[11px] bg-slate-800 hover:bg-slate-700 text-slate-200 px-2 py-0.5 rounded-full">Done</button>
+      </div>
+
+      <!-- Bottom Telemetry HUD -->
+      <div class="absolute bottom-3 left-3 right-14 sm:right-auto z-[500] bg-slate-950/90 border border-slate-800/90 rounded-xl px-3 py-2 backdrop-blur-md shadow-2xl flex flex-wrap items-center gap-x-4 gap-y-1 text-[11px] font-mono-tech">
+        <div class="flex items-center gap-1.5">
+          <span class="text-slate-500">LAT/LNG</span>
+          <span id="hud-coords" class="text-cyan-300 font-semibold">21.11472, -11.39417</span>
+        </div>
+        <div class="hidden sm:flex items-center gap-1.5">
+          <span class="text-slate-500">DMS</span>
+          <span id="hud-dms" class="text-slate-300">21°06'53"N 11°23'39"W</span>
+        </div>
+        <div class="flex items-center gap-1.5">
+          <span class="text-slate-500">ZOOM</span>
+          <span id="hud-zoom" class="text-slate-200">11</span>
+        </div>
+        <div class="flex items-center gap-1.5">
+          <span class="text-slate-500">RES</span>
+          <span id="hud-res" class="text-emerald-400">~71.3 m/px</span>
+        </div>
+        <div id="hud-measure-wrap" class="hidden flex items-center gap-1.5 border-l border-slate-700 pl-3">
+          <span class="text-amber-400">DIST</span>
+          <span id="hud-measure-val" class="text-amber-300 font-semibold">0 m</span>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <!-- MODAL: LOG ANOMALY -->
+  <div id="modal-anomaly" class="hidden fixed inset-0 z-[1000] bg-slate-950/75 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-slate-900 border border-slate-700 rounded-2xl w-full max-w-md shadow-2xl overflow-hidden">
+      <div class="px-5 py-3.5 border-b border-slate-800 flex items-center justify-between">
+        <h3 class="text-sm font-bold text-slate-100 flex items-center gap-2">
+          <i data-lucide="map-pin" class="w-4 h-4 text-amber-400"></i>
+          Log Discovered Anomaly
+        </h3>
+        <button id="btn-close-anomaly-modal" class="text-slate-400 hover:text-slate-200 p-1">
+          <i data-lucide="x" class="w-4 h-4"></i>
+        </button>
+      </div>
+      <form id="form-anomaly" class="p-5 space-y-3.5">
+        <div class="grid grid-cols-2 gap-2.5">
+          <div>
+            <label class="block text-[11px] text-slate-400 mb-1">Latitude</label>
+            <input id="anom-lat" type="number" step="any" required class="w-full bg-slate-950 border border-slate-800 rounded-lg px-2.5 py-1.5 text-xs font-mono-tech text-cyan-300 focus:outline-none focus:border-cyan-500" />
+          </div>
+          <div>
+            <label class="block text-[11px] text-slate-400 mb-1">Longitude</label>
+            <input id="anom-lng" type="number" step="any" required class="w-full bg-slate-950 border border-slate-800 rounded-lg px-2.5 py-1.5 text-xs font-mono-tech text-cyan-300 focus:outline-none focus:border-cyan-500" />
+          </div>
+        </div>
+        <div>
+          <label class="block text-[11px] text-slate-400 mb-1">Anomaly Designation / Title</label>
+          <input id="anom-title" type="text" required placeholder="e.g. Circular Stone Ring or Linear Mound" class="w-full bg-slate-950 border border-slate-800 rounded-lg px-3 py-2 text-xs text-slate-100 placeholder-slate-500 focus:outline-none focus:border-cyan-500" />
+        </div>
+        <div class="grid grid-cols-2 gap-2.5">
+          <div>
+            <label class="block text-[11px] text-slate-400 mb-1">Classification</label>
+            <select id="anom-category" class="w-full bg-slate-950 border border-slate-800 rounded-lg px-2.5 py-2 text-xs text-slate-200 focus:outline-none focus:border-cyan-500">
+              <option value="Geoglyph / Megalith">Geoglyph / Megalith</option>
+              <option value="Geological Anomaly">Geological Anomaly</option>
+              <option value="Lost Ruins / Structure">Lost Ruins / Structure</option>
+              <option value="Maritime / Submerged">Maritime / Submerged</option>
+              <option value="Ecological Oddity">Ecological Oddity</option>
+              <option value="Unexplained">Unexplained</option>
+            </select>
+          </div>
+          <div>
+            <label class="block text-[11px] text-slate-400 mb-1">Confidence (<span id="anom-conf-label" class="text-amber-300 font-mono-tech">75%</span>)</label>
+            <input id="anom-confidence" type="range" min="10" max="100" step="5" value="75" class="w-full mt-2 cursor-pointer" />
+          </div>
+        </div>
+        <div>
+          <label class="block text-[11px] text-slate-400 mb-1">Field Observation Notes</label>
+          <textarea id="anom-notes" rows="3" placeholder="Describe geometry, scale, shadow relief, surrounding terrain..." class="w-full bg-slate-950 border border-slate-800 rounded-lg px-3 py-2 text-xs text-slate-200 placeholder-slate-500 focus:outline-none focus:border-cyan-500 resize-none"></textarea>
+        </div>
+        <div class="flex justify-end gap-2 pt-2">
+          <button type="button" id="btn-cancel-anomaly" class="px-3.5 py-2 rounded-lg bg-slate-800 hover:bg-slate-700 text-xs text-slate-300 transition">Cancel</button>
+          <button type="submit" class="px-4 py-2 rounded-lg bg-amber-500 hover:bg-amber-400 text-slate-950 text-xs font-bold transition">Save to Field Log</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- MODAL: GOOGLE MAP TILES API CONFIGURATION -->
+  <div id="modal-api" class="hidden fixed inset-0 z-[1000] bg-slate-950/75 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-slate-900 border border-slate-700 rounded-2xl w-full max-w-md shadow-2xl overflow-hidden">
+      <div class="px-5 py-3.5 border-b border-slate-800 flex items-center justify-between">
+        <h3 class="text-sm font-bold text-slate-100 flex items-center gap-2">
+          <i data-lucide="satellite" class="w-4 h-4 text-cyan-400"></i>
+          Satellite Imagery Engine
+        </h3>
+        <button id="btn-close-api-modal" class="text-slate-400 hover:text-slate-200 p-1">
+          <i data-lucide="x" class="w-4 h-4"></i>
+        </button>
+      </div>
+      <div class="p-5 space-y-4 text-xs">
+        <div class="bg-slate-950 border border-slate-800 rounded-xl p-3 space-y-1">
+          <div class="flex items-center justify-between">
+            <span class="font-semibold text-slate-200">Active Tile Stream</span>
+            <span id="modal-engine-status" class="font-mono-tech text-emerald-400">ArcGIS World Imagery (Keyless)</span>
+          </div>
+          <p class="text-[11px] text-slate-400 leading-relaxed">
+            ArcGIS World Imagery streams high-resolution satellite tiles out of the box with no API key. You can also connect your own Google Maps Platform API key (with <strong>Map Tiles API</strong> enabled) to stream Google's 2D satellite tiles directly here, or click <strong>Google Earth 3D</strong> anytime to inspect any spot in full 3D.
+          </p>
+        </div>
+
+        <form id="form-google-api" class="space-y-3">
+          <div>
+            <label class="block text-[11px] text-slate-400 mb-1">Google Maps Platform API Key (Map Tiles API)</label>
+            <input id="input-google-key" type="password" placeholder="AIzaSy..." class="w-full bg-slate-950 border border-slate-800 rounded-lg px-3 py-2 text-xs font-mono-tech text-slate-200 placeholder-slate-600 focus:outline-none focus:border-cyan-500" />
+          </div>
+          <div id="api-error-msg" class="hidden text-[11px] text-rose-400 bg-rose-500/10 border border-rose-500/30 rounded-lg px-3 py-2"></div>
+          <div class="flex items-center justify-between gap-2 pt-1">
+            <button type="button" id="btn-revert-arcgis" class="px-3 py-2 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-300 text-xs transition">Use Keyless ArcGIS</button>
+            <button type="submit" id="btn-connect-google" class="px-4 py-2 rounded-lg bg-cyan-500 hover:bg-cyan-400 text-slate-950 font-bold text-xs transition">Connect Google Tiles</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- TOAST NOTIFICATION -->
+  <div id="toast" class="pointer-events-none fixed bottom-16 left-1/2 -translate-x-1/2 z-[1100] opacity-0 transition-opacity duration-200 bg-slate-900/95 border border-cyan-500/40 text-slate-100 text-xs px-4 py-2 rounded-full shadow-2xl">
+    Ready
+  </div>
+
+  <script>
+    (function () {
+      'use strict';
+
+      // =========================================================================
+      // 1. VERIFIED RARE & ENIGMATIC EARTH SITES CATALOG
+      // =========================================================================
+      const RARE_SITES = [
+        {
+          id: 'richat',
+          name: 'Richat Structure (Eye of the Sahara)',
+          region: 'Adrar Plateau, Mauritania',
+          category: 'Geological',
+          lat: 21.114722,
+          lng: -11.394167,
+          zoom: 11,
+          scale: '40 km diameter',
+          summary: 'Deeply eroded concentric Cretaceous alkaline dome visible from orbit; outer wadis hold exceptional accumulations of Acheulean stone tools.'
+        },
+        {
+          id: 'blue_hole',
+          name: 'Great Blue Hole',
+          region: 'Lighthouse Reef, Belize',
+          category: 'Maritime',
+          lat: 17.315986,
+          lng: -87.534697,
+          zoom: 16,
+          scale: '318 m across · 124 m deep',
+          summary: 'Near-perfect circular marine sinkhole embedded inside Lighthouse Reef atoll, contrasting sharply against shallow turquoise reef shelves.'
+        },
+        {
+          id: 'dallol',
+          name: 'Dallol Hydrothermal Field & Ghost Town',
+          region: 'Afar Region, Ethiopia',
+          category: 'Geological',
+          lat: 14.238611,
+          lng: 40.293611,
+          zoom: 14,
+          scale: '−130 m elevation',
+          summary: 'Abandoned sulfur mining settlement and acidic hydrothermal salt-dome landscape in the Danakil Depression.'
+        },
+        {
+          id: 'pingualuit',
+          name: 'Pingualuit Impact Crater',
+          region: 'Nunavik, Quebec, Canada',
+          category: 'Geological',
+          lat: 61.2775,
+          lng: -73.66,
+          zoom: 13,
+          scale: '3.44 km diameter · 400 m deep',
+          summary: 'Hypervelocity chondrite impact crater (~1.4 Ma) holding an isolated, crystal-clear Arctic crater lake.'
+        },
+        {
+          id: 'nazca_hummingbird',
+          name: 'Nazca Lines — Hummingbird',
+          region: 'Nazca Pampa, Peru',
+          category: 'Geoglyph',
+          lat: -14.692161,
+          lng: -75.148885,
+          zoom: 17,
+          scale: '93 m length',
+          summary: 'Ancient geoglyph etched by clearing ferric-oxide desert pebbles to expose pale yellow-grey subsoil.'
+        },
+        {
+          id: 'nazca_monkey',
+          name: 'Nazca Lines — Monkey',
+          region: 'Nazca Pampa, Peru',
+          category: 'Geoglyph',
+          lat: -14.706916,
+          lng: -75.138543,
+          zoom: 17,
+          scale: '93 m × 58 m',
+          summary: 'Spiral-tailed geoglyph carved into the arid desert plateau; try Edge/Relief or Contrast boost to sharpen faint lines.'
+        },
+        {
+          id: 'palmanova',
+          name: 'Palmanova Star Fort',
+          region: 'Friuli, Italy',
+          category: 'Historic',
+          lat: 45.905403,
+          lng: 13.309978,
+          zoom: 15,
+          scale: '9-pointed radial fortress',
+          summary: 'Geometric Venetian fortress town constructed as a concentric star polygon with radial boulevards.'
+        },
+        {
+          id: 'batagaika',
+          name: 'Batagaika Permafrost Megaslump',
+          region: 'Sakha Republic, Russia',
+          category: 'Geological',
+          lat: 67.58,
+          lng: 134.771389,
+          zoom: 14,
+          scale: '1,800 m × 890 m · 73 m deep',
+          summary: 'World\'s largest thermokarst permafrost depression in the Yana Uplands, exposing ancient frozen sediment strata.'
+        },
+        {
+          id: 'marree_man',
+          name: 'Marree Man Geoglyph',
+          region: 'South Australia',
+          category: 'Geoglyph',
+          lat: -29.53,
+          lng: 137.465556,
+          zoom: 13,
+          scale: '28 km outline perimeter',
+          summary: 'Massive unexplained Outback geoglyph discovered in June 1998 west of Marree; creator remains anonymous.'
+        },
+        {
+          id: 'erta_ale',
+          name: 'Erta Ale Volcanic Caldera',
+          region: 'Afar Region, Ethiopia',
+          category: 'Volcanic',
+          lat: 13.604444,
+          lng: 40.662778,
+          zoom: 15,
+          scale: 'Active shield caldera',
+          summary: 'Remote basaltic shield volcano caldera in the Erta Ale Volcanic Range, 87 km southeast of Dallol.'
+        }
+      ];
+
+      // Remote frontier regions anchored to verified coordinates for "Frontier Drop" exploration
+      const FRONTIER_ZONES = [
+        { name: 'Adrar Sahara Escarpment', lat: 21.1147, lng: -11.3942, spread: 0.45, zoom: 15 },
+        { name: 'Danakil Rift & Salt Flats', lat: 14.02, lng: 40.35, spread: 0.35, zoom: 15 },
+        { name: 'Ungava Arctic Tundra', lat: 61.28, lng: -73.66, spread: 0.35, zoom: 15 },
+        { name: 'Nazca & Palpa Desert Pampa', lat: -14.70, lng: -75.14, spread: 0.12, zoom: 16 },
+        { name: 'Yana Uplands Siberia', lat: 67.58, lng: 134.77, spread: 0.30, zoom: 15 },
+        { name: 'Lake Eyre / Marree Outback', lat: -29.53, lng: 137.47, spread: 0.45, zoom: 15 },
+        { name: 'Lighthouse Reef Atoll', lat: 17.316, lng: -87.535, spread: 0.08, zoom: 16 }
+      ];
+
+      const SPECTRAL_PRESETS = {
+        natural:      { contrast: 100, brightness: 100, saturate: 100, hue: 0,   grayscale: 0,   invert: 0 },
+        false_ir:     { contrast: 125, brightness: 102, saturate: 240, hue: 195, grayscale: 0,   invert: 0 },
+        relief:       { contrast: 185, brightness: 105, saturate: 135, hue: 0,   grayscale: 0,   invert: 0 },
+        panchromatic: { contrast: 160, brightness: 105, saturate: 0,   hue: 0,   grayscale: 100, invert: 0 },
+        thermal:      { contrast: 150, brightness: 105, saturate: 280, hue: 155, grayscale: 0,   invert: 12 },
+        shadow_lift:  { contrast: 130, brightness: 135, saturate: 115, hue: 0,   grayscale: 0,   invert: 0 }
+      };
+
+      // =========================================================================
+      // 1B. AI RESEARCH PIPELINE DETECTIONS (BATCHES 1-3 — GRADED A+ TO D)
+      // =========================================================================
+      const AI_DETECTIONS = [
+  {
+    "id": "TI-B14A-001",
+    "batch": "B14A",
+    "grade": "A+",
+    "gradeRank": 1,
+    "category": "Prehistoric Archaeology",
+    "name": "Burqu NW Qa'a Shoreline Multi-Cellular Basalt Jellyfish & Enclosure Complex",
+    "region": "Black Desert (Harrat al-Sham), Jordan",
+    "status": "S2-GUIDED BASALT-RING",
+    "lat": 32.685177,
+    "lng": 37.853866,
+    "zoom": 17,
+    "cvScore": 72.3,
+    "scale": "~350 m complex (twin ~45–60 m jellyfish rings) · 660 m ASL · 2.6° · >10 km wild · S2",
+    "notes": "v7.2 S2-guided Basalt-Ring hit verified at z=17 and z=18 (0.50 m/px) & ESA Sentinel-2 persistent: Dense ~350 m shoreline complex along a dark basalt promontory overlooking a pale qa'a mudflat with twin textbook petal-ringed ('jellyfish') cellular enclosures (~45–60 m), crescentic rooms, and rectilinear compounds. Zero web/APAAME/EAMENA hits."
+  },
+  {
+    "id": "TI-B15A-001",
+    "batch": "B15A",
+    "grade": "A+",
+    "gradeRank": 1,
+    "category": "Prehistoric Archaeology",
+    "name": "Safawi East Qa'a Spoked Basalt Wheel & Twin Multi-Cellular Jellyfish Complex",
+    "region": "Al-Safawi East / Black Desert, Jordan",
+    "status": "S2-GUIDED BASALT-RING",
+    "lat": 32.345823,
+    "lng": 37.774569,
+    "zoom": 17,
+    "cvScore": 87.1,
+    "scale": "~220 m complex (~50 m spoked wheel + ~45 m & ~35 m jellyfish clusters) · 776 m ASL · 0.9° · >10 km wild · S2",
+    "notes": "v7.9 S2-guided Basalt-Ring hit verified at z=17 & z=18 (0.50 m/px) and ESA Sentinel-2 persistent: Textbook ~50 m circular/ovoid partitioned basalt wheel with continuous dark dry-stone perimeter, central hub, and 3–4 radiating interior spokes, flanked NE (~45 m) and E (~35 m) by twin multi-cellular petal-ringed ('jellyfish') dry-stone clusters. Zero APAAME/EAMENA/lit hits."
+  },
+  {
+    "id": "TI-B15A-002",
+    "batch": "B15A",
+    "grade": "A+",
+    "gradeRank": 1,
+    "category": "Prehistoric Archaeology",
+    "name": "Safawi SE Qa'a Shoreline Basalt Jellyfish Monument & Triple Honeycomb Settlement Complex",
+    "region": "Al-Safawi SE / Black Desert, Jordan",
+    "status": "S2-GUIDED BASALT-RING",
+    "lat": 32.132349,
+    "lng": 37.321125,
+    "zoom": 17,
+    "cvScore": 86,
+    "scale": "~300 m complex (~55 m circular jellyfish + 3 interlocking ~70–100 m honeycomb clusters) · 657 m ASL · 1.0° · >10 km wild · S2",
+    "notes": "v7.9 S2-guided Basalt-Ring hit verified at z=17 & z=18 (0.51 m/px) and ESA Sentinel-2 persistent: Unmistakable ~55 m circular basalt 'jellyfish' monument (dark stone core ringed by 12+ pale cleared perimeter petal cells) paired with three dense interlocking honeycomb multi-cellular dry-stone settlement clusters (~70–100 m each) along a basalt headland. Zero APAAME/EAMENA/lit hits."
+  },
+  {
+    "id": "TI-B17D-001",
+    "batch": "B17D",
+    "grade": "A+",
+    "gradeRank": 1,
+    "category": "Historic Ruins",
+    "name": "Al-Safa Volcanic Margin Quad-Cluster Spoked Basalt Wheel & Honeycomb Jellyfish Complex",
+    "region": "Al-Safa Volcanic Field / Northern Harrat al-Sham, Syria",
+    "status": "S2-VERIFIED UNCATALOGED",
+    "lat": 32.957797,
+    "lng": 37.163669,
+    "zoom": 17,
+    "cvScore": 77.8,
+    "scale": "~250 m quad-cluster arc (~30 m W wheel, ~48 m N honeycomb jellyfish, ~35 m E spoked wheel, ~40 m SE honeycomb cluster + ~16 m ring cairn + ~120 m E-W wall) · 0.",
+    "notes": "v7.9 S2-guided Basalt-Ring hit (triggered at 32.956357, 37.161748) verified at z=17 and z=18 (0.50 m/px) and persistent on ESA Sentinel-2 z=13. Four distinct multi-cellular dry-stone basalt monuments arranged along a ~250 m arc on a low basalt rise bordering a pale playa/qa'a pan: a ~30 m West spoked wheel, a ~48 m North giant honeycomb/jellyfish cluster (12+ polygonal rooms), a ~35 m East spoked wheel with 5-6 radiating interior partitions and SE tail cells, and a ~40 m SE honeycomb cluster, accompanied by a central ~16 m circular ring cairn and a ~120 m straight E-W dry-stone wall to the south. Nearest prior find/sector: 6.66 km (B15A_09)."
+  },
+  {
+    "id": "TI-B17E-001",
+    "batch": "B17E",
+    "grade": "A+",
+    "gradeRank": 1,
+    "category": "Uncharted Caves & Karst",
+    "name": "Ka'u, Hawaii — Collapsed Lava-Tube Skylight Chain (5+ aligned pits)",
+    "region": "Ka'u, Hawaii",
+    "status": "S2-VERIFIED UNCATALOGED",
+    "lat": 19.20986,
+    "lng": -155.735021,
+    "zoom": 17,
+    "cvScore": 93.4,
+    "scale": "~11.2 m · 2024 m ASL · 4.6° · >10.0 km wild · S2",
+    "notes": "No prior public coordinate-level record found via Google Search; remote (>2.4 km wild) SW Rift Zone pahoehoe lava-tube skylight chain."
+  },
+  {
+    "id": "TI-B18A-001",
+    "batch": "B18A",
+    "grade": "A+",
+    "gradeRank": 1,
+    "category": "Historic Ruins",
+    "name": "Harrat al-Sham Borderland Multi-Cluster Basalt Honeycomb & Circular Enclosure Complex",
+    "region": "Southern & Eastern Harrat al-Sham",
+    "status": "S2-VERIFIED UNCATALOGED",
+    "lat": 31.945171,
+    "lng": 37.886353,
+    "zoom": 17,
+    "cvScore": 260.6,
+    "scale": "~170 m x 88 m total complex (~115 m x 85 m main eastern honeycomb of 18+ cells; ~45 m x 35 m western cluster of 6+ cells; ~32 m intervening circular enclosure) ",
+    "notes": ""
+  },
+  {
+    "id": "TI-B18A-002",
+    "batch": "B18A",
+    "grade": "A+",
+    "gradeRank": 1,
+    "category": "Historic Ruins",
+    "name": "South-East Safawi Wadi-Margin Basalt Honeycomb Enclosure & Spur Wall Complex",
+    "region": "Southern & Eastern Harrat al-Sham",
+    "status": "S2-VERIFIED UNCATALOGED",
+    "lat": 31.927689,
+    "lng": 37.648087,
+    "zoom": 17,
+    "cvScore": 230.7,
+    "scale": "~98 m x 93 m main honeycomb cluster (12-14 basalt cells, ~18 m central ovoid cell) with eastern linear spur walls along silt wadi rim · 707 m ASL · 0.8° · 5.0 k",
+    "notes": ""
+  },
+  {
+    "id": "TI-B19A-001",
+    "batch": "B19A",
+    "grade": "A+",
+    "gradeRank": 1,
+    "category": "Historic Ruins",
+    "name": "Eastern Harrat al-Sham NE-SW Multi-Cell Basalt Honeycomb & Ovoid Enclosure Complex",
+    "region": "Eastern Harrat al-Sham",
+    "status": "S2-VERIFIED UNCATALOGED",
+    "lat": 32.243151,
+    "lng": 38.015614,
+    "zoom": 17,
+    "cvScore": 270.8,
+    "scale": "~175 m x 65 m main NE-SW basalt honeycomb (20+ interlocking stone cells) + ~50 m southern ovoid enclosure + satellite circular rings · 693 m ASL · 1.9° · 5.0 km",
+    "notes": ""
+  },
+  {
+    "id": "TI-B19A-002",
+    "batch": "B19A",
+    "grade": "A+",
+    "gradeRank": 1,
+    "category": "Historic Ruins",
+    "name": "Eastern Harrat al-Sham Twin-Cluster Basalt Honeycomb & Satellite Ring Complex",
+    "region": "Eastern Harrat al-Sham",
+    "status": "S2-VERIFIED UNCATALOGED",
+    "lat": 32.232697,
+    "lng": 38.025227,
+    "zoom": 17,
+    "cvScore": 223.5,
+    "scale": "~160 m x 115 m twin complex (~80 m x 65 m western 12+ cell honeycomb + ~115 m x 40 m eastern 10+ cell honeycomb + ~32 m N ring & ~38 m SE enclosure) · 698 m ASL",
+    "notes": ""
+  },
+  {
+    "id": "TI-B2-001",
+    "batch": "B2",
+    "grade": "A+",
+    "gradeRank": 1,
+    "category": "Prehistoric Archaeology",
+    "name": "Azraq/Wisad Multi-Cell Basalt Stone Enclosure Complex",
+    "region": "Black Desert (Harrat al-Sham), Jordan",
+    "status": "SHOWCASE FLAGSHIP",
+    "lat": 31.949613,
+    "lng": 37.452307,
+    "zoom": 17,
+    "cvScore": 90,
+    "scale": "~80–100 m clusters (North & South)",
+    "notes": "Flagship find: Two unmistakable clusters of 6–8 interconnected dark basalt dry-stone circular/polygonal enclosures bordering a pale desert mudflat (qa'). Visually confirmed at z=17 (~1.01 m/px); zero web-search hits."
+  },
+  {
+    "id": "TI-B13A-001",
+    "batch": "B13A",
+    "grade": "A",
+    "gradeRank": 2,
+    "category": "Prehistoric Archaeology",
+    "name": "Burqu South Qa'a Twin-Island Basalt Cellular Enclosure Complex",
+    "region": "Black Desert (Harrat al-Sham), Eastern Jordan",
+    "status": "BASALT-RING MATCHED FILTER",
+    "lat": 32.491447,
+    "lng": 37.940179,
+    "zoom": 17,
+    "cvScore": 84.9,
+    "scale": "~86–96 m main (~180 m twin-island) · 674 m ASL · 0.2° · S2",
+    "notes": "v7.1 Basalt-Ring Matched-Filter hit (~14 km S of Qasr Burqu, >2.4 km wild, ESA Sentinel-2 persistent): Dry-stone dark basalt perimeter walls subdividing contiguous circular/ovoid cleared pale-floor chambers across twin basalt islands on a pale qa'a mudflat. Zero web/APAAME/EAMENA hits."
+  },
+  {
+    "id": "TI-B14A-002",
+    "batch": "B14A",
+    "grade": "A",
+    "gradeRank": 2,
+    "category": "Prehistoric Archaeology",
+    "name": "Ruwayshid SW Basalt Island Cellular Complex & Shoreline Ring Monument",
+    "region": "Black Desert (Harrat al-Sham), Jordan",
+    "status": "S2-GUIDED BASALT-RING",
+    "lat": 32.148856,
+    "lng": 37.918904,
+    "zoom": 17,
+    "cvScore": 66.9,
+    "scale": "~160 m basalt island complex + ~16 m ring · 719 m ASL · 8.0° · >10 km wild · S2",
+    "notes": "v7.2 S2-guided Basalt-Ring hit verified at z=17 and z=18 (0.51 m/px) & ESA Sentinel-2 persistent: Dark basalt island jutting into a pale qa'a pan capped by honeycomb cellular compartments and a double-chambered tip enclosure, paired with a textbook ~16 m circular shoreline basalt ring and pale-ringed cairn clusters. Zero web/APAAME/EAMENA hits."
+  },
+  {
+    "id": "TI-B15A-003",
+    "batch": "B15A",
+    "grade": "A",
+    "gradeRank": 2,
+    "category": "Prehistoric Archaeology",
+    "name": "Burqu North / Southern Syria Qa'a Multi-Chambered Basalt Enclosure Chain & Ring Complex",
+    "region": "Burqu North / Southern Syria Harrat al-Sham",
+    "status": "S2-GUIDED BASALT-RING",
+    "lat": 32.780681,
+    "lng": 37.682344,
+    "zoom": 17,
+    "cvScore": 70.3,
+    "scale": "~240 m complex (~65 m enclosure chain + ~25 m lobed enclosure + ~12 m ring) · 691 m ASL · 2.3° · >10 km wild · S2",
+    "notes": "v7.9 S2-guided Basalt-Ring hit verified at z=17 & z=18 (0.50 m/px) and ESA Sentinel-2 persistent: Crisp ~65 m chain of interconnected dry-stone basalt enclosures along the SE margin of a pale qa'a pan paired with a ~25 m lobed eastern enclosure and ~12 m northern circular ring. Zero APAAME/EAMENA/lit hits."
+  },
+  {
+    "id": "TI-B18B-006",
+    "batch": "B18B",
+    "grade": "A",
+    "gradeRank": 2,
+    "category": "Uncharted Caves & Karst",
+    "name": "Mauna Loa NE Rift Open-Clearing Skylight",
+    "region": "Hawaii",
+    "status": "UNCATALOGED DISCOVERY",
+    "lat": 19.529176,
+    "lng": -155.338916,
+    "zoom": 17,
+    "cvScore": 67,
+    "scale": "3.9° · 3.0 km wild",
+    "notes": ""
+  },
+  {
+    "id": "TI-B18F-001",
+    "batch": "B18F",
+    "grade": "A",
+    "gradeRank": 2,
+    "category": "Historic Ruins",
+    "name": "Gobaad Basalt Terrace Concentric Stone-Ring & Cairn Necropolis",
+    "region": "Gobaad Plain, Dikhil Region, Djibouti",
+    "status": "S2-VERIFIED UNCATALOGED",
+    "lat": 11.017984,
+    "lng": 42.146087,
+    "zoom": 17,
+    "cvScore": 88,
+    "scale": "~55x40 m cluster (18-20+ concentric basalt stone rings 4-10 m with central cairns + 2 larger ~10-12 m circular enclosures) · 378 m ASL · 2.5° · 1.1 km wild · S2",
+    "notes": ""
+  },
+  {
+    "id": "TI-B19B-001",
+    "batch": "B19B",
+    "grade": "A",
+    "gradeRank": 2,
+    "category": "Uncharted Caves & Karst",
+    "name": "Great Rift / Bear Trap Margin Collapse Skylight",
+    "region": "Idaho Snake River Plain",
+    "status": "UNCATALOGED DISCOVERY",
+    "lat": 43.031082,
+    "lng": -113.386631,
+    "zoom": 17,
+    "cvScore": 75,
+    "scale": "1438 m ASL · 6.7° · 1.8 km wild",
+    "notes": ""
+  },
+  {
+    "id": "TI-B3-001",
+    "batch": "B3",
+    "grade": "A",
+    "gradeRank": 2,
+    "category": "Prehistoric Archaeology",
+    "name": "Wisad East Shoreline Keyhole & Basalt Ring Monument",
+    "region": "Black Desert (Wisad Pools East), Jordan",
+    "status": "HIGH-CONF ARCHAEOLOGY",
+    "lat": 31.928054,
+    "lng": 37.511015,
+    "zoom": 17,
+    "cvScore": 95,
+    "scale": "~25 m keyhole · ~18 m basalt ring",
+    "notes": "Razor-sharp partitioned oval/keyhole dry-stone monument sitting directly on pale mudflat shoreline, paired with a circular basalt stone ring enclosure on the adjacent dark bank. Zero web-search hits."
+  },
+  {
+    "id": "TI-B4-001",
+    "batch": "B4",
+    "grade": "A",
+    "gradeRank": 2,
+    "category": "Prehistoric Archaeology",
+    "name": "Burqu Badia Converging Desert-Kite Walls & Basalt Enclosure",
+    "region": "Qasr Burqu Frontier, Eastern Jordan",
+    "status": "HIGH-CONF ARCHAEOLOGY",
+    "lat": 32.617762,
+    "lng": 37.944803,
+    "zoom": 17,
+    "cvScore": 95,
+    "scale": "~160 m converging V-walls + apex ring",
+    "notes": "Dark converging V-shaped dry-stone desert-kite guiding walls cutting across a pale mudflat toward a dark basalt enclosure apex. Visually confirmed at z=17 (~1.00 m/px); zero web-search hits."
+  },
+  {
+    "id": "TI-B10-001",
+    "batch": "B10",
+    "grade": "A-",
+    "gradeRank": 3,
+    "category": "Uncharted Caves & Karst",
+    "name": "Askja West Oxidized Volcanic Skylight / Fumarole Vent",
+    "region": "Askja Western Lava Field, Central Iceland",
+    "status": "6-CHANNEL CLOUD-GATED",
+    "lat": 65.054009,
+    "lng": -16.931477,
+    "zoom": 16,
+    "cvScore": 69.2,
+    "scale": "~10.4 m pit · 1,044 m ASL · 11.2° · >2.4 km wild · S2",
+    "notes": "v6.1 PitDepth + DEM + Spectral + Sentinel-2 discovery (~6 km SW of TI-B4-002): Pitch-black vertical volcanic vent/skylight opening framed by a distinct rust-orange oxidized hydrothermal rim. Zero web hits."
+  },
+  {
+    "id": "TI-B14A-003",
+    "batch": "B14A",
+    "grade": "A-",
+    "gradeRank": 3,
+    "category": "Prehistoric Archaeology",
+    "name": "Burqu West Twin Circular Basalt Ring & Wheel Enclosure Complex",
+    "region": "Black Desert (Harrat al-Sham), Jordan",
+    "status": "S2-GUIDED BASALT-RING",
+    "lat": 32.58205,
+    "lng": 37.860324,
+    "zoom": 17,
+    "cvScore": 71.3,
+    "scale": "~18 m ring + ~50 m wheel + ~70 m wall · 662 m ASL · 3.9° · >10 km wild · S2",
+    "notes": "v7.2 S2-guided Basalt-Ring hit verified at z=17 and z=18 (0.50 m/px) & ESA Sentinel-2 persistent: Crisp ~18 m dark-walled circular basalt ring atop a knoll paired with a ~50 m circular wheel enclosure and ~70 m curving eastern wall. Zero web/APAAME/EAMENA hits."
+  },
+  {
+    "id": "TI-B14B-001",
+    "batch": "B14B",
+    "grade": "A-",
+    "gradeRank": 3,
+    "category": "Uncharted Caves & Karst",
+    "name": "Trolladyngja North Collapsed Lava-Tube Skylight Chain",
+    "region": "Central Iceland",
+    "status": "BLACKHAT PIT+DEM+S2",
+    "lat": 64.959168,
+    "lng": -17.354579,
+    "zoom": 16,
+    "cvScore": 60.2,
+    "scale": "~4.3–12 m pits along ~95 m tube axis · 927 m ASL · 2.0° · TPI -0.39 m · S2",
+    "notes": "v7.2 BlackHatPit+DEM + z=17 optical zoom + Sentinel-2 discovery on the northern shield flank of Trolladyngja (>2.4 km wild): Paired NW–SE chain of sharply bounded pitch-black pahoehoe roof-collapse skylight pits (RGB min 12) recessed along an inflated basaltic lava-tube ridge. Zero web/Icelandic speleology hits."
+  },
+  {
+    "id": "TI-B15B-001",
+    "batch": "B15B",
+    "grade": "A-",
+    "gradeRank": 3,
+    "category": "Uncharted Caves & Karst",
+    "name": "Trolladyngja South Collapsed Lava-Tube Trench & Skylight System",
+    "region": "Central Iceland",
+    "status": "DEEPVOID PIT+DEM+S2",
+    "lat": 64.801848,
+    "lng": -17.225833,
+    "zoom": 16,
+    "cvScore": 74.8,
+    "scale": "~4.4–14 m pitch-black trench along >185 m sinuous axis · 1,046 m ASL · 1.4° · TPI -0.08 m · S2",
+    "notes": "v7.9 DeepVoid+DEM + z=17 optical zoom (0.51 m/px) + ESA Sentinel-2 discovery on the southern shield flank of Trolladyngja (>2.4 km wild): Razor-sharp, sinuous SW–NE collapsed lava-tube trench (trench RGB min 4, skylight throat RGB min 11) with intact basaltic roof bridges across dead-flat pahoehoe terrain. Zero web/Icelandic speleology hits."
+  },
+  {
+    "id": "TI-B15C-001",
+    "batch": "B15C",
+    "grade": "A-",
+    "gradeRank": 3,
+    "category": "Prehistoric Archaeology",
+    "name": "West Lago Poopo Fossilized Dry-Stone Canchon & Terrace Complex",
+    "region": "Oruro Altiplano (West of Lago Poopo), Bolivia",
+    "status": "RECTILINEAR+DEM+S2",
+    "lat": -18.777362,
+    "lng": -67.544857,
+    "zoom": 17,
+    "cvScore": 86,
+    "scale": "~350×180 m multi-celled terraced dry-stone complex · 3,872 m ASL · 1.7° · TPI -1.26 m · >2.4 km wild · S2",
+    "notes": "v7.9 Andean structural hit & ESA Sentinel-2 persistent: Dense, uncultivated fossilized complex of interconnected rectilinear dry-stone terraced enclosures (andenes/canchones) bounded by a curved containment wall between a stream valley and bedrock ridge flank at 3,872 m ASL. Matches regional Carangas/Oruro pre-Hispanic agricultural traditions; zero cataloged site hits."
+  },
+  {
+    "id": "TI-B17E-002",
+    "batch": "B17E",
+    "grade": "A-",
+    "gradeRank": 3,
+    "category": "Uncharted Caves & Karst",
+    "name": "Mauna Loa, Hawaii — Collapsed Lava-Tube Trench / Volcanic Rift Fissure",
+    "region": "Mauna Loa, Hawaii",
+    "status": "S2-VERIFIED UNCATALOGED",
+    "lat": 19.599961,
+    "lng": -155.437038,
+    "zoom": 17,
+    "cvScore": 78.3,
+    "scale": "~10.9 m · 2267 m ASL · 3.8° · >10.0 km wild · S2",
+    "notes": "No prior public coordinate-level record found via Google Search; remote (>2.4 km wild) NE Rift / Saddle collapsed trench."
+  },
+  {
+    "id": "TI-B18D-001",
+    "batch": "B18D",
+    "grade": "A-",
+    "gradeRank": 3,
+    "category": "Prehistoric Archaeology",
+    "name": "Harrat Rahat Isolated Annular Pendant Tomb",
+    "region": "Harrat Rahat",
+    "status": "UNCATALOGED DISCOVERY",
+    "lat": 23.543727,
+    "lng": 40.065047,
+    "zoom": 17,
+    "cvScore": 75,
+    "scale": "1271 m ASL · 3.1° · 9.5 km wild",
+    "notes": ""
+  },
+  {
+    "id": "TI-B2-002",
+    "batch": "B2",
+    "grade": "A-",
+    "gradeRank": 3,
+    "category": "Uncharted Caves & Karst",
+    "name": "Dhofar Canyon Karst Collapse / Cave Alcove",
+    "region": "Dhofar Limestone Plateau, Oman",
+    "status": "PRIORITY CAVE TARGET",
+    "lat": 17.284615,
+    "lng": 54.677871,
+    "zoom": 16,
+    "cvScore": 85.1,
+    "scale": "~50–65 m rim · deep dark abyss",
+    "notes": "Pitch-black recessed karst collapse pit / cave overhang nested inside a terraced limestone canyon ~15.2 km NE of Taiq Sinkhole. Zero web-search hits; high-priority Google Earth 3D speleology target."
+  },
+  {
+    "id": "TI-B3-002",
+    "batch": "B3",
+    "grade": "A-",
+    "gradeRank": 3,
+    "category": "Historic Ruins",
+    "name": "Tarapacá Desert Compound & Caravan Trail Nexus",
+    "region": "Tarapacá Pampa, Northern Chile",
+    "status": "HISTORIC RUINS",
+    "lat": -19.622781,
+    "lng": -69.918451,
+    "zoom": 17,
+    "cvScore": 95,
+    "scale": "~65 m × 45 m compound + 4 aligned bases",
+    "notes": "Ruined rectilinear desert compound flanked ~1 km west (-19.626824, -69.927893) by four aligned square foundations and intersecting diagonal desert caravan trails. Zero web-search hits."
+  },
+  {
+    "id": "TI-B4-002",
+    "batch": "B4",
+    "grade": "A-",
+    "gradeRank": 3,
+    "category": "Uncharted Caves & Karst",
+    "name": "Ódáðahraun Lava-Tube Skylight Collapse Trench",
+    "region": "Ódáðahraun Lava Field, Central Iceland",
+    "status": "PRIORITY CAVE TARGET",
+    "lat": 65.078636,
+    "lng": -16.814994,
+    "zoom": 16,
+    "cvScore": 68.2,
+    "scale": "~45 m × 10 m skylight trench",
+    "notes": "Sharp collapsed lava-tube/fissure skylight trench cutting a flat dark volcanic lava sheet with an adjacent snow-patch. Zero web-search hits; prime volcanic speleology candidate."
+  },
+  {
+    "id": "TI-B6-001",
+    "batch": "B6",
+    "grade": "A-",
+    "gradeRank": 3,
+    "category": "Uncharted Caves & Karst",
+    "name": "Nullarbor South Doline & Blowhole Cluster",
+    "region": "Nullarbor Limestone Plateau, South Australia",
+    "status": "DEM-VERIFIED KARST",
+    "lat": -31.532522,
+    "lng": 128.868041,
+    "zoom": 16,
+    "cvScore": 70.9,
+    "scale": "~11.4 m pit · 110 m ASL · 0.2° flat",
+    "notes": "Multi-sensor Optical + DEM hit: Cluster of circular dark limestone dolines/blowholes on a dead-flat (0.2° slope) treeless karst plateau inside a shallow DEM depression basin. Zero web-search hits."
+  },
+  {
+    "id": "TI-B7-001",
+    "batch": "B7",
+    "grade": "A-",
+    "gradeRank": 3,
+    "category": "Uncharted Caves & Karst",
+    "name": "Askja North Collapsed Lava-Tube Skylight Fissure",
+    "region": "Ódáðahraun Volcanic Field, Central Iceland",
+    "status": "4-CHANNEL VERIFIED",
+    "lat": 65.135299,
+    "lng": -16.731255,
+    "zoom": 16,
+    "cvScore": 60.5,
+    "scale": "~30 × 6.8 m · 842 m ASL · 10.7° · >2.4 km wild",
+    "notes": "v4.0 Adaptive Follow-the-Signal hit (~7.4 km NE of TI-B4-002): Razor-sharp dark collapsed lava-tube skylight fissure cutting a flat basalt lava sheet (TPI 0.08 m, >2.4 km from any mapped road). Zero web-search hits."
+  },
+  {
+    "id": "TI-B9-001",
+    "batch": "B9",
+    "grade": "A-",
+    "gradeRank": 3,
+    "category": "Prehistoric Archaeology",
+    "name": "Wisad West Pan Linear Desert Wall & Basalt Cairn Cluster",
+    "region": "Black Desert, Jordan",
+    "status": "6-CHANNEL OOD+S2",
+    "lat": 31.948666,
+    "lng": 37.343903,
+    "zoom": 17,
+    "cvScore": 82.2,
+    "scale": "~200+ m wall + cairns · 622 m ASL · 3.6° · OOD 2.80σ · S2",
+    "notes": "v6.0 Singularity OOD-Rarity discovery (~10.2 km W of TI-B2-001 A+ complex, ESA Sentinel-2 persistent, >2.4 km wild): Crisp diagonal prehistoric desert wall alignment paired with clustered circular basalt cairns/enclosures along a pale mudflat rim. Zero web hits."
+  },
+  {
+    "id": "TI-B9-002",
+    "batch": "B9",
+    "grade": "A-",
+    "gradeRank": 3,
+    "category": "Uncharted Caves & Karst",
+    "name": "Bárðarbunga North Collapsed Volcanic Vent / Skylight Pit",
+    "region": "Vatnajökull North Margin, Central Iceland",
+    "status": "6-CHANNEL DEM+S2",
+    "lat": 64.853132,
+    "lng": -17.35666,
+    "zoom": 16,
+    "cvScore": 56.8,
+    "scale": "~12.4 m pit · 1,052 m ASL · 6.7° · TPI -0.88 m · S2",
+    "notes": "v6.0 PitDepth + DEM + Sentinel-2 discovery (>2.4 km wild): Pitch-black vertical collapse pit sitting on the rim of a deep volcanic/ice-cauldron depression (TPI -0.88 m). Confirmed persistent on ESA Sentinel-2; zero web hits."
+  },
+  {
+    "id": "TI-B1-001",
+    "batch": "B1",
+    "grade": "B+",
+    "gradeRank": 4,
+    "category": "Geological / Structural",
+    "name": "Uwayrid Rectilinear Basalt Depression",
+    "region": "Harrat Uwayrid Volcanic Margin, Saudi Arabia",
+    "status": "STRONG CANDIDATE",
+    "lat": 26.823171,
+    "lng": 37.642658,
+    "zoom": 17,
+    "cvScore": 88.3,
+    "scale": "~75 m × 75 m square basin",
+    "notes": "Sharp ~75 m square-walled depression nested inside a dark basaltic saddle with pale interior fill (z=17, 1.07 m/px). Needs sub-0.5 m Google Earth 3D check to separate orthogonal basalt jointing from Neolithic dry-stone walling."
+  },
+  {
+    "id": "TI-B13B-001",
+    "batch": "B13B",
+    "grade": "B+",
+    "gradeRank": 4,
+    "category": "Uncharted Caves & Karst",
+    "name": "Dyngjuháls Inflated-Pahoehoe Collapse Pit",
+    "region": "SW Askja / Dyngjuháls, Central Iceland",
+    "status": "6-CHANNEL PIT+DEM+S2",
+    "lat": 64.960003,
+    "lng": -17.188776,
+    "zoom": 16,
+    "cvScore": 67.5,
+    "scale": "~5.5 m void · 945 m ASL · 3.1° · TPI +0.20 m · S2",
+    "notes": "v7.1 PitDepth + DEM + Sentinel-2 hit (>2.4 km wild): Sharply bounded pitch-black sub-circular void (RGB min 2–4) recessed into a raised pahoehoe tumulus inflation lobe, consistent with a small lava-tube skylight or inflation collapse pit. Zero web hits."
+  },
+  {
+    "id": "TI-B14C-001",
+    "batch": "B14C",
+    "grade": "B+",
+    "gradeRank": 4,
+    "category": "Historic Ruins",
+    "name": "Negreiros South Nitrate-Era Partitioned Compound & Sunken Cistern Complex",
+    "region": "Pampa del Tamarugal, Tarapaca, Northern Chile",
+    "status": "HISTORIC COMPOUND",
+    "lat": -19.865761,
+    "lng": -69.84394,
+    "zoom": 17,
+    "cvScore": 89.1,
+    "scale": "~70×55 m compound + ~35×35 m cistern (~180 m complex) · 1,148 m ASL · 0.6° · S2",
+    "notes": "v7.2 Andean structural hit & Sentinel-2 persistent: Historic oficina salitrera masonry/adobe ruin complex featuring a walled ~70×55 m rectilinear compound with parallel internal bays and an adjacent ~35×35 m sunken square cistern (batea basin). Zero exact-coordinate web hits; conservatively graded B+ due to unmapped mine haul road ~0.18 km N."
+  },
+  {
+    "id": "TI-B18B-008",
+    "batch": "B18B",
+    "grade": "B+",
+    "gradeRank": 4,
+    "category": "Uncharted Caves & Karst",
+    "name": "Hualālai SW Flank Elliptical Sink",
+    "region": "Hawaii",
+    "status": "UNCATALOGED DISCOVERY",
+    "lat": 19.649673,
+    "lng": -155.903848,
+    "zoom": 17,
+    "cvScore": 60.5,
+    "scale": "4.7° · 3.0 km wild",
+    "notes": ""
+  },
+  {
+    "id": "TI-B19B-002",
+    "batch": "B19B",
+    "grade": "B+",
+    "gradeRank": 4,
+    "category": "Uncharted Caves & Karst",
+    "name": "Ankarana Escarpment Base Karst Doline",
+    "region": "Madagascar Ankarana / Tsingy Karst",
+    "status": "UNCATALOGED DISCOVERY",
+    "lat": -12.930451,
+    "lng": 49.103726,
+    "zoom": 17,
+    "cvScore": 75,
+    "scale": "62 m ASL · 19.6° · 2.4 km wild",
+    "notes": ""
+  },
+  {
+    "id": "TI-B21B-001",
+    "batch": "B21B",
+    "grade": "B+",
+    "gradeRank": 4,
+    "category": "Uncharted Caves & Karst",
+    "name": "Great Rift North Basalt Collapse Pit",
+    "region": "Snake River Plain East (ID)",
+    "status": "S2-VERIFIED UNCATALOGED",
+    "lat": 42.971885,
+    "lng": -113.226584,
+    "zoom": 17,
+    "cvScore": 23,
+    "scale": "11.4 x 7.9 m · 1500 m ASL · 3.0° · 1.8 km wild · S2",
+    "notes": "Sharp-rimmed ~11.4x7.9 m basalt collapse pit along the Great Rift 2.64 km NNW of Kings Bowl Crater; bare pahoehoe/sagebrush margin (no tree canopy), high contrast (86.32), OOD-rarity 23.01, S2-verified (mean 49.0), 0 catalog hits on exact coordinates."
+  },
+  {
+    "id": "TI-B21C-001",
+    "batch": "B21C",
+    "grade": "B+",
+    "gradeRank": 4,
+    "category": "Prehistoric Archaeology",
+    "name": "Harrat Rahat SW Sub-Circular Basalt Ring Enclosure & Cairns",
+    "region": "Harrat Rahat South-West",
+    "status": "S2-VERIFIED UNCATALOGED",
+    "lat": 23.014662,
+    "lng": 39.542145,
+    "zoom": 17,
+    "cvScore": 75,
+    "scale": "~34 m x 31 m main ringwall (~1.5-2.0 m wall width); adjacent ~4-6 m dark stone cairns NE · 382 m ASL · 0.3° · 4.4 km wild · S2",
+    "notes": "Crisp sub-circular dry-stone basalt enclosure (~34x31 m) on flat alluvial/basalt margin (slope 0.3 deg, 382.0 m ASL), accompanied by small circular cairns to the NE. Verified at ArcGIS z=17 (~1.10 m/px; z=18 unavailable in this sector), ESA S2 Cloudless z=13 (mean=59.3), AWS Terrarium DEM z=14, and CivMask z=14 (4.44 km from nearest mapped road). 0 EAMENA/AAKSA/literature hits on exact coordinates."
+  },
+  {
+    "id": "TI-B4-003",
+    "batch": "B4",
+    "grade": "B+",
+    "gradeRank": 4,
+    "category": "Uncharted Caves & Karst",
+    "name": "Dhofar NE Stepped-Terrace Karst Sinkhole",
+    "region": "Dhofar Limestone Plateau NE, Oman",
+    "status": "STRONG CAVE CANDIDATE",
+    "lat": 17.334765,
+    "lng": 54.778819,
+    "zoom": 16,
+    "cvScore": 79.5,
+    "scale": "~13.5 m circular pit",
+    "notes": "Clean circular dark limestone sinkhole/pit recessed on a stepped arid karst terrace ~25 km NE of Taiq Sinkhole. Zero web-search hits."
+  },
+  {
+    "id": "TI-B6-002",
+    "batch": "B6",
+    "grade": "B+",
+    "gradeRank": 4,
+    "category": "Historic Ruins",
+    "name": "Dhofar Highland Twin Stone Cistern & Courtyard",
+    "region": "Dhofar Central Plateau (1,016 m ASL), Oman",
+    "status": "HISTORIC ENCLOSURE",
+    "lat": 17.233151,
+    "lng": 54.577675,
+    "zoom": 16,
+    "cvScore": 68.4,
+    "scale": "~28×18 m cistern + ~20×20 m court",
+    "notes": "Paired rectilinear dry-stone highland enclosures (dark walled cistern + pale courtyard) sitting at 1,016 m elevation on a saddle intersected by historic caravan tracks. Zero web-search hits."
+  },
+  {
+    "id": "TI-B8-001",
+    "batch": "B8",
+    "grade": "B+",
+    "gradeRank": 4,
+    "category": "Prehistoric Archaeology",
+    "name": "Shubayka NW Basalt Shoreline Cairns & Mudflat Earthwork",
+    "region": "Black Desert (Qa’a Shubayka), Jordan",
+    "status": "6-CHANNEL OOD+S2",
+    "lat": 32.427499,
+    "lng": 37.231293,
+    "zoom": 17,
+    "cvScore": 77.6,
+    "scale": "~90 m complex · 744 m ASL · 2.4° · OOD 2.40σ · S2",
+    "notes": "v5.0 Sector-Relative OOD-Rarity discovery (2.40σ outlier, ESA Sentinel-2 persistent, >2.4 km wild): Dark basalt rim enclosures/cairns paired with curvilinear mudflat earthworks and straight linear wall. Zero web hits on exact coordinates."
+  },
+  {
+    "id": "TI-B18B-001",
+    "batch": "B18B",
+    "grade": "B",
+    "gradeRank": 5,
+    "category": "Uncharted Caves & Karst",
+    "name": "Hualālai NW Rift Deep Pit Crater",
+    "region": "Hawaii",
+    "status": "UNCATALOGED DISCOVERY",
+    "lat": 19.736541,
+    "lng": -155.943846,
+    "zoom": 17,
+    "cvScore": 40.5,
+    "scale": "2.3° · 3.1 km wild",
+    "notes": ""
+  },
+  {
+    "id": "TI-B18C-005",
+    "batch": "B18C",
+    "grade": "B",
+    "gradeRank": 5,
+    "category": "Prehistoric Archaeology",
+    "name": "Salinas Garci Mendoza Spur Circular Stone Enclosure",
+    "region": "Atacama, Southern Peru, and Bolivian Altiplano Prehistoric Frontiers",
+    "status": "UNCATALOGED DISCOVERY",
+    "lat": -19.74538,
+    "lng": -67.65656,
+    "zoom": 17,
+    "cvScore": 0.9,
+    "scale": "5.5° · 2.5 km wild",
+    "notes": ""
+  },
+  {
+    "id": "TI-B2-003",
+    "batch": "B2",
+    "grade": "B",
+    "gradeRank": 5,
+    "category": "Uncharted Caves & Karst",
+    "name": "Yucatán Karst Pit & Rectilinear Wall Complex",
+    "region": "Yucatán Karst Ring Margin, Mexico",
+    "status": "CAVE + HISTORIC",
+    "lat": 20.708061,
+    "lng": -89.309117,
+    "zoom": 16,
+    "cvScore": 74.9,
+    "scale": "~13 m karst pit · rectilinear grid",
+    "notes": "Sharp ~13 m dark karst sinkhole/cenote intersecting overgrown rectilinear limestone boundary walls in dense Yucatán forest (possible historic hacienda/Maya land division + unmapped cenote). Zero web-search hits."
+  },
+  {
+    "id": "TI-B8-002",
+    "batch": "B8",
+    "grade": "B",
+    "gradeRank": 5,
+    "category": "Uncharted Caves & Karst",
+    "name": "Cocklebiddy North Karst Depression & Doline Basin",
+    "region": "Nullarbor Plain, Western Australia",
+    "status": "6-CHANNEL OOD+S2",
+    "lat": -31.814563,
+    "lng": 126.103821,
+    "zoom": 16,
+    "cvScore": 69.9,
+    "scale": "~182 m basin · 110 m ASL · 2.7° · TPI -0.50 m · S2",
+    "notes": "v5.0 OOD-Rarity + DEM + Sentinel-2 discovery (1.73σ outlier, >2.4 km wild): Pale calcrete collapse rim enclosing a genuine DEM depression (TPI -0.50 m) with dark karst solution pits visible on both ArcGIS and ESA Sentinel-2."
+  },
+  {
+    "id": "TI-B1-002",
+    "batch": "B1",
+    "grade": "B-",
+    "gradeRank": 6,
+    "category": "Historic Ruins",
+    "name": "Tamarugal Linear Corridor & Semicircular Earthwork",
+    "region": "Pampa del Tamarugal Rim, Northern Chile",
+    "status": "EXPLORATORY LEAD",
+    "lat": -20.277334,
+    "lng": -69.504662,
+    "zoom": 16,
+    "cvScore": 57.8,
+    "scale": "~140 m semicircular arc",
+    "notes": "Distinct artificial linear track flanked by a semicircular loop/embankment on flat desert pampa. Flagged for Google Earth 3D historical imagery review (historic nitrate/rail earthwork vs. modern infrastructure)."
+  },
+  {
+    "id": "TI-B18C-007",
+    "batch": "B18C",
+    "grade": "B-",
+    "gradeRank": 6,
+    "category": "Prehistoric Archaeology",
+    "name": "Desaguadero Southern Ridge Relict Contour Terraces",
+    "region": "Atacama, Southern Peru, and Bolivian Altiplano Prehistoric Frontiers",
+    "status": "UNCATALOGED DISCOVERY",
+    "lat": -17.05153,
+    "lng": -68.92204,
+    "zoom": 17,
+    "cvScore": 0.9,
+    "scale": "13.6° · 2.5 km wild",
+    "notes": ""
+  },
+  {
+    "id": "TI-B1-CTRL",
+    "batch": "B1",
+    "grade": "D",
+    "gradeRank": 9,
+    "category": "Calibration Control",
+    "name": "Harrat Khaybar White Tuff Ring & Dark Plug",
+    "region": "Harrat Khaybar Basalt Field, Saudi Arabia",
+    "status": "CONTROL BENCHMARK",
+    "lat": 25.662881,
+    "lng": 39.933929,
+    "zoom": 15,
+    "cvScore": 89.8,
+    "scale": "~1.1 km white tuff ring",
+    "notes": "Known rare geological formation (white comendite tuff cone with dark basalt inner dome). Graded D (Control) solely to keep unknown showcase finds separate while preserving positive CV calibration."
+  }
+];
+
+      const AI_REJECTIONS = [
+  {
+    "sector": "Batch 21 (6-Agent Swarm, 120 sectors, 70/72 rejected)",
+    "coords": "N. Harrat al-Sham, Global Karst, Saudi Shield, Nullarbor, Horn of Africa, Altiplano/Patagonia",
+    "reason": "Natural basalt/calcrete mottling, pine/tropical canopy shadows, incised wadi/gully shadows, cataloged craters, and modern pastoral tracks/reservoirs (97.2% batch rigor)."
+  },
+  {
+    "sector": "Batch 20 (6-Agent Swarm, 120 sectors, 72/72 rejected)",
+    "coords": "Far-E. Harrat al-Sham, Global Karst, Peru/Atacama, Yemen/Oman, Wadi Rum/Sahara, Anatolia/Ustyurt",
+    "reason": "100.0% honest-null rigor: canopy shadows, USGS Giant Crater rim, limestone escarpments/yardangs, wadi scrub, and modern tracks/wellpads."
+  },
+  {
+    "sector": "Batch 19 (6-Agent Swarm, 120 sectors, 68/72 rejected)",
+    "coords": "E. Harrat al-Sham, ID/NM/Madagascar Karst, Altiplano, Saudi N. Shield, Horn of Africa, Steppe/Gobi",
+    "reason": "Natural volcanic talus, shrub mottling, and modern tracks rejected (94.4% batch rigor; 4 discoveries retained)."
+  },
+  {
+    "sector": "Batch 18 (6-Agent Swarm, 120 sectors, 63/72 rejected)",
+    "coords": "S/E Harrat al-Sham, Hawaii/Canaries Karst, Altiplano, Harrat Khaybar/Rahat, Sahara, Djibouti",
+    "reason": "Natural lava ridges, canopy shadows, and road-adjacent features rejected (87.5% batch rigor; 9 discoveries retained)."
+  },
+  {
+    "sector": "Batch 15A Harrat al-Sham & Saudi Scout (9 hits)",
+    "coords": "Jordan/Syria (5) / Saudi Khaybar, Al-Harrah, Rahat, Ithnayn (4)",
+    "reason": "Basalt-Ring z=18 Audit: Modern tractor-plowing furrows (Azraq NE), graded N-S vehicle tracks, fractured basalt crust, and natural lava islands in playa silt."
+  },
+  {
+    "sector": "Batch 15B Volcanic & Karst Scout (11 hits)",
+    "coords": "Iceland (6) / Nullarbor (3) / Saudi Kishb (1) / Oman Selma (1)",
+    "reason": "Speleology z=17 Audit: Meltwater snow-cornice gully, pahoehoe crease/crag shadows, Kishb boulder outcrops, thin cirrus haze, and karst canyon-head cliff shadow."
+  },
+  {
+    "sector": "Batch 15C Sahara, Arabia & Altiplano Scout (13 hits)",
+    "coords": "Saudi (6) / Mauritania & Morocco (3) / Bolivia, Chile & Peru (4)",
+    "reason": "Monumental Frontier Audit: Modern irrigated villages/palm orchards, seasonal playa runoff algae channels, Dhar Tichitt sandstone/acacia outcrops, and highland scrub."
+  },
+  {
+    "sector": "Batch 14A S2-Guided Basalt-Ring Scout (9 hits)",
+    "coords": "Jordan Harrat al-Sham (6) / Saudi Uwayrid, Khaybar, Kishb (3)",
+    "reason": "Basalt-Ring z=18 Audit: Modern village compounds (Uwayrid), dendritic rills & eroded basalt flow lobes, graded pipeline road (Kishb), and bare qa'a mudflat vehicle ruts."
+  },
+  {
+    "sector": "Batch 14B Lava-Tube & Karst Scout (12 hits)",
+    "coords": "Iceland Holuhraun/Veidivotn/Askja (5) / Nullarbor (3) / Oman (2) / Saudi (2)",
+    "reason": "Speleology Audit: A'a pressure-ridge shadows, crater-rim tephra shadows, satellite mosaic seam, mallee/chenopod scrub claypans, limestone canyon cliff shadows, and wadi tracks."
+  },
+  {
+    "sector": "Batch 14C Saharan & Andean Scout (11 hits)",
+    "coords": "Chile/Peru Atacama & Nazca (6) / Libya Messak & Fezzan (3) / Chad Ennedi (2)",
+    "reason": "Saharan/Andean Audit: Tamarugo desert shrubs, modern orchard/highway/pipeline corridors, braided alluvial washes, sand deflation pockets, and fractured sandstone shadows."
+  },
+  {
+    "sector": "Batch 13A Basalt-Ring Swarm Scout (13 hits)",
+    "coords": "Jordan Harrat al-Sham (8) / Saudi Khaybar, Uwayrid, Ithnayn, Kishb (5)",
+    "reason": "Basalt-Ring Matched-Filter Audit: Natural qa'a mudflat islands without walls, braided wadi basalt lobes, volcanic crater rims, and modern bulldozed desert tracks."
+  },
+  {
+    "sector": "Batch 13B Deep Karst Swarm Scout (4 hits)",
+    "coords": "Iceland Askja / Nullarbor (2) / Oman Dhofar / Saudi Khaybar",
+    "reason": "Deep Karst Swarm Audit: Dark tephra ash depressions, mallee scrub claypans, limestone gully shadows, and 4 transient clouds filtered pre-audit."
+  },
+  {
+    "sector": "Batch 12B Speleology Swarm Scout (6 hits · Honest-Null)",
+    "coords": "Nullarbor (3) / Oman Selma & Qamar / Iceland Askja SE",
+    "reason": "Parallel Swarm Audit: Mallee scrub claypans/dongas (Nullarbor), incised wadi cliff shadows & tracks (Oman), and low-res tephra ash plain (Iceland) — all confirmed natural via Sentinel-2."
+  },
+  {
+    "sector": "Batch 12A Archaeology Swarm Scout (5 hits · Honest-Null)",
+    "coords": "Atacama ChugChug / Peru Palpa / Jordan Safawi & Burqu / Saudi Al-Ula",
+    "reason": "Parallel Swarm Audit: Braided alluvial washes & dendritic rills (Chile/Peru), 4x4 tire ruts near road (Jordan), desert scrub dots (Saudi), and natural silt qa’a border (Jordan)."
+  },
+  {
+    "sector": "Batch 11 Honest-Null 6-Channel Audit (2 hits)",
+    "coords": "Saudi Rahat E / Nullarbor Forrest E",
+    "reason": "Semi-transparent cirrus haze (3.92σ) exposed instantly by ESA Sentinel-2 cross-sensor check (prompted tighter V>185 cirrus gate), and natural Nullarbor calcrete mottling."
+  },
+  {
+    "sector": "Batch 10 Cloud-Gated 6-Channel Audit (4 hits)",
+    "coords": "Al-Ula S / Wisad FarEast / Kverkfjöll / Loongana",
+    "reason": "Unmapped modern desert highway/pipeline embankment (Saudi), desert vehicle tracks on mudflat pan (Jordan), volcanic pressure cracks (Iceland), and natural calcrete mottling (Nullarbor)."
+  },
+  {
+    "sector": "Batch 9 Singularity 6-Channel Audit (7 hits)",
+    "coords": "Reykjanes / Caiguna / Nazca S / Safawi E / Odadahraun NE / Mundrabilla E / Azraq N",
+    "reason": "In-flight airplane silhouette (Iceland) and transient white cloud (Nullarbor 4.08σ) both instantly exposed by ESA Sentinel-2 cross-sensor check; unmapped farmland hedgerows (Peru), lava boulder shadow, and natural mudflat/calcrete texture."
+  },
+  {
+    "sector": "Batch 8 6-Channel OOD + Sentinel-2 Audit (3 hits)",
+    "coords": "Holuhraun W / Oman Samhan / Egypt Gilf Kebir",
+    "reason": "Natural volcanic lava flow ridge (Iceland), stepped limestone escarpment strata (Oman), and smooth sand sheet contrasting against rocky plateau (Egypt)."
+  },
+  {
+    "sector": "Batch 7 4-Channel Multi-Sensor Audit (9 hits)",
+    "coords": "Askja Ridge / Tarapacá S / Palpa / Ennedi / Wisad NE / Burqu SE / Ithnayn / Adrar",
+    "reason": "Ridge crag shadow (caught by TPI +1.46 m), alluvial ripples, slope rills near unmapped canal, sandstone/shrubs, natural mudflat shoreline lobe (3×3 verified), cobble scatter, playa island/4x4 tracks, and sand dunes."
+  },
+  {
+    "sector": "Batch 6 Multi-Sensor Audit (6 hits)",
+    "coords": "Tibesti / Atacama / Fezzan / Namib / Adrar / Khaybar",
+    "reason": "Volcanic fracture gorge shadow, natural rock strata, sand dunes, isolated desert scrub, and basalt lava texture."
+  },
+  {
+    "sector": "Batch 5 High-Throughput Honest-Null (16 hits)",
+    "coords": "Arizona Coconino / Yemen Dhamar / Dhofar W / Altai Steppe",
+    "reason": "Pinyon-juniper trees on pale soil, modern village cisterns/homesteads, and steppe dirt tracks (prompted per-contour non-veg + per-sector quota upgrades)."
+  },
+  {
+    "sector": "B4_S3_RAHAT #1,#4 (caves) & #3,#4 (arch) (4 hits)",
+    "coords": "23.478–23.490°N, 39.877–39.887°E",
+    "reason": "Modern desert date-palm oasis plantation rows and walled farm compounds."
+  },
+  {
+    "sector": "B4_S4_DHOFAR_NE #2 & B4_S6_ICELAND #5 (2 cave hits)",
+    "coords": "17.356°N 54.773°E / 65.085°N -16.818°W",
+    "reason": "Dry gully crevice shadow (Oman) and fractured lava-ridge shadow (Iceland)."
+  },
+  {
+    "sector": "B4_S2_JORDAN #1–#2, B4_S7_BURQU #5 & B4_S8_HOGGAR #7–#8 (5 arch hits)",
+    "coords": "32.16°N 37.62°E / 32.62°N 37.95°E / 24.62°N 6.85°E",
+    "reason": "Modern desert tracks, natural pale mudflat borders, and braided Saharan wadi canyons."
+  },
+  {
+    "sector": "B3_S7_BELIZE #1–#2 (2 cave hits)",
+    "coords": "17.102–17.104°N, -88.615 to -88.611°W",
+    "reason": "Isolated dark tree canopies inside citrus orchard pasture rows."
+  },
+  {
+    "sector": "B3_S8_TSINGY #3–#4 (2 cave hits)",
+    "coords": "-18.888 to -18.866°S, 44.791–44.799°E",
+    "reason": "Dense dark forest clumps recessed in limestone gullies."
+  },
+  {
+    "sector": "B3_S2_SAFAWI #3–#4 (2 arch hits)",
+    "coords": "32.228–32.230°N, 37.143–37.145°E",
+    "reason": "Modern contour-plowed agricultural water-harvesting earth bunds adjacent to highway."
+  },
+  {
+    "sector": "B3_S4_ALULA_T #5–#6 (2 arch hits)",
+    "coords": "26.526°N, 38.283–38.285°E",
+    "reason": "Steep sandstone escarpment cliff shadows."
+  },
+  {
+    "sector": "S5_DHOFAR #1 & S11_SOCOTRA #3–#4 (3 cave hits)",
+    "coords": "17.265°N 54.698°E / 12.54°N 53.97–53.99°E",
+    "reason": "Steep limestone gorge cliff shadows mimicking cave openings."
+  },
+  {
+    "sector": "S6_KHAYBAR_LT #1–#2 & S7_SHAM #3–#4 (4 hist hits)",
+    "coords": "25.73–25.75°N 39.85°E / 31.82°N 37.34°E",
+    "reason": "Natural rugged basalt lava-flow texture, modern vehicle track, and braided desert wadis."
+  },
+  {
+    "sector": "S14_AZRAQ #3 & S15_ALULA #4–#5 (3 arch hits)",
+    "coords": "31.949°N 37.451°E / 26.154°N 39.11–39.13°E",
+    "reason": "Natural pale mudflat shoreline & dry basalt braided wash channels."
+  },
+  {
+    "sector": "Batch 1 Natural Terrain (15 hits)",
+    "coords": "Adrar / Khaybar / Atacama / Uwayrid / Rio de Oro",
+    "reason": "Sandstone bedding planes, wadi scrub, alluvial fan channels, basalt mesa rims, and desert reg."
+  }
+];
+
+      const STORAGE_KEY = 'terra_incognita_anomalies_v1';
+
+      // =========================================================================
+      // 2. APPLICATION STATE
+      // =========================================================================
+      const state = {
+        activeTab: 'ai',
+        aiFilter: 'showcase',
+        aiCategory: 'All',
+        catalogCategory: 'All',
+        catalogQuery: '',
+        selectedSiteId: 'richat',
+        mode: 'explore', // 'explore' | 'pin' | 'measure'
+        sidebarOpen: true,
+        imageryEngine: 'arcgis', // 'arcgis' | 'google'
+        googleSession: null,
+        googleKey: '',
+        filter: { ...SPECTRAL_PRESETS.natural, preset: 'natural' },
+        gridActive: false,
+        gridSize: 4,
+        gridCells: [], // { rect, status: 0|1|2 }
+        measurePoints: [],
+        anomalies: []
+      };
+
+      // Load saved anomalies safely
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (raw) {
+          const parsed = JSON.parse(raw);
+          if (Array.isArray(parsed)) state.anomalies = parsed;
+        }
+      } catch (e) {
+        // Ignore storage restrictions
+      }
+
+      function saveAnomalies() {
+        try {
+          localStorage.setItem(STORAGE_KEY, JSON.stringify(state.anomalies));
+        } catch (e) {
+          // Ignore storage restrictions
+        }
+      }
+
+      // =========================================================================
+      // 3. MAP INITIALIZATION (LEAFLET + ARCGIS WORLD IMAGERY)
+      // =========================================================================
+      const map = L.map('map', {
+        center: [AI_DETECTIONS[0].lat, AI_DETECTIONS[0].lng],
+        zoom: AI_DETECTIONS[0].zoom,
+        zoomControl: false,
+        maxZoom: 20,
+        minZoom: 3
+      });
+
+      L.control.zoom({ position: 'bottomright' }).addTo(map);
+
+      let baseTileLayer = L.tileLayer(
+        'https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}',
+        {
+          attribution: 'Imagery &copy; Esri, Maxar, Earthstar Geographics',
+          maxZoom: 20,
+          maxNativeZoom: 18
+        }
+      ).addTo(map);
+
+      const labelsOverlay = L.tileLayer(
+        'https://services.arcgisonline.com/ArcGIS/rest/services/Reference/World_Boundaries_and_Places/MapServer/tile/{z}/{y}/{x}',
+        {
+          maxZoom: 20,
+          maxNativeZoom: 18,
+          opacity: 0.85
+        }
+      );
+
+      const catalogLayerGroup = L.layerGroup().addTo(map);
+      const aiLayerGroup = L.layerGroup().addTo(map);
+      const anomalyLayerGroup = L.layerGroup().addTo(map);
+      const gridLayerGroup = L.layerGroup().addTo(map);
+      const measureLayerGroup = L.layerGroup().addTo(map);
+
+      // =========================================================================
+      // 4. UTILITY FUNCTIONS (COORDS, DMS, HAVERSINE, GOOGLE EARTH LINK, TOAST)
+      // =========================================================================
+      let toastTimer = null;
+      function showToast(msg) {
+        const el = document.getElementById('toast');
+        el.textContent = msg;
+        el.style.opacity = '1';
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => {
+          el.style.opacity = '0';
+        }, 2600);
+      }
+
+      function toDMS(deg, isLat) {
+        const dir = isLat ? (deg >= 0 ? 'N' : 'S') : (deg >= 0 ? 'E' : 'W');
+        const abs = Math.abs(deg);
+        const d = Math.floor(abs);
+        const mFloat = (abs - d) * 60;
+        const m = Math.floor(mFloat);
+        const s = Math.round((mFloat - m) * 60);
+        const sClamped = s === 60 ? 0 : s;
+        return `${d}°${String(m).padStart(2, '0')}'${String(sClamped).padStart(2, '0')}"${dir}`;
+      }
+
+      function googleEarthUrl(lat, lng, zoom) {
+        // Approximate camera distance from zoom level for Google Earth Web
+        const dist = Math.max(250, Math.round(40000000 / Math.pow(2, Math.max(3, zoom || 14))));
+        return `https://earth.google.com/web/@${lat.toFixed(6)},${lng.toFixed(6)},300a,${dist}d,35y,0h,0t,0r`;
+      }
+
+      function haversineMeters(lat1, lon1, lat2, lon2) {
+        const R = 6371000;
+        const dLat = (lat2 - lat1) * Math.PI / 180;
+        const dLon = (lon2 - lon1) * Math.PI / 180;
+        const a = Math.sin(dLat / 2) * Math.sin(dLat / 2) +
+          Math.cos(lat1 * Math.PI / 180) * Math.cos(lat2 * Math.PI / 180) *
+          Math.sin(dLon / 2) * Math.sin(dLon / 2);
+        return R * 2 * Math.atan2(Math.sqrt(a), Math.sqrt(1 - a));
+      }
+
+      function calcBearing(lat1, lon1, lat2, lon2) {
+        const y = Math.sin((lon2 - lon1) * Math.PI / 180) * Math.cos(lat2 * Math.PI / 180);
+        const x = Math.cos(lat1 * Math.PI / 180) * Math.sin(lat2 * Math.PI / 180) -
+          Math.sin(lat1 * Math.PI / 180) * Math.cos(lat2 * Math.PI / 180) * Math.cos((lon2 - lon1) * Math.PI / 180);
+        const brng = Math.atan2(y, x) * 180 / Math.PI;
+        return (brng + 360) % 360;
+      }
+
+      function formatDistance(meters) {
+        if (meters >= 1000) return `${(meters / 1000).toFixed(2)} km`;
+        return `${Math.round(meters)} m`;
+      }
+
+      function escapeHtml(str) {
+        return String(str || '')
+          .replace(/&/g, '&amp;')
+          .replace(/</g, '&lt;')
+          .replace(/>/g, '&gt;')
+          .replace(/"/g, '&quot;');
+      }
+
+      function copyText(text) {
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(text).then(() => {
+            showToast(`Copied: ${text}`);
+          }).catch(() => fallbackCopy(text));
+        } else {
+          fallbackCopy(text);
+        }
+      }
+
+      function fallbackCopy(text) {
+        const ta = document.createElement('textarea');
+        ta.value = text;
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        try {
+          document.execCommand('copy');
+          showToast(`Copied: ${text}`);
+        } catch (e) {
+          showToast('Copy unavailable in this browser');
+        }
+        document.body.removeChild(ta);
+      }
+
+      // =========================================================================
+      // 5. LIVE TELEMETRY HUD
+      // =========================================================================
+      function updateHUD() {
+        const center = map.getCenter();
+        const zoom = map.getZoom();
+        const lat = center.lat;
+        const lng = center.lng;
+
+        document.getElementById('hud-coords').textContent = `${lat.toFixed(5)}, ${lng.toFixed(5)}`;
+        document.getElementById('hud-dms').textContent = `${toDMS(lat, true)} ${toDMS(lng, false)}`;
+        document.getElementById('hud-zoom').textContent = String(zoom);
+
+        const res = 156543.03392 * Math.cos(lat * Math.PI / 180) / Math.pow(2, zoom);
+        const resText = res >= 10 ? `~${res.toFixed(1)} m/px` : `~${res.toFixed(2)} m/px`;
+        document.getElementById('hud-res').textContent = resText;
+
+        const earthLink = document.getElementById('link-google-earth-top');
+        earthLink.href = googleEarthUrl(lat, lng, zoom);
+      }
+
+      map.on('move', updateHUD);
+      map.on('zoomend', updateHUD);
+
+      // =========================================================================
+      // 6. SPECTRAL FILTER ENGINE
+      // =========================================================================
+      function applySpectralFilters() {
+        const tilePane = map.getPane('tilePane');
+        if (!tilePane) return;
+        const f = state.filter;
+        const cssFilter = `contrast(${f.contrast}%) brightness(${f.brightness}%) saturate(${f.saturate}%) hue-rotate(${f.hue}deg) grayscale(${f.grayscale}%) invert(${f.invert}%)`;
+        tilePane.style.filter = cssFilter;
+
+        document.getElementById('slider-contrast').value = f.contrast;
+        document.getElementById('slider-brightness').value = f.brightness;
+        document.getElementById('slider-saturate').value = f.saturate;
+        document.getElementById('slider-hue').value = f.hue;
+
+        document.getElementById('val-contrast').textContent = `${f.contrast}%`;
+        document.getElementById('val-brightness').textContent = `${f.brightness}%`;
+        document.getElementById('val-saturate').textContent = `${f.saturate}%`;
+        document.getElementById('val-hue').textContent = `${f.hue}°`;
+
+        document.querySelectorAll('.preset-btn').forEach(btn => {
+          const active = btn.dataset.preset === f.preset;
+          btn.className = active
+            ? 'preset-btn px-2.5 py-2 rounded-lg text-[11px] font-medium text-left bg-cyan-500/20 text-cyan-300 border border-cyan-500/40 transition'
+            : 'preset-btn px-2.5 py-2 rounded-lg text-[11px] font-medium text-left bg-slate-950 text-slate-300 border border-slate-800 hover:border-slate-700 transition';
+        });
+      }
+
+      document.getElementById('spectral-presets').addEventListener('click', (e) => {
+        const btn = e.target.closest('.preset-btn');
+        if (!btn) return;
+        const key = btn.dataset.preset;
+        if (!SPECTRAL_PRESETS[key]) return;
+        state.filter = { ...SPECTRAL_PRESETS[key], preset: key };
+        applySpectralFilters();
+        showToast(`Spectral filter: ${btn.textContent.trim()}`);
+      });
+
+      ['contrast', 'brightness', 'saturate', 'hue'].forEach(prop => {
+        document.getElementById(`slider-${prop}`).addEventListener('input', (e) => {
+          state.filter[prop] = Number(e.target.value);
+          state.filter.preset = 'custom';
+          applySpectralFilters();
+        });
+      });
+
+      document.getElementById('btn-reset-filters').addEventListener('click', () => {
+        state.filter = { ...SPECTRAL_PRESETS.natural, preset: 'natural' };
+        applySpectralFilters();
+        showToast('Spectral filters reset');
+      });
+
+      // =========================================================================
+      // 7. RARE SITES CATALOG & MAP PINS
+      // =========================================================================
+      function renderCatalogPins() {
+        catalogLayerGroup.clearLayers();
+        const showPins = document.getElementById('toggle-catalog-pins').checked;
+        if (!showPins) return;
+
+        RARE_SITES.forEach(site => {
+          const icon = L.divIcon({
+            className: '',
+            html: '<div class="catalog-marker-dot"></div>',
+            iconSize: [14, 14],
+            iconAnchor: [7, 7]
+          });
+          const marker = L.marker([site.lat, site.lng], { icon }).addTo(catalogLayerGroup);
+          marker.bindPopup(`
+            <div class="text-xs space-y-1.5 min-w-[210px]">
+              <div class="flex items-center justify-between gap-2">
+                <span class="px-1.5 py-0.5 rounded bg-cyan-500/20 text-cyan-300 text-[10px] font-semibold uppercase">${escapeHtml(site.category)}</span>
+                <span class="font-mono-tech text-[10px] text-slate-400">${escapeHtml(site.scale)}</span>
+              </div>
+              <div class="font-bold text-slate-100 text-sm">${escapeHtml(site.name)}</div>
+              <div class="text-[11px] text-slate-400">${escapeHtml(site.region)}</div>
+              <p class="text-[11px] text-slate-300 leading-relaxed">${escapeHtml(site.summary)}</p>
+              <div class="pt-1 flex items-center justify-between gap-2 border-t border-slate-800">
+                <span class="font-mono-tech text-[10px] text-cyan-300">${site.lat.toFixed(4)}, ${site.lng.toFixed(4)}</span>
+                <a href="${googleEarthUrl(site.lat, site.lng, site.zoom)}" target="_blank" rel="noopener noreferrer" class="text-[11px] font-semibold text-cyan-400 hover:underline">Google Earth 3D &rarr;</a>
+              </div>
+            </div>
+          `);
+        });
+      }
+
+      function renderCatalogList() {
+        const container = document.getElementById('catalog-list');
+        const q = state.catalogQuery.trim().toLowerCase();
+        const filtered = RARE_SITES.filter(site => {
+          const matchCat = state.catalogCategory === 'All' || site.category === state.catalogCategory;
+          const matchQ = !q ||
+            site.name.toLowerCase().includes(q) ||
+            site.region.toLowerCase().includes(q) ||
+            site.summary.toLowerCase().includes(q) ||
+            site.category.toLowerCase().includes(q);
+          return matchCat && matchQ;
+        });
+
+        if (filtered.length === 0) {
+          container.innerHTML = `<div class="text-center py-8 text-xs text-slate-500">No rare sites match that filter.</div>`;
+          return;
+        }
+
+        container.innerHTML = filtered.map(site => {
+          const isSelected = state.selectedSiteId === site.id;
+          return `
+            <div data-site-id="${site.id}" class="catalog-card cursor-pointer rounded-xl p-3 border transition ${isSelected ? 'bg-cyan-950/35 border-cyan-500/60' : 'bg-slate-900/70 border-slate-800 hover:border-slate-700'}">
+              <div class="flex items-start justify-between gap-2 mb-1">
+                <h3 class="text-xs font-bold text-slate-100 leading-snug">${escapeHtml(site.name)}</h3>
+                <span class="shrink-0 px-1.5 py-0.5 rounded bg-slate-800 text-cyan-300 text-[10px] font-medium">${escapeHtml(site.category)}</span>
+              </div>
+              <div class="text-[11px] text-slate-400 mb-1.5 flex items-center justify-between">
+                <span>${escapeHtml(site.region)}</span>
+                <span class="font-mono-tech text-[10px] text-slate-500">${escapeHtml(site.scale)}</span>
+              </div>
+              <p class="text-[11px] text-slate-300/90 leading-relaxed mb-2">${escapeHtml(site.summary)}</p>
+              <div class="flex items-center justify-between pt-1.5 border-t border-slate-800/80">
+                <span class="font-mono-tech text-[10px] text-cyan-400/90">${site.lat.toFixed(4)}, ${site.lng.toFixed(4)}</span>
+                <a href="${googleEarthUrl(site.lat, site.lng, site.zoom)}" target="_blank" rel="noopener noreferrer" class="site-earth-link text-[11px] text-cyan-300 hover:text-cyan-200 font-medium" title="Open in Google Earth 3D">Earth 3D &nearr;</a>
+              </div>
+            </div>
+          `;
+        }).join('');
+      }
+
+      document.getElementById('catalog-list').addEventListener('click', (e) => {
+        if (e.target.closest('.site-earth-link')) return;
+        const card = e.target.closest('.catalog-card');
+        if (!card) return;
+        const site = RARE_SITES.find(s => s.id === card.dataset.siteId);
+        if (!site) return;
+        state.selectedSiteId = site.id;
+        renderCatalogList();
+        map.flyTo([site.lat, site.lng], site.zoom, { duration: 1.25 });
+        showToast(`Flying to ${site.name}`);
+      });
+
+      document.getElementById('catalog-filters').addEventListener('click', (e) => {
+        const pill = e.target.closest('.cat-pill');
+        if (!pill) return;
+        state.catalogCategory = pill.dataset.cat;
+        document.querySelectorAll('.cat-pill').forEach(p => {
+          const active = p.dataset.cat === state.catalogCategory;
+          p.className = active
+            ? 'cat-pill px-2.5 py-1 rounded-full text-[11px] font-medium bg-cyan-500/20 text-cyan-300 border border-cyan-500/40 transition'
+            : 'cat-pill px-2.5 py-1 rounded-full text-[11px] font-medium bg-slate-900 text-slate-400 border border-slate-800 hover:text-slate-200 transition';
+        });
+        renderCatalogList();
+      });
+
+      document.getElementById('input-catalog-search').addEventListener('input', (e) => {
+        state.catalogQuery = e.target.value;
+        renderCatalogList();
+      });
+
+      // =========================================================================
+      // 8. SECTOR SWEEP GRID
+      // =========================================================================
+      function updateGridStats() {
+        const total = state.gridCells.length;
+        const cleared = state.gridCells.filter(c => c.status === 1).length;
+        const flagged = state.gridCells.filter(c => c.status === 2).length;
+        const pct = total > 0 ? Math.round(((cleared + flagged) / total) * 100) : 0;
+
+        document.getElementById('grid-coverage-pct').textContent = `${pct}%`;
+        document.getElementById('grid-cleared-count').textContent = String(cleared);
+        document.getElementById('grid-flagged-count').textContent = String(flagged);
+        document.getElementById('grid-progress-bar').style.width = `${pct}%`;
+      }
+
+      function styleGridCell(cell) {
+        if (cell.status === 0) {
+          cell.rect.setStyle({ color: '#22d3ee', weight: 1, opacity: 0.65, fillColor: '#22d3ee', fillOpacity: 0.04 });
+        } else if (cell.status === 1) {
+          cell.rect.setStyle({ color: '#10b981', weight: 1.5, opacity: 0.85, fillColor: '#10b981', fillOpacity: 0.22 });
+        } else {
+          cell.rect.setStyle({ color: '#f59e0b', weight: 2, opacity: 0.95, fillColor: '#f59e0b', fillOpacity: 0.30 });
+        }
+      }
+
+      function deploySweepGrid() {
+        gridLayerGroup.clearLayers();
+        state.gridCells = [];
+        const n = Number(document.getElementById('select-grid-size').value) || 4;
+        state.gridSize = n;
+        state.gridActive = true;
+
+        const bounds = map.getBounds().pad(-0.08);
+        const south = bounds.getSouth();
+        const north = bounds.getNorth();
+        const west = bounds.getWest();
+        const east = bounds.getEast();
+        const dLat = (north - south) / n;
+        const dLng = (east - west) / n;
+
+        for (let r = 0; r < n; r++) {
+          for (let c = 0; c < n; c++) {
+            const cellBounds = [
+              [south + r * dLat, west + c * dLng],
+              [south + (r + 1) * dLat, west + (c + 1) * dLng]
+            ];
+            const rect = L.rectangle(cellBounds, {
+              color: '#22d3ee',
+              weight: 1,
+              opacity: 0.65,
+              fillColor: '#22d3ee',
+              fillOpacity: 0.04
+            }).addTo(gridLayerGroup);
+
+            const cellObj = { rect, status: 0, label: `${String.fromCharCode(65 + (n - 1 - r))}${c + 1}` };
+            rect.bindTooltip(cellObj.label, { direction: 'center', permanent: false, opacity: 0.85 });
+
+            rect.on('click', (ev) => {
+              if (state.mode !== 'explore') return;
+              L.DomEvent.stopPropagation(ev);
+              cellObj.status = (cellObj.status + 1) % 3;
+              styleGridCell(cellObj);
+              updateGridStats();
+            });
+
+            state.gridCells.push(cellObj);
+          }
+        }
+        updateGridStats();
+        showToast(`Deployed ${n}×${n} sweep grid over current sector`);
+      }
+
+      document.getElementById('btn-deploy-grid').addEventListener('click', deploySweepGrid);
+      document.getElementById('btn-clear-grid').addEventListener('click', () => {
+        gridLayerGroup.clearLayers();
+        state.gridCells = [];
+        state.gridActive = false;
+        updateGridStats();
+        showToast('Sweep grid removed');
+      });
+
+      // =========================================================================
+      // 9. FRONTIER DROP (SEARCH THE UNKNOWN)
+      // =========================================================================
+      document.getElementById('btn-frontier-drop').addEventListener('click', () => {
+        const zone = FRONTIER_ZONES[Math.floor(Math.random() * FRONTIER_ZONES.length)];
+        const dLat = (Math.random() - 0.5) * zone.spread;
+        const dLng = (Math.random() - 0.5) * zone.spread;
+        const targetLat = zone.lat + dLat;
+        const targetLng = zone.lng + dLng;
+
+        map.flyTo([targetLat, targetLng], zone.zoom, { duration: 1.3 });
+        showToast(`Frontier Drop: ${zone.name}`);
+      });
+
+      // =========================================================================
+      // 10. ANOMALY FIELD LOG (PIN, MODAL, RENDER, EXPORT/IMPORT)
+      // =========================================================================
+      function renderAnomalies() {
+        anomalyLayerGroup.clearLayers();
+        document.getElementById('badge-log-count').textContent = String(state.anomalies.length);
+
+        const listEl = document.getElementById('anomaly-list');
+        if (state.anomalies.length === 0) {
+          listEl.innerHTML = `
+            <div class="rounded-xl border border-dashed border-slate-800 p-5 text-center space-y-2">
+              <div class="w-9 h-9 mx-auto rounded-full bg-amber-500/10 border border-amber-500/30 flex items-center justify-center">
+                <i data-lucide="map-pin" class="w-4 h-4 text-amber-400"></i>
+              </div>
+              <p class="text-xs font-semibold text-slate-300">No anomalies logged yet</p>
+              <p class="text-[11px] text-slate-500 leading-relaxed">
+                Hit <strong>Frontier Drop</strong> or pan across remote terrain, apply spectral filters, and pin anything unusual to build your registry.
+              </p>
+            </div>
+          `;
+          lucide.createIcons();
+          return;
+        }
+
+        state.anomalies.forEach(item => {
+          const icon = L.divIcon({
+            className: '',
+            html: '<div class="anomaly-marker-dot"></div>',
+            iconSize: [16, 16],
+            iconAnchor: [8, 8]
+          });
+          const marker = L.marker([item.lat, item.lng], { icon }).addTo(anomalyLayerGroup);
+          marker.bindPopup(`
+            <div class="text-xs space-y-1.5 min-w-[200px]">
+              <div class="flex items-center justify-between gap-2">
+                <span class="px-1.5 py-0.5 rounded bg-amber-500/20 text-amber-300 text-[10px] font-semibold">${escapeHtml(item.category)}</span>
+                <span class="font-mono-tech text-[10px] text-emerald-400">${item.confidence}% conf.</span>
+              </div>
+              <div class="font-bold text-slate-100 text-sm">${escapeHtml(item.title)}</div>
+              ${item.notes ? `<p class="text-[11px] text-slate-300 leading-relaxed">${escapeHtml(item.notes)}</p>` : ''}
+              <div class="pt-1 flex items-center justify-between gap-2 border-t border-slate-800">
+                <span class="font-mono-tech text-[10px] text-amber-300">${item.lat.toFixed(5)}, ${item.lng.toFixed(5)}</span>
+                <a href="${googleEarthUrl(item.lat, item.lng, item.zoom || 16)}" target="_blank" rel="noopener noreferrer" class="text-[11px] font-semibold text-cyan-400 hover:underline">Earth 3D &rarr;</a>
+              </div>
+            </div>
+          `);
+        });
+
+        listEl.innerHTML = state.anomalies.map(item => `
+          <div data-anom-id="${item.id}" class="anom-card rounded-xl p-3 bg-slate-900/80 border border-slate-800 hover:border-amber-500/40 transition space-y-1.5">
+            <div class="flex items-start justify-between gap-2">
+              <button class="anom-fly text-left text-xs font-bold text-slate-100 hover:text-amber-300 transition">${escapeHtml(item.title)}</button>
+              <button class="anom-delete text-slate-500 hover:text-rose-400 p-0.5 transition" title="Delete entry">
+                <i data-lucide="trash-2" class="w-3.5 h-3.5"></i>
+              </button>
+            </div>
+            <div class="flex items-center justify-between text-[10px]">
+              <span class="px-1.5 py-0.5 rounded bg-amber-500/15 text-amber-300 font-medium">${escapeHtml(item.category)}</span>
+              <span class="font-mono-tech text-emerald-400">${item.confidence}% confidence</span>
+            </div>
+            ${item.notes ? `<p class="text-[11px] text-slate-400 leading-relaxed">${escapeHtml(item.notes)}</p>` : ''}
+            <div class="flex items-center justify-between pt-1.5 border-t border-slate-800/80 text-[10px] font-mono-tech">
+              <span class="text-slate-400">${item.lat.toFixed(5)}, ${item.lng.toFixed(5)}</span>
+              <a href="${googleEarthUrl(item.lat, item.lng, item.zoom || 16)}" target="_blank" rel="noopener noreferrer" class="text-cyan-300 hover:underline font-sans text-[11px]">Earth 3D &nearr;</a>
+            </div>
+          </div>
+        `).join('');
+
+        lucide.createIcons();
+      }
+
+      document.getElementById('anomaly-list').addEventListener('click', (e) => {
+        const card = e.target.closest('.anom-card');
+        if (!card) return;
+        const id = card.dataset.anomId;
+        const item = state.anomalies.find(a => a.id === id);
+        if (!item) return;
+
+        if (e.target.closest('.anom-delete')) {
+          state.anomalies = state.anomalies.filter(a => a.id !== id);
+          saveAnomalies();
+          renderAnomalies();
+          showToast('Anomaly removed from field log');
+          return;
+        }
+        if (e.target.closest('.anom-fly')) {
+          map.flyTo([item.lat, item.lng], item.zoom || 16, { duration: 1.1 });
+        }
+      });
+
+      function openAnomalyModal(lat, lng) {
+        document.getElementById('anom-lat').value = lat.toFixed(6);
+        document.getElementById('anom-lng').value = lng.toFixed(6);
+        document.getElementById('anom-title').value = '';
+        document.getElementById('anom-notes').value = '';
+        document.getElementById('anom-confidence').value = '75';
+        document.getElementById('anom-conf-label').textContent = '75%';
+        document.getElementById('modal-anomaly').classList.remove('hidden');
+        setTimeout(() => document.getElementById('anom-title').focus(), 50);
+      }
+
+      function closeAnomalyModal() {
+        document.getElementById('modal-anomaly').classList.add('hidden');
+      }
+
+      document.getElementById('anom-confidence').addEventListener('input', (e) => {
+        document.getElementById('anom-conf-label').textContent = `${e.target.value}%`;
+      });
+
+      document.getElementById('btn-close-anomaly-modal').addEventListener('click', closeAnomalyModal);
+      document.getElementById('btn-cancel-anomaly').addEventListener('click', closeAnomalyModal);
+
+      document.getElementById('form-anomaly').addEventListener('submit', (e) => {
+        e.preventDefault();
+        const lat = parseFloat(document.getElementById('anom-lat').value);
+        const lng = parseFloat(document.getElementById('anom-lng').value);
+        const title = document.getElementById('anom-title').value.trim();
+        if (Number.isNaN(lat) || Number.isNaN(lng) || !title) return;
+
+        const entry = {
+          id: 'anom_' + Date.now(),
+          title,
+          category: document.getElementById('anom-category').value,
+          confidence: Number(document.getElementById('anom-confidence').value),
+          notes: document.getElementById('anom-notes').value.trim(),
+          lat,
+          lng,
+          zoom: map.getZoom(),
+          createdAt: new Date().toISOString()
+        };
+        state.anomalies.unshift(entry);
+        saveAnomalies();
+        renderAnomalies();
+        closeAnomalyModal();
+        setMode('explore');
+        switchTab('log');
+        showToast(`Logged: ${title}`);
+      });
+
+      document.getElementById('btn-log-crosshair').addEventListener('click', () => {
+        const c = map.getCenter();
+        openAnomalyModal(c.lat, c.lng);
+      });
+
+      // Export GeoJSON
+      document.getElementById('btn-export-geojson').addEventListener('click', () => {
+        const fc = {
+          type: 'FeatureCollection',
+          features: state.anomalies.map(a => ({
+            type: 'Feature',
+            geometry: { type: 'Point', coordinates: [a.lng, a.lat] },
+            properties: {
+              id: a.id,
+              title: a.title,
+              category: a.category,
+              confidence: a.confidence,
+              notes: a.notes,
+              zoom: a.zoom,
+              createdAt: a.createdAt,
+              googleEarthUrl: googleEarthUrl(a.lat, a.lng, a.zoom || 16)
+            }
+          }))
+        };
+        downloadFile(JSON.stringify(fc, null, 2), 'terra_incognita_anomalies.geojson', 'application/geo+json');
+        showToast(`Exported ${state.anomalies.length} entries as GeoJSON`);
+      });
+
+      // Export Google Earth Pro 3D KML (All Graded AI Registry Finds)
+      document.getElementById('btn-export-kml').addEventListener('click', () => {
+        const esc = s => String(s || '').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+        const placemarks = AI_DETECTIONS.map(d => `    <Placemark>
+      <name>[${esc(d.grade)}] ${esc(d.id)} — ${esc(d.name)}</name>
+      <LookAt><longitude>${d.lng}</longitude><latitude>${d.lat}</latitude><altitude>0</altitude><range>420</range><tilt>32</tilt><heading>0</heading></LookAt>
+      <description><![CDATA[<b>Category:</b> ${esc(d.category)}<br/><b>Region:</b> ${esc(d.region)}<br/><b>Scale/Telemetry:</b> ${esc(d.scale)}<br/><b>Notes:</b> ${esc(d.notes)}]]></description>
+      <Point><coordinates>${d.lng},${d.lat},0</coordinates></Point>
+    </Placemark>`).join('\n');
+        const kml = `<?xml version="1.0" encoding="UTF-8"?>\n<kml xmlns="http://www.opengis.net/kml/2.2">\n<Document>\n  <name>Terra Incognita v7.9 — Graded Orbital Anomalies</name>\n${placemarks}\n</Document>\n</kml>`;
+        downloadFile(kml, 'terra_incognita_finds_v4.kml', 'application/vnd.google-earth.kml+xml');
+        showToast(`Exported ${AI_DETECTIONS.length} graded finds as Google Earth 3D KML`);
+      });
+
+      // Export CSV
+      document.getElementById('btn-export-csv').addEventListener('click', () => {
+        const header = ['title', 'category', 'confidence', 'lat', 'lng', 'notes', 'createdAt', 'googleEarthUrl'];
+        const rows = state.anomalies.map(a => header.map(k => {
+          const val = k === 'googleEarthUrl' ? googleEarthUrl(a.lat, a.lng, a.zoom || 16) : (a[k] ?? '');
+          return `"${String(val).replace(/"/g, '""')}"`;
+        }).join(','));
+        downloadFile([header.join(','), ...rows].join('\n'), 'terra_incognita_anomalies.csv', 'text/csv');
+        showToast(`Exported ${state.anomalies.length} entries as CSV`);
+      });
+
+      function downloadFile(content, filename, mime) {
+        const blob = new Blob([content], { type: mime });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = url;
+        a.download = filename;
+        document.body.appendChild(a);
+        a.click();
+        document.body.removeChild(a);
+        URL.revokeObjectURL(url);
+      }
+
+      // Import GeoJSON
+      document.getElementById('input-import-geojson').addEventListener('change', (e) => {
+        const file = e.target.files && e.target.files[0];
+        if (!file) return;
+        const reader = new FileReader();
+        reader.onload = () => {
+          try {
+            const parsed = JSON.parse(String(reader.result));
+            const features = Array.isArray(parsed.features) ? parsed.features : [];
+            let added = 0;
+            features.forEach(f => {
+              if (f && f.geometry && f.geometry.type === 'Point' && Array.isArray(f.geometry.coordinates)) {
+                const [lng, lat] = f.geometry.coordinates;
+                if (typeof lat === 'number' && typeof lng === 'number') {
+                  const p = f.properties || {};
+                  state.anomalies.unshift({
+                    id: 'anom_' + Date.now() + '_' + added,
+                    title: String(p.title || p.name || 'Imported Anomaly'),
+                    category: String(p.category || 'Unexplained'),
+                    confidence: Number(p.confidence) || 70,
+                    notes: String(p.notes || p.description || ''),
+                    lat,
+                    lng,
+                    zoom: Number(p.zoom) || 15,
+                    createdAt: p.createdAt || new Date().toISOString()
+                  });
+                  added++;
+                }
+              }
+            });
+            saveAnomalies();
+            renderAnomalies();
+            showToast(added > 0 ? `Imported ${added} anomalies` : 'No Point features found in file');
+          } catch (err) {
+            showToast('Invalid GeoJSON file');
+          }
+          e.target.value = '';
+        };
+        reader.readAsText(file);
+      });
+
+      // =========================================================================
+      // 11. INTERACTIVE MAP MODES (EXPLORE, PIN, MEASURE)
+      // =========================================================================
+      function setMode(newMode) {
+        state.mode = newMode;
+        const wrapper = document.getElementById('map-wrapper');
+        const banner = document.getElementById('mode-banner');
+        const bannerText = document.getElementById('mode-banner-text');
+        const btnClear = document.getElementById('btn-mode-clear');
+        const btnPin = document.getElementById('btn-tool-pin');
+        const btnMeasure = document.getElementById('btn-tool-measure');
+
+        wrapper.classList.toggle('cursor-crosshair-mode', newMode !== 'explore');
+        btnPin.classList.toggle('border-amber-400', newMode === 'pin');
+        btnPin.classList.toggle('text-amber-300', newMode === 'pin');
+        btnMeasure.classList.toggle('border-cyan-400', newMode === 'measure');
+        btnMeasure.classList.toggle('text-cyan-300', newMode === 'measure');
+
+        if (newMode === 'pin') {
+          banner.classList.remove('hidden');
+          btnClear.classList.add('hidden');
+          bannerText.textContent = 'Pin Mode: Click anywhere on satellite imagery to log an anomaly';
+        } else if (newMode === 'measure') {
+          banner.classList.remove('hidden');
+          btnClear.classList.remove('hidden');
+          bannerText.textContent = 'Measure Mode: Click 2+ points to measure geodesic distance & bearing';
+        } else {
+          banner.classList.add('hidden');
+        }
+      }
+
+      function renderMeasure() {
+        measureLayerGroup.clearLayers();
+        const wrap = document.getElementById('hud-measure-wrap');
+        const valEl = document.getElementById('hud-measure-val');
+
+        if (state.measurePoints.length === 0) {
+          wrap.classList.add('hidden');
+          return;
+        }
+
+        let totalDist = 0;
+        let lastBearing = null;
+
+        state.measurePoints.forEach((pt, idx) => {
+          L.circleMarker([pt.lat, pt.lng], {
+            radius: 5,
+            color: '#fffbeb',
+            weight: 2,
+            fillColor: '#f59e0b',
+            fillOpacity: 1
+          }).addTo(measureLayerGroup);
+
+          if (idx > 0) {
+            const prev = state.measurePoints[idx - 1];
+            totalDist += haversineMeters(prev.lat, prev.lng, pt.lat, pt.lng);
+            lastBearing = calcBearing(prev.lat, prev.lng, pt.lat, pt.lng);
+          }
+        });
+
+        if (state.measurePoints.length >= 2) {
+          L.polyline(state.measurePoints.map(p => [p.lat, p.lng]), {
+            color: '#f59e0b',
+            weight: 2.5,
+            dashArray: '6, 6'
+          }).addTo(measureLayerGroup);
+          wrap.classList.remove('hidden');
+          valEl.textContent = `${formatDistance(totalDist)} · ${Math.round(lastBearing)}°`;
+        } else {
+          wrap.classList.remove('hidden');
+          valEl.textContent = 'Click next point...';
+        }
+      }
+
+      map.on('click', (e) => {
+        if (state.mode === 'pin') {
+          openAnomalyModal(e.latlng.lat, e.latlng.lng);
+        } else if (state.mode === 'measure') {
+          state.measurePoints.push({ lat: e.latlng.lat, lng: e.latlng.lng });
+          renderMeasure();
+        }
+      });
+
+      document.getElementById('btn-tool-pin').addEventListener('click', () => {
+        setMode(state.mode === 'pin' ? 'explore' : 'pin');
+      });
+      document.getElementById('btn-pin-mode-sidebar').addEventListener('click', () => {
+        setMode('pin');
+        if (window.innerWidth < 768) toggleSidebar(false);
+      });
+      document.getElementById('btn-tool-measure').addEventListener('click', () => {
+        setMode(state.mode === 'measure' ? 'explore' : 'measure');
+      });
+      document.getElementById('btn-mode-exit').addEventListener('click', () => setMode('explore'));
+      document.getElementById('btn-mode-clear').addEventListener('click', () => {
+        state.measurePoints = [];
+        renderMeasure();
+      });
+      document.getElementById('btn-tool-copy').addEventListener('click', () => {
+        const c = map.getCenter();
+        copyText(`${c.lat.toFixed(6)}, ${c.lng.toFixed(6)}`);
+      });
+
+      // =========================================================================
+      // 12. GOOGLE MAP TILES API CONNECTION (BYO KEY)
+      // =========================================================================
+      const modalApi = document.getElementById('modal-api');
+      const apiErrorEl = document.getElementById('api-error-msg');
+
+      document.getElementById('btn-api-modal').addEventListener('click', () => {
+        apiErrorEl.classList.add('hidden');
+        modalApi.classList.remove('hidden');
+      });
+      document.getElementById('btn-close-api-modal').addEventListener('click', () => {
+        modalApi.classList.add('hidden');
+      });
+
+      function switchToArcGIS() {
+        if (baseTileLayer) map.removeLayer(baseTileLayer);
+        baseTileLayer = L.tileLayer(
+          'https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}',
+          {
+            attribution: 'Imagery &copy; Esri, Maxar, Earthstar Geographics',
+            maxZoom: 20,
+            maxNativeZoom: 18
+          }
+        ).addTo(map);
+        baseTileLayer.bringToBack();
+        state.imageryEngine = 'arcgis';
+        document.getElementById('imagery-badge-text').textContent = 'ARCGIS HI-RES';
+        document.getElementById('imagery-dot').className = 'w-2 h-2 rounded-full bg-emerald-400';
+        document.getElementById('modal-engine-status').textContent = 'ArcGIS World Imagery (Keyless)';
+        applySpectralFilters();
+      }
+
+      document.getElementById('btn-revert-arcgis').addEventListener('click', () => {
+        switchToArcGIS();
+        modalApi.classList.add('hidden');
+        showToast('Switched to keyless ArcGIS World Imagery');
+      });
+
+      document.getElementById('form-google-api').addEventListener('submit', async (e) => {
+        e.preventDefault();
+        const key = document.getElementById('input-google-key').value.trim();
+        if (!key) {
+          apiErrorEl.textContent = 'Enter a Google Maps Platform API key with Map Tiles API enabled.';
+          apiErrorEl.classList.remove('hidden');
+          return;
+        }
+        apiErrorEl.classList.add('hidden');
+        const btn = document.getElementById('btn-connect-google');
+        btn.disabled = true;
+        btn.textContent = 'Creating Session...';
+
+        try {
+          const resp = await fetch(`https://tile.googleapis.com/v1/createSession?key=${encodeURIComponent(key)}`, {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ mapType: 'satellite', language: 'en-US', region: 'US' })
+          });
+          const data = await resp.json();
+          if (!resp.ok || !data.session) {
+            throw new Error((data.error && data.error.message) || 'Failed to create Google Map Tiles session');
+          }
+          state.googleKey = key;
+          state.googleSession = data.session;
+          state.imageryEngine = 'google';
+
+          if (baseTileLayer) map.removeLayer(baseTileLayer);
+          baseTileLayer = L.tileLayer(
+            `https://tile.googleapis.com/v1/2dtiles/{z}/{x}/{y}?session=${encodeURIComponent(data.session)}&key=${encodeURIComponent(key)}`,
+            {
+              attribution: 'Imagery &copy; Google Map Tiles API',
+              maxZoom: 22,
+              maxNativeZoom: 20
+            }
+          ).addTo(map);
+          baseTileLayer.bringToBack();
+          applySpectralFilters();
+
+          document.getElementById('imagery-badge-text').textContent = 'GOOGLE SATELLITE';
+          document.getElementById('imagery-dot').className = 'w-2 h-2 rounded-full bg-cyan-400';
+          document.getElementById('modal-engine-status').textContent = 'Google Map Tiles API (2D Satellite)';
+          modalApi.classList.add('hidden');
+          showToast('Connected to Google Map Tiles Satellite stream');
+        } catch (err) {
+          apiErrorEl.textContent = err.message || 'Could not authenticate key. Check Map Tiles API is enabled.';
+          apiErrorEl.classList.remove('hidden');
+        } finally {
+          btn.disabled = false;
+          btn.textContent = 'Connect Google Tiles';
+        }
+      });
+
+      // =========================================================================
+      // 13. NAVIGATION, COORDINATE JUMP, OVERLAY TOGGLES
+      // =========================================================================
+      function switchTab(tabName) {
+        state.activeTab = tabName;
+        document.querySelectorAll('.tab-btn').forEach(btn => {
+          const active = btn.dataset.tab === tabName;
+          const activeColor = btn.dataset.tab === 'ai'
+            ? 'bg-pink-500/15 text-pink-300 border border-pink-500/40'
+            : 'bg-cyan-500/15 text-cyan-300 border border-cyan-500/30';
+          btn.className = active
+            ? `tab-btn active flex items-center justify-center gap-1 py-2 px-1 rounded-md text-[10px] font-semibold whitespace-nowrap transition ${activeColor}`
+            : 'tab-btn flex items-center justify-center gap-1 py-2 px-1 rounded-md text-[10px] font-semibold whitespace-nowrap transition text-slate-400 hover:text-slate-200 border border-transparent';
+        });
+        document.querySelectorAll('.tab-panel').forEach(panel => {
+          panel.classList.toggle('hidden', panel.id !== `panel-${tabName}`);
+        });
+      }
+
+      document.querySelectorAll('.tab-btn').forEach(btn => {
+        btn.addEventListener('click', () => switchTab(btn.dataset.tab));
+      });
+
+      function toggleSidebar(force) {
+        state.sidebarOpen = typeof force === 'boolean' ? force : !state.sidebarOpen;
+        const sidebar = document.getElementById('sidebar');
+        if (window.innerWidth < 768) {
+          sidebar.classList.toggle('-translate-x-full', !state.sidebarOpen);
+        } else {
+          sidebar.classList.toggle('hidden', !state.sidebarOpen);
+        }
+        setTimeout(() => map.invalidateSize(), 220);
+      }
+
+      document.getElementById('btn-toggle-sidebar').addEventListener('click', () => toggleSidebar());
+
+      // Coordinate jump parser
+      document.getElementById('form-coord-jump').addEventListener('submit', (e) => {
+        e.preventDefault();
+        const raw = document.getElementById('input-coord-jump').value.trim();
+        const parts = raw.split(/[,\s]+/).map(Number).filter(n => !Number.isNaN(n));
+        if (parts.length < 2 || parts[0] < -90 || parts[0] > 90 || parts[1] < -180 || parts[1] > 180) {
+          showToast('Enter valid decimal lat, lng (e.g. 21.1147, -11.3942)');
+          return;
+        }
+        map.flyTo([parts[0], parts[1]], Math.max(map.getZoom(), 14), { duration: 1.2 });
+        showToast(`Jumped to ${parts[0].toFixed(4)}, ${parts[1].toFixed(4)}`);
+      });
+
+      document.getElementById('toggle-labels').addEventListener('change', (e) => {
+        if (e.target.checked) {
+          labelsOverlay.addTo(map);
+        } else {
+          map.removeLayer(labelsOverlay);
+        }
+      });
+
+      document.getElementById('toggle-reticle').addEventListener('change', (e) => {
+        document.getElementById('reticle').classList.toggle('hidden', !e.target.checked);
+      });
+
+      document.getElementById('toggle-catalog-pins').addEventListener('change', () => {
+        renderCatalogPins();
+      });
+
+      // Responsive initial sidebar state on narrow screens
+      if (window.innerWidth < 768) {
+        state.sidebarOpen = false;
+        document.getElementById('sidebar').classList.add('-translate-x-full');
+      }
+
+      window.addEventListener('resize', () => {
+        const sidebar = document.getElementById('sidebar');
+        if (window.innerWidth >= 768) {
+          sidebar.classList.remove('-translate-x-full');
+          sidebar.classList.toggle('hidden', !state.sidebarOpen);
+        } else {
+          sidebar.classList.remove('hidden');
+          sidebar.classList.toggle('-translate-x-full', !state.sidebarOpen);
+        }
+        map.invalidateSize();
+      });
+
+      // =========================================================================
+      // 13B. AI BATCH 1 DETECTIONS RENDER & INTERACTION
+      // =========================================================================
+      function renderAiPins() {
+        aiLayerGroup.clearLayers();
+        AI_DETECTIONS.forEach(item => {
+          const icon = L.divIcon({
+            className: '',
+            html: '<div class="ai-marker-dot"></div>',
+            iconSize: [16, 16],
+            iconAnchor: [8, 8]
+          });
+          const marker = L.marker([item.lat, item.lng], { icon }).addTo(aiLayerGroup);
+          marker.bindPopup(`
+            <div class="text-xs space-y-1.5 min-w-[220px]">
+              <div class="flex items-center justify-between gap-2">
+                <span class="px-1.5 py-0.5 rounded bg-pink-500/20 text-pink-300 text-[10px] font-bold font-mono-tech">[${escapeHtml(item.grade)}] ${escapeHtml(item.id)} · ${escapeHtml(item.category)}</span>
+                <span class="font-mono-tech text-[10px] text-emerald-400">CV ${item.cvScore}</span>
+              </div>
+              <div class="font-bold text-slate-100 text-sm">${escapeHtml(item.name)}</div>
+              <div class="text-[11px] text-slate-400">${escapeHtml(item.region)} · ${escapeHtml(item.scale)}</div>
+              <p class="text-[11px] text-slate-300 leading-relaxed">${escapeHtml(item.notes)}</p>
+              <div class="pt-1 flex items-center justify-between gap-2 border-t border-slate-800">
+                <span class="font-mono-tech text-[10px] text-pink-300">${item.lat.toFixed(5)}, ${item.lng.toFixed(5)}</span>
+                <a href="${googleEarthUrl(item.lat, item.lng, item.zoom)}" target="_blank" rel="noopener noreferrer" class="text-[11px] font-semibold text-cyan-400 hover:underline">Google Earth 3D &rarr;</a>
+              </div>
+            </div>
+          `);
+        });
+      }
+
+      function gradeBadgeStyle(grade) {
+        if (grade === 'A+') return 'bg-amber-500/25 text-amber-200 border-amber-400/70 shadow-sm shadow-amber-500/30';
+        if (grade === 'A' || grade === 'A-') return 'bg-emerald-500/20 text-emerald-300 border-emerald-400/50';
+        if (grade.startsWith('B')) return 'bg-cyan-500/20 text-cyan-300 border-cyan-400/40';
+        if (grade.startsWith('C')) return 'bg-indigo-500/20 text-indigo-300 border-indigo-400/40';
+        return 'bg-slate-800 text-slate-400 border-slate-700';
+      }
+
+      function renderAiList() {
+        const el = document.getElementById('ai-list');
+        if (state.aiFilter === 'rejected') {
+          el.innerHTML = AI_REJECTIONS.map(r => `
+            <div class="rounded-xl p-3 bg-slate-900/60 border border-slate-800 space-y-1">
+              <div class="flex items-center justify-between gap-2">
+                <span class="text-xs font-semibold text-slate-200">${escapeHtml(r.sector)}</span>
+                <span class="px-1.5 py-0.5 rounded bg-slate-800 text-slate-400 text-[9px] font-mono-tech uppercase">Rejected</span>
+              </div>
+              <div class="font-mono-tech text-[10px] text-slate-500">${escapeHtml(r.coords)}</div>
+              <p class="text-[11px] text-slate-400 leading-relaxed">${escapeHtml(r.reason)}</p>
+            </div>
+          `).join('');
+          return;
+        }
+
+        const items = AI_DETECTIONS.filter(item => {
+          const matchTier = state.aiFilter === 'showcase' ? item.gradeRank <= 3 : true;
+          const matchCat = state.aiCategory === 'All' || item.category === state.aiCategory;
+          return matchTier && matchCat;
+        });
+
+        if (items.length === 0) {
+          el.innerHTML = `<div class="text-center py-8 text-xs text-slate-500">No finds match this grade &amp; category filter.</div>`;
+          return;
+        }
+
+        el.innerHTML = items.map(item => `
+          <div data-ai-id="${item.id}" class="ai-card cursor-pointer rounded-xl p-3 bg-slate-900/80 border ${item.grade === 'A+' ? 'border-amber-500/50' : 'border-slate-800'} hover:border-pink-500/50 transition space-y-1.5">
+            <div class="flex items-center justify-between gap-2">
+              <div class="flex items-center gap-1.5">
+                <span class="px-1.5 py-0.5 rounded border text-[11px] font-mono-tech font-extrabold ${gradeBadgeStyle(item.grade)}">${escapeHtml(item.grade)}</span>
+                <span class="text-[10px] font-mono-tech text-slate-300 font-semibold">${escapeHtml(item.id)}</span>
+                <span class="px-1.5 py-0.5 rounded bg-slate-800/90 text-pink-300 text-[9px] font-medium">${escapeHtml(item.category)}</span>
+              </div>
+              <span class="font-mono-tech text-[10px] text-emerald-400">CV ${item.cvScore}</span>
+            </div>
+            <h3 class="text-xs font-bold text-slate-100 leading-snug">${escapeHtml(item.name)}</h3>
+            <div class="text-[11px] text-slate-400 flex items-center justify-between gap-2">
+              <span class="truncate">${escapeHtml(item.region)}</span>
+              <span class="font-mono-tech text-[10px] text-slate-500 shrink-0">${escapeHtml(item.scale)}</span>
+            </div>
+            <p class="text-[11px] text-slate-300/90 leading-relaxed">${escapeHtml(item.notes)}</p>
+            <div class="flex items-center justify-between pt-1.5 border-t border-slate-800/80">
+              <span class="font-mono-tech text-[10px] text-pink-300">${item.lat.toFixed(5)}, ${item.lng.toFixed(5)}</span>
+              <a href="${googleEarthUrl(item.lat, item.lng, item.zoom)}" target="_blank" rel="noopener noreferrer" class="ai-earth-link text-[11px] text-cyan-300 hover:underline font-medium">Earth 3D &nearr;</a>
+            </div>
+          </div>
+        `).join('');
+      }
+
+      document.getElementById('ai-list').addEventListener('click', (e) => {
+        if (e.target.closest('.ai-earth-link')) return;
+        const card = e.target.closest('.ai-card');
+        if (!card) return;
+        const item = AI_DETECTIONS.find(d => d.id === card.dataset.aiId);
+        if (!item) return;
+        map.flyTo([item.lat, item.lng], item.zoom, { duration: 1.25 });
+        showToast(`Inspecting ${item.id}: ${item.name}`);
+      });
+
+      document.querySelectorAll('.ai-filter-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          state.aiFilter = btn.dataset.aiFilter;
+          document.querySelectorAll('.ai-filter-btn').forEach(b => {
+            const active = b.dataset.aiFilter === state.aiFilter;
+            const activeCls = b.dataset.aiFilter === 'showcase'
+              ? 'bg-amber-500/20 text-amber-300 border-amber-500/40'
+              : 'bg-pink-500/20 text-pink-300 border-pink-500/40';
+            b.className = active
+              ? `ai-filter-btn flex-1 py-1 rounded-md text-[10px] font-semibold border transition ${activeCls}`
+              : 'ai-filter-btn flex-1 py-1 rounded-md text-[10px] font-medium bg-slate-900 text-slate-400 border border-slate-800 hover:text-slate-200 transition';
+          });
+          renderAiList();
+        });
+      });
+
+      document.getElementById('ai-cat-filters').addEventListener('click', (e) => {
+        const pill = e.target.closest('.ai-cat-pill');
+        if (!pill) return;
+        state.aiCategory = pill.dataset.aiCat;
+        document.querySelectorAll('.ai-cat-pill').forEach(p => {
+          const active = p.dataset.aiCat === state.aiCategory;
+          p.className = active
+            ? 'ai-cat-pill px-2 py-0.5 rounded-full text-[10px] font-medium bg-pink-500/20 text-pink-300 border border-pink-500/40 transition'
+            : 'ai-cat-pill px-2 py-0.5 rounded-full text-[10px] font-medium bg-slate-900 text-slate-400 border border-slate-800 hover:text-slate-200 transition';
+        });
+        renderAiList();
+      });
+
+      // =========================================================================
+      // 14. INITIAL RENDER
+      // =========================================================================
+      renderAiList();
+      renderAiPins();
+      renderCatalogList();
+      renderCatalogPins();
+      renderAnomalies();
+      applySpectralFilters();
+      updateHUD();
+      lucide.createIcons();
+  
+    // =========================================================================
+    // 3. v7.9 GLOBAL 380-SECTOR SWARM COVERAGE FOOTPRINT OVERLAY
+    // =========================================================================
+    const SWARM_ZONES = [
+      { name: 'Jordan & S. Syria Harrat al-Sham', lat: 32.25, lng: 37.65, r: 105000, sectors: 68, finds: '4 A+, 5 A, 2 A-, B+' },
+      { name: 'Saudi Harrat Khaybar / Uwayrid / Al-Ula', lat: 26.15, lng: 39.10, r: 165000, sectors: 86, finds: 'B+, Control D' },
+      { name: 'Australia Nullarbor Karst Plain', lat: -31.55, lng: 127.60, r: 195000, sectors: 43, finds: 'A-, B' },
+      { name: 'Central Iceland Volcanic Lava-Tube Belt', lat: 64.95, lng: -17.10, r: 115000, sectors: 49, finds: '6 A-, B+' },
+      { name: 'Oman Dhofar / Samhan / Selma Karst', lat: 17.25, lng: 54.70, r: 95000, sectors: 32, finds: 'A-, B+, B+' },
+      { name: 'Andean Altiplano (Bolivia/Chile/Peru)', lat: -19.20, lng: -68.90, r: 185000, sectors: 37, finds: 'A-, A-, B+, B-' },
+      { name: 'Mexico Yucatán & Quintana Roo Karst', lat: 20.55, lng: -88.90, r: 110000, sectors: 14, finds: 'B' },
+      { name: 'Sahara (Fadnoun / Dhar Tichitt / Ennedi)', lat: 22.00, lng: 1.50, r: 340000, sectors: 37, finds: 'Audited' },
+      { name: 'Amazonian Acre/Beni & Eurasian Steppe', lat: -10.80, lng: -66.50, r: 180000, sectors: 14, finds: 'Audited' }
+    ];
+    let swarmFootprintLayer = null;
+    document.getElementById('btn-swarm-footprint').addEventListener('click', (e) => {
+      const m = window._terraMap || (typeof map !== 'undefined' ? map : null);
+      if (!m) return;
+      if (swarmFootprintLayer) {
+        m.removeLayer(swarmFootprintLayer);
+        swarmFootprintLayer = null;
+        e.currentTarget.classList.remove('bg-amber-500/20');
+        if (typeof showToast === 'function') showToast('Swarm Coverage Footprint hidden');
+        return;
+      }
+      swarmFootprintLayer = L.layerGroup().addTo(m);
+      SWARM_ZONES.forEach(z => {
+        L.circle([z.lat, z.lng], {
+          radius: z.r, color: '#f59e0b', weight: 1.5, dashArray: '5,5',
+          fillColor: '#f59e0b', fillOpacity: 0.12
+        }).bindPopup(
+          `<div style="font-family:monospace;font-size:11px;color:#0f172a">` +
+          `<b>${z.name}</b><br/>Sectors Scanned: ${z.sectors}<br/>Verified Finds: ${z.finds}</div>`
+        ).addTo(swarmFootprintLayer);
+      });
+      e.currentTarget.classList.add('bg-amber-500/20');
+      m.setView([24.0, 32.0], 3, { animate: true });
+      if (typeof showToast === 'function') showToast('Showing 380-Sector Global Orbital Swarm Footprint');
+    });
+  })();
+  </script>
+
+  <!-- SINGULARITY v6.0: LIVE INTERACTIVE 3D SATELLITE TERRAIN HOLOGRAM MODAL -->
+  <div id="modal-3d-holo" class="fixed inset-0 z-50 hidden bg-slate-950/90 backdrop-blur-md flex items-center justify-center p-3 sm:p-6">
+    <div class="w-full max-w-5xl bg-slate-950 border border-fuchsia-500/40 rounded-2xl shadow-2xl shadow-fuchsia-950/40 overflow-hidden flex flex-col max-h-[92vh]">
+      <div class="px-4 py-3 border-b border-slate-800 bg-slate-900/80 flex items-center justify-between gap-2">
+        <div class="flex items-center gap-2.5 min-w-0">
+          <div class="w-7 h-7 rounded-lg bg-fuchsia-500/20 border border-fuchsia-400/40 flex items-center justify-center shrink-0">
+            <i data-lucide="box" class="w-4 h-4 text-fuchsia-300"></i>
+          </div>
+          <div class="truncate">
+            <h2 class="text-xs sm:text-sm font-bold tracking-wider uppercase text-slate-100 truncate">3D Satellite Terrain Hologram · Live AWS Terrarium DEM</h2>
+            <p id="holo-coords-label" class="text-[10px] font-mono-tech text-fuchsia-300/90">Initializing live orbital mesh...</p>
+          </div>
+        </div>
+        <button id="btn-close-holo" class="p-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-300 hover:text-white transition">
+          <i data-lucide="x" class="w-4 h-4"></i>
+        </button>
+      </div>
+
+      <div class="relative flex-1 bg-[#04070e] min-h-[380px] sm:min-h-[460px] overflow-hidden select-none">
+        <canvas id="canvas-3d-holo" class="w-full h-full block cursor-grab active:cursor-grabbing"></canvas>
+        <div id="holo-loading" class="absolute inset-0 flex flex-col items-center justify-center bg-slate-950/80 text-fuchsia-300 font-mono-tech text-xs gap-2">
+          <div class="w-6 h-6 border-2 border-fuchsia-400 border-t-transparent rounded-full animate-spin"></div>
+          <span>Decoding live ArcGIS RGB + AWS Terrarium 3D DEM...</span>
+        </div>
+        <!-- Live Telemetry HUD -->
+        <div class="absolute top-3 left-3 bg-slate-950/85 border border-slate-800 rounded-xl px-3 py-2 font-mono-tech text-[10px] space-y-1 pointer-events-none">
+          <div class="text-fuchsia-300 font-bold uppercase tracking-wider">3D Elevation Telemetry</div>
+          <div id="holo-stat-elev" class="text-slate-300">Elev: — m ASL</div>
+          <div id="holo-stat-relief" class="text-cyan-300">Relief: — m · Max Slope: —°</div>
+          <div class="pt-1 border-t border-slate-800/80">
+            <div class="text-[9px] text-slate-400 uppercase mb-1">Cross-Section Profile (W→E cyan · N→S amber)</div>
+            <canvas id="canvas-holo-profile" width="210" height="44" class="rounded bg-slate-900/90 border border-slate-800 block"></canvas>
+          </div>
+          <div class="text-slate-500">Drag to Orbit · Scroll to Zoom</div>
+        </div>
+      </div>
+
+      <div class="px-4 py-2.5 border-t border-slate-800 bg-slate-900/90 flex flex-wrap items-center justify-between gap-2 text-xs">
+        <div class="flex items-center gap-1.5">
+          <span class="text-[10px] font-mono-tech text-slate-400 uppercase">Shader:</span>
+          <button data-holo-shader="sat" class="holo-shader-btn px-2.5 py-1 rounded-md text-[11px] font-semibold bg-fuchsia-500/25 text-fuchsia-200 border border-fuchsia-500/50">Satellite Draped</button>
+          <button data-holo-shader="dem" class="holo-shader-btn px-2.5 py-1 rounded-md text-[11px] font-medium bg-slate-800 text-slate-300 border border-slate-700 hover:text-white">DEM Relief</button>
+          <button data-holo-shader="slope" class="holo-shader-btn px-2.5 py-1 rounded-md text-[11px] font-medium bg-slate-800 text-slate-300 border border-slate-700 hover:text-white">Slope Heatmap</button>
+        </div>
+        <div class="flex items-center gap-3">
+          <label class="flex items-center gap-1.5 text-[11px] font-mono-tech text-slate-300">
+            <span>Exag:</span>
+            <input id="holo-exag" type="range" min="1" max="8" step="0.5" value="3.0" class="w-20 accent-fuchsia-500" />
+            <span id="holo-exag-val" class="text-fuchsia-300 w-6">3.0×</span>
+          </label>
+          <button id="btn-holo-wire" class="px-2 py-1 rounded-md text-[11px] bg-slate-800 hover:bg-slate-700 border border-slate-700 text-slate-300">Wireframe</button>
+          <button id="btn-holo-spin" class="px-2 py-1 rounded-md text-[11px] bg-fuchsia-500/20 border border-fuchsia-500/40 text-fuchsia-200">Auto-Orbit</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+  (function initSingularityV6() {
+    // Helper: lat/lng <-> Slippy Map tile coordinates
+    function ll2tile(lat, lng, z) {
+      const n = Math.pow(2, z);
+      const x = Math.floor((lng + 180) / 360 * n);
+      const latRad = lat * Math.PI / 180;
+      const y = Math.floor((1 - Math.log(Math.tan(latRad) + 1 / Math.cos(latRad)) / Math.PI) / 2 * n);
+      return { x, y };
+    }
+    function tilePx2ll(tx, ty, px, py, z) {
+      const n = Math.pow(2, z);
+      const lng = (tx + px / 256) / n * 360 - 180;
+      const n2 = Math.PI - 2 * Math.PI * (ty + py / 256) / n;
+      const lat = 180 / Math.PI * Math.atan(0.5 * (Math.exp(n2) - Math.exp(-n2)));
+      return { lat, lng };
+    }
+    function loadCORSImage(url) {
+      return new Promise((resolve, reject) => {
+        const img = new Image();
+        img.crossOrigin = 'anonymous';
+        img.onload = () => resolve(img);
+        img.onerror = () => reject(new Error('Tile fetch failed'));
+        img.src = url;
+      });
+    }
+    function turboColor(t) {
+      t = Math.max(0, Math.min(1, t));
+      const r = Math.round(255 * Math.min(1, Math.max(0, 1.5 - Math.abs(4 * t - 3))));
+      const g = Math.round(255 * Math.min(1, Math.max(0, 1.5 - Math.abs(4 * t - 2))));
+      const b = Math.round(255 * Math.min(1, Math.max(0, 1.5 - Math.abs(4 * t - 1))));
+      return [r, g, b];
+    }
+
+    // =========================================================================
+    // 1. LIVE INTERACTIVE 3D SATELLITE TERRAIN HOLOGRAM (ZERO-DEP 3D MESH)
+    // =========================================================================
+    const modal = document.getElementById('modal-3d-holo');
+    const canvas = document.getElementById('canvas-3d-holo');
+    const ctx = canvas.getContext('2d');
+    const loadingEl = document.getElementById('holo-loading');
+    const holo = {
+      open: false, grid: 56, elev: null, slope: null, satRGB: null,
+      minE: 0, maxE: 1, maxSlope: 0,
+      yaw: 0.65, pitch: 0.58, zoom: 1.0, exag: 3.0,
+      shader: 'sat', wire: false, spin: true,
+      dragging: false, lx: 0, ly: 0, raf: null
+    };
+
+    async function launch3DHologram(lat, lng) {
+      modal.classList.remove('hidden');
+      holo.open = true;
+      loadingEl.classList.remove('hidden');
+      document.getElementById('holo-coords-label').textContent =
+        `${lat.toFixed(6)}, ${lng.toFixed(6)} · Live ArcGIS z=16 + AWS Terrarium z=14`;
+
+      const zOpt = 16, zDem = 14;
+      const tOpt = ll2tile(lat, lng, zOpt);
+      const tDem = ll2tile(lat, lng, zDem);
+      const scale = Math.pow(2, zOpt - zDem);
+      const sub = 256 / scale;
+      const sx0 = (tOpt.x % scale) * sub;
+      const sy0 = (tOpt.y % scale) * sub;
+
+      try {
+        const [optImg, demImg] = await Promise.all([
+          loadCORSImage(`https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/${zOpt}/${tOpt.y}/${tOpt.x}`),
+          loadCORSImage(`https://s3.amazonaws.com/elevation-tiles-prod/terrarium/${zDem}/${tDem.x}/${tDem.y}.png`)
+        ]);
+
+        const N = holo.grid;
+        const cOpt = document.createElement('canvas'); cOpt.width = N; cOpt.height = N;
+        const kOpt = cOpt.getContext('2d'); kOpt.drawImage(optImg, 0, 0, N, N);
+        const optData = kOpt.getImageData(0, 0, N, N).data;
+
+        const cDem = document.createElement('canvas'); cDem.width = 256; cDem.height = 256;
+        const kDem = cDem.getContext('2d'); kDem.drawImage(demImg, 0, 0);
+        const demRaw = kDem.getImageData(0, 0, 256, 256).data;
+
+        const elev = new Float32Array(N * N);
+        const satRGB = new Uint8Array(N * N * 3);
+        let minE = 1e9, maxE = -1e9;
+        for (let r = 0; r < N; r++) {
+          for (let c = 0; c < N; c++) {
+            const idx = r * N + c;
+            satRGB[idx * 3] = optData[idx * 4];
+            satRGB[idx * 3 + 1] = optData[idx * 4 + 1];
+            satRGB[idx * 3 + 2] = optData[idx * 4 + 2];
+            const dx = Math.min(255, Math.floor(sx0 + (c / (N - 1)) * sub));
+            const dy = Math.min(255, Math.floor(sy0 + (r / (N - 1)) * sub));
+            const di = (dy * 256 + dx) * 4;
+            const e = (demRaw[di] * 256 + demRaw[di + 1] + demRaw[di + 2] / 256) - 32768;
+            elev[idx] = e;
+            if (e < minE) minE = e;
+            if (e > maxE) maxE = e;
+          }
+        }
+        const mppGrid = (156543.03 * Math.cos(lat * Math.PI / 180) / Math.pow(2, zOpt)) * (256 / N);
+        const slope = new Float32Array(N * N);
+        let maxSl = 0;
+        for (let r = 1; r < N - 1; r++) {
+          for (let c = 1; c < N - 1; c++) {
+            const gx = (elev[r * N + c + 1] - elev[r * N + c - 1]) / (2 * mppGrid);
+            const gy = (elev[(r + 1) * N + c] - elev[(r - 1) * N + c]) / (2 * mppGrid);
+            const sl = Math.atan(Math.sqrt(gx * gx + gy * gy)) * 180 / Math.PI;
+            slope[r * N + c] = sl;
+            if (sl > maxSl) maxSl = sl;
+          }
+        }
+        holo.elev = elev; holo.slope = slope; holo.satRGB = satRGB;
+        holo.minE = minE; holo.maxE = maxE; holo.maxSlope = maxSl;
+        document.getElementById('holo-stat-elev').textContent =
+          `Elev: ${minE.toFixed(1)} – ${maxE.toFixed(1)} m ASL`;
+        document.getElementById('holo-stat-relief').textContent =
+          `Relief: ${(maxE - minE).toFixed(1)} m · Max Slope: ${maxSl.toFixed(1)}°`;
+        // Render W->E and N->S Elevation Cross-Section Profiler
+        const pCan = document.getElementById('canvas-holo-profile');
+        if (pCan) {
+          const pCtx = pCan.getContext('2d');
+          const pw = pCan.width, ph = pCan.height;
+          pCtx.fillStyle = '#090e1a'; pCtx.fillRect(0, 0, pw, ph);
+          const mid = Math.floor(N / 2);
+          const sp = Math.max(1.0, maxE - minE);
+          // W->E (cyan)
+          pCtx.strokeStyle = '#22d3ee'; pCtx.lineWidth = 1.5; pCtx.beginPath();
+          for (let c = 0; c < N; c++) {
+            const x = (c / (N - 1)) * pw;
+            const y = ph - 4 - ((elev[mid * N + c] - minE) / sp) * (ph - 8);
+            if (c === 0) pCtx.moveTo(x, y); else pCtx.lineTo(x, y);
+          }
+          pCtx.stroke();
+          // N->S (amber)
+          pCtx.strokeStyle = '#fbbf24'; pCtx.lineWidth = 1.5; pCtx.beginPath();
+          for (let r = 0; r < N; r++) {
+            const x = (r / (N - 1)) * pw;
+            const y = ph - 4 - ((elev[r * N + mid] - minE) / sp) * (ph - 8);
+            if (r === 0) pCtx.moveTo(x, y); else pCtx.lineTo(x, y);
+          }
+          pCtx.stroke();
+          // Center crosshair marker
+          pCtx.strokeStyle = 'rgba(244,114,182,0.5)'; pCtx.lineWidth = 1;
+          pCtx.beginPath(); pCtx.moveTo(pw/2, 0); pCtx.lineTo(pw/2, ph); pCtx.stroke();
+        }
+        loadingEl.classList.add('hidden');
+        startHoloLoop();
+      } catch (err) {
+        loadingEl.innerHTML = `<span class="text-rose-400">Live DEM/Imagery CORS error: ${err.message}</span>`;
+      }
+    }
+
+    function renderHoloFrame() {
+      if (!holo.open || !holo.elev) return;
+      const rect = canvas.parentElement.getBoundingClientRect();
+      const dpr = Math.min(2, window.devicePixelRatio || 1);
+      if (canvas.width !== Math.floor(rect.width * dpr) || canvas.height !== Math.floor(rect.height * dpr)) {
+        canvas.width = Math.floor(rect.width * dpr);
+        canvas.height = Math.floor(rect.height * dpr);
+      }
+      const W = canvas.width, H = canvas.height;
+      ctx.fillStyle = '#04070e';
+      ctx.fillRect(0, 0, W, H);
+
+      if (holo.spin && !holo.dragging) holo.yaw += 0.0045;
+      const N = holo.grid;
+      const cy = Math.cos(holo.yaw), sy = Math.sin(holo.yaw);
+      const cp = Math.cos(holo.pitch), sp = Math.sin(holo.pitch);
+      const span = Math.max(4.0, holo.maxE - holo.minE);
+      const fov = Math.min(W, H) * 0.85 * holo.zoom;
+
+      const px = new Float32Array(N * N);
+      const py = new Float32Array(N * N);
+      const pz = new Float32Array(N * N);
+
+      for (let r = 0; r < N; r++) {
+        for (let c = 0; c < N; c++) {
+          const i = r * N + c;
+          const x = (c / (N - 1) - 0.5) * 2.0;
+          const z = (r / (N - 1) - 0.5) * 2.0;
+          const y = ((holo.elev[i] - holo.minE) / span - 0.35) * 0.22 * holo.exag;
+          const rx = x * cy - z * sy;
+          const rz = x * sy + z * cy;
+          const ry = y * cp - rz * sp;
+          const rz2 = y * sp + rz * cp + 3.1;
+          const f = fov / Math.max(0.5, rz2);
+          px[i] = W * 0.5 + rx * f;
+          py[i] = H * 0.54 - ry * f;
+          pz[i] = rz2;
+        }
+      }
+
+      // Painter's algorithm back-to-front quad list
+      const quads = [];
+      for (let r = 0; r < N - 1; r++) {
+        for (let c = 0; c < N - 1; c++) {
+          const i0 = r * N + c, i1 = i0 + 1, i2 = i0 + N + 1, i3 = i0 + N;
+          const depth = (pz[i0] + pz[i1] + pz[i2] + pz[i3]) * 0.25;
+          quads.push([depth, i0, i1, i2, i3]);
+        }
+      }
+      quads.sort((a, b) => b[0] - a[0]);
+
+      for (let q = 0; q < quads.length; q++) {
+        const [, i0, i1, i2, i3] = quads[q];
+        let rCol, gCol, bCol;
+        if (holo.shader === 'sat') {
+          rCol = holo.satRGB[i0 * 3]; gCol = holo.satRGB[i0 * 3 + 1]; bCol = holo.satRGB[i0 * 3 + 2];
+        } else if (holo.shader === 'dem') {
+          [rCol, gCol, bCol] = turboColor((holo.elev[i0] - holo.minE) / span);
+        } else {
+          [rCol, gCol, bCol] = turboColor(Math.min(1, holo.slope[i0] / 30.0));
+        }
+        ctx.fillStyle = `rgb(${rCol},${gCol},${bCol})`;
+        ctx.beginPath();
+        ctx.moveTo(px[i0], py[i0]);
+        ctx.lineTo(px[i1], py[i1]);
+        ctx.lineTo(px[i2], py[i2]);
+        ctx.lineTo(px[i3], py[i3]);
+        ctx.closePath();
+        ctx.fill();
+        if (holo.wire) {
+          ctx.strokeStyle = 'rgba(232,121,249,0.22)';
+          ctx.lineWidth = 0.6;
+          ctx.stroke();
+        }
+      }
+      holo.raf = requestAnimationFrame(renderHoloFrame);
+    }
+
+    function startHoloLoop() {
+      if (holo.raf) cancelAnimationFrame(holo.raf);
+      holo.raf = requestAnimationFrame(renderHoloFrame);
+    }
+
+    canvas.addEventListener('mousedown', e => { holo.dragging = true; holo.lx = e.clientX; holo.ly = e.clientY; });
+    window.addEventListener('mouseup', () => { holo.dragging = false; });
+    window.addEventListener('mousemove', e => {
+      if (!holo.dragging) return;
+      holo.yaw += (e.clientX - holo.lx) * 0.008;
+      holo.pitch = Math.max(0.15, Math.min(1.42, holo.pitch + (e.clientY - holo.ly) * 0.008));
+      holo.lx = e.clientX; holo.ly = e.clientY;
+    });
+    canvas.addEventListener('wheel', e => {
+      e.preventDefault();
+      holo.zoom = Math.max(0.55, Math.min(2.4, holo.zoom - e.deltaY * 0.001));
+    }, { passive: false });
+
+    document.getElementById('btn-close-holo').addEventListener('click', () => {
+      holo.open = false;
+      if (holo.raf) cancelAnimationFrame(holo.raf);
+      modal.classList.add('hidden');
+    });
+    document.getElementById('holo-exag').addEventListener('input', e => {
+      holo.exag = parseFloat(e.target.value);
+      document.getElementById('holo-exag-val').textContent = holo.exag.toFixed(1) + '×';
+    });
+    document.getElementById('btn-holo-wire').addEventListener('click', e => {
+      holo.wire = !holo.wire;
+      e.currentTarget.classList.toggle('bg-fuchsia-500/25', holo.wire);
+    });
+    document.getElementById('btn-holo-spin').addEventListener('click', e => {
+      holo.spin = !holo.spin;
+      e.currentTarget.classList.toggle('bg-fuchsia-500/20', holo.spin);
+    });
+    document.querySelectorAll('.holo-shader-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        holo.shader = btn.dataset.holoShader;
+        document.querySelectorAll('.holo-shader-btn').forEach(b => {
+          const active = b.dataset.holoShader === holo.shader;
+          b.className = active
+            ? 'holo-shader-btn px-2.5 py-1 rounded-md text-[11px] font-semibold bg-fuchsia-500/25 text-fuchsia-200 border border-fuchsia-500/50'
+            : 'holo-shader-btn px-2.5 py-1 rounded-md text-[11px] font-medium bg-slate-800 text-slate-300 border border-slate-700 hover:text-white';
+        });
+      });
+    });
+
+    document.getElementById('btn-3d-hologram').addEventListener('click', () => {
+      const m = window._terraMap || (typeof map !== 'undefined' ? map : null);
+      const c = m ? m.getCenter() : { lat: 31.949613, lng: 37.452307 };
+      launch3DHologram(c.lat, c.lng);
+    });
+    window.launchTerra3DHologram = launch3DHologram;
+
+    // =========================================================================
+    // 2. LIVE IN-BROWSER MULTI-SENSOR ORBITAL SCANNER ("SCAN VIEWPORT NOW")
+    // =========================================================================
+    let liveScanLayer = null;
+    document.getElementById('btn-live-scan').addEventListener('click', async () => {
+      const m = window._terraMap || (typeof map !== 'undefined' ? map : null);
+      if (!m) return;
+      const btn = document.getElementById('btn-live-scan');
+      const origHTML = btn.innerHTML;
+      btn.disabled = true;
+      btn.innerHTML = `<span class="w-3 h-3 border-2 border-white border-t-transparent rounded-full animate-spin"></span><span class="hidden sm:inline">Scanning 9 Tiles...</span>`;
+
+      const center = m.getCenter();
+      const z = 16;
+      const base = ll2tile(center.lat, center.lng, z);
+      const hits = [];
+      const off = document.createElement('canvas'); off.width = 128; off.height = 128;
+      const octx = off.getContext('2d', { willReadFrequently: true });
+
+      const jobs = [];
+      for (let dx = -1; dx <= 1; dx++) {
+        for (let dy = -1; dy <= 1; dy++) {
+          const tx = base.x + dx, ty = base.y + dy;
+          jobs.push(
+            loadCORSImage(`https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/${z}/${ty}/${tx}`)
+              .then(img => {
+                octx.drawImage(img, 0, 0, 128, 128);
+                const d = octx.getImageData(0, 0, 128, 128).data;
+                // Compute pixel-level pit contrast & non-veg anomaly score
+                let meanL = 0;
+                const lum = new Float32Array(128 * 128);
+                for (let i = 0; i < 128 * 128; i++) {
+                  const L = 0.299 * d[i*4] + 0.587 * d[i*4+1] + 0.114 * d[i*4+2];
+                  lum[i] = L; meanL += L;
+                }
+                meanL /= (128 * 128);
+                let bestDrop = 0, bestX = 64, bestY = 64;
+                for (let y = 12; y < 116; y += 4) {
+                  for (let x = 12; x < 116; x += 4) {
+                    const i = y * 128 + x;
+                    const r = d[i*4], g = d[i*4+1], b = d[i*4+2];
+                    const exg = (2 * g - r - b) / (r + g + b + 1);
+                    if (exg > 0.05) continue;
+                    const drop = meanL - lum[i];
+                    if (drop > bestDrop && lum[i] < 48) {
+                      bestDrop = drop; bestX = x; bestY = y;
+                    }
+                  }
+                }
+                if (bestDrop >= 38) {
+                  const pt = tilePx2ll(tx, ty, bestX * 2, bestY * 2, z);
+                  hits.push({ lat: pt.lat, lng: pt.lng, score: Math.min(96, Math.round(40 + bestDrop * 0.65)), drop: Math.round(bestDrop) });
+                }
+              }).catch(() => {})
+          );
+        }
+      }
+      await Promise.all(jobs);
+
+      if (liveScanLayer) m.removeLayer(liveScanLayer);
+      liveScanLayer = L.layerGroup().addTo(m);
+      hits.sort((a, b) => b.score - a.score).slice(0, 5).forEach((h, idx) => {
+        L.circleMarker([h.lat, h.lng], {
+          radius: 10, color: '#10b981', weight: 2.5, fillColor: '#34d399', fillOpacity: 0.22
+        }).bindPopup(
+          `<div style="font-family:monospace;font-size:11px;color:#0f172a">` +
+          `<b>LIVE SCAN HIT #${idx+1} (Score ${h.score})</b><br/>` +
+          `${h.lat.toFixed(5)}, ${h.lng.toFixed(5)} · Drop ${h.drop}<br/>` +
+          `<button onclick="window.launchTerra3DHologram(${h.lat},${h.lng})" style="margin-top:5px;padding:3px 8px;background:#a21caf;color:#fff;border:none;border-radius:5px;cursor:pointer;font-weight:bold">Open 3D Hologram</button>` +
+          `</div>`
+        ).addTo(liveScanLayer);
+      });
+
+      btn.disabled = false;
+      btn.innerHTML = origHTML;
+      if (typeof lucide !== 'undefined') lucide.createIcons();
+      if (typeof showToast === 'function') {
+        showToast(`Live Scan complete (9 tiles @ z=16): ${hits.length} dark-contrast anomalies pinned!`);
+      }
+    });
+  })();
+  </script>
+
+</body>
+</html>
