@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <kml xmlns="http://www.opengis.net/kml/2.2">
   <Document>
-    <name>Terra Incognita v8.0 — Graded Finds (Batches 1–22, 1,160 Sectors)</name>
+    <name>Terra Incognita v8.1 — Graded Finds (Batches 1–23, 1,220 Sectors)</name>
     <Placemark>
       <name>[A+] TI-B14A-001 — Burqu NW Qa&#x27;a Shoreline Multi-Cellular Basalt Jellyfish &amp; Enclosure Complex</name>
       <description><![CDATA[<b>Category:</b> Prehistoric Archaeology<br/><b>Region:</b> Black Desert (Harrat al-Sham), Jordan<br/><b>Scale:</b> ~350 m complex (twin ~45–60 m jellyfish rings) · 660 m ASL · 2.6° · &gt;10 km wild · S2<br/><b>Notes:</b> v7.2 S2-guided Basalt-Ring hit verified at z=17 and z=18 (0.50 m/px) &amp; ESA Sentinel-2 persistent: Dense ~350 m shoreline complex along a dark basalt promontory overlooking a pale qa&#x27;a mudflat with twin textbook petal-ringed (&#x27;jellyfish&#x27;) cellular enclosures (~45–60 m), crescentic rooms, and rectilinear compounds. Zero web/APAAME/EAMENA hits.]]></description>
@@ -10,19 +10,19 @@
     </Placemark>
     <Placemark>
       <name>[A+] TI-B15A-001 — Safawi East Qa&#x27;a Spoked Basalt Wheel &amp; Twin Multi-Cellular Jellyfish Complex</name>
-      <description><![CDATA[<b>Category:</b> Prehistoric Archaeology<br/><b>Region:</b> Al-Safawi East / Black Desert, Jordan<br/><b>Scale:</b> ~220 m complex (~50 m spoked wheel + ~45 m &amp; ~35 m jellyfish clusters) · 776 m ASL · 0.9° · &gt;10 km wild · S2<br/><b>Notes:</b> v7.9 S2-guided Basalt-Ring hit verified at z=17 &amp; z=18 (0.50 m/px) and ESA Sentinel-2 persistent: Textbook ~50 m circular/ovoid partitioned basalt wheel with continuous dark dry-stone perimeter, central hub, and 3–4 radiating interior spokes, flanked NE (~45 m) and E (~35 m) by twin multi-cellular petal-ringed (&#x27;jellyfish&#x27;) dry-stone clusters. Zero APAAME/EAMENA/lit hits.]]></description>
+      <description><![CDATA[<b>Category:</b> Prehistoric Archaeology<br/><b>Region:</b> Al-Safawi East / Black Desert, Jordan<br/><b>Scale:</b> ~220 m complex (~50 m spoked wheel + ~45 m &amp; ~35 m jellyfish clusters) · 776 m ASL · 0.9° · &gt;10 km wild · S2<br/><b>Notes:</b> v8.0 S2-guided Basalt-Ring hit verified at z=17 &amp; z=18 (0.50 m/px) and ESA Sentinel-2 persistent: Textbook ~50 m circular/ovoid partitioned basalt wheel with continuous dark dry-stone perimeter, central hub, and 3–4 radiating interior spokes, flanked NE (~45 m) and E (~35 m) by twin multi-cellular petal-ringed (&#x27;jellyfish&#x27;) dry-stone clusters. Zero APAAME/EAMENA/lit hits.]]></description>
       <LookAt><longitude>37.774569</longitude><latitude>32.345823</latitude><range>450</range><tilt>35</tilt></LookAt>
       <Point><coordinates>37.774569,32.345823,0</coordinates></Point>
     </Placemark>
     <Placemark>
       <name>[A+] TI-B15A-002 — Safawi SE Qa&#x27;a Shoreline Basalt Jellyfish Monument &amp; Triple Honeycomb Settlement Complex</name>
-      <description><![CDATA[<b>Category:</b> Prehistoric Archaeology<br/><b>Region:</b> Al-Safawi SE / Black Desert, Jordan<br/><b>Scale:</b> ~300 m complex (~55 m circular jellyfish + 3 interlocking ~70–100 m honeycomb clusters) · 657 m ASL · 1.0° · &gt;10 km wild · S2<br/><b>Notes:</b> v7.9 S2-guided Basalt-Ring hit verified at z=17 &amp; z=18 (0.51 m/px) and ESA Sentinel-2 persistent: Unmistakable ~55 m circular basalt &#x27;jellyfish&#x27; monument (dark stone core ringed by 12+ pale cleared perimeter petal cells) paired with three dense interlocking honeycomb multi-cellular dry-stone settlement clusters (~70–100 m each) along a basalt headland. Zero APAAME/EAMENA/lit hits.]]></description>
+      <description><![CDATA[<b>Category:</b> Prehistoric Archaeology<br/><b>Region:</b> Al-Safawi SE / Black Desert, Jordan<br/><b>Scale:</b> ~300 m complex (~55 m circular jellyfish + 3 interlocking ~70–100 m honeycomb clusters) · 657 m ASL · 1.0° · &gt;10 km wild · S2<br/><b>Notes:</b> v8.0 S2-guided Basalt-Ring hit verified at z=17 &amp; z=18 (0.51 m/px) and ESA Sentinel-2 persistent: Unmistakable ~55 m circular basalt &#x27;jellyfish&#x27; monument (dark stone core ringed by 12+ pale cleared perimeter petal cells) paired with three dense interlocking honeycomb multi-cellular dry-stone settlement clusters (~70–100 m each) along a basalt headland. Zero APAAME/EAMENA/lit hits.]]></description>
       <LookAt><longitude>37.321125</longitude><latitude>32.132349</latitude><range>450</range><tilt>35</tilt></LookAt>
       <Point><coordinates>37.321125,32.132349,0</coordinates></Point>
     </Placemark>
     <Placemark>
       <name>[A+] TI-B17D-001 — Al-Safa Volcanic Margin Quad-Cluster Spoked Basalt Wheel &amp; Honeycomb Jellyfish Complex</name>
-      <description><![CDATA[<b>Category:</b> Historic Ruins<br/><b>Region:</b> Al-Safa Volcanic Field / Northern Harrat al-Sham, Syria<br/><b>Scale:</b> ~250 m quad-cluster arc (~30 m W wheel, ~48 m N honeycomb jellyfish, ~35 m E spoked wheel, ~40 m SE honeycomb cluster + ~16 m ring cairn + ~120 m E-W wall) · 0.<br/><b>Notes:</b> v7.9 S2-guided Basalt-Ring hit (triggered at 32.956357, 37.161748) verified at z=17 and z=18 (0.50 m/px) and persistent on ESA Sentinel-2 z=13. Four distinct multi-cellular dry-stone basalt monuments arranged along a ~250 m arc on a low basalt rise bordering a pale playa/qa&#x27;a pan: a ~30 m West spoked wheel, a ~48 m North giant honeycomb/jellyfish cluster (12+ polygonal rooms), a ~35 m East spoked wheel with 5-6 radiating interior partitions and SE tail cells, and a ~40 m SE honeycomb cluster, accompanied by a central ~16 m circular ring cairn and a ~120 m straight E-W dry-stone wall to the south. Nearest prior find/sector: 6.66 km (B15A_09).]]></description>
+      <description><![CDATA[<b>Category:</b> Historic Ruins<br/><b>Region:</b> Al-Safa Volcanic Field / Northern Harrat al-Sham, Syria<br/><b>Scale:</b> ~250 m quad-cluster arc (~30 m W wheel, ~48 m N honeycomb jellyfish, ~35 m E spoked wheel, ~40 m SE honeycomb cluster + ~16 m ring cairn + ~120 m E-W wall) · 0.<br/><b>Notes:</b> v8.0 S2-guided Basalt-Ring hit (triggered at 32.956357, 37.161748) verified at z=17 and z=18 (0.50 m/px) and persistent on ESA Sentinel-2 z=13. Four distinct multi-cellular dry-stone basalt monuments arranged along a ~250 m arc on a low basalt rise bordering a pale playa/qa&#x27;a pan: a ~30 m West spoked wheel, a ~48 m North giant honeycomb/jellyfish cluster (12+ polygonal rooms), a ~35 m East spoked wheel with 5-6 radiating interior partitions and SE tail cells, and a ~40 m SE honeycomb cluster, accompanied by a central ~16 m circular ring cairn and a ~120 m straight E-W dry-stone wall to the south. Nearest prior find/sector: 6.66 km (B15A_09).]]></description>
       <LookAt><longitude>37.163669</longitude><latitude>32.957797</latitude><range>450</range><tilt>35</tilt></LookAt>
       <Point><coordinates>37.163669,32.957797,0</coordinates></Point>
     </Placemark>
@@ -76,7 +76,7 @@
     </Placemark>
     <Placemark>
       <name>[A] TI-B15A-003 — Burqu North / Southern Syria Qa&#x27;a Multi-Chambered Basalt Enclosure Chain &amp; Ring Complex</name>
-      <description><![CDATA[<b>Category:</b> Prehistoric Archaeology<br/><b>Region:</b> Burqu North / Southern Syria Harrat al-Sham<br/><b>Scale:</b> ~240 m complex (~65 m enclosure chain + ~25 m lobed enclosure + ~12 m ring) · 691 m ASL · 2.3° · &gt;10 km wild · S2<br/><b>Notes:</b> v7.9 S2-guided Basalt-Ring hit verified at z=17 &amp; z=18 (0.50 m/px) and ESA Sentinel-2 persistent: Crisp ~65 m chain of interconnected dry-stone basalt enclosures along the SE margin of a pale qa&#x27;a pan paired with a ~25 m lobed eastern enclosure and ~12 m northern circular ring. Zero APAAME/EAMENA/lit hits.]]></description>
+      <description><![CDATA[<b>Category:</b> Prehistoric Archaeology<br/><b>Region:</b> Burqu North / Southern Syria Harrat al-Sham<br/><b>Scale:</b> ~240 m complex (~65 m enclosure chain + ~25 m lobed enclosure + ~12 m ring) · 691 m ASL · 2.3° · &gt;10 km wild · S2<br/><b>Notes:</b> v8.0 S2-guided Basalt-Ring hit verified at z=17 &amp; z=18 (0.50 m/px) and ESA Sentinel-2 persistent: Crisp ~65 m chain of interconnected dry-stone basalt enclosures along the SE margin of a pale qa&#x27;a pan paired with a ~25 m lobed eastern enclosure and ~12 m northern circular ring. Zero APAAME/EAMENA/lit hits.]]></description>
       <LookAt><longitude>37.682344</longitude><latitude>32.780681</latitude><range>450</range><tilt>35</tilt></LookAt>
       <Point><coordinates>37.682344,32.780681,0</coordinates></Point>
     </Placemark>
@@ -130,13 +130,13 @@
     </Placemark>
     <Placemark>
       <name>[A-] TI-B15B-001 — Trolladyngja South Collapsed Lava-Tube Trench &amp; Skylight System</name>
-      <description><![CDATA[<b>Category:</b> Uncharted Caves &amp; Karst<br/><b>Region:</b> Central Iceland<br/><b>Scale:</b> ~4.4–14 m pitch-black trench along &gt;185 m sinuous axis · 1,046 m ASL · 1.4° · TPI -0.08 m · S2<br/><b>Notes:</b> v7.9 DeepVoid+DEM + z=17 optical zoom (0.51 m/px) + ESA Sentinel-2 discovery on the southern shield flank of Trolladyngja (&gt;2.4 km wild): Razor-sharp, sinuous SW–NE collapsed lava-tube trench (trench RGB min 4, skylight throat RGB min 11) with intact basaltic roof bridges across dead-flat pahoehoe terrain. Zero web/Icelandic speleology hits.]]></description>
+      <description><![CDATA[<b>Category:</b> Uncharted Caves &amp; Karst<br/><b>Region:</b> Central Iceland<br/><b>Scale:</b> ~4.4–14 m pitch-black trench along &gt;185 m sinuous axis · 1,046 m ASL · 1.4° · TPI -0.08 m · S2<br/><b>Notes:</b> v8.0 DeepVoid+DEM + z=17 optical zoom (0.51 m/px) + ESA Sentinel-2 discovery on the southern shield flank of Trolladyngja (&gt;2.4 km wild): Razor-sharp, sinuous SW–NE collapsed lava-tube trench (trench RGB min 4, skylight throat RGB min 11) with intact basaltic roof bridges across dead-flat pahoehoe terrain. Zero web/Icelandic speleology hits.]]></description>
       <LookAt><longitude>-17.225833</longitude><latitude>64.801848</latitude><range>450</range><tilt>35</tilt></LookAt>
       <Point><coordinates>-17.225833,64.801848,0</coordinates></Point>
     </Placemark>
     <Placemark>
       <name>[A-] TI-B15C-001 — West Lago Poopo Fossilized Dry-Stone Canchon &amp; Terrace Complex</name>
-      <description><![CDATA[<b>Category:</b> Prehistoric Archaeology<br/><b>Region:</b> Oruro Altiplano (West of Lago Poopo), Bolivia<br/><b>Scale:</b> ~350×180 m multi-celled terraced dry-stone complex · 3,872 m ASL · 1.7° · TPI -1.26 m · &gt;2.4 km wild · S2<br/><b>Notes:</b> v7.9 Andean structural hit &amp; ESA Sentinel-2 persistent: Dense, uncultivated fossilized complex of interconnected rectilinear dry-stone terraced enclosures (andenes/canchones) bounded by a curved containment wall between a stream valley and bedrock ridge flank at 3,872 m ASL. Matches regional Carangas/Oruro pre-Hispanic agricultural traditions; zero cataloged site hits.]]></description>
+      <description><![CDATA[<b>Category:</b> Prehistoric Archaeology<br/><b>Region:</b> Oruro Altiplano (West of Lago Poopo), Bolivia<br/><b>Scale:</b> ~350×180 m multi-celled terraced dry-stone complex · 3,872 m ASL · 1.7° · TPI -1.26 m · &gt;2.4 km wild · S2<br/><b>Notes:</b> v8.0 Andean structural hit &amp; ESA Sentinel-2 persistent: Dense, uncultivated fossilized complex of interconnected rectilinear dry-stone terraced enclosures (andenes/canchones) bounded by a curved containment wall between a stream valley and bedrock ridge flank at 3,872 m ASL. Matches regional Carangas/Oruro pre-Hispanic agricultural traditions; zero cataloged site hits.]]></description>
       <LookAt><longitude>-67.544857</longitude><latitude>-18.777362</latitude><range>450</range><tilt>35</tilt></LookAt>
       <Point><coordinates>-67.544857,-18.777362,0</coordinates></Point>
     </Placemark>
@@ -241,6 +241,18 @@
       <description><![CDATA[<b>Category:</b> Uncharted Caves &amp; Karst<br/><b>Region:</b> Iceland (Reykjanes/Hekla/Krafla)<br/><b>Scale:</b> 6.3 x 11.5 m · 562 m ASL · 6.1° · 1.1 km wild · S2<br/><b>Notes:</b> Sharp-rimmed ~6.3x11.5 m snow-rimmed basalt collapse fissure in bare mossy lava field on Brennisteinsfjoll, Reykjanes (Elev 562.4 m, TPI -4.75 m, Slope 6.1 deg, Contrast 58.19, OOD 10.30, S2-verified mean 41.0, z=18 confirmed, 0 catalog hits).]]></description>
       <LookAt><longitude>-21.788925</longitude><latitude>63.939446</latitude><range>450</range><tilt>35</tilt></LookAt>
       <Point><coordinates>-21.788925,63.939446,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[B+] TI-B23A-001 — Al-Wisad Multi-Ring Basalt Enclosure Cluster</name>
+      <description><![CDATA[<b>Category:</b> Prehistoric Archaeology<br/><b>Region:</b> Southern Harrat (Al-Wisad)<br/><b>Scale:</b> ~140 m cluster (~26×22 m primary ring + ~10–14 m NW satellite rings + N polygonal enclosure) · 921 m ASL · 3.7° · TPI -3.46 m · &gt;5.0 km wild · S2<br/><b>Notes:</b> Cluster of dark basalt stone-walled circular/sub-circular enclosures with pale silt-filled interiors and two smaller NW satellite rings, plus a northern polygonal enclosure and connecting low stone wall lines along a sheltered wadi margin (TPI -3.46 m). Wild 5.5 km; S2-verified (mean 89.1); z=18 confirmed; 0 APAAME/EAMENA/literature hits.]]></description>
+      <LookAt><longitude>37.654266</longitude><latitude>32.105843</latitude><range>450</range><tilt>35</tilt></LookAt>
+      <Point><coordinates>37.654266,32.105843,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[B+] TI-B23B-001 — Wapi South Bare-Basalt Collapse Fissure</name>
+      <description><![CDATA[<b>Category:</b> Uncharted Caves &amp; Karst<br/><b>Region:</b> Idaho (Snake River Plain South/West)<br/><b>Scale:</b> 9.6 × 4.4 m · 1,397 m ASL · 0.1° · TPI -1.49 m · 1.8 km wild · S2<br/><b>Notes:</b> Elongated ~9.6x4.4 m bare-basalt collapse fissure / lava-tube trench with sunlit northern rim and deep black interior on Wapi South Lava Margin, Snake River Plain, Idaho (Elev 1396.6 m, TPI -1.49 m, Slope 0.1 deg, Contrast 75.32, OOD 19.06, S2-verified mean 52.3, Wild 1.8 km, z=18 confirmed, 0 catalog hits).]]></description>
+      <LookAt><longitude>-113.212969</longitude><latitude>42.788579</latitude><range>450</range><tilt>35</tilt></LookAt>
+      <Point><coordinates>-113.212969,42.788579,0</coordinates></Point>
     </Placemark>
     <Placemark>
       <name>[B+] TI-B4-003 — Dhofar NE Stepped-Terrace Karst Sinkhole</name>
