@@ -1,6 +1,6 @@
 {
   "type": "FeatureCollection",
-  "name": "Terra_Incognita_v79",
+  "name": "Terra_Incognita_v80",
   "features": [
     {
       "type": "Feature",
@@ -936,6 +936,30 @@
         "cvScore": 75,
         "scale": "~34 m x 31 m main ringwall (~1.5-2.0 m wall width); adjacent ~4-6 m dark stone cairns NE \u00b7 382 m ASL \u00b7 0.3\u00b0 \u00b7 4.4 km wild \u00b7 S2",
         "notes": "Crisp sub-circular dry-stone basalt enclosure (~34x31 m) on flat alluvial/basalt margin (slope 0.3 deg, 382.0 m ASL), accompanied by small circular cairns to the NE. Verified at ArcGIS z=17 (~1.10 m/px; z=18 unavailable in this sector), ESA S2 Cloudless z=13 (mean=59.3), AWS Terrarium DEM z=14, and CivMask z=14 (4.44 km from nearest mapped road). 0 EAMENA/AAKSA/literature hits on exact coordinates."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -21.788925,
+          63.939446
+        ]
+      },
+      "properties": {
+        "id": "TI-B22B-001",
+        "batch": "B22B",
+        "grade": "B+",
+        "gradeRank": 4,
+        "category": "Uncharted Caves & Karst",
+        "name": "Brennisteinsfjoll Snow-Rimmed Basalt Collapse Fissure",
+        "region": "Iceland (Reykjanes/Hekla/Krafla)",
+        "status": "S2-VERIFIED UNCATALOGED",
+        "zoom": 17,
+        "cvScore": 58.2,
+        "scale": "6.3 x 11.5 m \u00b7 562 m ASL \u00b7 6.1\u00b0 \u00b7 1.1 km wild \u00b7 S2",
+        "notes": "Sharp-rimmed ~6.3x11.5 m snow-rimmed basalt collapse fissure in bare mossy lava field on Brennisteinsfjoll, Reykjanes (Elev 562.4 m, TPI -4.75 m, Slope 6.1 deg, Contrast 58.19, OOD 10.30, S2-verified mean 41.0, z=18 confirmed, 0 catalog hits)."
       }
     },
     {

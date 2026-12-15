@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <kml xmlns="http://www.opengis.net/kml/2.2">
   <Document>
-    <name>Terra Incognita v7.9 — Graded Finds (Batches 1–21, 1,040 Sectors)</name>
+    <name>Terra Incognita v8.0 — Graded Finds (Batches 1–22, 1,160 Sectors)</name>
     <Placemark>
       <name>[A+] TI-B14A-001 — Burqu NW Qa&#x27;a Shoreline Multi-Cellular Basalt Jellyfish &amp; Enclosure Complex</name>
       <description><![CDATA[<b>Category:</b> Prehistoric Archaeology<br/><b>Region:</b> Black Desert (Harrat al-Sham), Jordan<br/><b>Scale:</b> ~350 m complex (twin ~45–60 m jellyfish rings) · 660 m ASL · 2.6° · &gt;10 km wild · S2<br/><b>Notes:</b> v7.2 S2-guided Basalt-Ring hit verified at z=17 and z=18 (0.50 m/px) &amp; ESA Sentinel-2 persistent: Dense ~350 m shoreline complex along a dark basalt promontory overlooking a pale qa&#x27;a mudflat with twin textbook petal-ringed (&#x27;jellyfish&#x27;) cellular enclosures (~45–60 m), crescentic rooms, and rectilinear compounds. Zero web/APAAME/EAMENA hits.]]></description>
@@ -235,6 +235,12 @@
       <description><![CDATA[<b>Category:</b> Prehistoric Archaeology<br/><b>Region:</b> Harrat Rahat South-West<br/><b>Scale:</b> ~34 m x 31 m main ringwall (~1.5-2.0 m wall width); adjacent ~4-6 m dark stone cairns NE · 382 m ASL · 0.3° · 4.4 km wild · S2<br/><b>Notes:</b> Crisp sub-circular dry-stone basalt enclosure (~34x31 m) on flat alluvial/basalt margin (slope 0.3 deg, 382.0 m ASL), accompanied by small circular cairns to the NE. Verified at ArcGIS z=17 (~1.10 m/px; z=18 unavailable in this sector), ESA S2 Cloudless z=13 (mean=59.3), AWS Terrarium DEM z=14, and CivMask z=14 (4.44 km from nearest mapped road). 0 EAMENA/AAKSA/literature hits on exact coordinates.]]></description>
       <LookAt><longitude>39.542145</longitude><latitude>23.014662</latitude><range>450</range><tilt>35</tilt></LookAt>
       <Point><coordinates>39.542145,23.014662,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[B+] TI-B22B-001 — Brennisteinsfjoll Snow-Rimmed Basalt Collapse Fissure</name>
+      <description><![CDATA[<b>Category:</b> Uncharted Caves &amp; Karst<br/><b>Region:</b> Iceland (Reykjanes/Hekla/Krafla)<br/><b>Scale:</b> 6.3 x 11.5 m · 562 m ASL · 6.1° · 1.1 km wild · S2<br/><b>Notes:</b> Sharp-rimmed ~6.3x11.5 m snow-rimmed basalt collapse fissure in bare mossy lava field on Brennisteinsfjoll, Reykjanes (Elev 562.4 m, TPI -4.75 m, Slope 6.1 deg, Contrast 58.19, OOD 10.30, S2-verified mean 41.0, z=18 confirmed, 0 catalog hits).]]></description>
+      <LookAt><longitude>-21.788925</longitude><latitude>63.939446</latitude><range>450</range><tilt>35</tilt></LookAt>
+      <Point><coordinates>-21.788925,63.939446,0</coordinates></Point>
     </Placemark>
     <Placemark>
       <name>[B+] TI-B4-003 — Dhofar NE Stepped-Terrace Karst Sinkhole</name>
