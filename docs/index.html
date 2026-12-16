@@ -236,8 +236,8 @@
       <section id="panel-ai" class="tab-panel flex-1 flex flex-col overflow-hidden">
         <div class="p-3 border-b border-slate-800/80 bg-slate-900/40 space-y-2">
           <div class="flex items-center justify-between">
-            <span class="text-[11px] font-bold uppercase tracking-wider text-pink-300">SWARM v10.8 · B1–B50</span>
-            <span class="font-mono-tech text-[10px] text-slate-400">138,100 opt · 22,794 DEM · 38,158 Civ · 2,551 S2 · 2,840 sec (201,603 fused)</span>
+            <span class="text-[11px] font-bold uppercase tracking-wider text-pink-300">SWARM v10.9 · B1–B51</span>
+            <span class="font-mono-tech text-[10px] text-slate-400">141,040 opt · 23,334 DEM · 39,658 Civ · 2,587 S2 · 2,900 sec (206,619 fused)</span>
           </div>
           <div class="grid grid-cols-4 gap-1 text-center font-mono-tech">
             <div class="bg-slate-950 border border-amber-500/40 rounded-lg py-1">
@@ -1783,6 +1783,11 @@
 
       const AI_REJECTIONS = [
   {
+    "sector": "Batch 51 (3-Agent Swarm, v9.4 Exotic Detectors, 60 sectors, 36/36 rejected)",
+    "coords": "Omani-Yemeni Rub' al Khali Margin & Dhofar (51A), Badain Jaran & Tengger-Yinshan Steppe (51B), Sonoran-Mojave & Pinacate Volcanic Field (51C)",
+    "reason": "100.0% batch rigor (5,016 fused tiles; 23,459 canopy_exg & 8,865 track_anisotropy gated; 324 z=18 checks): sabkha pans & dunes (51A), megadunes & playa margins (51B), cinder cones & desert arroyos (51C)."
+  },
+  {
     "sector": "Batch 50 (3-Agent Swarm, v9.4 Exotic Detectors, 60 sectors, 36/36 rejected)",
     "coords": "Sudanese-Egyptian Nubian Desert & Bir Safsaf-Gilf Kebir (50A), Iranian Dasht-e Kavir & Lut-Khorasan Margin (50B), Patagonian-Andean Payunia & Neuquen-Mendoza (50C)",
     "reason": "100.0% batch rigor (5,016 fused tiles; 20,024 canopy_exg & 10,531 track_anisotropy gated; 324 z=18 checks): sandstone yardangs & wadis (50A), salt-crust margins & quarry pits (50B), basaltic lava flows & oilfield roads (50C)."
@@ -2709,7 +2714,7 @@
       <description><![CDATA[<b>Category:</b> ${esc(d.category)}<br/><b>Region:</b> ${esc(d.region)}<br/><b>Scale/Telemetry:</b> ${esc(d.scale)}<br/><b>Notes:</b> ${esc(d.notes)}]]></description>
       <Point><coordinates>${d.lng},${d.lat},0</coordinates></Point>
     </Placemark>`).join('\n');
-        const kml = `<?xml version="1.0" encoding="UTF-8"?>\n<kml xmlns="http://www.opengis.net/kml/2.2">\n<Document>\n  <name>Terra Incognita v10.8 — Graded Orbital Anomalies</name>\n${placemarks}\n</Document>\n</kml>`;
+        const kml = `<?xml version="1.0" encoding="UTF-8"?>\n<kml xmlns="http://www.opengis.net/kml/2.2">\n<Document>\n  <name>Terra Incognita v10.9 — Graded Orbital Anomalies</name>\n${placemarks}\n</Document>\n</kml>`;
         downloadFile(kml, 'terra_incognita_finds_v4.kml', 'application/vnd.google-earth.kml+xml');
         showToast(`Exported ${AI_DETECTIONS.length} graded finds as Google Earth 3D KML`);
       });
