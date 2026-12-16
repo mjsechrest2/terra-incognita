@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <kml xmlns="http://www.opengis.net/kml/2.2">
   <Document>
-    <name>Terra Incognita v8.3 — Graded Finds (Batches 1–25, 1,340 Sectors)</name>
+    <name>Terra Incognita v8.4 — Graded Finds (Batches 1–26, 1,400 Sectors)</name>
     <Placemark>
       <name>[A+] TI-B14A-001 — Burqu NW Qa&#x27;a Shoreline Multi-Cellular Basalt Jellyfish &amp; Enclosure Complex</name>
       <description><![CDATA[<b>Category:</b> Prehistoric Archaeology<br/><b>Region:</b> Black Desert (Harrat al-Sham), Jordan<br/><b>Scale:</b> ~350 m complex (twin ~45–60 m jellyfish rings) · 660 m ASL · 2.6° · &gt;10 km wild · S2<br/><b>Notes:</b> v7.2 S2-guided Basalt-Ring hit verified at z=17 and z=18 (0.50 m/px) &amp; ESA Sentinel-2 persistent: Dense ~350 m shoreline complex along a dark basalt promontory overlooking a pale qa&#x27;a mudflat with twin textbook petal-ringed (&#x27;jellyfish&#x27;) cellular enclosures (~45–60 m), crescentic rooms, and rectilinear compounds. Zero web/APAAME/EAMENA hits.]]></description>
@@ -111,6 +111,12 @@
       <Point><coordinates>37.944803,32.617762,0</coordinates></Point>
     </Placemark>
     <Placemark>
+      <name>[A] TI-B26A-001 — Al-Safa South Basalt Multi-Cellular Enclosure</name>
+      <description><![CDATA[<b>Category:</b> Prehistoric Archaeology<br/><b>Region:</b> Al-Safa South Basalt<br/><b>Scale:</b> ~45×42 m 4-cell compound (~26×18 m S ovoid + ~20×18 m N cell + ~10–14 m NE/W cells) · 625 m ASL · 2.6° · TPI -0.13 m · 5.5 km wild · S2<br/><b>Notes:</b> Crisp dark stacked-basalt multi-cellular stone enclosure complex in the N/NW quadrant of C10 (window center 32.963163, 37.518997; feature center 32.9639, 37.5187) with four conjoined polygonal/ovoid cells, internal cairn/hearth dots, and pale cleared silt interiors along the Al-Safa South Basalt margin (625.1 m ASL, slope 2.6 deg, TPI -0.13 m). Wild 5.5 km; S2 cloudless verified (mean 86.8); z=18 confirmed; 0 APAAME/EAMENA/literature hits.]]></description>
+      <LookAt><longitude>37.5187</longitude><latitude>32.9639</latitude><range>450</range><tilt>35</tilt></LookAt>
+      <Point><coordinates>37.5187,32.9639,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
       <name>[A-] TI-B10-001 — Askja West Oxidized Volcanic Skylight / Fumarole Vent</name>
       <description><![CDATA[<b>Category:</b> Uncharted Caves &amp; Karst<br/><b>Region:</b> Askja Western Lava Field, Central Iceland<br/><b>Scale:</b> ~10.4 m pit · 1,044 m ASL · 11.2° · &gt;2.4 km wild · S2<br/><b>Notes:</b> v6.1 PitDepth + DEM + Spectral + Sentinel-2 discovery (~6 km SW of TI-B4-002): Pitch-black vertical volcanic vent/skylight opening framed by a distinct rust-orange oxidized hydrothermal rim. Zero web hits.]]></description>
       <LookAt><longitude>-16.931477</longitude><latitude>65.054009</latitude><range>450</range><tilt>35</tilt></LookAt>
@@ -207,6 +213,12 @@
       <Point><coordinates>37.4818,33.1987,0</coordinates></Point>
     </Placemark>
     <Placemark>
+      <name>[A-] TI-B26B-001 — Mauna Loa East Flank High-Altitude Pahoehoe Skylight</name>
+      <description><![CDATA[<b>Category:</b> Uncharted Caves &amp; Karst<br/><b>Region:</b> Hawaii (Mauna Loa/Hualalai High-Altitude)<br/><b>Scale:</b> 10.1 × 11.3 m · 2,850 m ASL · 6.4° · TPI -0.63 m · 2.31 km wild · S2<br/><b>Notes:</b> Sharp ~10.1x11.3 m pitch-black sub-circular lava-tube skylight at the terminus of a collapsed channel on bare light-toned pahoehoe lava on Mauna Loa East Flank (Elev 2850.4 m, Slope 6.4 deg, TPI -0.63 m, Contrast 72.82, Core 3.85, OOD 14.66, S2-verified mean 40.0, Wild 2.31 km, z=18 confirmed, 0 catalog hits).]]></description>
+      <LookAt><longitude>-155.452933</longitude><latitude>19.519083</latitude><range>450</range><tilt>35</tilt></LookAt>
+      <Point><coordinates>-155.452933,19.519083,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
       <name>[B+] TI-B1-001 — Uwayrid Rectilinear Basalt Depression</name>
       <description><![CDATA[<b>Category:</b> Geological / Structural<br/><b>Region:</b> Harrat Uwayrid Volcanic Margin, Saudi Arabia<br/><b>Scale:</b> ~75 m × 75 m square basin<br/><b>Notes:</b> Sharp ~75 m square-walled depression nested inside a dark basaltic saddle with pale interior fill (z=17, 1.07 m/px). Needs sub-0.5 m Google Earth 3D check to separate orthogonal basalt jointing from Neolithic dry-stone walling.]]></description>
       <LookAt><longitude>37.642658</longitude><latitude>26.823171</latitude><range>450</range><tilt>35</tilt></LookAt>
@@ -283,6 +295,12 @@
       <description><![CDATA[<b>Category:</b> Prehistoric Archaeology<br/><b>Region:</b> Black Desert (Qa’a Shubayka), Jordan<br/><b>Scale:</b> ~90 m complex · 744 m ASL · 2.4° · OOD 2.40σ · S2<br/><b>Notes:</b> v5.0 Sector-Relative OOD-Rarity discovery (2.40σ outlier, ESA Sentinel-2 persistent, &gt;2.4 km wild): Dark basalt rim enclosures/cairns paired with curvilinear mudflat earthworks and straight linear wall. Zero web hits on exact coordinates.]]></description>
       <LookAt><longitude>37.231293</longitude><latitude>32.427499</latitude><range>450</range><tilt>35</tilt></LookAt>
       <Point><coordinates>37.231293,32.427499,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[B+] TI-B26B-002 — Hualalai Southeast Flank Bare-Basalt Collapse Fissure</name>
+      <description><![CDATA[<b>Category:</b> Uncharted Caves &amp; Karst<br/><b>Region:</b> Hawaii (Mauna Loa/Hualalai High-Altitude)<br/><b>Scale:</b> 18.0 × 6.7 m · 1,780 m ASL · 10.3° · TPI -8.72 m · 2.30 km wild · S2<br/><b>Notes:</b> Crisp ~18.0x6.7 m pitch-black collapse fissure / lava-tube opening on bare high-altitude basalt above tree line on Hualalai Southeast Puu Laalaau Flank (Elev 1780.0 m, Slope 10.3 deg, TPI -8.72 m, Contrast 70.99, Core 6.67, OOD 20.31, S2-verified mean 35.0, Wild 2.30 km, z=18 confirmed, 0 catalog hits).]]></description>
+      <LookAt><longitude>-155.808599</longitude><latitude>19.650135</latitude><range>450</range><tilt>35</tilt></LookAt>
+      <Point><coordinates>-155.808599,19.650135,0</coordinates></Point>
     </Placemark>
     <Placemark>
       <name>[B] TI-B18B-001 — Hualālai NW Rift Deep Pit Crater</name>

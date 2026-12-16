@@ -1,6 +1,6 @@
 {
   "type": "FeatureCollection",
-  "name": "Terra_Incognita_v83",
+  "name": "Terra_Incognita_v84",
   "features": [
     {
       "type": "Feature",
@@ -439,6 +439,30 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          37.5187,
+          32.9639
+        ]
+      },
+      "properties": {
+        "id": "TI-B26A-001",
+        "batch": "B26A",
+        "grade": "A",
+        "gradeRank": 2,
+        "category": "Prehistoric Archaeology",
+        "name": "Al-Safa South Basalt Multi-Cellular Enclosure",
+        "region": "Al-Safa South Basalt",
+        "status": "S2-VERIFIED UNCATALOGED",
+        "zoom": 17,
+        "cvScore": 86.0,
+        "scale": "~45\u00d742 m 4-cell compound (~26\u00d718 m S ovoid + ~20\u00d718 m N cell + ~10\u201314 m NE/W cells) \u00b7 625 m ASL \u00b7 2.6\u00b0 \u00b7 TPI -0.13 m \u00b7 5.5 km wild \u00b7 S2",
+        "notes": "Crisp dark stacked-basalt multi-cellular stone enclosure complex in the N/NW quadrant of C10 (window center 32.963163, 37.518997; feature center 32.9639, 37.5187) with four conjoined polygonal/ovoid cells, internal cairn/hearth dots, and pale cleared silt interiors along the Al-Safa South Basalt margin (625.1 m ASL, slope 2.6 deg, TPI -0.13 m). Wild 5.5 km; S2 cloudless verified (mean 86.8); z=18 confirmed; 0 APAAME/EAMENA/literature hits."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -16.931477,
           65.054009
         ]
@@ -823,6 +847,30 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -155.452933,
+          19.519083
+        ]
+      },
+      "properties": {
+        "id": "TI-B26B-001",
+        "batch": "B26B",
+        "grade": "A-",
+        "gradeRank": 3,
+        "category": "Uncharted Caves & Karst",
+        "name": "Mauna Loa East Flank High-Altitude Pahoehoe Skylight",
+        "region": "Hawaii (Mauna Loa/Hualalai High-Altitude)",
+        "status": "S2-VERIFIED UNCATALOGED",
+        "zoom": 17,
+        "cvScore": 72.8,
+        "scale": "10.1 \u00d7 11.3 m \u00b7 2,850 m ASL \u00b7 6.4\u00b0 \u00b7 TPI -0.63 m \u00b7 2.31 km wild \u00b7 S2",
+        "notes": "Sharp ~10.1x11.3 m pitch-black sub-circular lava-tube skylight at the terminus of a collapsed channel on bare light-toned pahoehoe lava on Mauna Loa East Flank (Elev 2850.4 m, Slope 6.4 deg, TPI -0.63 m, Contrast 72.82, Core 3.85, OOD 14.66, S2-verified mean 40.0, Wild 2.31 km, z=18 confirmed, 0 catalog hits)."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           37.642658,
           26.823171
         ]
@@ -1128,6 +1176,30 @@
         "cvScore": 77.6,
         "scale": "~90 m complex \u00b7 744 m ASL \u00b7 2.4\u00b0 \u00b7 OOD 2.40\u03c3 \u00b7 S2",
         "notes": "v5.0 Sector-Relative OOD-Rarity discovery (2.40\u03c3 outlier, ESA Sentinel-2 persistent, >2.4 km wild): Dark basalt rim enclosures/cairns paired with curvilinear mudflat earthworks and straight linear wall. Zero web hits on exact coordinates."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -155.808599,
+          19.650135
+        ]
+      },
+      "properties": {
+        "id": "TI-B26B-002",
+        "batch": "B26B",
+        "grade": "B+",
+        "gradeRank": 4,
+        "category": "Uncharted Caves & Karst",
+        "name": "Hualalai Southeast Flank Bare-Basalt Collapse Fissure",
+        "region": "Hawaii (Mauna Loa/Hualalai High-Altitude)",
+        "status": "S2-VERIFIED UNCATALOGED",
+        "zoom": 17,
+        "cvScore": 71.0,
+        "scale": "18.0 \u00d7 6.7 m \u00b7 1,780 m ASL \u00b7 10.3\u00b0 \u00b7 TPI -8.72 m \u00b7 2.30 km wild \u00b7 S2",
+        "notes": "Crisp ~18.0x6.7 m pitch-black collapse fissure / lava-tube opening on bare high-altitude basalt above tree line on Hualalai Southeast Puu Laalaau Flank (Elev 1780.0 m, Slope 10.3 deg, TPI -8.72 m, Contrast 70.99, Core 6.67, OOD 20.31, S2-verified mean 35.0, Wild 2.30 km, z=18 confirmed, 0 catalog hits)."
       }
     },
     {
