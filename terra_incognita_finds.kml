@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <kml xmlns="http://www.opengis.net/kml/2.2">
   <Document>
-    <name>Terra Incognita v8.2 — Graded Finds (Batches 1–24, 1,280 Sectors)</name>
+    <name>Terra Incognita v8.3 — Graded Finds (Batches 1–25, 1,340 Sectors)</name>
     <Placemark>
       <name>[A+] TI-B14A-001 — Burqu NW Qa&#x27;a Shoreline Multi-Cellular Basalt Jellyfish &amp; Enclosure Complex</name>
       <description><![CDATA[<b>Category:</b> Prehistoric Archaeology<br/><b>Region:</b> Black Desert (Harrat al-Sham), Jordan<br/><b>Scale:</b> ~350 m complex (twin ~45–60 m jellyfish rings) · 660 m ASL · 2.6° · &gt;10 km wild · S2<br/><b>Notes:</b> v7.2 S2-guided Basalt-Ring hit verified at z=17 and z=18 (0.50 m/px) &amp; ESA Sentinel-2 persistent: Dense ~350 m shoreline complex along a dark basalt promontory overlooking a pale qa&#x27;a mudflat with twin textbook petal-ringed (&#x27;jellyfish&#x27;) cellular enclosures (~45–60 m), crescentic rooms, and rectilinear compounds. Zero web/APAAME/EAMENA hits.]]></description>
@@ -199,6 +199,12 @@
       <description><![CDATA[<b>Category:</b> Prehistoric Archaeology<br/><b>Region:</b> Southern Harrat (Al-Wisad-S)<br/><b>Scale:</b> ~190 m complex (~55×50 m primary multi-cellular enclosure + ~14 m SE stone ring) · 793 m ASL · 3.5° · TPI -1.28 m · &gt;5.0 km wild · S2<br/><b>Notes:</b> Crisp dark stacked-basalt agglutinated multi-cellular enclosure complex in the NE quadrant with pale silt-filled sub-circular cells and dividing walls, accompanied by a smaller ~14 m circular stone-walled ring in the SE corner, set on a gentle basalt wadi margin (792.7 m ASL, slope 3.5 deg, TPI -1.28 m). Wild &gt;5.0 km; S2 cloudless verified (mean 81.9); z=18 confirmed; 0 APAAME/EAMENA/literature hits.]]></description>
       <LookAt><longitude>37.76413</longitude><latitude>32.017974</latitude><range>450</range><tilt>35</tilt></LookAt>
       <Point><coordinates>37.76413,32.017974,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A-] TI-B25A-001 — Al-Safa East Margin Bi-Cellular Basalt Enclosure</name>
+      <description><![CDATA[<b>Category:</b> Prehistoric Archaeology<br/><b>Region:</b> Al-Safa East Margin<br/><b>Scale:</b> ~35×30 m complex (twin conjoined ~30×16 m cells + ~10–12 m W clearing) · 614 m ASL · 4.4° · TPI +1.42 m · 6.55 km wild · S2<br/><b>Notes:</b> Crisp dark stacked-basalt bi-cellular stone enclosure in the NE quadrant of C09 (window center 33.197902, 37.480545; feature center 33.1987, 37.4818) with a sharp central dividing wall and annexed western stone clearing, set on a dark basaltic lava lobe along the Al-Safa East Margin (613.5 m ASL, slope 4.4 deg, TPI +1.42 m). Wild 6.55 km; S2 cloudless verified (mean 89.1); z=18 confirmed; 0 APAAME/EAMENA/literature hits.]]></description>
+      <LookAt><longitude>37.4818</longitude><latitude>33.1987</latitude><range>450</range><tilt>35</tilt></LookAt>
+      <Point><coordinates>37.4818,33.1987,0</coordinates></Point>
     </Placemark>
     <Placemark>
       <name>[B+] TI-B1-001 — Uwayrid Rectilinear Basalt Depression</name>

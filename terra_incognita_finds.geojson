@@ -1,6 +1,6 @@
 {
   "type": "FeatureCollection",
-  "name": "Terra_Incognita_v82",
+  "name": "Terra_Incognita_v83",
   "features": [
     {
       "type": "Feature",
@@ -792,6 +792,30 @@
         "cvScore": 84.5,
         "scale": "~190 m complex (~55\u00d750 m primary multi-cellular enclosure + ~14 m SE stone ring) \u00b7 793 m ASL \u00b7 3.5\u00b0 \u00b7 TPI -1.28 m \u00b7 >5.0 km wild \u00b7 S2",
         "notes": "Crisp dark stacked-basalt agglutinated multi-cellular enclosure complex in the NE quadrant with pale silt-filled sub-circular cells and dividing walls, accompanied by a smaller ~14 m circular stone-walled ring in the SE corner, set on a gentle basalt wadi margin (792.7 m ASL, slope 3.5 deg, TPI -1.28 m). Wild >5.0 km; S2 cloudless verified (mean 81.9); z=18 confirmed; 0 APAAME/EAMENA/literature hits."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.4818,
+          33.1987
+        ]
+      },
+      "properties": {
+        "id": "TI-B25A-001",
+        "batch": "B25A",
+        "grade": "A-",
+        "gradeRank": 3,
+        "category": "Prehistoric Archaeology",
+        "name": "Al-Safa East Margin Bi-Cellular Basalt Enclosure",
+        "region": "Al-Safa East Margin",
+        "status": "S2-VERIFIED UNCATALOGED",
+        "zoom": 17,
+        "cvScore": 84.0,
+        "scale": "~35\u00d730 m complex (twin conjoined ~30\u00d716 m cells + ~10\u201312 m W clearing) \u00b7 614 m ASL \u00b7 4.4\u00b0 \u00b7 TPI +1.42 m \u00b7 6.55 km wild \u00b7 S2",
+        "notes": "Crisp dark stacked-basalt bi-cellular stone enclosure in the NE quadrant of C09 (window center 33.197902, 37.480545; feature center 33.1987, 37.4818) with a sharp central dividing wall and annexed western stone clearing, set on a dark basaltic lava lobe along the Al-Safa East Margin (613.5 m ASL, slope 4.4 deg, TPI +1.42 m). Wild 6.55 km; S2 cloudless verified (mean 89.1); z=18 confirmed; 0 APAAME/EAMENA/literature hits."
       }
     },
     {

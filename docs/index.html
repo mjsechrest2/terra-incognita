@@ -236,8 +236,8 @@
       <section id="panel-ai" class="tab-panel flex-1 flex flex-col overflow-hidden">
         <div class="p-3 border-b border-slate-800/80 bg-slate-900/40 space-y-2">
           <div class="flex items-center justify-between">
-            <span class="text-[11px] font-bold uppercase tracking-wider text-pink-300">SWARM v8.2 · B1–B24</span>
-            <span class="font-mono-tech text-[10px] text-slate-400">62,052 opt · 7,691 DEM · 9,295 Civ · 1,336 S2 · 1,280 sec (80,374 fused)</span>
+            <span class="text-[11px] font-bold uppercase tracking-wider text-pink-300">SWARM v8.3 · B1–B25</span>
+            <span class="font-mono-tech text-[10px] text-slate-400">64,986 opt · 8,344 DEM · 9,948 Civ · 1,396 S2 · 1,340 sec (84,674 fused)</span>
           </div>
           <div class="grid grid-cols-4 gap-1 text-center font-mono-tech">
             <div class="bg-slate-950 border border-amber-500/40 rounded-lg py-1">
@@ -1268,6 +1268,22 @@
     "notes": "Crisp dark stacked-basalt agglutinated multi-cellular enclosure complex in the NE quadrant with pale silt-filled sub-circular cells and dividing walls, accompanied by a smaller ~14 m circular stone-walled ring in the SE corner, set on a gentle basalt wadi margin (792.7 m ASL, slope 3.5 deg, TPI -1.28 m). Wild >5.0 km; S2 cloudless verified (mean 81.9); z=18 confirmed; 0 APAAME/EAMENA/literature hits."
   },
   {
+    "id": "TI-B25A-001",
+    "batch": "B25A",
+    "grade": "A-",
+    "gradeRank": 3,
+    "category": "Prehistoric Archaeology",
+    "name": "Al-Safa East Margin Bi-Cellular Basalt Enclosure",
+    "region": "Al-Safa East Margin",
+    "status": "S2-VERIFIED UNCATALOGED",
+    "lat": 33.1987,
+    "lng": 37.4818,
+    "zoom": 17,
+    "cvScore": 84.0,
+    "scale": "~35\u00d730 m complex (twin conjoined ~30\u00d716 m cells + ~10\u201312 m W clearing) \u00b7 614 m ASL \u00b7 4.4\u00b0 \u00b7 TPI +1.42 m \u00b7 6.55 km wild \u00b7 S2",
+    "notes": "Crisp dark stacked-basalt bi-cellular stone enclosure in the NE quadrant of C09 (window center 33.197902, 37.480545; feature center 33.1987, 37.4818) with a sharp central dividing wall and annexed western stone clearing, set on a dark basaltic lava lobe along the Al-Safa East Margin (613.5 m ASL, slope 4.4 deg, TPI +1.42 m). Wild 6.55 km; S2 cloudless verified (mean 89.1); z=18 confirmed; 0 APAAME/EAMENA/literature hits."
+  },
+  {
     "id": "TI-B1-001",
     "batch": "B1",
     "grade": "B+",
@@ -1590,6 +1606,11 @@
 ];
 
       const AI_REJECTIONS = [
+  {
+    "sector": "Batch 25 (3-Agent Swarm, 60 sectors, 35/36 rejected)",
+    "coords": "Harrat al-Sham & Al-Safa (25A), Global Karst Oman/Yucatan/Iceland (25B), Western Saudi Harrats (25C)",
+    "reason": "97.2% rigor: modern tracks/roads/fields, Oman/Iceland scarp shadows, Yucatan/Oman tree-canopy shadows, natural basalt/wadi mottling (1 A- retained: TI-B25A-001)."
+  },
   {
     "sector": "Batch 24 (3-Agent Swarm, 60 sectors, 35/36 rejected)",
     "coords": "Harrat al-Sham & Al-Safa (24A), Global Lava-Tube & Karst NM/Canaries/Nullarbor-Madagascar (24B), Andean Altiplano & Atacama (24C)",
@@ -2387,7 +2408,7 @@
       <description><![CDATA[<b>Category:</b> ${esc(d.category)}<br/><b>Region:</b> ${esc(d.region)}<br/><b>Scale/Telemetry:</b> ${esc(d.scale)}<br/><b>Notes:</b> ${esc(d.notes)}]]></description>
       <Point><coordinates>${d.lng},${d.lat},0</coordinates></Point>
     </Placemark>`).join('\n');
-        const kml = `<?xml version="1.0" encoding="UTF-8"?>\n<kml xmlns="http://www.opengis.net/kml/2.2">\n<Document>\n  <name>Terra Incognita v8.2 — Graded Orbital Anomalies</name>\n${placemarks}\n</Document>\n</kml>`;
+        const kml = `<?xml version="1.0" encoding="UTF-8"?>\n<kml xmlns="http://www.opengis.net/kml/2.2">\n<Document>\n  <name>Terra Incognita v8.3 — Graded Orbital Anomalies</name>\n${placemarks}\n</Document>\n</kml>`;
         downloadFile(kml, 'terra_incognita_finds_v4.kml', 'application/vnd.google-earth.kml+xml');
         showToast(`Exported ${AI_DETECTIONS.length} graded finds as Google Earth 3D KML`);
       });
@@ -2875,7 +2896,7 @@
       lucide.createIcons();
   
     // =========================================================================
-    // 3. v8.2 GLOBAL 380-SECTOR SWARM COVERAGE FOOTPRINT OVERLAY
+    // 3. v8.3 GLOBAL 380-SECTOR SWARM COVERAGE FOOTPRINT OVERLAY
     // =========================================================================
     const SWARM_ZONES = [
       { name: 'Jordan & S. Syria Harrat al-Sham', lat: 32.25, lng: 37.65, r: 105000, sectors: 68, finds: '4 A+, 5 A, 2 A-, B+' },
