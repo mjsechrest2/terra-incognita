@@ -236,8 +236,8 @@
       <section id="panel-ai" class="tab-panel flex-1 flex flex-col overflow-hidden">
         <div class="p-3 border-b border-slate-800/80 bg-slate-900/40 space-y-2">
           <div class="flex items-center justify-between">
-            <span class="text-[11px] font-bold uppercase tracking-wider text-pink-300">SWARM v11.1 · B1–B53</span>
-            <span class="font-mono-tech text-[10px] text-slate-400">146,910 opt · 24,414 DEM · 42,657 Civ · 2,659 S2 · 3,020 sec (216,640 fused)</span>
+            <span class="text-[11px] font-bold uppercase tracking-wider text-pink-300">SWARM v11.2 · B1–B54</span>
+            <span class="font-mono-tech text-[10px] text-slate-400">149,837 opt · 24,954 DEM · 44,157 Civ · 2,695 S2 · 3,080 sec (221,643 fused)</span>
           </div>
           <div class="grid grid-cols-4 gap-1 text-center font-mono-tech">
             <div class="bg-slate-950 border border-amber-500/40 rounded-lg py-1">
@@ -1784,6 +1784,11 @@
       window._terraAiDetections = AI_DETECTIONS;
       const AI_REJECTIONS = [
   {
+    "sector": "Batch 54 (3-Agent Swarm, v9.4 Exotic Detectors, 60 sectors, 36/36 rejected)",
+    "coords": "Tibesti\u2013Ennedi & Borkou (54A), Sistan\u2013Chagai & Makran (54B), Atacama\u2013Tamarugal & Loa Basin (54C)",
+    "reason": "100.0% batch rigor (5,003 fused tiles; 21,071 canopy_exg & 7,063 track_anisotropy gated; 324 z=18 checks): sandstone yardangs & basalt ridges (54A), makran mud-volcanoes & gravel fans (54B), salar evaporites & nitrate tracks (54C)."
+  },
+  {
     "sector": "Batch 53 (3-Agent Swarm, v9.4 Exotic Detectors, 60 sectors, 36/36 rejected)",
     "coords": "Al-Harrah & Wadi Sirhan Margin (53A), Karakum-Aral & Southern Ustyurt Escarpment (53B), Puna de Atacama & Salar de Arizaro\u2013Antofalla (53C)",
     "reason": "100.0% batch rigor (5,006 fused tiles; 21,646 canopy_exg & 6,951 track_anisotropy gated; 324 z=18 checks): basalt desert pavements & wadis (53A), clay takyr pans & escarpment gullies (53B), salar salt-crusts & volcanic cones (53C)."
@@ -2725,7 +2730,7 @@
       <description><![CDATA[<b>Category:</b> ${esc(d.category)}<br/><b>Region:</b> ${esc(d.region)}<br/><b>Scale/Telemetry:</b> ${esc(d.scale)}<br/><b>Notes:</b> ${esc(d.notes)}]]></description>
       <Point><coordinates>${d.lng},${d.lat},0</coordinates></Point>
     </Placemark>`).join('\n');
-        const kml = `<?xml version="1.0" encoding="UTF-8"?>\n<kml xmlns="http://www.opengis.net/kml/2.2">\n<Document>\n  <name>Terra Incognita v11.1 — Graded Orbital Anomalies</name>\n${placemarks}\n</Document>\n</kml>`;
+        const kml = `<?xml version="1.0" encoding="UTF-8"?>\n<kml xmlns="http://www.opengis.net/kml/2.2">\n<Document>\n  <name>Terra Incognita v11.2 — Graded Orbital Anomalies</name>\n${placemarks}\n</Document>\n</kml>`;
         downloadFile(kml, 'terra_incognita_finds_v4.kml', 'application/vnd.google-earth.kml+xml');
         showToast(`Exported ${AI_DETECTIONS.length} graded finds as Google Earth 3D KML`);
       });
