@@ -1,0 +1,201 @@
+{
+  "batch": "45C",
+  "region": "Baja California Central Desert & Vizca\u00edno\u2013Sierra de San Francisco",
+  "bounds": {
+    "lat": [
+      26.5,
+      30.0
+    ],
+    "lng": [
+      -114.5,
+      -112.0
+    ]
+  },
+  "sectors_scanned": 20,
+  "tiles": {
+    "opt": 980,
+    "opt_clouds_gated": 0,
+    "opt_failed": 0,
+    "dem": 180,
+    "civ": 500,
+    "s2": 12,
+    "z18_separate": 108,
+    "total_fused": 1780
+  },
+  "v94_detector_stats": {
+    "canopy_exg_rejected": 11039,
+    "track_anisotropy_suppressed": 3161
+  },
+  "audited": 12,
+  "retained": [],
+  "rejected": [
+    {
+      "cand_id": "CAND-01",
+      "sector_id": "BCN-SSF-02",
+      "region": "Sierra de San Francisco Plateaus",
+      "sector_name": "Ca\u00f1\u00f3n Santa Teresa Plateau",
+      "lat": 27.572352,
+      "lng": -113.016529,
+      "score": 169.7,
+      "elev_m": 1373.0,
+      "slope_deg": 5.0,
+      "tpi_m": 11.61,
+      "wild_km": 5.5,
+      "reason": "Natural basaltic plateau rock outcrop and desert scrub along ridge crest; no bounded stone enclosure or geometric structure."
+    },
+    {
+      "cand_id": "CAND-02",
+      "sector_id": "BCN-SSF-04",
+      "region": "Sierra de San Francisco Plateaus",
+      "sector_name": "Tres V\u00edrgenes South Volcanic Apron",
+      "lat": 27.320077,
+      "lng": -112.642994,
+      "score": 158.94,
+      "elev_m": 292.6,
+      "slope_deg": 3.5,
+      "tpi_m": -9.45,
+      "wild_km": 7.47,
+      "reason": "Natural braided dry arroyo wash with incised gravel channel bank and scattered desert scrub."
+    },
+    {
+      "cand_id": "CAND-03",
+      "sector_id": "BCN-VIZ-05",
+      "region": "Vizca\u00edno Volcanic Mesas",
+      "sector_name": "Cerro El Elefante Volcanic Margin",
+      "lat": 27.427395,
+      "lng": -113.624897,
+      "score": 126.58,
+      "elev_m": 66.4,
+      "slope_deg": 6.2,
+      "tpi_m": -3.77,
+      "wild_km": 5.5,
+      "reason": "Natural desert scrub and wind-scoured sandy plain depressions; no stone walls or bounded rings."
+    },
+    {
+      "cand_id": "CAND-04",
+      "sector_id": "BCN-DES-03",
+      "region": "Central Desert Arroyo Margins",
+      "sector_name": "Sierra la Asamblea West Margin",
+      "lat": 29.244019,
+      "lng": -113.85561,
+      "score": 124.32,
+      "elev_m": 265.9,
+      "slope_deg": 9.3,
+      "tpi_m": -15.12,
+      "wild_km": 5.5,
+      "reason": "Natural arroyo wash margin against dark rocky hillside with a faint modern two-track on the east bank."
+    },
+    {
+      "cand_id": "CAND-05",
+      "sector_id": "BCN-SSF-01",
+      "region": "Sierra de San Francisco Plateaus",
+      "sector_name": "San Francisco North Basalt Rim",
+      "lat": 27.852585,
+      "lng": -113.142872,
+      "score": 121.56,
+      "elev_m": 182.9,
+      "slope_deg": 9.5,
+      "tpi_m": -6.42,
+      "wild_km": 5.5,
+      "reason": "Diagonal ranching two-track / desert trail cutting NE-SW across sandy desert scrub plain."
+    },
+    {
+      "cand_id": "CAND-06",
+      "sector_id": "BCN-VIZ-04",
+      "region": "Vizca\u00edno Volcanic Mesas",
+      "sector_name": "Vizca\u00edno-El Datil East Steppe",
+      "lat": 27.675775,
+      "lng": -113.778019,
+      "score": 117.75,
+      "elev_m": 19.7,
+      "slope_deg": 2.8,
+      "tpi_m": 3.44,
+      "wild_km": 5.5,
+      "reason": "Uniform Vizcaino desert scrubland and flat silty plain; no bounded enclosures or exotic features."
+    },
+    {
+      "cand_id": "CAND-07",
+      "sector_id": "BCN-VIZ-03",
+      "region": "Vizca\u00edno Volcanic Mesas",
+      "sector_name": "Sierra Santa Clara Volcanic Table",
+      "lat": 27.144854,
+      "lng": -113.957233,
+      "score": 113.07,
+      "elev_m": 124.1,
+      "slope_deg": 5.0,
+      "tpi_m": -2.14,
+      "wild_km": 5.5,
+      "reason": "Natural sandy-silty desert wash / playa margin bordered by scattered desert scrub."
+    },
+    {
+      "cand_id": "CAND-08",
+      "sector_id": "BCN-DES-01",
+      "region": "Central Desert Arroyo Margins",
+      "sector_name": "Laguna Chapala South Arroyo",
+      "lat": 29.342229,
+      "lng": -114.349308,
+      "score": 87.34,
+      "elev_m": 664.3,
+      "slope_deg": 4.7,
+      "tpi_m": -1.23,
+      "wild_km": 1.53,
+      "reason": "Natural meandering desert arroyo channels with scrub-lined banks."
+    },
+    {
+      "cand_id": "CAND-09",
+      "sector_id": "BCN-DES-07",
+      "region": "Central Desert Arroyo Margins",
+      "sector_name": "Pozo Alem\u00e1n East Basalt Margin",
+      "lat": 28.213811,
+      "lng": -112.948551,
+      "score": 83.95,
+      "elev_m": 344.0,
+      "slope_deg": 14.9,
+      "tpi_m": 42.43,
+      "wild_km": 5.5,
+      "reason": "Steep east-west basaltic escarpment shadow line above a natural desert scrub slope and wash."
+    },
+    {
+      "cand_id": "CAND-10",
+      "sector_id": "BCN-SSF-03",
+      "region": "Sierra de San Francisco Plateaus",
+      "sector_name": "Sierra San Francisco East Mesa",
+      "lat": 27.588176,
+      "lng": -112.686253,
+      "score": 74.43,
+      "elev_m": 490.4,
+      "slope_deg": 6.6,
+      "tpi_m": 50.79,
+      "wild_km": 5.5,
+      "reason": "Natural reddish-brown basaltic talus plateau and rocky outcrop with desert scrub."
+    },
+    {
+      "cand_id": "CAND-11",
+      "sector_id": "BCN-SSF-06",
+      "region": "Sierra de San Francisco Plateaus",
+      "sector_name": "Sierra de Guadalupe North Mesa",
+      "lat": 26.917937,
+      "lng": -112.525578,
+      "score": 69.03,
+      "elev_m": 693.3,
+      "slope_deg": 10.2,
+      "tpi_m": -23.05,
+      "wild_km": 5.5,
+      "reason": "Natural canyon arroyo gravel wash with intersecting ranching two-tracks on the east bank and steep canyon wall on the west."
+    },
+    {
+      "cand_id": "CAND-12",
+      "sector_id": "BCN-VIZ-01",
+      "region": "Vizca\u00edno Volcanic Mesas",
+      "sector_name": "Sierra Pintada North Mesa",
+      "lat": 27.584524,
+      "lng": -114.38158,
+      "score": 58.12,
+      "elev_m": 135.2,
+      "slope_deg": 3.1,
+      "tpi_m": -0.74,
+      "wild_km": 5.5,
+      "reason": "Natural desert scrubland between two arroyo washes with a faint north-south two-track near center."
+    }
+  ]
+}

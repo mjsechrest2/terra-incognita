@@ -236,8 +236,8 @@
       <section id="panel-ai" class="tab-panel flex-1 flex flex-col overflow-hidden">
         <div class="p-3 border-b border-slate-800/80 bg-slate-900/40 space-y-2">
           <div class="flex items-center justify-between">
-            <span class="text-[11px] font-bold uppercase tracking-wider text-pink-300">SWARM v10.2 · B1–B44</span>
-            <span class="font-mono-tech text-[10px] text-slate-400">120,536 opt · 19,554 DEM · 29,158 Civ · 2,335 S2 · 2,480 sec (171,583 fused)</span>
+            <span class="text-[11px] font-bold uppercase tracking-wider text-pink-300">SWARM v10.3 · B1–B45</span>
+            <span class="font-mono-tech text-[10px] text-slate-400">123,476 opt · 20,094 DEM · 30,658 Civ · 2,371 S2 · 2,540 sec (176,599 fused)</span>
           </div>
           <div class="grid grid-cols-4 gap-1 text-center font-mono-tech">
             <div class="bg-slate-950 border border-amber-500/40 rounded-lg py-1">
@@ -1783,6 +1783,11 @@
 
       const AI_REJECTIONS = [
   {
+    "sector": "Batch 45 (3-Agent Swarm, v9.4 Exotic Detectors, 60 sectors, 36/36 rejected)",
+    "coords": "Syrian-Jordanian-Iraqi Harrat al-Sham & Rutba (45A), Hadramaut-Mahra Limestone Plateau (45B), Baja California Central Desert & Vizca\u00edno (45C)",
+    "reason": "100.0% batch rigor (5,016 fused tiles; 24,434 canopy_exg & 10,103 track_anisotropy gated; 324 z=18 checks): wadi meanders & military berms (45A), karst escarpments & pastoralist corrals (45B), basaltic talus & arroyo washes (45C)."
+  },
+  {
     "sector": "Batch 44 (3-Agent Swarm, v9.4 Exotic Detectors, 60 sectors, 36/36 rejected)",
     "coords": "Tarim Basin / Taklamakan & Lop Nor Rim (44A), Sistan Basin & Helmand-Chagai Frontier (44B), Karoo-Kalahari & Richtersveld Escarpment (44C)",
     "reason": "100.0% batch rigor (5,015 fused tiles; 34,407 canopy_exg & 3,794 track_anisotropy gated; 324 z=18 checks): braided paleo-channels & tamarisk hummocks (44A), barchan dunes & clay yardangs (44B), linear red sand dunes & dolerite ridges (44C)."
@@ -2679,7 +2684,7 @@
       <description><![CDATA[<b>Category:</b> ${esc(d.category)}<br/><b>Region:</b> ${esc(d.region)}<br/><b>Scale/Telemetry:</b> ${esc(d.scale)}<br/><b>Notes:</b> ${esc(d.notes)}]]></description>
       <Point><coordinates>${d.lng},${d.lat},0</coordinates></Point>
     </Placemark>`).join('\n');
-        const kml = `<?xml version="1.0" encoding="UTF-8"?>\n<kml xmlns="http://www.opengis.net/kml/2.2">\n<Document>\n  <name>Terra Incognita v10.2 — Graded Orbital Anomalies</name>\n${placemarks}\n</Document>\n</kml>`;
+        const kml = `<?xml version="1.0" encoding="UTF-8"?>\n<kml xmlns="http://www.opengis.net/kml/2.2">\n<Document>\n  <name>Terra Incognita v10.3 — Graded Orbital Anomalies</name>\n${placemarks}\n</Document>\n</kml>`;
         downloadFile(kml, 'terra_incognita_finds_v4.kml', 'application/vnd.google-earth.kml+xml');
         showToast(`Exported ${AI_DETECTIONS.length} graded finds as Google Earth 3D KML`);
       });
