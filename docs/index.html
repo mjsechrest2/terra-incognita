@@ -236,8 +236,8 @@
       <section id="panel-ai" class="tab-panel flex-1 flex flex-col overflow-hidden">
         <div class="p-3 border-b border-slate-800/80 bg-slate-900/40 space-y-2">
           <div class="flex items-center justify-between">
-            <span class="text-[11px] font-bold uppercase tracking-wider text-pink-300">SWARM v8.1 · B1–B23</span>
-            <span class="font-mono-tech text-[10px] text-slate-400">59,119 opt · 7,026 DEM · 8,630 Civ · 1,275 S2 · 1,220 sec (76,050 fused)</span>
+            <span class="text-[11px] font-bold uppercase tracking-wider text-pink-300">SWARM v8.2 · B1–B24</span>
+            <span class="font-mono-tech text-[10px] text-slate-400">62,052 opt · 7,691 DEM · 9,295 Civ · 1,336 S2 · 1,280 sec (80,374 fused)</span>
           </div>
           <div class="grid grid-cols-4 gap-1 text-center font-mono-tech">
             <div class="bg-slate-950 border border-amber-500/40 rounded-lg py-1">
@@ -1252,6 +1252,22 @@
     "notes": "v6.0 PitDepth + DEM + Sentinel-2 discovery (>2.4 km wild): Pitch-black vertical collapse pit sitting on the rim of a deep volcanic/ice-cauldron depression (TPI -0.88 m). Confirmed persistent on ESA Sentinel-2; zero web hits."
   },
   {
+    "id": "TI-B24A-001",
+    "batch": "B24A",
+    "grade": "A-",
+    "gradeRank": 3,
+    "category": "Prehistoric Archaeology",
+    "name": "Al-Wisad South Multi-Cellular Basalt Enclosure Complex",
+    "region": "Southern Harrat (Al-Wisad-S)",
+    "status": "S2-VERIFIED UNCATALOGED",
+    "lat": 32.017974,
+    "lng": 37.76413,
+    "zoom": 17,
+    "cvScore": 84.5,
+    "scale": "~190 m complex (~55\u00d750 m primary multi-cellular enclosure + ~14 m SE stone ring) \u00b7 793 m ASL \u00b7 3.5\u00b0 \u00b7 TPI -1.28 m \u00b7 >5.0 km wild \u00b7 S2",
+    "notes": "Crisp dark stacked-basalt agglutinated multi-cellular enclosure complex in the NE quadrant with pale silt-filled sub-circular cells and dividing walls, accompanied by a smaller ~14 m circular stone-walled ring in the SE corner, set on a gentle basalt wadi margin (792.7 m ASL, slope 3.5 deg, TPI -1.28 m). Wild >5.0 km; S2 cloudless verified (mean 81.9); z=18 confirmed; 0 APAAME/EAMENA/literature hits."
+  },
+  {
     "id": "TI-B1-001",
     "batch": "B1",
     "grade": "B+",
@@ -1574,6 +1590,11 @@
 ];
 
       const AI_REJECTIONS = [
+  {
+    "sector": "Batch 24 (3-Agent Swarm, 60 sectors, 35/36 rejected)",
+    "coords": "Harrat al-Sham & Al-Safa (24A), Global Lava-Tube & Karst NM/Canaries/Nullarbor-Madagascar (24B), Andean Altiplano & Atacama (24C)",
+    "reason": "97.2% rigor: natural basalt mottling/gullies/scrub, NM/Canaries tree/cliff shadows & geria vineyard pit, active Andean roads/terraces (1 A- retained: TI-B24A-001)."
+  },
   {
     "sector": "Batch 23 (3-Agent Swarm, 60 sectors, 34/36 rejected)",
     "coords": "Harrat al-Sham & Al-Safa (23A), Global Lava-Tube & Karst HI/IS/ID (23B), Western Saudi Harrats (23C)",
@@ -2366,7 +2387,7 @@
       <description><![CDATA[<b>Category:</b> ${esc(d.category)}<br/><b>Region:</b> ${esc(d.region)}<br/><b>Scale/Telemetry:</b> ${esc(d.scale)}<br/><b>Notes:</b> ${esc(d.notes)}]]></description>
       <Point><coordinates>${d.lng},${d.lat},0</coordinates></Point>
     </Placemark>`).join('\n');
-        const kml = `<?xml version="1.0" encoding="UTF-8"?>\n<kml xmlns="http://www.opengis.net/kml/2.2">\n<Document>\n  <name>Terra Incognita v8.1 — Graded Orbital Anomalies</name>\n${placemarks}\n</Document>\n</kml>`;
+        const kml = `<?xml version="1.0" encoding="UTF-8"?>\n<kml xmlns="http://www.opengis.net/kml/2.2">\n<Document>\n  <name>Terra Incognita v8.2 — Graded Orbital Anomalies</name>\n${placemarks}\n</Document>\n</kml>`;
         downloadFile(kml, 'terra_incognita_finds_v4.kml', 'application/vnd.google-earth.kml+xml');
         showToast(`Exported ${AI_DETECTIONS.length} graded finds as Google Earth 3D KML`);
       });
@@ -2854,7 +2875,7 @@
       lucide.createIcons();
   
     // =========================================================================
-    // 3. v8.1 GLOBAL 380-SECTOR SWARM COVERAGE FOOTPRINT OVERLAY
+    // 3. v8.2 GLOBAL 380-SECTOR SWARM COVERAGE FOOTPRINT OVERLAY
     // =========================================================================
     const SWARM_ZONES = [
       { name: 'Jordan & S. Syria Harrat al-Sham', lat: 32.25, lng: 37.65, r: 105000, sectors: 68, finds: '4 A+, 5 A, 2 A-, B+' },

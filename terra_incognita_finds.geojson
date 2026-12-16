@@ -1,6 +1,6 @@
 {
   "type": "FeatureCollection",
-  "name": "Terra_Incognita_v81",
+  "name": "Terra_Incognita_v82",
   "features": [
     {
       "type": "Feature",
@@ -768,6 +768,30 @@
         "cvScore": 56.8,
         "scale": "~12.4 m pit \u00b7 1,052 m ASL \u00b7 6.7\u00b0 \u00b7 TPI -0.88 m \u00b7 S2",
         "notes": "v6.0 PitDepth + DEM + Sentinel-2 discovery (>2.4 km wild): Pitch-black vertical collapse pit sitting on the rim of a deep volcanic/ice-cauldron depression (TPI -0.88 m). Confirmed persistent on ESA Sentinel-2; zero web hits."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.76413,
+          32.017974
+        ]
+      },
+      "properties": {
+        "id": "TI-B24A-001",
+        "batch": "B24A",
+        "grade": "A-",
+        "gradeRank": 3,
+        "category": "Prehistoric Archaeology",
+        "name": "Al-Wisad South Multi-Cellular Basalt Enclosure Complex",
+        "region": "Southern Harrat (Al-Wisad-S)",
+        "status": "S2-VERIFIED UNCATALOGED",
+        "zoom": 17,
+        "cvScore": 84.5,
+        "scale": "~190 m complex (~55\u00d750 m primary multi-cellular enclosure + ~14 m SE stone ring) \u00b7 793 m ASL \u00b7 3.5\u00b0 \u00b7 TPI -1.28 m \u00b7 >5.0 km wild \u00b7 S2",
+        "notes": "Crisp dark stacked-basalt agglutinated multi-cellular enclosure complex in the NE quadrant with pale silt-filled sub-circular cells and dividing walls, accompanied by a smaller ~14 m circular stone-walled ring in the SE corner, set on a gentle basalt wadi margin (792.7 m ASL, slope 3.5 deg, TPI -1.28 m). Wild >5.0 km; S2 cloudless verified (mean 81.9); z=18 confirmed; 0 APAAME/EAMENA/literature hits."
       }
     },
     {
