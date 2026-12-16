@@ -236,8 +236,8 @@
       <section id="panel-ai" class="tab-panel flex-1 flex flex-col overflow-hidden">
         <div class="p-3 border-b border-slate-800/80 bg-slate-900/40 space-y-2">
           <div class="flex items-center justify-between">
-            <span class="text-[11px] font-bold uppercase tracking-wider text-pink-300">SWARM v10.4 · B1–B46</span>
-            <span class="font-mono-tech text-[10px] text-slate-400">126,415 opt · 20,634 DEM · 32,158 Civ · 2,407 S2 · 2,600 sec (181,614 fused)</span>
+            <span class="text-[11px] font-bold uppercase tracking-wider text-pink-300">SWARM v10.5 · B1–B47</span>
+            <span class="font-mono-tech text-[10px] text-slate-400">129,355 opt · 21,174 DEM · 33,658 Civ · 2,443 S2 · 2,660 sec (186,630 fused)</span>
           </div>
           <div class="grid grid-cols-4 gap-1 text-center font-mono-tech">
             <div class="bg-slate-950 border border-amber-500/40 rounded-lg py-1">
@@ -1783,6 +1783,11 @@
 
       const AI_REJECTIONS = [
   {
+    "sector": "Batch 47 (3-Agent Swarm, v9.4 Exotic Detectors, 60 sectors, 36/36 rejected)",
+    "coords": "Arabian Harrat Khaybar-Ithnayn & Al-Ula (47A), Central Asian Kyzylkum-Betpak-Dala & Chu-Ili Steppe (47B), Peruvian Nazca-Ica Coastal Desert (47C)",
+    "reason": "100.0% batch rigor (5,016 fused tiles; 25,476 canopy_exg & 8,927 track_anisotropy gated; 324 z=18 checks): basaltic pressure ridges & wadis (47A), takyr clay pans & granite tors (47B), quebrada washes & alluvial fans (47C)."
+  },
+  {
     "sector": "Batch 46 (3-Agent Swarm, v9.4 Exotic Detectors, 60 sectors, 36/36 rejected)",
     "coords": "Somalia-Ethiopia Ogaden & Mudug-Nugaal Plateau (46A), Sinai-Negev & Eastern Desert Red Sea Escarpment (46B), Ustyurt Plateau & Mangyshlak Escarpment (46C)",
     "reason": "100.0% batch rigor (5,015 fused tiles; 29,152 canopy_exg & 12,084 track_anisotropy gated; 324 z=18 checks): karst sinkholes & thorn-bush bomas (46A), wadi meanders & military berms (46B), limestone chink talus & gas drill pads (46C)."
@@ -2689,7 +2694,7 @@
       <description><![CDATA[<b>Category:</b> ${esc(d.category)}<br/><b>Region:</b> ${esc(d.region)}<br/><b>Scale/Telemetry:</b> ${esc(d.scale)}<br/><b>Notes:</b> ${esc(d.notes)}]]></description>
       <Point><coordinates>${d.lng},${d.lat},0</coordinates></Point>
     </Placemark>`).join('\n');
-        const kml = `<?xml version="1.0" encoding="UTF-8"?>\n<kml xmlns="http://www.opengis.net/kml/2.2">\n<Document>\n  <name>Terra Incognita v10.4 — Graded Orbital Anomalies</name>\n${placemarks}\n</Document>\n</kml>`;
+        const kml = `<?xml version="1.0" encoding="UTF-8"?>\n<kml xmlns="http://www.opengis.net/kml/2.2">\n<Document>\n  <name>Terra Incognita v10.5 — Graded Orbital Anomalies</name>\n${placemarks}\n</Document>\n</kml>`;
         downloadFile(kml, 'terra_incognita_finds_v4.kml', 'application/vnd.google-earth.kml+xml');
         showToast(`Exported ${AI_DETECTIONS.length} graded finds as Google Earth 3D KML`);
       });

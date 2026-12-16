@@ -1,0 +1,137 @@
+{
+  "batch": "47A",
+  "region": "Arabian Harrat Khaybar-Harrat Ithnayn & Al-Ula Basalt/Sandstone Margin",
+  "bounds": {
+    "lat_min": 24.8,
+    "lat_max": 27.8,
+    "lng_min": 38.0,
+    "lng_max": 41.5
+  },
+  "sectors_scanned": 20,
+  "tiles": {
+    "opt": 980,
+    "opt_clouds_gated": 0,
+    "opt_failed": 0,
+    "dem": 180,
+    "civ": 500,
+    "s2": 12,
+    "z18_separate": 108,
+    "total_fetched": 1780
+  },
+  "v94_detector_stats": {
+    "canopy_exg_rejected": 9595,
+    "track_anisotropy_suppressed": 1301
+  },
+  "audited": 12,
+  "retained": [],
+  "rejected": [
+    {
+      "cand_id": "CAND-01",
+      "sector_id": "ARB-ITH-03",
+      "region": "Harrat Ithnayn Central",
+      "lat": 26.649453,
+      "lng": 40.242748,
+      "score": 277.32,
+      "reason": "Natural dark basaltic lava flow with pale windblown sand/silt pockets (qa'a depressions) and braided drainage channels (z=18 unavailable)."
+    },
+    {
+      "cand_id": "CAND-02",
+      "sector_id": "ARB-KHY-05",
+      "region": "Harrat Khaybar North",
+      "lat": 25.852581,
+      "lng": 39.54855,
+      "score": 258.38,
+      "reason": "Intersecting desert vehicle tracks converging on a pale sandy clearing in dark basalt, with a natural wadi wash below (z=18 unavailable)."
+    },
+    {
+      "cand_id": "CAND-03",
+      "sector_id": "ARB-KHY-02",
+      "region": "Harrat Khaybar South",
+      "lat": 25.103787,
+      "lng": 40.356045,
+      "score": 230.82,
+      "reason": "Natural pale sandy wadi/depression pocket surrounded by dark basaltic ridges and faint desert tracks (z=18 unavailable)."
+    },
+    {
+      "cand_id": "CAND-04",
+      "sector_id": "ARB-KHY-06",
+      "region": "Harrat Khaybar North",
+      "lat": 25.905711,
+      "lng": 40.354671,
+      "score": 206.66,
+      "reason": "Sinuous pale sand-filled wadi wash cutting through dark basaltic terrain (z=18 unavailable)."
+    },
+    {
+      "cand_id": "CAND-05",
+      "sector_id": "ARB-ITH-02",
+      "region": "Harrat Ithnayn South",
+      "lat": 26.297878,
+      "lng": 41.15942,
+      "score": 195.8,
+      "reason": "Braided alluvial/wadi washes and natural dark basaltic/sandstone talus slopes (z=18 unavailable)."
+    },
+    {
+      "cand_id": "CAND-06",
+      "sector_id": "ARB-KHY-03",
+      "region": "Harrat Khaybar West",
+      "lat": 25.45087,
+      "lng": 39.250546,
+      "score": 168.55,
+      "reason": "Converging pale sandy wadi channels and desert washes across dark basalt (z=18 unavailable)."
+    },
+    {
+      "cand_id": "CAND-07",
+      "sector_id": "ARB-ALU-03",
+      "region": "Eastern Al-Ula Margin",
+      "lat": 26.948546,
+      "lng": 38.354473,
+      "score": 149.18,
+      "reason": "Eroded natural sandstone buttes/outcrops with windblown sand aprons and scattered desert scrub (z=18 unavailable)."
+    },
+    {
+      "cand_id": "CAND-08",
+      "sector_id": "ARB-ITH-06",
+      "region": "Harrat Ithnayn North",
+      "lat": 27.551046,
+      "lng": 40.851116,
+      "score": 144.31,
+      "reason": "Sandy desert plain speckled with natural desert scrub/bushes and faint vehicle tracks (z=18 unavailable)."
+    },
+    {
+      "cand_id": "CAND-09",
+      "sector_id": "ARB-KHY-01",
+      "region": "Harrat Khaybar South",
+      "lat": 25.055279,
+      "lng": 39.454479,
+      "score": 140.41,
+      "reason": "Steep natural eroded hillslope/scarp (slope 13.7 deg) with natural drainage gullies and scattered shrubs along the base (z=18 unavailable)."
+    },
+    {
+      "cand_id": "CAND-10",
+      "sector_id": "ARB-KHY-04",
+      "region": "Harrat Khaybar East",
+      "lat": 25.45769,
+      "lng": 40.456982,
+      "score": 128.63,
+      "reason": "Dark basaltic lava lobe margins and pale windblown sand/alluvial aprons (z=18 unavailable)."
+    },
+    {
+      "cand_id": "CAND-11",
+      "sector_id": "ARB-ALU-01",
+      "region": "Eastern Al-Ula Margin",
+      "lat": 26.156208,
+      "lng": 38.3531,
+      "score": 122.0,
+      "reason": "Natural sandstone escarpment/talus slope base meeting a sandy plain with sparse desert scrub (z=18 unavailable)."
+    },
+    {
+      "cand_id": "CAND-12",
+      "sector_id": "ARB-ALU-02",
+      "region": "Eastern Al-Ula Margin",
+      "lat": 26.551833,
+      "lng": 38.657284,
+      "score": 115.12,
+      "reason": "Steep eroded dark sandstone/basalt ridge edge (slope 21.1 deg) with windblown sand drift (z=18 unavailable)."
+    }
+  ]
+}
