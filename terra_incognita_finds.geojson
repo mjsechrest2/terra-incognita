@@ -1561,6 +1561,30 @@
         "scale": "28 \u00d7 28 m core + bilateral annexes (~50 \u00d7 30 m total) \u00b7 414.9 m ASL \u00b7 1.6\u00b0 \u00b7 TPI +7.47 m \u00b7 >5.0 km wild \u00b7 S2",
         "notes": "Verified at z=17 (0.95 m/px) & ESA Sentinel-2 (mean=151.0): Sharply bounded tripartite rectilinear mudbrick/stone enclosure (~28 \u00d7 28 m central square with a south-facing entrance gap, flanked symmetrically on W and E by rounded-corner courtyard annexes spanning ~50 \u00d7 30 m) on an elevated Garabil ridge (OOD 18.74, v9.4 Exotic Score 214.31). Zero modern roofs or roads."
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          42.34251,
+          10.756582
+        ]
+      },
+      "properties": {
+        "id": "TI-B58C-001",
+        "batch": "B58C",
+        "grade": "A-",
+        "gradeRank": 3,
+        "category": "Prehistoric Archaeology",
+        "name": "Afar Margin Dry-Stone Multi-Ring Compound & Keyhole Cluster",
+        "region": "Djibouti\u2013Ethiopia\u2013Somalia Afar Margin (DJIB-ASA-05)",
+        "status": "S2-VERIFIED BASALT ENCLOSURES",
+        "zoom": 17,
+        "cvScore": 130.95,
+        "scale": "~5\u201340 m rings \u00b7 711 m ASL \u00b7 2.5\u00b0 \u00b7 TPI -2.72 m \u00b7 >5.0 km wild",
+        "notes": "Dense dry-stone basaltic multi-ring compound enclosures, keyhole/pendant stone rings, and satellite cairns (~5\u201340 m across) on an arid basalt terrace (ASL 711.0 m, Slope 2.5\u00b0, TPI -2.72 m, Wild >5.0 km)."
+      }
     }
   ]
 }
