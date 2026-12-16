@@ -1,6 +1,6 @@
 {
   "type": "FeatureCollection",
-  "name": "Terra_Incognita_v84",
+  "name": "Terra_Incognita_v85",
   "features": [
     {
       "type": "Feature",
@@ -463,6 +463,30 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -155.499984,
+          19.579149
+        ]
+      },
+      "properties": {
+        "id": "TI-B27B-001",
+        "batch": "B27B",
+        "grade": "A",
+        "gradeRank": 2,
+        "category": "Uncharted Caves & Karst",
+        "name": "Mauna Loa Northeast Rift Upper Pahoehoe Skylight",
+        "region": "Hawaii (Mauna Loa/Hualalai High-Altitude)",
+        "status": "S2-VERIFIED UNCATALOGED",
+        "zoom": 17,
+        "cvScore": 91.0,
+        "scale": "6.8 \u00d7 13.5 m \u00b7 2,707 m ASL \u00b7 2.5\u00b0 \u00b7 TPI -0.60 m \u00b7 2.30 km wild \u00b7 S2",
+        "notes": "Sharp ~6.8x13.5 m pitch-black oval lava-tube skylight centered on a flat, bright bare pahoehoe apron on Mauna Loa Northeast Rift (Elev 2707.2 m, Slope 2.5 deg, TPI -0.6 m, Contrast 104.56, Core 14.1, OOD 11.07, S2-verified mean 43.0, Wild 2.30 km, z=18 confirmed, 0 catalog hits)."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -16.931477,
           65.054009
         ]
@@ -864,6 +888,30 @@
         "cvScore": 72.8,
         "scale": "10.1 \u00d7 11.3 m \u00b7 2,850 m ASL \u00b7 6.4\u00b0 \u00b7 TPI -0.63 m \u00b7 2.31 km wild \u00b7 S2",
         "notes": "Sharp ~10.1x11.3 m pitch-black sub-circular lava-tube skylight at the terminus of a collapsed channel on bare light-toned pahoehoe lava on Mauna Loa East Flank (Elev 2850.4 m, Slope 6.4 deg, TPI -0.63 m, Contrast 72.82, Core 3.85, OOD 14.66, S2-verified mean 40.0, Wild 2.31 km, z=18 confirmed, 0 catalog hits)."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -155.65692,
+          19.560847
+        ]
+      },
+      "properties": {
+        "id": "TI-B27B-002",
+        "batch": "B27B",
+        "grade": "A-",
+        "gradeRank": 3,
+        "category": "Uncharted Caves & Karst",
+        "name": "Mauna Loa Northwest Flank High-Altitude Collapse Pit",
+        "region": "Hawaii (Mauna Loa/Hualalai High-Altitude)",
+        "status": "S2-VERIFIED UNCATALOGED",
+        "zoom": 17,
+        "cvScore": 70.2,
+        "scale": "14.6 \u00d7 10.1 m \u00b7 2,538 m ASL \u00b7 19.3\u00b0 \u00b7 TPI -5.09 m \u00b7 2.30 km wild \u00b7 S2",
+        "notes": "Crisp ~14.6x10.1 m pitch-black sub-circular collapse pit / lava-tube skylight on bare high-altitude pahoehoe on Mauna Loa Northwest Flank (Elev 2537.7 m, Slope 19.3 deg, TPI -5.09 m, Contrast 70.17, Core 8.49, OOD 21.12, S2-verified mean 50.7, Wild 2.30 km, z=18 confirmed, 0 catalog hits)."
       }
     },
     {

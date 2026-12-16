@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <kml xmlns="http://www.opengis.net/kml/2.2">
   <Document>
-    <name>Terra Incognita v8.4 — Graded Finds (Batches 1–26, 1,400 Sectors)</name>
+    <name>Terra Incognita v8.5 — Graded Finds (Batches 1–27, 1,460 Sectors)</name>
     <Placemark>
       <name>[A+] TI-B14A-001 — Burqu NW Qa&#x27;a Shoreline Multi-Cellular Basalt Jellyfish &amp; Enclosure Complex</name>
       <description><![CDATA[<b>Category:</b> Prehistoric Archaeology<br/><b>Region:</b> Black Desert (Harrat al-Sham), Jordan<br/><b>Scale:</b> ~350 m complex (twin ~45–60 m jellyfish rings) · 660 m ASL · 2.6° · &gt;10 km wild · S2<br/><b>Notes:</b> v7.2 S2-guided Basalt-Ring hit verified at z=17 and z=18 (0.50 m/px) &amp; ESA Sentinel-2 persistent: Dense ~350 m shoreline complex along a dark basalt promontory overlooking a pale qa&#x27;a mudflat with twin textbook petal-ringed (&#x27;jellyfish&#x27;) cellular enclosures (~45–60 m), crescentic rooms, and rectilinear compounds. Zero web/APAAME/EAMENA hits.]]></description>
@@ -117,6 +117,12 @@
       <Point><coordinates>37.5187,32.9639,0</coordinates></Point>
     </Placemark>
     <Placemark>
+      <name>[A] TI-B27B-001 — Mauna Loa Northeast Rift Upper Pahoehoe Skylight</name>
+      <description><![CDATA[<b>Category:</b> Uncharted Caves &amp; Karst<br/><b>Region:</b> Hawaii (Mauna Loa/Hualalai High-Altitude)<br/><b>Scale:</b> 6.8 × 13.5 m · 2,707 m ASL · 2.5° · TPI -0.60 m · 2.30 km wild · S2<br/><b>Notes:</b> Sharp ~6.8x13.5 m pitch-black oval lava-tube skylight centered on a flat, bright bare pahoehoe apron on Mauna Loa Northeast Rift (Elev 2707.2 m, Slope 2.5 deg, TPI -0.6 m, Contrast 104.56, Core 14.1, OOD 11.07, S2-verified mean 43.0, Wild 2.30 km, z=18 confirmed, 0 catalog hits).]]></description>
+      <LookAt><longitude>-155.499984</longitude><latitude>19.579149</latitude><range>450</range><tilt>35</tilt></LookAt>
+      <Point><coordinates>-155.499984,19.579149,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
       <name>[A-] TI-B10-001 — Askja West Oxidized Volcanic Skylight / Fumarole Vent</name>
       <description><![CDATA[<b>Category:</b> Uncharted Caves &amp; Karst<br/><b>Region:</b> Askja Western Lava Field, Central Iceland<br/><b>Scale:</b> ~10.4 m pit · 1,044 m ASL · 11.2° · &gt;2.4 km wild · S2<br/><b>Notes:</b> v6.1 PitDepth + DEM + Spectral + Sentinel-2 discovery (~6 km SW of TI-B4-002): Pitch-black vertical volcanic vent/skylight opening framed by a distinct rust-orange oxidized hydrothermal rim. Zero web hits.]]></description>
       <LookAt><longitude>-16.931477</longitude><latitude>65.054009</latitude><range>450</range><tilt>35</tilt></LookAt>
@@ -217,6 +223,12 @@
       <description><![CDATA[<b>Category:</b> Uncharted Caves &amp; Karst<br/><b>Region:</b> Hawaii (Mauna Loa/Hualalai High-Altitude)<br/><b>Scale:</b> 10.1 × 11.3 m · 2,850 m ASL · 6.4° · TPI -0.63 m · 2.31 km wild · S2<br/><b>Notes:</b> Sharp ~10.1x11.3 m pitch-black sub-circular lava-tube skylight at the terminus of a collapsed channel on bare light-toned pahoehoe lava on Mauna Loa East Flank (Elev 2850.4 m, Slope 6.4 deg, TPI -0.63 m, Contrast 72.82, Core 3.85, OOD 14.66, S2-verified mean 40.0, Wild 2.31 km, z=18 confirmed, 0 catalog hits).]]></description>
       <LookAt><longitude>-155.452933</longitude><latitude>19.519083</latitude><range>450</range><tilt>35</tilt></LookAt>
       <Point><coordinates>-155.452933,19.519083,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A-] TI-B27B-002 — Mauna Loa Northwest Flank High-Altitude Collapse Pit</name>
+      <description><![CDATA[<b>Category:</b> Uncharted Caves &amp; Karst<br/><b>Region:</b> Hawaii (Mauna Loa/Hualalai High-Altitude)<br/><b>Scale:</b> 14.6 × 10.1 m · 2,538 m ASL · 19.3° · TPI -5.09 m · 2.30 km wild · S2<br/><b>Notes:</b> Crisp ~14.6x10.1 m pitch-black sub-circular collapse pit / lava-tube skylight on bare high-altitude pahoehoe on Mauna Loa Northwest Flank (Elev 2537.7 m, Slope 19.3 deg, TPI -5.09 m, Contrast 70.17, Core 8.49, OOD 21.12, S2-verified mean 50.7, Wild 2.30 km, z=18 confirmed, 0 catalog hits).]]></description>
+      <LookAt><longitude>-155.65692</longitude><latitude>19.560847</latitude><range>450</range><tilt>35</tilt></LookAt>
+      <Point><coordinates>-155.65692,19.560847,0</coordinates></Point>
     </Placemark>
     <Placemark>
       <name>[B+] TI-B1-001 — Uwayrid Rectilinear Basalt Depression</name>
