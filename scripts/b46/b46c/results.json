@@ -1,0 +1,201 @@
+{
+  "batch": "46C",
+  "region": "Ustyurt Plateau & Mangyshlak Escarpment",
+  "bounds": {
+    "lat": [
+      41.5,
+      45.5
+    ],
+    "lng": [
+      52.5,
+      58.5
+    ]
+  },
+  "sectors_scanned": 20,
+  "tiles": {
+    "opt": 980,
+    "opt_clouds_gated": 0,
+    "opt_failed": 0,
+    "dem": 180,
+    "civ": 500,
+    "s2": 12,
+    "z18_separate": 108,
+    "total_fused": 1780
+  },
+  "v94_detector_stats": {
+    "canopy_exg_rejected": 13292,
+    "track_anisotropy_suppressed": 1203
+  },
+  "audited": 12,
+  "retained": [],
+  "rejected": [
+    {
+      "cand_id": "CAND-01",
+      "sector_id": "UST-ARL-05",
+      "region": "East Ustyurt & Aral Desert Margin",
+      "sector_name": "East Ustyurt Chink Margin",
+      "lat": 42.654793,
+      "lng": 57.755642,
+      "score": 157.68,
+      "elev_m": 225.6,
+      "slope_deg": 3.5,
+      "tpi_m": -1.24,
+      "wild_km": 5.5,
+      "reason": "Natural desert dry wash/track and pale chalky takyr deflation patch; no bounded stone enclosure, desert kite, or kurgan ring."
+    },
+    {
+      "cand_id": "CAND-02",
+      "sector_id": "UST-CTR-04",
+      "region": "Central & West Ustyurt Chinks",
+      "sector_name": "Central Ustyurt Limestone Plateau",
+      "lat": 43.655577,
+      "lng": 55.554943,
+      "score": 155.27,
+      "elev_m": 207.2,
+      "slope_deg": 2.2,
+      "tpi_m": 2.06,
+      "wild_km": 5.5,
+      "reason": "Natural desert scrub and calcareous steppe soil mottling; no bounded stone enclosure or geometric structure."
+    },
+    {
+      "cand_id": "CAND-03",
+      "sector_id": "UST-CTR-05",
+      "region": "Central & West Ustyurt Chinks",
+      "sector_name": "Sam-Mynsualmas North Steppe",
+      "lat": 44.654123,
+      "lng": 55.857754,
+      "score": 148.8,
+      "elev_m": 110.2,
+      "slope_deg": 2.8,
+      "tpi_m": -1.74,
+      "wild_km": 5.5,
+      "reason": "Modern linear N-S vehicle/pipeline track and adjacent disturbed desert clearing/scrub; no archaeological stone enclosure."
+    },
+    {
+      "cand_id": "CAND-04",
+      "sector_id": "UST-STH-03",
+      "region": "Southern Ustyurt & Assake-Audan",
+      "sector_name": "Assake-Audan North Chink",
+      "lat": 42.155387,
+      "lng": 56.356258,
+      "score": 141.89,
+      "elev_m": 56.0,
+      "slope_deg": 1.7,
+      "tpi_m": 0.62,
+      "wild_km": 5.5,
+      "reason": "Natural chalk/limestone chink erosion and dendritic talus slopes with nearby tracks; no bounded stone structure or kite."
+    },
+    {
+      "cand_id": "CAND-05",
+      "sector_id": "UST-STH-02",
+      "region": "Southern Ustyurt & Assake-Audan",
+      "sector_name": "Assake-Audan South-West Margin",
+      "lat": 41.751464,
+      "lng": 55.65794,
+      "score": 135.86,
+      "elev_m": 182.5,
+      "slope_deg": 6.8,
+      "tpi_m": -2.97,
+      "wild_km": 5.5,
+      "reason": "Natural limestone escarpment rim and dendritic gully talus on Assake-Audan margin; no anthropogenic stone enclosure."
+    },
+    {
+      "cand_id": "CAND-06",
+      "sector_id": "UST-CTR-02",
+      "region": "Central & West Ustyurt Chinks",
+      "sector_name": "Central-West Ustyurt Takyr",
+      "lat": 44.150312,
+      "lng": 54.757748,
+      "score": 134.56,
+      "elev_m": 148.8,
+      "slope_deg": 4.1,
+      "tpi_m": 0.77,
+      "wild_km": 5.5,
+      "reason": "Natural salt-pan/takyr deflation surface and desert scrub; no bounded stone enclosure or kurgan ring."
+    },
+    {
+      "cand_id": "CAND-07",
+      "sector_id": "UST-STH-05",
+      "region": "Southern Ustyurt & Assake-Audan",
+      "sector_name": "Sarykamysh North-West Escarpment",
+      "lat": 41.65406,
+      "lng": 57.145214,
+      "score": 127.64,
+      "elev_m": 8.9,
+      "slope_deg": 2.1,
+      "tpi_m": 0.25,
+      "wild_km": 5.5,
+      "reason": "Natural takyr clearing adjacent to modern NW-SE vehicle/pipeline track; no bounded stone structure."
+    },
+    {
+      "cand_id": "CAND-08",
+      "sector_id": "UST-STH-04",
+      "region": "Southern Ustyurt & Assake-Audan",
+      "sector_name": "Shakhpakhty-Ustyurt Steppe",
+      "lat": 42.845388,
+      "lng": 56.156445,
+      "score": 126.11,
+      "elev_m": 158.0,
+      "slope_deg": 0.3,
+      "tpi_m": 0.52,
+      "wild_km": 5.5,
+      "reason": "Natural limestone/gypsum outcrop ledges and desert scrub; no anthropogenic stone enclosure or kite."
+    },
+    {
+      "cand_id": "CAND-09",
+      "sector_id": "UST-CTR-03",
+      "region": "Central & West Ustyurt Chinks",
+      "sector_name": "Kendyrli-Sorsai Escarpment",
+      "lat": 43.444569,
+      "lng": 54.443264,
+      "score": 118.25,
+      "elev_m": 98.1,
+      "slope_deg": 3.2,
+      "tpi_m": -0.52,
+      "wild_km": 5.5,
+      "reason": "Modern parallel NW-SE vehicle/pipeline tracks across desert steppe; no archaeological structure."
+    },
+    {
+      "cand_id": "CAND-10",
+      "sector_id": "UST-ARL-02",
+      "region": "East Ustyurt & Aral Desert Margin",
+      "sector_name": "West Aral Chink Escarpment",
+      "lat": 45.151174,
+      "lng": 57.646465,
+      "score": 116.36,
+      "elev_m": 134.8,
+      "slope_deg": 3.6,
+      "tpi_m": -0.87,
+      "wild_km": 5.5,
+      "reason": "Natural salt-pan deflation pockets and halophyte scrub; no bounded stone enclosure or geometric structure."
+    },
+    {
+      "cand_id": "CAND-11",
+      "sector_id": "UST-MNG-04",
+      "region": "Mangyshlak Escarpment",
+      "sector_name": "Mangyshlak Karatau North Steppe",
+      "lat": 43.95044,
+      "lng": 53.15855,
+      "score": 113.88,
+      "elev_m": 125.2,
+      "slope_deg": 2.8,
+      "tpi_m": -0.99,
+      "wild_km": 5.5,
+      "reason": "Natural calcareous steppe/takyr mottling and erosion; no bounded stone enclosure or kurgan ring."
+    },
+    {
+      "cand_id": "CAND-12",
+      "sector_id": "UST-ARL-03",
+      "region": "East Ustyurt & Aral Desert Margin",
+      "sector_name": "Barsakelmes-Ustyurt West Rim",
+      "lat": 44.352455,
+      "lng": 57.456951,
+      "score": 77.57,
+      "elev_m": 179.2,
+      "slope_deg": 4.3,
+      "tpi_m": -0.85,
+      "wild_km": 5.5,
+      "reason": "Natural desert scrub clumps and faint E-W vehicle track; no bounded stone enclosure or kite."
+    }
+  ]
+}

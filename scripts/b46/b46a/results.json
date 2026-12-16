@@ -1,0 +1,137 @@
+{
+  "batch": "46A",
+  "region": "Somalia-Ethiopia Ogaden & Mudug-Nugaal Limestone/Gypsum Plateau",
+  "bounds": {
+    "lat_min": 4.50,
+    "lat_max": 9.50,
+    "lng_min": 44.50,
+    "lng_max": 49.50
+  },
+  "sectors_scanned": 20,
+  "tiles": {
+    "opt": 980,
+    "opt_clouds_gated": 0,
+    "opt_failed": 0,
+    "dem": 180,
+    "civ": 500,
+    "s2": 12,
+    "z18_separate": 108,
+    "total_fetched": 1780
+  },
+  "v94_detector_stats": {
+    "canopy_exg_rejected": 5210,
+    "track_anisotropy_suppressed": 7993
+  },
+  "audited": 12,
+  "retained": [],
+  "rejected": [
+    {
+      "cand_id": "CAND-01",
+      "sector_id": "SOM-NUG-04",
+      "region": "Nugaal Valley",
+      "lat": 8.441979,
+      "lng": 48.256588,
+      "score": 147.29,
+      "reason": "Natural limestone/gypsum slope and braided wadi/erosion wash with scattered desert scrub (z=18 unavailable)."
+    },
+    {
+      "cand_id": "CAND-02",
+      "sector_id": "SOM-NUG-05",
+      "region": "Nugaal Valley",
+      "lat": 8.642292,
+      "lng": 49.140987,
+      "score": 146.47,
+      "reason": "Cloud/haze boundary artifact over dark terrain shadow and desert scrub (z=18 unavailable)."
+    },
+    {
+      "cand_id": "CAND-03",
+      "sector_id": "SOM-NUG-07",
+      "region": "Nugaal Valley",
+      "lat": 7.951967,
+      "lng": 48.058834,
+      "score": 143.94,
+      "reason": "Natural sandy clearing with desert vehicle/foot tracks and scattered scrub bushes; no stone walls or enclosures on z=18."
+    },
+    {
+      "cand_id": "CAND-04",
+      "sector_id": "ETH-OGD-01",
+      "region": "Eastern Ogaden Dry Terraces",
+      "lat": 8.249716,
+      "lng": 44.852886,
+      "score": 143.76,
+      "reason": "Natural scattered dark-green thorn-scrub/acacia bushes on red sandy soil; no stone structures on z=18."
+    },
+    {
+      "cand_id": "CAND-05",
+      "sector_id": "SOM-NUG-01",
+      "region": "Nugaal Valley",
+      "lat": 8.54113,
+      "lng": 47.644787,
+      "score": 133.04,
+      "reason": "Braided sandy tug/wadi wash with converging dry channels and desert tracks (z=18 unavailable)."
+    },
+    {
+      "cand_id": "CAND-06",
+      "sector_id": "SOM-NUG-03",
+      "region": "Nugaal Valley",
+      "lat": 9.30222,
+      "lng": 47.458019,
+      "score": 130.7,
+      "reason": "Natural limestone/gypsum rocky outcrop slope with faint meandering desert track and scrub (z=18 unavailable)."
+    },
+    {
+      "cand_id": "CAND-07",
+      "sector_id": "SOM-NUG-02",
+      "region": "Nugaal Valley",
+      "lat": 9.04531,
+      "lng": 48.450222,
+      "score": 126.72,
+      "reason": "Natural rocky ridge margin and braided dry wash channel (z=18 unavailable)."
+    },
+    {
+      "cand_id": "CAND-08",
+      "sector_id": "ETH-OGD-02",
+      "region": "Eastern Ogaden Dry Terraces",
+      "lat": 7.544422,
+      "lng": 45.358944,
+      "score": 118.46,
+      "reason": "Pastoralist thorn-bush boma/corral with small hut/cistern adjacent to a seasonal waterhole/pond and livestock tracks on z=18."
+    },
+    {
+      "cand_id": "CAND-09",
+      "sector_id": "SOM-MUD-06",
+      "region": "Mudug Gypsum/Limestone Plateau",
+      "lat": 6.149601,
+      "lng": 46.642971,
+      "score": 117.94,
+      "reason": "Modern pastoralist settlement/fenced compound, desert tracks, and scattered thorn bushes on z=18."
+    },
+    {
+      "cand_id": "CAND-10",
+      "sector_id": "SOM-MUD-01",
+      "region": "Mudug Gypsum/Limestone Plateau",
+      "lat": 7.160339,
+      "lng": 46.947842,
+      "score": 111.53,
+      "reason": "Pastoralist thorn-bush boma/corral enclosing a modern square berkad water cistern with converging desert tracks on z=18."
+    },
+    {
+      "cand_id": "CAND-11",
+      "sector_id": "SOM-MUD-02",
+      "region": "Mudug Gypsum/Limestone Plateau",
+      "lat": 6.856384,
+      "lng": 47.755337,
+      "score": 94.4,
+      "reason": "Natural scattered thorn-scrub/acacia bushes on red sandy/gypsum soil; no stone structures on z=18."
+    },
+    {
+      "cand_id": "CAND-12",
+      "sector_id": "ETH-OGD-05",
+      "region": "Eastern Ogaden Dry Terraces",
+      "lat": 6.050601,
+      "lng": 44.851513,
+      "score": 91.32,
+      "reason": "Natural scattered thorn-scrub bushes and faint desert tracks on red sandy soil; no stone structures on z=18."
+    }
+  ]
+}
