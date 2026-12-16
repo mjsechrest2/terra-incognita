@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <kml xmlns="http://www.opengis.net/kml/2.2">
   <Document>
-    <name>Terra Incognita v9.9 — Graded Finds (Batches 1–36, 2,000 Sectors)</name>
+    <name>Terra Incognita v10.0 — Graded Finds (Batches 1–36, 2,000 Sectors)</name>
     <Placemark>
       <name>[A+] TI-B14A-001 — Burqu NW Qa&#x27;a Shoreline Multi-Cellular Basalt Jellyfish &amp; Enclosure Complex</name>
       <description><![CDATA[<b>Category:</b> Prehistoric Archaeology<br/><b>Region:</b> Black Desert (Harrat al-Sham), Jordan<br/><b>Scale:</b> ~350 m complex (twin ~45–60 m jellyfish rings) · 660 m ASL · 2.6° · &gt;10 km wild · S2<br/><b>Notes:</b> v7.2 S2-guided Basalt-Ring hit verified at z=17 and z=18 (0.50 m/px) &amp; ESA Sentinel-2 persistent: Dense ~350 m shoreline complex along a dark basalt promontory overlooking a pale qa&#x27;a mudflat with twin textbook petal-ringed (&#x27;jellyfish&#x27;) cellular enclosures (~45–60 m), crescentic rooms, and rectilinear compounds. Zero web/APAAME/EAMENA hits.]]></description>
@@ -380,6 +380,11 @@
       <name>[A-] TI-B41B-001 — Central Afar Basalt Horst Dry-Stone Enclosure &amp; Ring Cluster</name>
       <description><![CDATA[Grade: A- | Category: Prehistoric Archaeology | Region: Central Afar Basalt Horst (Horn of Africa) | Status: S2-VERIFIED BASALT ENCLOSURES | Scale: 6-8 NW rings + outer enclosures (~111.8 m cluster), 390.0 m ASL, 3.9 deg, TPI -2.17 m, >5.0 km wild. Verified at z=17, z=18 (0.58 m/px) & ESA Sentinel-2 (mean=77.9), 44.5 km N of TI-B40B-001.]]></description>
       <Point><coordinates>41.27203,12.720893,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A-] TI-B42B-001 — Garabil Desert Margin Tripartite Rectilinear Walled Enclosure</name>
+      <description><![CDATA[Grade: A- | Category: Prehistoric Archaeology | Region: Badhyz & Garabil Desert Margin, Turkmenistan | Status: S2-VERIFIED WALLED ENCLOSURE | Scale: 28 x 28 m core + bilateral annexes (~50 x 30 m), 414.9 m ASL, 1.6 deg, TPI +7.47 m, >5.0 km wild. Verified at z=17 (0.95 m/px) & ESA Sentinel-2 (mean=151.0).]]></description>
+      <Point><coordinates>62.887073,37.052788,0</coordinates></Point>
     </Placemark>
   </Document>
 </kml>

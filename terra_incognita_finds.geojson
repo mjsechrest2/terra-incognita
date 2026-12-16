@@ -1537,6 +1537,30 @@
         "scale": "6\u20138 NW rings + outer enclosures (~111.8 m cluster) \u00b7 390.0 m ASL \u00b7 3.9\u00b0 \u00b7 TPI -2.17 m \u00b7 >5.0 km wild \u00b7 S2",
         "notes": "Verified at z=17, z=18 (0.58 m/px) & ESA Sentinel-2 (mean=77.9): Tight NW cluster of 6\u20138 conjoined weathered basalt dry-stone rings plus outer circular/oval enclosures (~8\u201315 m each) flanking a pale silty-sand basin on a remote Central Afar basalt horst (OOD 44.27, v9.4 Exotic Score 177.72), 44.5 km N of TI-B40B-001."
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          62.887073,
+          37.052788
+        ]
+      },
+      "properties": {
+        "id": "TI-B42B-001",
+        "batch": "B42B",
+        "grade": "A-",
+        "gradeRank": 3,
+        "category": "Prehistoric Archaeology",
+        "name": "Garabil Desert Margin Tripartite Rectilinear Walled Enclosure",
+        "region": "Badhyz & Garabil Desert Margin, Turkmenistan",
+        "status": "S2-VERIFIED WALLED ENCLOSURE",
+        "zoom": 17,
+        "cvScore": 214.31,
+        "scale": "28 \u00d7 28 m core + bilateral annexes (~50 \u00d7 30 m total) \u00b7 414.9 m ASL \u00b7 1.6\u00b0 \u00b7 TPI +7.47 m \u00b7 >5.0 km wild \u00b7 S2",
+        "notes": "Verified at z=17 (0.95 m/px) & ESA Sentinel-2 (mean=151.0): Sharply bounded tripartite rectilinear mudbrick/stone enclosure (~28 \u00d7 28 m central square with a south-facing entrance gap, flanked symmetrically on W and E by rounded-corner courtyard annexes spanning ~50 \u00d7 30 m) on an elevated Garabil ridge (OOD 18.74, v9.4 Exotic Score 214.31). Zero modern roofs or roads."
+      }
     }
   ]
 }
