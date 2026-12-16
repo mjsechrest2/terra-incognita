@@ -236,8 +236,8 @@
       <section id="panel-ai" class="tab-panel flex-1 flex flex-col overflow-hidden">
         <div class="p-3 border-b border-slate-800/80 bg-slate-900/40 space-y-2">
           <div class="flex items-center justify-between">
-            <span class="text-[11px] font-bold uppercase tracking-wider text-pink-300">SWARM v9.2 · B1–B34</span>
-            <span class="font-mono-tech text-[10px] text-slate-400">91,270 opt · 14,272 DEM · 15,876 Civ · 1,952 S2 · 1,880 sec (123,370 fused)</span>
+            <span class="text-[11px] font-bold uppercase tracking-wider text-pink-300">SWARM v9.3 · B1–B35</span>
+            <span class="font-mono-tech text-[10px] text-slate-400">94,136 opt · 14,938 DEM · 16,542 Civ · 2,016 S2 · 1,940 sec (127,632 fused)</span>
           </div>
           <div class="grid grid-cols-4 gap-1 text-center font-mono-tech">
             <div class="bg-slate-950 border border-amber-500/40 rounded-lg py-1">
@@ -898,6 +898,22 @@
     "cvScore": 90,
     "scale": "~80\u2013100 m clusters (North & South)",
     "notes": "Flagship find: Two unmistakable clusters of 6\u20138 interconnected dark basalt dry-stone circular/polygonal enclosures bordering a pale desert mudflat (qa'). Visually confirmed at z=17 (~1.01 m/px); zero web-search hits."
+  },
+  {
+    "id": "TI-B35B-001",
+    "batch": "B35B",
+    "grade": "A",
+    "gradeRank": 2,
+    "category": "Lava-Tube Skylight / Bare Basalt Collapse Pit",
+    "name": "Cerro Grande North-Central Basalt Collapse Pit",
+    "region": "Idaho Snake River Plain",
+    "status": "S2-VERIFIED LAVA SKYLIGHT",
+    "lat": 43.358418,
+    "lng": -112.89363,
+    "zoom": 17,
+    "cvScore": 68.32,
+    "scale": "20.8 \u00d7 12.2 m \u00b7 1,562.8 m ASL \u00b7 0.9\u00b0 \u00b7 TPI -5.48 m \u00b7 1.78 km wild \u00b7 S2",
+    "notes": "Verified at z=17, z=18 & ESA Sentinel-2 (mean=42.7): Sharp ~20.8\u00d712.2 m pitch-black sub-rectangular collapse pit / lava-tube skylight on flat, treeless Snake River Plain basalt in Cerro Grande North-Central margin with an adjacent smaller collapse depression along trend (OOD 24.0, Contrast 68.32). 0 catalog hits."
   },
   {
     "id": "TI-B34A-001",
@@ -1718,6 +1734,11 @@
 ];
 
       const AI_REJECTIONS = [
+  {
+    "sector": "Batch 35 (3-Agent Swarm, 60 sectors, 35/36 rejected)",
+    "coords": "Harrat al-Sham Core (35A), Global Lava-Tube & Karst HI/ID/IS (35B), Mauritania Dhar Tichitt-Oualata (35C)",
+    "reason": "97.2% batch rigor (1 Grade A find retained: TI-B35B-001 Cerro Grande Basalt Collapse Pit): basalt/wadi mottling & pivot farms (35A), HI canopy & Iceland cliffs (35B), barchan dunes & sandstone ridges (35C)."
+  },
   {
     "sector": "Batch 34 (3-Agent Swarm, 60 sectors, 34/36 rejected)",
     "coords": "Harrat al-Sham Core (34A), Global Lava-Tube & Karst HI/ID/IS (34B), Mauritania Adrar / Dhar Tichitt (34C)",
@@ -2565,7 +2586,7 @@
       <description><![CDATA[<b>Category:</b> ${esc(d.category)}<br/><b>Region:</b> ${esc(d.region)}<br/><b>Scale/Telemetry:</b> ${esc(d.scale)}<br/><b>Notes:</b> ${esc(d.notes)}]]></description>
       <Point><coordinates>${d.lng},${d.lat},0</coordinates></Point>
     </Placemark>`).join('\n');
-        const kml = `<?xml version="1.0" encoding="UTF-8"?>\n<kml xmlns="http://www.opengis.net/kml/2.2">\n<Document>\n  <name>Terra Incognita v9.2 — Graded Orbital Anomalies</name>\n${placemarks}\n</Document>\n</kml>`;
+        const kml = `<?xml version="1.0" encoding="UTF-8"?>\n<kml xmlns="http://www.opengis.net/kml/2.2">\n<Document>\n  <name>Terra Incognita v9.3 — Graded Orbital Anomalies</name>\n${placemarks}\n</Document>\n</kml>`;
         downloadFile(kml, 'terra_incognita_finds_v4.kml', 'application/vnd.google-earth.kml+xml');
         showToast(`Exported ${AI_DETECTIONS.length} graded finds as Google Earth 3D KML`);
       });
@@ -3053,7 +3074,7 @@
       lucide.createIcons();
   
     // =========================================================================
-    // 3. v9.2 GLOBAL 380-SECTOR SWARM COVERAGE FOOTPRINT OVERLAY
+    // 3. v9.3 GLOBAL 380-SECTOR SWARM COVERAGE FOOTPRINT OVERLAY
     // =========================================================================
     const SWARM_ZONES = [
       { name: 'Jordan & S. Syria Harrat al-Sham', lat: 32.25, lng: 37.65, r: 105000, sectors: 68, finds: '4 A+, 5 A, 2 A-, B+' },

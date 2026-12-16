@@ -1,6 +1,6 @@
 {
   "type": "FeatureCollection",
-  "name": "Terra_Incognita_v92",
+  "name": "Terra_Incognita_v93",
   "features": [
     {
       "type": "Feature",
@@ -1464,6 +1464,30 @@
         "cvScore": 280.0,
         "scale": "~130 \u00d7 95 m complex (~12\u201315 cells, 15\u201330 m each) \u00b7 254.7 m ASL \u00b7 3.0\u00b0 \u00b7 >5 km wild \u00b7 S2",
         "notes": "Verified at z=17 optical & ESA Sentinel-2 cloudless z=13: Cluster of ~12\u201315 conjoined dry-stone circular and sub-circular courtyard enclosures perched on the dark sandstone escarpment rim overlooking a sandy wadi pass (TPI -11.16 m). >5.0 km from mapped roads in CivMask; 0 archaeological literature/inventory hits."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -112.89363,
+          43.358418
+        ]
+      },
+      "properties": {
+        "id": "TI-B35B-001",
+        "batch": "B35B",
+        "grade": "A",
+        "gradeRank": 2,
+        "category": "Lava-Tube Skylight / Bare Basalt Collapse Pit",
+        "name": "Cerro Grande North-Central Basalt Collapse Pit",
+        "region": "Idaho Snake River Plain",
+        "status": "S2-VERIFIED LAVA SKYLIGHT",
+        "zoom": 17,
+        "cvScore": 68.32,
+        "scale": "20.8 \u00d7 12.2 m \u00b7 1,562.8 m ASL \u00b7 0.9\u00b0 \u00b7 TPI -5.48 m \u00b7 1.78 km wild \u00b7 S2",
+        "notes": "Verified at z=17, z=18 & ESA Sentinel-2 (mean=42.7): Sharp ~20.8\u00d712.2 m pitch-black sub-rectangular collapse pit / lava-tube skylight on flat, treeless Snake River Plain basalt in Cerro Grande North-Central margin with an adjacent smaller collapse depression along trend (OOD 24.0, Contrast 68.32). 0 catalog hits."
       }
     }
   ]
