@@ -236,8 +236,8 @@
       <section id="panel-ai" class="tab-panel flex-1 flex flex-col overflow-hidden">
         <div class="p-3 border-b border-slate-800/80 bg-slate-900/40 space-y-2">
           <div class="flex items-center justify-between">
-            <span class="text-[11px] font-bold uppercase tracking-wider text-pink-300">SWARM v9.4 · B1–B36</span>
-            <span class="font-mono-tech text-[10px] text-slate-400">97,026 opt · 15,354 DEM · 17,598 Civ · 2,052 S2 · 2,000 sec (132,030 fused)</span>
+            <span class="text-[11px] font-bold uppercase tracking-wider text-pink-300">SWARM v9.5 · B1–B37</span>
+            <span class="font-mono-tech text-[10px] text-slate-400">99,966 opt · 15,774 DEM · 18,658 Civ · 2,083 S2 · 2,060 sec (136,481 fused)</span>
           </div>
           <div class="grid grid-cols-4 gap-1 text-center font-mono-tech">
             <div class="bg-slate-950 border border-amber-500/40 rounded-lg py-1">
@@ -1735,6 +1735,11 @@
 
       const AI_REJECTIONS = [
   {
+    "sector": "Batch 37 (3-Agent Swarm, v9.4 Exotic Detectors, 60 sectors, 36/36 rejected)",
+    "coords": "Arabian Harraat & Khaybar-Uwayrid (37A), Central Sahara Tibesti & Ennedi-Murzuq (37B), Gobi & Mongolia Steppe (37C)",
+    "reason": "100.0% batch rigor (4,451 fused tiles; 17,456 canopy_exg & 2,610 track_anisotropy gated): basalt outcrops & wadi shadows (37A), sandstone yardangs & wind-scour basins (37B), gravel-plain shrub shadows & herder tracks (37C)."
+  },
+  {
     "sector": "Batch 36 (3-Agent Swarm, v9.4 Exotic Detectors, 60 sectors, 36/36 rejected)",
     "coords": "Kazakhstan Ustyurt & Turgai (36A), WA Nullarbor & Pilbara (36B), Bolivia-Chile Altiplano & Peru Pampas (36C)",
     "reason": "100.0% batch rigor (2,000-sector milestone): salt-pans, Soviet plots & tracks (36A), shrub/canopy shadows & iron-ore pit (36B), evaporite polygons, yardangs & quebradas (36C)."
@@ -2591,7 +2596,7 @@
       <description><![CDATA[<b>Category:</b> ${esc(d.category)}<br/><b>Region:</b> ${esc(d.region)}<br/><b>Scale/Telemetry:</b> ${esc(d.scale)}<br/><b>Notes:</b> ${esc(d.notes)}]]></description>
       <Point><coordinates>${d.lng},${d.lat},0</coordinates></Point>
     </Placemark>`).join('\n');
-        const kml = `<?xml version="1.0" encoding="UTF-8"?>\n<kml xmlns="http://www.opengis.net/kml/2.2">\n<Document>\n  <name>Terra Incognita v9.4 — Graded Orbital Anomalies</name>\n${placemarks}\n</Document>\n</kml>`;
+        const kml = `<?xml version="1.0" encoding="UTF-8"?>\n<kml xmlns="http://www.opengis.net/kml/2.2">\n<Document>\n  <name>Terra Incognita v9.5 — Graded Orbital Anomalies</name>\n${placemarks}\n</Document>\n</kml>`;
         downloadFile(kml, 'terra_incognita_finds_v4.kml', 'application/vnd.google-earth.kml+xml');
         showToast(`Exported ${AI_DETECTIONS.length} graded finds as Google Earth 3D KML`);
       });
@@ -3079,7 +3084,7 @@
       lucide.createIcons();
   
     // =========================================================================
-    // 3. v9.4 GLOBAL 380-SECTOR SWARM COVERAGE FOOTPRINT OVERLAY
+    // 3. v9.5 GLOBAL 380-SECTOR SWARM COVERAGE FOOTPRINT OVERLAY
     // =========================================================================
     const SWARM_ZONES = [
       { name: 'Jordan & S. Syria Harrat al-Sham', lat: 32.25, lng: 37.65, r: 105000, sectors: 68, finds: '4 A+, 5 A, 2 A-, B+' },
