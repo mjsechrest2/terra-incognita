@@ -1,6 +1,6 @@
 {
   "type": "FeatureCollection",
-  "name": "Terra_Incognita_v87",
+  "name": "Terra_Incognita_v92",
   "features": [
     {
       "type": "Feature",
@@ -1416,6 +1416,54 @@
         "cvScore": 89.8,
         "scale": "~1.1 km white tuff ring",
         "notes": "Known rare geological formation (white comendite tuff cone with dark basalt inner dome). Graded D (Control) solely to keep unknown showcase finds separate while preserving positive CV calibration."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.582389,
+          32.927346
+        ]
+      },
+      "properties": {
+        "id": "TI-B34A-001",
+        "batch": "B34A",
+        "grade": "A",
+        "gradeRank": 2,
+        "category": "Prehistoric Archaeology",
+        "name": "Harrat al-Sham Nested Dry-Stone Compound & Flanking Cairn Ring",
+        "region": "Harrat al-Sham Core (W-Central), Jordan/Syria",
+        "status": "S2-VERIFIED BASALT COMPOUND",
+        "zoom": 17,
+        "cvScore": 319.27,
+        "scale": "48 \u00d7 42 m outer (24 \u00d7 22 m inner + 18 m W ring) \u00b7 647.8 m ASL \u00b7 3.4\u00b0 \u00b7 >5 km wild \u00b7 S2",
+        "notes": "Verified at z=17, z=18 & ESA Sentinel-2 (mean=87.9): Crisp nested sub-circular dry-stone basalt compound on a low ridge (TPI +2.48 m) with an eccentric inner enclosure, internal radial partitions, an 18 m flanking circular ring to the west, and peripheral cairns. 7.20 km clear of TI-B26A-001; 0 APAAME/EAMENA/literature hits."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -9.126281,
+          18.384054
+        ]
+      },
+      "properties": {
+        "id": "TI-B34C-001",
+        "batch": "B34C",
+        "grade": "A",
+        "gradeRank": 2,
+        "category": "Prehistoric Archaeology",
+        "name": "Dhar Tichitt East Escarpment Rim Multi-Cell Stone Compound Complex",
+        "region": "Dhar Tichitt East Escarpment, Mauritania",
+        "status": "S2-VERIFIED TICHITT COMPOUND",
+        "zoom": 17,
+        "cvScore": 280.0,
+        "scale": "~130 \u00d7 95 m complex (~12\u201315 cells, 15\u201330 m each) \u00b7 254.7 m ASL \u00b7 3.0\u00b0 \u00b7 >5 km wild \u00b7 S2",
+        "notes": "Verified at z=17 optical & ESA Sentinel-2 cloudless z=13: Cluster of ~12\u201315 conjoined dry-stone circular and sub-circular courtyard enclosures perched on the dark sandstone escarpment rim overlooking a sandy wadi pass (TPI -11.16 m). >5.0 km from mapped roads in CivMask; 0 archaeological literature/inventory hits."
       }
     }
   ]
