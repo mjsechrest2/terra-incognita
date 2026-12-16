@@ -1,0 +1,137 @@
+{
+  "batch": "48B",
+  "region": "Australian Pilbara-Gibson-Great Victoria Desert Margin",
+  "bounds": {
+    "lat_min": -27.5,
+    "lat_max": -22.5,
+    "lng_min": 118.0,
+    "lng_max": 126.5
+  },
+  "sectors_scanned": 20,
+  "tiles": {
+    "opt": 980,
+    "opt_clouds_gated": 0,
+    "opt_failed": 0,
+    "dem": 180,
+    "civ": 500,
+    "s2": 12,
+    "z18_separate": 108,
+    "total_fetched": 1780
+  },
+  "v94_detector_stats": {
+    "canopy_exg_rejected": 970,
+    "track_anisotropy_suppressed": 10979
+  },
+  "audited": 12,
+  "retained": [],
+  "rejected": [
+    {
+      "cand_id": "CAND-01",
+      "sector_id": "AUS-YIL-04",
+      "region": "Yilgarn-Nabberu Breakaways & Pans",
+      "lat": -25.953569,
+      "lng": 122.149258,
+      "score": 210.7,
+      "reason": "Natural pale clay/sand alluvial wash cutting through dark ironstone-laterite scrubland in Yilgarn-Nabberu (TPI +2.86m; drainage visible in S2; z=18 unavailable)."
+    },
+    {
+      "cand_id": "CAND-02",
+      "sector_id": "AUS-GIB-04",
+      "region": "Gibson Desert Laterite Mesas",
+      "lat": -24.554462,
+      "lng": 126.044598,
+      "score": 153.98,
+      "reason": "Natural circular claypan / mulga-ringed depression in Gibson Desert laterite plain (TPI -2.50m, Slope 2.0 deg; no stone walls or bounded architecture; z=18 unavailable)."
+    },
+    {
+      "cand_id": "CAND-03",
+      "sector_id": "AUS-YIL-01",
+      "region": "Yilgarn-Nabberu Breakaways & Pans",
+      "lat": -25.45366,
+      "lng": 119.653988,
+      "score": 152.5,
+      "reason": "Natural sandy alluvial sheetwash fan flanked by mulga scrub (orange fan visible in S2 z=13; TPI +3.39m; z=18 unavailable)."
+    },
+    {
+      "cand_id": "CAND-04",
+      "sector_id": "AUS-PIL-05",
+      "region": "Pilbara Ironstone & Granite Breakaways",
+      "lat": -24.651854,
+      "lng": 118.84306,
+      "score": 146.18,
+      "reason": "Natural red-earth laterite plain with scattered mulga/spinifex scrub and bare erosional patch (Slope 1.3 deg; z=18 unavailable)."
+    },
+    {
+      "cand_id": "CAND-05",
+      "sector_id": "AUS-PIL-02",
+      "region": "Pilbara Ironstone & Granite Breakaways",
+      "lat": -23.650657,
+      "lng": 119.455547,
+      "score": 134.25,
+      "reason": "Natural braided drainage bed crossed by a diagonal station/exploration track (linear track visible in S2 z=13; z=18 unavailable)."
+    },
+    {
+      "cand_id": "CAND-06",
+      "sector_id": "AUS-YIL-02",
+      "region": "Yilgarn-Nabberu Breakaways & Pans",
+      "lat": -26.245234,
+      "lng": 119.943066,
+      "score": 126.78,
+      "reason": "Natural laterite/mulga scrubland with a station two-track in the upper-left corner and bare soil patches (Slope 1.4 deg; z=18 unavailable)."
+    },
+    {
+      "cand_id": "CAND-07",
+      "sector_id": "AUS-YIL-03",
+      "region": "Yilgarn-Nabberu Breakaways & Pans",
+      "lat": -25.853508,
+      "lng": 118.441372,
+      "score": 124.35,
+      "reason": "Natural braided alluvial creek bed through red ironstone/mulga scrubland (TPI -3.42m; drainage channel visible in S2; z=18 unavailable)."
+    },
+    {
+      "cand_id": "CAND-08",
+      "sector_id": "AUS-PIL-01",
+      "region": "Pilbara Ironstone & Granite Breakaways",
+      "lat": -23.347142,
+      "lng": 118.249798,
+      "score": 124.23,
+      "reason": "Natural pale calcrete/sandstone valley floor bordering darker Pilbara ironstone slope (TPI -15.66m, Slope 2.7 deg; z=18 unavailable)."
+    },
+    {
+      "cand_id": "CAND-09",
+      "sector_id": "AUS-YIL-05",
+      "region": "Yilgarn-Nabberu Breakaways & Pans",
+      "lat": -26.143573,
+      "lng": 123.251324,
+      "score": 121.63,
+      "reason": "Natural mulga/spinifex sandplain bisected by a straight station/exploration two-track in the lower half (Slope 0.4 deg; z=18 unavailable)."
+    },
+    {
+      "cand_id": "CAND-10",
+      "sector_id": "AUS-PIL-03",
+      "region": "Pilbara Ironstone & Granite Breakaways",
+      "lat": -23.450491,
+      "lng": 120.741634,
+      "score": 120.57,
+      "reason": "Natural Pilbara ironstone breakaway ridge and dendritic drainage gully (TPI -3.07m; breakaway scarp visible in S2; z=18 unavailable)."
+    },
+    {
+      "cand_id": "CAND-11",
+      "sector_id": "AUS-GIB-03",
+      "region": "Gibson Desert Laterite Mesas",
+      "lat": -24.256199,
+      "lng": 124.858074,
+      "score": 116.25,
+      "reason": "Natural red sandplain with scattered mulga/spinifex clumps along a Gibson Desert laterite breakaway slope (Slope 6.2 deg, TPI -3.59m; z=18 unavailable)."
+    },
+    {
+      "cand_id": "CAND-12",
+      "sector_id": "AUS-GVD-02",
+      "region": "Great Victoria Desert Pan Margins",
+      "lat": -27.143326,
+      "lng": 124.147396,
+      "score": 115.21,
+      "reason": "Natural Great Victoria Desert spinifex sandplain with scattered mallee/mulga shrubs along a burn-scar margin (burn-scar mosaic visible in S2; z=18 unavailable)."
+    }
+  ]
+}
