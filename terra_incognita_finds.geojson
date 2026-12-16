@@ -1489,6 +1489,30 @@
         "scale": "20.8 \u00d7 12.2 m \u00b7 1,562.8 m ASL \u00b7 0.9\u00b0 \u00b7 TPI -5.48 m \u00b7 1.78 km wild \u00b7 S2",
         "notes": "Verified at z=17, z=18 & ESA Sentinel-2 (mean=42.7): Sharp ~20.8\u00d712.2 m pitch-black sub-rectangular collapse pit / lava-tube skylight on flat, treeless Snake River Plain basalt in Cerro Grande North-Central margin with an adjacent smaller collapse depression along trend (OOD 24.0, Contrast 68.32). 0 catalog hits."
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          41.252117,
+          12.321387
+        ]
+      },
+      "properties": {
+        "id": "TI-B40B-001",
+        "batch": "B40B",
+        "grade": "A-",
+        "gradeRank": 3,
+        "category": "Prehistoric Archaeology",
+        "name": "Afar Basalt Escarpment Dry-Stone Enclosure & Ring Cluster",
+        "region": "Afar Basalt Escarpment (Horn of Africa)",
+        "status": "S2-VERIFIED BASALT ENCLOSURES",
+        "zoom": 17,
+        "cvScore": 168.57,
+        "scale": "6\u20138 rings (12\u201322 m each, ~112 m cluster) \u00b7 598.6 m ASL \u00b7 5.6\u00b0 \u00b7 TPI -1.96 m \u00b7 >5.0 km wild \u00b7 S2",
+        "notes": "Verified at z=17, z=18 (0.58 m/px) & ESA Sentinel-2 (mean=107.1): Cluster of 6\u20138 sharply bounded circular, oval, and D-shaped weathered basalt dry-stone enclosures along an Afar basalt terrace margin overlooking a sandy basin (OOD 44.43, v9.4 Exotic Score 168.57). Zero modern roofs or vehicle tracks."
+      }
     }
   ]
 }
