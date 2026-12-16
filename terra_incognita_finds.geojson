@@ -1513,6 +1513,30 @@
         "scale": "6\u20138 rings (12\u201322 m each, ~112 m cluster) \u00b7 598.6 m ASL \u00b7 5.6\u00b0 \u00b7 TPI -1.96 m \u00b7 >5.0 km wild \u00b7 S2",
         "notes": "Verified at z=17, z=18 (0.58 m/px) & ESA Sentinel-2 (mean=107.1): Cluster of 6\u20138 sharply bounded circular, oval, and D-shaped weathered basalt dry-stone enclosures along an Afar basalt terrace margin overlooking a sandy basin (OOD 44.43, v9.4 Exotic Score 168.57). Zero modern roofs or vehicle tracks."
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          41.27203,
+          12.720893
+        ]
+      },
+      "properties": {
+        "id": "TI-B41B-001",
+        "batch": "B41B",
+        "grade": "A-",
+        "gradeRank": 3,
+        "category": "Prehistoric Archaeology",
+        "name": "Central Afar Basalt Horst Dry-Stone Enclosure & Ring Cluster",
+        "region": "Central Afar Basalt Horst (Horn of Africa)",
+        "status": "S2-VERIFIED BASALT ENCLOSURES",
+        "zoom": 17,
+        "cvScore": 177.72,
+        "scale": "6\u20138 NW rings + outer enclosures (~111.8 m cluster) \u00b7 390.0 m ASL \u00b7 3.9\u00b0 \u00b7 TPI -2.17 m \u00b7 >5.0 km wild \u00b7 S2",
+        "notes": "Verified at z=17, z=18 (0.58 m/px) & ESA Sentinel-2 (mean=77.9): Tight NW cluster of 6\u20138 conjoined weathered basalt dry-stone rings plus outer circular/oval enclosures (~8\u201315 m each) flanking a pale silty-sand basin on a remote Central Afar basalt horst (OOD 44.27, v9.4 Exotic Score 177.72), 44.5 km N of TI-B40B-001."
+      }
     }
   ]
 }

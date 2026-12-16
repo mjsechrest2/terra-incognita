@@ -1,0 +1,1542 @@
+{
+  "type": "FeatureCollection",
+  "name": "Terra_Incognita_v94",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.853866,
+          32.685177
+        ]
+      },
+      "properties": {
+        "id": "TI-B14A-001",
+        "batch": "B14A",
+        "grade": "A+",
+        "gradeRank": 1,
+        "category": "Prehistoric Archaeology",
+        "name": "Burqu NW Qa'a Shoreline Multi-Cellular Basalt Jellyfish & Enclosure Complex",
+        "region": "Black Desert (Harrat al-Sham), Jordan",
+        "status": "S2-GUIDED BASALT-RING",
+        "zoom": 17,
+        "cvScore": 72.3,
+        "scale": "~350 m complex (twin ~45\u201360 m jellyfish rings) \u00b7 660 m ASL \u00b7 2.6\u00b0 \u00b7 >10 km wild \u00b7 S2",
+        "notes": "v7.2 S2-guided Basalt-Ring hit verified at z=17 and z=18 (0.50 m/px) & ESA Sentinel-2 persistent: Dense ~350 m shoreline complex along a dark basalt promontory overlooking a pale qa'a mudflat with twin textbook petal-ringed ('jellyfish') cellular enclosures (~45\u201360 m), crescentic rooms, and rectilinear compounds. Zero web/APAAME/EAMENA hits."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.774569,
+          32.345823
+        ]
+      },
+      "properties": {
+        "id": "TI-B15A-001",
+        "batch": "B15A",
+        "grade": "A+",
+        "gradeRank": 1,
+        "category": "Prehistoric Archaeology",
+        "name": "Safawi East Qa'a Spoked Basalt Wheel & Twin Multi-Cellular Jellyfish Complex",
+        "region": "Al-Safawi East / Black Desert, Jordan",
+        "status": "S2-GUIDED BASALT-RING",
+        "zoom": 17,
+        "cvScore": 87.1,
+        "scale": "~220 m complex (~50 m spoked wheel + ~45 m & ~35 m jellyfish clusters) \u00b7 776 m ASL \u00b7 0.9\u00b0 \u00b7 >10 km wild \u00b7 S2",
+        "notes": "v8.0 S2-guided Basalt-Ring hit verified at z=17 & z=18 (0.50 m/px) and ESA Sentinel-2 persistent: Textbook ~50 m circular/ovoid partitioned basalt wheel with continuous dark dry-stone perimeter, central hub, and 3\u20134 radiating interior spokes, flanked NE (~45 m) and E (~35 m) by twin multi-cellular petal-ringed ('jellyfish') dry-stone clusters. Zero APAAME/EAMENA/lit hits."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.321125,
+          32.132349
+        ]
+      },
+      "properties": {
+        "id": "TI-B15A-002",
+        "batch": "B15A",
+        "grade": "A+",
+        "gradeRank": 1,
+        "category": "Prehistoric Archaeology",
+        "name": "Safawi SE Qa'a Shoreline Basalt Jellyfish Monument & Triple Honeycomb Settlement Complex",
+        "region": "Al-Safawi SE / Black Desert, Jordan",
+        "status": "S2-GUIDED BASALT-RING",
+        "zoom": 17,
+        "cvScore": 86,
+        "scale": "~300 m complex (~55 m circular jellyfish + 3 interlocking ~70\u2013100 m honeycomb clusters) \u00b7 657 m ASL \u00b7 1.0\u00b0 \u00b7 >10 km wild \u00b7 S2",
+        "notes": "v8.0 S2-guided Basalt-Ring hit verified at z=17 & z=18 (0.51 m/px) and ESA Sentinel-2 persistent: Unmistakable ~55 m circular basalt 'jellyfish' monument (dark stone core ringed by 12+ pale cleared perimeter petal cells) paired with three dense interlocking honeycomb multi-cellular dry-stone settlement clusters (~70\u2013100 m each) along a basalt headland. Zero APAAME/EAMENA/lit hits."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.163669,
+          32.957797
+        ]
+      },
+      "properties": {
+        "id": "TI-B17D-001",
+        "batch": "B17D",
+        "grade": "A+",
+        "gradeRank": 1,
+        "category": "Historic Ruins",
+        "name": "Al-Safa Volcanic Margin Quad-Cluster Spoked Basalt Wheel & Honeycomb Jellyfish Complex",
+        "region": "Al-Safa Volcanic Field / Northern Harrat al-Sham, Syria",
+        "status": "S2-VERIFIED UNCATALOGED",
+        "zoom": 17,
+        "cvScore": 77.8,
+        "scale": "~250 m quad-cluster arc (~30 m W wheel, ~48 m N honeycomb jellyfish, ~35 m E spoked wheel, ~40 m SE honeycomb cluster + ~16 m ring cairn + ~120 m E-W wall) \u00b7 0.",
+        "notes": "v8.0 S2-guided Basalt-Ring hit (triggered at 32.956357, 37.161748) verified at z=17 and z=18 (0.50 m/px) and persistent on ESA Sentinel-2 z=13. Four distinct multi-cellular dry-stone basalt monuments arranged along a ~250 m arc on a low basalt rise bordering a pale playa/qa'a pan: a ~30 m West spoked wheel, a ~48 m North giant honeycomb/jellyfish cluster (12+ polygonal rooms), a ~35 m East spoked wheel with 5-6 radiating interior partitions and SE tail cells, and a ~40 m SE honeycomb cluster, accompanied by a central ~16 m circular ring cairn and a ~120 m straight E-W dry-stone wall to the south. Nearest prior find/sector: 6.66 km (B15A_09)."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -155.735021,
+          19.20986
+        ]
+      },
+      "properties": {
+        "id": "TI-B17E-001",
+        "batch": "B17E",
+        "grade": "A+",
+        "gradeRank": 1,
+        "category": "Uncharted Caves & Karst",
+        "name": "Ka'u, Hawaii \u2014 Collapsed Lava-Tube Skylight Chain (5+ aligned pits)",
+        "region": "Ka'u, Hawaii",
+        "status": "S2-VERIFIED UNCATALOGED",
+        "zoom": 17,
+        "cvScore": 93.4,
+        "scale": "~11.2 m \u00b7 2024 m ASL \u00b7 4.6\u00b0 \u00b7 >10.0 km wild \u00b7 S2",
+        "notes": "No prior public coordinate-level record found via Google Search; remote (>2.4 km wild) SW Rift Zone pahoehoe lava-tube skylight chain."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.886353,
+          31.945171
+        ]
+      },
+      "properties": {
+        "id": "TI-B18A-001",
+        "batch": "B18A",
+        "grade": "A+",
+        "gradeRank": 1,
+        "category": "Historic Ruins",
+        "name": "Harrat al-Sham Borderland Multi-Cluster Basalt Honeycomb & Circular Enclosure Complex",
+        "region": "Southern & Eastern Harrat al-Sham",
+        "status": "S2-VERIFIED UNCATALOGED",
+        "zoom": 17,
+        "cvScore": 260.6,
+        "scale": "~170 m x 88 m total complex (~115 m x 85 m main eastern honeycomb of 18+ cells; ~45 m x 35 m western cluster of 6+ cells; ~32 m intervening circular enclosure) ",
+        "notes": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.648087,
+          31.927689
+        ]
+      },
+      "properties": {
+        "id": "TI-B18A-002",
+        "batch": "B18A",
+        "grade": "A+",
+        "gradeRank": 1,
+        "category": "Historic Ruins",
+        "name": "South-East Safawi Wadi-Margin Basalt Honeycomb Enclosure & Spur Wall Complex",
+        "region": "Southern & Eastern Harrat al-Sham",
+        "status": "S2-VERIFIED UNCATALOGED",
+        "zoom": 17,
+        "cvScore": 230.7,
+        "scale": "~98 m x 93 m main honeycomb cluster (12-14 basalt cells, ~18 m central ovoid cell) with eastern linear spur walls along silt wadi rim \u00b7 707 m ASL \u00b7 0.8\u00b0 \u00b7 5.0 k",
+        "notes": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.015614,
+          32.243151
+        ]
+      },
+      "properties": {
+        "id": "TI-B19A-001",
+        "batch": "B19A",
+        "grade": "A+",
+        "gradeRank": 1,
+        "category": "Historic Ruins",
+        "name": "Eastern Harrat al-Sham NE-SW Multi-Cell Basalt Honeycomb & Ovoid Enclosure Complex",
+        "region": "Eastern Harrat al-Sham",
+        "status": "S2-VERIFIED UNCATALOGED",
+        "zoom": 17,
+        "cvScore": 270.8,
+        "scale": "~175 m x 65 m main NE-SW basalt honeycomb (20+ interlocking stone cells) + ~50 m southern ovoid enclosure + satellite circular rings \u00b7 693 m ASL \u00b7 1.9\u00b0 \u00b7 5.0 km",
+        "notes": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.025227,
+          32.232697
+        ]
+      },
+      "properties": {
+        "id": "TI-B19A-002",
+        "batch": "B19A",
+        "grade": "A+",
+        "gradeRank": 1,
+        "category": "Historic Ruins",
+        "name": "Eastern Harrat al-Sham Twin-Cluster Basalt Honeycomb & Satellite Ring Complex",
+        "region": "Eastern Harrat al-Sham",
+        "status": "S2-VERIFIED UNCATALOGED",
+        "zoom": 17,
+        "cvScore": 223.5,
+        "scale": "~160 m x 115 m twin complex (~80 m x 65 m western 12+ cell honeycomb + ~115 m x 40 m eastern 10+ cell honeycomb + ~32 m N ring & ~38 m SE enclosure) \u00b7 698 m ASL",
+        "notes": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.452307,
+          31.949613
+        ]
+      },
+      "properties": {
+        "id": "TI-B2-001",
+        "batch": "B2",
+        "grade": "A+",
+        "gradeRank": 1,
+        "category": "Prehistoric Archaeology",
+        "name": "Azraq/Wisad Multi-Cell Basalt Stone Enclosure Complex",
+        "region": "Black Desert (Harrat al-Sham), Jordan",
+        "status": "SHOWCASE FLAGSHIP",
+        "zoom": 17,
+        "cvScore": 90,
+        "scale": "~80\u2013100 m clusters (North & South)",
+        "notes": "Flagship find: Two unmistakable clusters of 6\u20138 interconnected dark basalt dry-stone circular/polygonal enclosures bordering a pale desert mudflat (qa'). Visually confirmed at z=17 (~1.01 m/px); zero web-search hits."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.940179,
+          32.491447
+        ]
+      },
+      "properties": {
+        "id": "TI-B13A-001",
+        "batch": "B13A",
+        "grade": "A",
+        "gradeRank": 2,
+        "category": "Prehistoric Archaeology",
+        "name": "Burqu South Qa'a Twin-Island Basalt Cellular Enclosure Complex",
+        "region": "Black Desert (Harrat al-Sham), Eastern Jordan",
+        "status": "BASALT-RING MATCHED FILTER",
+        "zoom": 17,
+        "cvScore": 84.9,
+        "scale": "~86\u201396 m main (~180 m twin-island) \u00b7 674 m ASL \u00b7 0.2\u00b0 \u00b7 S2",
+        "notes": "v7.1 Basalt-Ring Matched-Filter hit (~14 km S of Qasr Burqu, >2.4 km wild, ESA Sentinel-2 persistent): Dry-stone dark basalt perimeter walls subdividing contiguous circular/ovoid cleared pale-floor chambers across twin basalt islands on a pale qa'a mudflat. Zero web/APAAME/EAMENA hits."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.918904,
+          32.148856
+        ]
+      },
+      "properties": {
+        "id": "TI-B14A-002",
+        "batch": "B14A",
+        "grade": "A",
+        "gradeRank": 2,
+        "category": "Prehistoric Archaeology",
+        "name": "Ruwayshid SW Basalt Island Cellular Complex & Shoreline Ring Monument",
+        "region": "Black Desert (Harrat al-Sham), Jordan",
+        "status": "S2-GUIDED BASALT-RING",
+        "zoom": 17,
+        "cvScore": 66.9,
+        "scale": "~160 m basalt island complex + ~16 m ring \u00b7 719 m ASL \u00b7 8.0\u00b0 \u00b7 >10 km wild \u00b7 S2",
+        "notes": "v7.2 S2-guided Basalt-Ring hit verified at z=17 and z=18 (0.51 m/px) & ESA Sentinel-2 persistent: Dark basalt island jutting into a pale qa'a pan capped by honeycomb cellular compartments and a double-chambered tip enclosure, paired with a textbook ~16 m circular shoreline basalt ring and pale-ringed cairn clusters. Zero web/APAAME/EAMENA hits."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.682344,
+          32.780681
+        ]
+      },
+      "properties": {
+        "id": "TI-B15A-003",
+        "batch": "B15A",
+        "grade": "A",
+        "gradeRank": 2,
+        "category": "Prehistoric Archaeology",
+        "name": "Burqu North / Southern Syria Qa'a Multi-Chambered Basalt Enclosure Chain & Ring Complex",
+        "region": "Burqu North / Southern Syria Harrat al-Sham",
+        "status": "S2-GUIDED BASALT-RING",
+        "zoom": 17,
+        "cvScore": 70.3,
+        "scale": "~240 m complex (~65 m enclosure chain + ~25 m lobed enclosure + ~12 m ring) \u00b7 691 m ASL \u00b7 2.3\u00b0 \u00b7 >10 km wild \u00b7 S2",
+        "notes": "v8.0 S2-guided Basalt-Ring hit verified at z=17 & z=18 (0.50 m/px) and ESA Sentinel-2 persistent: Crisp ~65 m chain of interconnected dry-stone basalt enclosures along the SE margin of a pale qa'a pan paired with a ~25 m lobed eastern enclosure and ~12 m northern circular ring. Zero APAAME/EAMENA/lit hits."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -155.338916,
+          19.529176
+        ]
+      },
+      "properties": {
+        "id": "TI-B18B-006",
+        "batch": "B18B",
+        "grade": "A",
+        "gradeRank": 2,
+        "category": "Uncharted Caves & Karst",
+        "name": "Mauna Loa NE Rift Open-Clearing Skylight",
+        "region": "Hawaii",
+        "status": "UNCATALOGED DISCOVERY",
+        "zoom": 17,
+        "cvScore": 67,
+        "scale": "3.9\u00b0 \u00b7 3.0 km wild",
+        "notes": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          42.146087,
+          11.017984
+        ]
+      },
+      "properties": {
+        "id": "TI-B18F-001",
+        "batch": "B18F",
+        "grade": "A",
+        "gradeRank": 2,
+        "category": "Historic Ruins",
+        "name": "Gobaad Basalt Terrace Concentric Stone-Ring & Cairn Necropolis",
+        "region": "Gobaad Plain, Dikhil Region, Djibouti",
+        "status": "S2-VERIFIED UNCATALOGED",
+        "zoom": 17,
+        "cvScore": 88,
+        "scale": "~55x40 m cluster (18-20+ concentric basalt stone rings 4-10 m with central cairns + 2 larger ~10-12 m circular enclosures) \u00b7 378 m ASL \u00b7 2.5\u00b0 \u00b7 1.1 km wild \u00b7 S2",
+        "notes": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -113.386631,
+          43.031082
+        ]
+      },
+      "properties": {
+        "id": "TI-B19B-001",
+        "batch": "B19B",
+        "grade": "A",
+        "gradeRank": 2,
+        "category": "Uncharted Caves & Karst",
+        "name": "Great Rift / Bear Trap Margin Collapse Skylight",
+        "region": "Idaho Snake River Plain",
+        "status": "UNCATALOGED DISCOVERY",
+        "zoom": 17,
+        "cvScore": 75,
+        "scale": "1438 m ASL \u00b7 6.7\u00b0 \u00b7 1.8 km wild",
+        "notes": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.511015,
+          31.928054
+        ]
+      },
+      "properties": {
+        "id": "TI-B3-001",
+        "batch": "B3",
+        "grade": "A",
+        "gradeRank": 2,
+        "category": "Prehistoric Archaeology",
+        "name": "Wisad East Shoreline Keyhole & Basalt Ring Monument",
+        "region": "Black Desert (Wisad Pools East), Jordan",
+        "status": "HIGH-CONF ARCHAEOLOGY",
+        "zoom": 17,
+        "cvScore": 95,
+        "scale": "~25 m keyhole \u00b7 ~18 m basalt ring",
+        "notes": "Razor-sharp partitioned oval/keyhole dry-stone monument sitting directly on pale mudflat shoreline, paired with a circular basalt stone ring enclosure on the adjacent dark bank. Zero web-search hits."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.944803,
+          32.617762
+        ]
+      },
+      "properties": {
+        "id": "TI-B4-001",
+        "batch": "B4",
+        "grade": "A",
+        "gradeRank": 2,
+        "category": "Prehistoric Archaeology",
+        "name": "Burqu Badia Converging Desert-Kite Walls & Basalt Enclosure",
+        "region": "Qasr Burqu Frontier, Eastern Jordan",
+        "status": "HIGH-CONF ARCHAEOLOGY",
+        "zoom": 17,
+        "cvScore": 95,
+        "scale": "~160 m converging V-walls + apex ring",
+        "notes": "Dark converging V-shaped dry-stone desert-kite guiding walls cutting across a pale mudflat toward a dark basalt enclosure apex. Visually confirmed at z=17 (~1.00 m/px); zero web-search hits."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.5187,
+          32.9639
+        ]
+      },
+      "properties": {
+        "id": "TI-B26A-001",
+        "batch": "B26A",
+        "grade": "A",
+        "gradeRank": 2,
+        "category": "Prehistoric Archaeology",
+        "name": "Al-Safa South Basalt Multi-Cellular Enclosure",
+        "region": "Al-Safa South Basalt",
+        "status": "S2-VERIFIED UNCATALOGED",
+        "zoom": 17,
+        "cvScore": 86.0,
+        "scale": "~45\u00d742 m 4-cell compound (~26\u00d718 m S ovoid + ~20\u00d718 m N cell + ~10\u201314 m NE/W cells) \u00b7 625 m ASL \u00b7 2.6\u00b0 \u00b7 TPI -0.13 m \u00b7 5.5 km wild \u00b7 S2",
+        "notes": "Crisp dark stacked-basalt multi-cellular stone enclosure complex in the N/NW quadrant of C10 (window center 32.963163, 37.518997; feature center 32.9639, 37.5187) with four conjoined polygonal/ovoid cells, internal cairn/hearth dots, and pale cleared silt interiors along the Al-Safa South Basalt margin (625.1 m ASL, slope 2.6 deg, TPI -0.13 m). Wild 5.5 km; S2 cloudless verified (mean 86.8); z=18 confirmed; 0 APAAME/EAMENA/literature hits."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -155.499984,
+          19.579149
+        ]
+      },
+      "properties": {
+        "id": "TI-B27B-001",
+        "batch": "B27B",
+        "grade": "A",
+        "gradeRank": 2,
+        "category": "Uncharted Caves & Karst",
+        "name": "Mauna Loa Northeast Rift Upper Pahoehoe Skylight",
+        "region": "Hawaii (Mauna Loa/Hualalai High-Altitude)",
+        "status": "S2-VERIFIED UNCATALOGED",
+        "zoom": 17,
+        "cvScore": 91.0,
+        "scale": "6.8 \u00d7 13.5 m \u00b7 2,707 m ASL \u00b7 2.5\u00b0 \u00b7 TPI -0.60 m \u00b7 2.30 km wild \u00b7 S2",
+        "notes": "Sharp ~6.8x13.5 m pitch-black oval lava-tube skylight centered on a flat, bright bare pahoehoe apron on Mauna Loa Northeast Rift (Elev 2707.2 m, Slope 2.5 deg, TPI -0.6 m, Contrast 104.56, Core 14.1, OOD 11.07, S2-verified mean 43.0, Wild 2.30 km, z=18 confirmed, 0 catalog hits)."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.931477,
+          65.054009
+        ]
+      },
+      "properties": {
+        "id": "TI-B10-001",
+        "batch": "B10",
+        "grade": "A-",
+        "gradeRank": 3,
+        "category": "Uncharted Caves & Karst",
+        "name": "Askja West Oxidized Volcanic Skylight / Fumarole Vent",
+        "region": "Askja Western Lava Field, Central Iceland",
+        "status": "6-CHANNEL CLOUD-GATED",
+        "zoom": 16,
+        "cvScore": 69.2,
+        "scale": "~10.4 m pit \u00b7 1,044 m ASL \u00b7 11.2\u00b0 \u00b7 >2.4 km wild \u00b7 S2",
+        "notes": "v6.1 PitDepth + DEM + Spectral + Sentinel-2 discovery (~6 km SW of TI-B4-002): Pitch-black vertical volcanic vent/skylight opening framed by a distinct rust-orange oxidized hydrothermal rim. Zero web hits."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.860324,
+          32.58205
+        ]
+      },
+      "properties": {
+        "id": "TI-B14A-003",
+        "batch": "B14A",
+        "grade": "A-",
+        "gradeRank": 3,
+        "category": "Prehistoric Archaeology",
+        "name": "Burqu West Twin Circular Basalt Ring & Wheel Enclosure Complex",
+        "region": "Black Desert (Harrat al-Sham), Jordan",
+        "status": "S2-GUIDED BASALT-RING",
+        "zoom": 17,
+        "cvScore": 71.3,
+        "scale": "~18 m ring + ~50 m wheel + ~70 m wall \u00b7 662 m ASL \u00b7 3.9\u00b0 \u00b7 >10 km wild \u00b7 S2",
+        "notes": "v7.2 S2-guided Basalt-Ring hit verified at z=17 and z=18 (0.50 m/px) & ESA Sentinel-2 persistent: Crisp ~18 m dark-walled circular basalt ring atop a knoll paired with a ~50 m circular wheel enclosure and ~70 m curving eastern wall. Zero web/APAAME/EAMENA hits."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -17.354579,
+          64.959168
+        ]
+      },
+      "properties": {
+        "id": "TI-B14B-001",
+        "batch": "B14B",
+        "grade": "A-",
+        "gradeRank": 3,
+        "category": "Uncharted Caves & Karst",
+        "name": "Trolladyngja North Collapsed Lava-Tube Skylight Chain",
+        "region": "Central Iceland",
+        "status": "BLACKHAT PIT+DEM+S2",
+        "zoom": 16,
+        "cvScore": 60.2,
+        "scale": "~4.3\u201312 m pits along ~95 m tube axis \u00b7 927 m ASL \u00b7 2.0\u00b0 \u00b7 TPI -0.39 m \u00b7 S2",
+        "notes": "v7.2 BlackHatPit+DEM + z=17 optical zoom + Sentinel-2 discovery on the northern shield flank of Trolladyngja (>2.4 km wild): Paired NW\u2013SE chain of sharply bounded pitch-black pahoehoe roof-collapse skylight pits (RGB min 12) recessed along an inflated basaltic lava-tube ridge. Zero web/Icelandic speleology hits."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -17.225833,
+          64.801848
+        ]
+      },
+      "properties": {
+        "id": "TI-B15B-001",
+        "batch": "B15B",
+        "grade": "A-",
+        "gradeRank": 3,
+        "category": "Uncharted Caves & Karst",
+        "name": "Trolladyngja South Collapsed Lava-Tube Trench & Skylight System",
+        "region": "Central Iceland",
+        "status": "DEEPVOID PIT+DEM+S2",
+        "zoom": 16,
+        "cvScore": 74.8,
+        "scale": "~4.4\u201314 m pitch-black trench along >185 m sinuous axis \u00b7 1,046 m ASL \u00b7 1.4\u00b0 \u00b7 TPI -0.08 m \u00b7 S2",
+        "notes": "v8.0 DeepVoid+DEM + z=17 optical zoom (0.51 m/px) + ESA Sentinel-2 discovery on the southern shield flank of Trolladyngja (>2.4 km wild): Razor-sharp, sinuous SW\u2013NE collapsed lava-tube trench (trench RGB min 4, skylight throat RGB min 11) with intact basaltic roof bridges across dead-flat pahoehoe terrain. Zero web/Icelandic speleology hits."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -67.544857,
+          -18.777362
+        ]
+      },
+      "properties": {
+        "id": "TI-B15C-001",
+        "batch": "B15C",
+        "grade": "A-",
+        "gradeRank": 3,
+        "category": "Prehistoric Archaeology",
+        "name": "West Lago Poopo Fossilized Dry-Stone Canchon & Terrace Complex",
+        "region": "Oruro Altiplano (West of Lago Poopo), Bolivia",
+        "status": "RECTILINEAR+DEM+S2",
+        "zoom": 17,
+        "cvScore": 86,
+        "scale": "~350\u00d7180 m multi-celled terraced dry-stone complex \u00b7 3,872 m ASL \u00b7 1.7\u00b0 \u00b7 TPI -1.26 m \u00b7 >2.4 km wild \u00b7 S2",
+        "notes": "v8.0 Andean structural hit & ESA Sentinel-2 persistent: Dense, uncultivated fossilized complex of interconnected rectilinear dry-stone terraced enclosures (andenes/canchones) bounded by a curved containment wall between a stream valley and bedrock ridge flank at 3,872 m ASL. Matches regional Carangas/Oruro pre-Hispanic agricultural traditions; zero cataloged site hits."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -155.437038,
+          19.599961
+        ]
+      },
+      "properties": {
+        "id": "TI-B17E-002",
+        "batch": "B17E",
+        "grade": "A-",
+        "gradeRank": 3,
+        "category": "Uncharted Caves & Karst",
+        "name": "Mauna Loa, Hawaii \u2014 Collapsed Lava-Tube Trench / Volcanic Rift Fissure",
+        "region": "Mauna Loa, Hawaii",
+        "status": "S2-VERIFIED UNCATALOGED",
+        "zoom": 17,
+        "cvScore": 78.3,
+        "scale": "~10.9 m \u00b7 2267 m ASL \u00b7 3.8\u00b0 \u00b7 >10.0 km wild \u00b7 S2",
+        "notes": "No prior public coordinate-level record found via Google Search; remote (>2.4 km wild) NE Rift / Saddle collapsed trench."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          40.065047,
+          23.543727
+        ]
+      },
+      "properties": {
+        "id": "TI-B18D-001",
+        "batch": "B18D",
+        "grade": "A-",
+        "gradeRank": 3,
+        "category": "Prehistoric Archaeology",
+        "name": "Harrat Rahat Isolated Annular Pendant Tomb",
+        "region": "Harrat Rahat",
+        "status": "UNCATALOGED DISCOVERY",
+        "zoom": 17,
+        "cvScore": 75,
+        "scale": "1271 m ASL \u00b7 3.1\u00b0 \u00b7 9.5 km wild",
+        "notes": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          54.677871,
+          17.284615
+        ]
+      },
+      "properties": {
+        "id": "TI-B2-002",
+        "batch": "B2",
+        "grade": "A-",
+        "gradeRank": 3,
+        "category": "Uncharted Caves & Karst",
+        "name": "Dhofar Canyon Karst Collapse / Cave Alcove",
+        "region": "Dhofar Limestone Plateau, Oman",
+        "status": "PRIORITY CAVE TARGET",
+        "zoom": 16,
+        "cvScore": 85.1,
+        "scale": "~50\u201365 m rim \u00b7 deep dark abyss",
+        "notes": "Pitch-black recessed karst collapse pit / cave overhang nested inside a terraced limestone canyon ~15.2 km NE of Taiq Sinkhole. Zero web-search hits; high-priority Google Earth 3D speleology target."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -69.918451,
+          -19.622781
+        ]
+      },
+      "properties": {
+        "id": "TI-B3-002",
+        "batch": "B3",
+        "grade": "A-",
+        "gradeRank": 3,
+        "category": "Historic Ruins",
+        "name": "Tarapac\u00e1 Desert Compound & Caravan Trail Nexus",
+        "region": "Tarapac\u00e1 Pampa, Northern Chile",
+        "status": "HISTORIC RUINS",
+        "zoom": 17,
+        "cvScore": 95,
+        "scale": "~65 m \u00d7 45 m compound + 4 aligned bases",
+        "notes": "Ruined rectilinear desert compound flanked ~1 km west (-19.626824, -69.927893) by four aligned square foundations and intersecting diagonal desert caravan trails. Zero web-search hits."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.814994,
+          65.078636
+        ]
+      },
+      "properties": {
+        "id": "TI-B4-002",
+        "batch": "B4",
+        "grade": "A-",
+        "gradeRank": 3,
+        "category": "Uncharted Caves & Karst",
+        "name": "\u00d3d\u00e1\u00f0ahraun Lava-Tube Skylight Collapse Trench",
+        "region": "\u00d3d\u00e1\u00f0ahraun Lava Field, Central Iceland",
+        "status": "PRIORITY CAVE TARGET",
+        "zoom": 16,
+        "cvScore": 68.2,
+        "scale": "~45 m \u00d7 10 m skylight trench",
+        "notes": "Sharp collapsed lava-tube/fissure skylight trench cutting a flat dark volcanic lava sheet with an adjacent snow-patch. Zero web-search hits; prime volcanic speleology candidate."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          128.868041,
+          -31.532522
+        ]
+      },
+      "properties": {
+        "id": "TI-B6-001",
+        "batch": "B6",
+        "grade": "A-",
+        "gradeRank": 3,
+        "category": "Uncharted Caves & Karst",
+        "name": "Nullarbor South Doline & Blowhole Cluster",
+        "region": "Nullarbor Limestone Plateau, South Australia",
+        "status": "DEM-VERIFIED KARST",
+        "zoom": 16,
+        "cvScore": 70.9,
+        "scale": "~11.4 m pit \u00b7 110 m ASL \u00b7 0.2\u00b0 flat",
+        "notes": "Multi-sensor Optical + DEM hit: Cluster of circular dark limestone dolines/blowholes on a dead-flat (0.2\u00b0 slope) treeless karst plateau inside a shallow DEM depression basin. Zero web-search hits."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.731255,
+          65.135299
+        ]
+      },
+      "properties": {
+        "id": "TI-B7-001",
+        "batch": "B7",
+        "grade": "A-",
+        "gradeRank": 3,
+        "category": "Uncharted Caves & Karst",
+        "name": "Askja North Collapsed Lava-Tube Skylight Fissure",
+        "region": "\u00d3d\u00e1\u00f0ahraun Volcanic Field, Central Iceland",
+        "status": "4-CHANNEL VERIFIED",
+        "zoom": 16,
+        "cvScore": 60.5,
+        "scale": "~30 \u00d7 6.8 m \u00b7 842 m ASL \u00b7 10.7\u00b0 \u00b7 >2.4 km wild",
+        "notes": "v4.0 Adaptive Follow-the-Signal hit (~7.4 km NE of TI-B4-002): Razor-sharp dark collapsed lava-tube skylight fissure cutting a flat basalt lava sheet (TPI 0.08 m, >2.4 km from any mapped road). Zero web-search hits."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.343903,
+          31.948666
+        ]
+      },
+      "properties": {
+        "id": "TI-B9-001",
+        "batch": "B9",
+        "grade": "A-",
+        "gradeRank": 3,
+        "category": "Prehistoric Archaeology",
+        "name": "Wisad West Pan Linear Desert Wall & Basalt Cairn Cluster",
+        "region": "Black Desert, Jordan",
+        "status": "6-CHANNEL OOD+S2",
+        "zoom": 17,
+        "cvScore": 82.2,
+        "scale": "~200+ m wall + cairns \u00b7 622 m ASL \u00b7 3.6\u00b0 \u00b7 OOD 2.80\u03c3 \u00b7 S2",
+        "notes": "v6.0 Singularity OOD-Rarity discovery (~10.2 km W of TI-B2-001 A+ complex, ESA Sentinel-2 persistent, >2.4 km wild): Crisp diagonal prehistoric desert wall alignment paired with clustered circular basalt cairns/enclosures along a pale mudflat rim. Zero web hits."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -17.35666,
+          64.853132
+        ]
+      },
+      "properties": {
+        "id": "TI-B9-002",
+        "batch": "B9",
+        "grade": "A-",
+        "gradeRank": 3,
+        "category": "Uncharted Caves & Karst",
+        "name": "B\u00e1r\u00f0arbunga North Collapsed Volcanic Vent / Skylight Pit",
+        "region": "Vatnaj\u00f6kull North Margin, Central Iceland",
+        "status": "6-CHANNEL DEM+S2",
+        "zoom": 16,
+        "cvScore": 56.8,
+        "scale": "~12.4 m pit \u00b7 1,052 m ASL \u00b7 6.7\u00b0 \u00b7 TPI -0.88 m \u00b7 S2",
+        "notes": "v6.0 PitDepth + DEM + Sentinel-2 discovery (>2.4 km wild): Pitch-black vertical collapse pit sitting on the rim of a deep volcanic/ice-cauldron depression (TPI -0.88 m). Confirmed persistent on ESA Sentinel-2; zero web hits."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.76413,
+          32.017974
+        ]
+      },
+      "properties": {
+        "id": "TI-B24A-001",
+        "batch": "B24A",
+        "grade": "A-",
+        "gradeRank": 3,
+        "category": "Prehistoric Archaeology",
+        "name": "Al-Wisad South Multi-Cellular Basalt Enclosure Complex",
+        "region": "Southern Harrat (Al-Wisad-S)",
+        "status": "S2-VERIFIED UNCATALOGED",
+        "zoom": 17,
+        "cvScore": 84.5,
+        "scale": "~190 m complex (~55\u00d750 m primary multi-cellular enclosure + ~14 m SE stone ring) \u00b7 793 m ASL \u00b7 3.5\u00b0 \u00b7 TPI -1.28 m \u00b7 >5.0 km wild \u00b7 S2",
+        "notes": "Crisp dark stacked-basalt agglutinated multi-cellular enclosure complex in the NE quadrant with pale silt-filled sub-circular cells and dividing walls, accompanied by a smaller ~14 m circular stone-walled ring in the SE corner, set on a gentle basalt wadi margin (792.7 m ASL, slope 3.5 deg, TPI -1.28 m). Wild >5.0 km; S2 cloudless verified (mean 81.9); z=18 confirmed; 0 APAAME/EAMENA/literature hits."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.4818,
+          33.1987
+        ]
+      },
+      "properties": {
+        "id": "TI-B25A-001",
+        "batch": "B25A",
+        "grade": "A-",
+        "gradeRank": 3,
+        "category": "Prehistoric Archaeology",
+        "name": "Al-Safa East Margin Bi-Cellular Basalt Enclosure",
+        "region": "Al-Safa East Margin",
+        "status": "S2-VERIFIED UNCATALOGED",
+        "zoom": 17,
+        "cvScore": 84.0,
+        "scale": "~35\u00d730 m complex (twin conjoined ~30\u00d716 m cells + ~10\u201312 m W clearing) \u00b7 614 m ASL \u00b7 4.4\u00b0 \u00b7 TPI +1.42 m \u00b7 6.55 km wild \u00b7 S2",
+        "notes": "Crisp dark stacked-basalt bi-cellular stone enclosure in the NE quadrant of C09 (window center 33.197902, 37.480545; feature center 33.1987, 37.4818) with a sharp central dividing wall and annexed western stone clearing, set on a dark basaltic lava lobe along the Al-Safa East Margin (613.5 m ASL, slope 4.4 deg, TPI +1.42 m). Wild 6.55 km; S2 cloudless verified (mean 89.1); z=18 confirmed; 0 APAAME/EAMENA/literature hits."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -155.452933,
+          19.519083
+        ]
+      },
+      "properties": {
+        "id": "TI-B26B-001",
+        "batch": "B26B",
+        "grade": "A-",
+        "gradeRank": 3,
+        "category": "Uncharted Caves & Karst",
+        "name": "Mauna Loa East Flank High-Altitude Pahoehoe Skylight",
+        "region": "Hawaii (Mauna Loa/Hualalai High-Altitude)",
+        "status": "S2-VERIFIED UNCATALOGED",
+        "zoom": 17,
+        "cvScore": 72.8,
+        "scale": "10.1 \u00d7 11.3 m \u00b7 2,850 m ASL \u00b7 6.4\u00b0 \u00b7 TPI -0.63 m \u00b7 2.31 km wild \u00b7 S2",
+        "notes": "Sharp ~10.1x11.3 m pitch-black sub-circular lava-tube skylight at the terminus of a collapsed channel on bare light-toned pahoehoe lava on Mauna Loa East Flank (Elev 2850.4 m, Slope 6.4 deg, TPI -0.63 m, Contrast 72.82, Core 3.85, OOD 14.66, S2-verified mean 40.0, Wild 2.31 km, z=18 confirmed, 0 catalog hits)."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -155.65692,
+          19.560847
+        ]
+      },
+      "properties": {
+        "id": "TI-B27B-002",
+        "batch": "B27B",
+        "grade": "A-",
+        "gradeRank": 3,
+        "category": "Uncharted Caves & Karst",
+        "name": "Mauna Loa Northwest Flank High-Altitude Collapse Pit",
+        "region": "Hawaii (Mauna Loa/Hualalai High-Altitude)",
+        "status": "S2-VERIFIED UNCATALOGED",
+        "zoom": 17,
+        "cvScore": 70.2,
+        "scale": "14.6 \u00d7 10.1 m \u00b7 2,538 m ASL \u00b7 19.3\u00b0 \u00b7 TPI -5.09 m \u00b7 2.30 km wild \u00b7 S2",
+        "notes": "Crisp ~14.6x10.1 m pitch-black sub-circular collapse pit / lava-tube skylight on bare high-altitude pahoehoe on Mauna Loa Northwest Flank (Elev 2537.7 m, Slope 19.3 deg, TPI -5.09 m, Contrast 70.17, Core 8.49, OOD 21.12, S2-verified mean 50.7, Wild 2.30 km, z=18 confirmed, 0 catalog hits)."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.642658,
+          26.823171
+        ]
+      },
+      "properties": {
+        "id": "TI-B1-001",
+        "batch": "B1",
+        "grade": "B+",
+        "gradeRank": 4,
+        "category": "Geological / Structural",
+        "name": "Uwayrid Rectilinear Basalt Depression",
+        "region": "Harrat Uwayrid Volcanic Margin, Saudi Arabia",
+        "status": "STRONG CANDIDATE",
+        "zoom": 17,
+        "cvScore": 88.3,
+        "scale": "~75 m \u00d7 75 m square basin",
+        "notes": "Sharp ~75 m square-walled depression nested inside a dark basaltic saddle with pale interior fill (z=17, 1.07 m/px). Needs sub-0.5 m Google Earth 3D check to separate orthogonal basalt jointing from Neolithic dry-stone walling."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -17.188776,
+          64.960003
+        ]
+      },
+      "properties": {
+        "id": "TI-B13B-001",
+        "batch": "B13B",
+        "grade": "B+",
+        "gradeRank": 4,
+        "category": "Uncharted Caves & Karst",
+        "name": "Dyngjuh\u00e1ls Inflated-Pahoehoe Collapse Pit",
+        "region": "SW Askja / Dyngjuh\u00e1ls, Central Iceland",
+        "status": "6-CHANNEL PIT+DEM+S2",
+        "zoom": 16,
+        "cvScore": 67.5,
+        "scale": "~5.5 m void \u00b7 945 m ASL \u00b7 3.1\u00b0 \u00b7 TPI +0.20 m \u00b7 S2",
+        "notes": "v7.1 PitDepth + DEM + Sentinel-2 hit (>2.4 km wild): Sharply bounded pitch-black sub-circular void (RGB min 2\u20134) recessed into a raised pahoehoe tumulus inflation lobe, consistent with a small lava-tube skylight or inflation collapse pit. Zero web hits."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -69.84394,
+          -19.865761
+        ]
+      },
+      "properties": {
+        "id": "TI-B14C-001",
+        "batch": "B14C",
+        "grade": "B+",
+        "gradeRank": 4,
+        "category": "Historic Ruins",
+        "name": "Negreiros South Nitrate-Era Partitioned Compound & Sunken Cistern Complex",
+        "region": "Pampa del Tamarugal, Tarapaca, Northern Chile",
+        "status": "HISTORIC COMPOUND",
+        "zoom": 17,
+        "cvScore": 89.1,
+        "scale": "~70\u00d755 m compound + ~35\u00d735 m cistern (~180 m complex) \u00b7 1,148 m ASL \u00b7 0.6\u00b0 \u00b7 S2",
+        "notes": "v7.2 Andean structural hit & Sentinel-2 persistent: Historic oficina salitrera masonry/adobe ruin complex featuring a walled ~70\u00d755 m rectilinear compound with parallel internal bays and an adjacent ~35\u00d735 m sunken square cistern (batea basin). Zero exact-coordinate web hits; conservatively graded B+ due to unmapped mine haul road ~0.18 km N."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -155.903848,
+          19.649673
+        ]
+      },
+      "properties": {
+        "id": "TI-B18B-008",
+        "batch": "B18B",
+        "grade": "B+",
+        "gradeRank": 4,
+        "category": "Uncharted Caves & Karst",
+        "name": "Hual\u0101lai SW Flank Elliptical Sink",
+        "region": "Hawaii",
+        "status": "UNCATALOGED DISCOVERY",
+        "zoom": 17,
+        "cvScore": 60.5,
+        "scale": "4.7\u00b0 \u00b7 3.0 km wild",
+        "notes": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          49.103726,
+          -12.930451
+        ]
+      },
+      "properties": {
+        "id": "TI-B19B-002",
+        "batch": "B19B",
+        "grade": "B+",
+        "gradeRank": 4,
+        "category": "Uncharted Caves & Karst",
+        "name": "Ankarana Escarpment Base Karst Doline",
+        "region": "Madagascar Ankarana / Tsingy Karst",
+        "status": "UNCATALOGED DISCOVERY",
+        "zoom": 17,
+        "cvScore": 75,
+        "scale": "62 m ASL \u00b7 19.6\u00b0 \u00b7 2.4 km wild",
+        "notes": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -113.226584,
+          42.971885
+        ]
+      },
+      "properties": {
+        "id": "TI-B21B-001",
+        "batch": "B21B",
+        "grade": "B+",
+        "gradeRank": 4,
+        "category": "Uncharted Caves & Karst",
+        "name": "Great Rift North Basalt Collapse Pit",
+        "region": "Snake River Plain East (ID)",
+        "status": "S2-VERIFIED UNCATALOGED",
+        "zoom": 17,
+        "cvScore": 23,
+        "scale": "11.4 x 7.9 m \u00b7 1500 m ASL \u00b7 3.0\u00b0 \u00b7 1.8 km wild \u00b7 S2",
+        "notes": "Sharp-rimmed ~11.4x7.9 m basalt collapse pit along the Great Rift 2.64 km NNW of Kings Bowl Crater; bare pahoehoe/sagebrush margin (no tree canopy), high contrast (86.32), OOD-rarity 23.01, S2-verified (mean 49.0), 0 catalog hits on exact coordinates."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.542145,
+          23.014662
+        ]
+      },
+      "properties": {
+        "id": "TI-B21C-001",
+        "batch": "B21C",
+        "grade": "B+",
+        "gradeRank": 4,
+        "category": "Prehistoric Archaeology",
+        "name": "Harrat Rahat SW Sub-Circular Basalt Ring Enclosure & Cairns",
+        "region": "Harrat Rahat South-West",
+        "status": "S2-VERIFIED UNCATALOGED",
+        "zoom": 17,
+        "cvScore": 75,
+        "scale": "~34 m x 31 m main ringwall (~1.5-2.0 m wall width); adjacent ~4-6 m dark stone cairns NE \u00b7 382 m ASL \u00b7 0.3\u00b0 \u00b7 4.4 km wild \u00b7 S2",
+        "notes": "Crisp sub-circular dry-stone basalt enclosure (~34x31 m) on flat alluvial/basalt margin (slope 0.3 deg, 382.0 m ASL), accompanied by small circular cairns to the NE. Verified at ArcGIS z=17 (~1.10 m/px; z=18 unavailable in this sector), ESA S2 Cloudless z=13 (mean=59.3), AWS Terrarium DEM z=14, and CivMask z=14 (4.44 km from nearest mapped road). 0 EAMENA/AAKSA/literature hits on exact coordinates."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -21.788925,
+          63.939446
+        ]
+      },
+      "properties": {
+        "id": "TI-B22B-001",
+        "batch": "B22B",
+        "grade": "B+",
+        "gradeRank": 4,
+        "category": "Uncharted Caves & Karst",
+        "name": "Brennisteinsfjoll Snow-Rimmed Basalt Collapse Fissure",
+        "region": "Iceland (Reykjanes/Hekla/Krafla)",
+        "status": "S2-VERIFIED UNCATALOGED",
+        "zoom": 17,
+        "cvScore": 58.2,
+        "scale": "6.3 x 11.5 m \u00b7 562 m ASL \u00b7 6.1\u00b0 \u00b7 1.1 km wild \u00b7 S2",
+        "notes": "Sharp-rimmed ~6.3x11.5 m snow-rimmed basalt collapse fissure in bare mossy lava field on Brennisteinsfjoll, Reykjanes (Elev 562.4 m, TPI -4.75 m, Slope 6.1 deg, Contrast 58.19, OOD 10.30, S2-verified mean 41.0, z=18 confirmed, 0 catalog hits)."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.654266,
+          32.105843
+        ]
+      },
+      "properties": {
+        "id": "TI-B23A-001",
+        "batch": "B23A",
+        "grade": "B+",
+        "gradeRank": 4,
+        "category": "Prehistoric Archaeology",
+        "name": "Al-Wisad Multi-Ring Basalt Enclosure Cluster",
+        "region": "Southern Harrat (Al-Wisad)",
+        "status": "S2-VERIFIED UNCATALOGED",
+        "zoom": 17,
+        "cvScore": 83.6,
+        "scale": "~140 m cluster (~26\u00d722 m primary ring + ~10\u201314 m NW satellite rings + N polygonal enclosure) \u00b7 921 m ASL \u00b7 3.7\u00b0 \u00b7 TPI -3.46 m \u00b7 >5.0 km wild \u00b7 S2",
+        "notes": "Cluster of dark basalt stone-walled circular/sub-circular enclosures with pale silt-filled interiors and two smaller NW satellite rings, plus a northern polygonal enclosure and connecting low stone wall lines along a sheltered wadi margin (TPI -3.46 m). Wild 5.5 km; S2-verified (mean 89.1); z=18 confirmed; 0 APAAME/EAMENA/literature hits."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -113.212969,
+          42.788579
+        ]
+      },
+      "properties": {
+        "id": "TI-B23B-001",
+        "batch": "B23B",
+        "grade": "B+",
+        "gradeRank": 4,
+        "category": "Uncharted Caves & Karst",
+        "name": "Wapi South Bare-Basalt Collapse Fissure",
+        "region": "Idaho (Snake River Plain South/West)",
+        "status": "S2-VERIFIED UNCATALOGED",
+        "zoom": 17,
+        "cvScore": 75.3,
+        "scale": "9.6 \u00d7 4.4 m \u00b7 1,397 m ASL \u00b7 0.1\u00b0 \u00b7 TPI -1.49 m \u00b7 1.8 km wild \u00b7 S2",
+        "notes": "Elongated ~9.6x4.4 m bare-basalt collapse fissure / lava-tube trench with sunlit northern rim and deep black interior on Wapi South Lava Margin, Snake River Plain, Idaho (Elev 1396.6 m, TPI -1.49 m, Slope 0.1 deg, Contrast 75.32, OOD 19.06, S2-verified mean 52.3, Wild 1.8 km, z=18 confirmed, 0 catalog hits)."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          54.778819,
+          17.334765
+        ]
+      },
+      "properties": {
+        "id": "TI-B4-003",
+        "batch": "B4",
+        "grade": "B+",
+        "gradeRank": 4,
+        "category": "Uncharted Caves & Karst",
+        "name": "Dhofar NE Stepped-Terrace Karst Sinkhole",
+        "region": "Dhofar Limestone Plateau NE, Oman",
+        "status": "STRONG CAVE CANDIDATE",
+        "zoom": 16,
+        "cvScore": 79.5,
+        "scale": "~13.5 m circular pit",
+        "notes": "Clean circular dark limestone sinkhole/pit recessed on a stepped arid karst terrace ~25 km NE of Taiq Sinkhole. Zero web-search hits."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          54.577675,
+          17.233151
+        ]
+      },
+      "properties": {
+        "id": "TI-B6-002",
+        "batch": "B6",
+        "grade": "B+",
+        "gradeRank": 4,
+        "category": "Historic Ruins",
+        "name": "Dhofar Highland Twin Stone Cistern & Courtyard",
+        "region": "Dhofar Central Plateau (1,016 m ASL), Oman",
+        "status": "HISTORIC ENCLOSURE",
+        "zoom": 16,
+        "cvScore": 68.4,
+        "scale": "~28\u00d718 m cistern + ~20\u00d720 m court",
+        "notes": "Paired rectilinear dry-stone highland enclosures (dark walled cistern + pale courtyard) sitting at 1,016 m elevation on a saddle intersected by historic caravan tracks. Zero web-search hits."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.231293,
+          32.427499
+        ]
+      },
+      "properties": {
+        "id": "TI-B8-001",
+        "batch": "B8",
+        "grade": "B+",
+        "gradeRank": 4,
+        "category": "Prehistoric Archaeology",
+        "name": "Shubayka NW Basalt Shoreline Cairns & Mudflat Earthwork",
+        "region": "Black Desert (Qa\u2019a Shubayka), Jordan",
+        "status": "6-CHANNEL OOD+S2",
+        "zoom": 17,
+        "cvScore": 77.6,
+        "scale": "~90 m complex \u00b7 744 m ASL \u00b7 2.4\u00b0 \u00b7 OOD 2.40\u03c3 \u00b7 S2",
+        "notes": "v5.0 Sector-Relative OOD-Rarity discovery (2.40\u03c3 outlier, ESA Sentinel-2 persistent, >2.4 km wild): Dark basalt rim enclosures/cairns paired with curvilinear mudflat earthworks and straight linear wall. Zero web hits on exact coordinates."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -155.808599,
+          19.650135
+        ]
+      },
+      "properties": {
+        "id": "TI-B26B-002",
+        "batch": "B26B",
+        "grade": "B+",
+        "gradeRank": 4,
+        "category": "Uncharted Caves & Karst",
+        "name": "Hualalai Southeast Flank Bare-Basalt Collapse Fissure",
+        "region": "Hawaii (Mauna Loa/Hualalai High-Altitude)",
+        "status": "S2-VERIFIED UNCATALOGED",
+        "zoom": 17,
+        "cvScore": 71.0,
+        "scale": "18.0 \u00d7 6.7 m \u00b7 1,780 m ASL \u00b7 10.3\u00b0 \u00b7 TPI -8.72 m \u00b7 2.30 km wild \u00b7 S2",
+        "notes": "Crisp ~18.0x6.7 m pitch-black collapse fissure / lava-tube opening on bare high-altitude basalt above tree line on Hualalai Southeast Puu Laalaau Flank (Elev 1780.0 m, Slope 10.3 deg, TPI -8.72 m, Contrast 70.99, Core 6.67, OOD 20.31, S2-verified mean 35.0, Wild 2.30 km, z=18 confirmed, 0 catalog hits)."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -155.943846,
+          19.736541
+        ]
+      },
+      "properties": {
+        "id": "TI-B18B-001",
+        "batch": "B18B",
+        "grade": "B",
+        "gradeRank": 5,
+        "category": "Uncharted Caves & Karst",
+        "name": "Hual\u0101lai NW Rift Deep Pit Crater",
+        "region": "Hawaii",
+        "status": "UNCATALOGED DISCOVERY",
+        "zoom": 17,
+        "cvScore": 40.5,
+        "scale": "2.3\u00b0 \u00b7 3.1 km wild",
+        "notes": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -67.65656,
+          -19.74538
+        ]
+      },
+      "properties": {
+        "id": "TI-B18C-005",
+        "batch": "B18C",
+        "grade": "B",
+        "gradeRank": 5,
+        "category": "Prehistoric Archaeology",
+        "name": "Salinas Garci Mendoza Spur Circular Stone Enclosure",
+        "region": "Atacama, Southern Peru, and Bolivian Altiplano Prehistoric Frontiers",
+        "status": "UNCATALOGED DISCOVERY",
+        "zoom": 17,
+        "cvScore": 0.9,
+        "scale": "5.5\u00b0 \u00b7 2.5 km wild",
+        "notes": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -89.309117,
+          20.708061
+        ]
+      },
+      "properties": {
+        "id": "TI-B2-003",
+        "batch": "B2",
+        "grade": "B",
+        "gradeRank": 5,
+        "category": "Uncharted Caves & Karst",
+        "name": "Yucat\u00e1n Karst Pit & Rectilinear Wall Complex",
+        "region": "Yucat\u00e1n Karst Ring Margin, Mexico",
+        "status": "CAVE + HISTORIC",
+        "zoom": 16,
+        "cvScore": 74.9,
+        "scale": "~13 m karst pit \u00b7 rectilinear grid",
+        "notes": "Sharp ~13 m dark karst sinkhole/cenote intersecting overgrown rectilinear limestone boundary walls in dense Yucat\u00e1n forest (possible historic hacienda/Maya land division + unmapped cenote). Zero web-search hits."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.103821,
+          -31.814563
+        ]
+      },
+      "properties": {
+        "id": "TI-B8-002",
+        "batch": "B8",
+        "grade": "B",
+        "gradeRank": 5,
+        "category": "Uncharted Caves & Karst",
+        "name": "Cocklebiddy North Karst Depression & Doline Basin",
+        "region": "Nullarbor Plain, Western Australia",
+        "status": "6-CHANNEL OOD+S2",
+        "zoom": 16,
+        "cvScore": 69.9,
+        "scale": "~182 m basin \u00b7 110 m ASL \u00b7 2.7\u00b0 \u00b7 TPI -0.50 m \u00b7 S2",
+        "notes": "v5.0 OOD-Rarity + DEM + Sentinel-2 discovery (1.73\u03c3 outlier, >2.4 km wild): Pale calcrete collapse rim enclosing a genuine DEM depression (TPI -0.50 m) with dark karst solution pits visible on both ArcGIS and ESA Sentinel-2."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -69.504662,
+          -20.277334
+        ]
+      },
+      "properties": {
+        "id": "TI-B1-002",
+        "batch": "B1",
+        "grade": "B-",
+        "gradeRank": 6,
+        "category": "Historic Ruins",
+        "name": "Tamarugal Linear Corridor & Semicircular Earthwork",
+        "region": "Pampa del Tamarugal Rim, Northern Chile",
+        "status": "EXPLORATORY LEAD",
+        "zoom": 16,
+        "cvScore": 57.8,
+        "scale": "~140 m semicircular arc",
+        "notes": "Distinct artificial linear track flanked by a semicircular loop/embankment on flat desert pampa. Flagged for Google Earth 3D historical imagery review (historic nitrate/rail earthwork vs. modern infrastructure)."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -68.92204,
+          -17.05153
+        ]
+      },
+      "properties": {
+        "id": "TI-B18C-007",
+        "batch": "B18C",
+        "grade": "B-",
+        "gradeRank": 6,
+        "category": "Prehistoric Archaeology",
+        "name": "Desaguadero Southern Ridge Relict Contour Terraces",
+        "region": "Atacama, Southern Peru, and Bolivian Altiplano Prehistoric Frontiers",
+        "status": "UNCATALOGED DISCOVERY",
+        "zoom": 17,
+        "cvScore": 0.9,
+        "scale": "13.6\u00b0 \u00b7 2.5 km wild",
+        "notes": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.933929,
+          25.662881
+        ]
+      },
+      "properties": {
+        "id": "TI-B1-CTRL",
+        "batch": "B1",
+        "grade": "D",
+        "gradeRank": 9,
+        "category": "Calibration Control",
+        "name": "Harrat Khaybar White Tuff Ring & Dark Plug",
+        "region": "Harrat Khaybar Basalt Field, Saudi Arabia",
+        "status": "CONTROL BENCHMARK",
+        "zoom": 15,
+        "cvScore": 89.8,
+        "scale": "~1.1 km white tuff ring",
+        "notes": "Known rare geological formation (white comendite tuff cone with dark basalt inner dome). Graded D (Control) solely to keep unknown showcase finds separate while preserving positive CV calibration."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.582389,
+          32.927346
+        ]
+      },
+      "properties": {
+        "id": "TI-B34A-001",
+        "batch": "B34A",
+        "grade": "A",
+        "gradeRank": 2,
+        "category": "Prehistoric Archaeology",
+        "name": "Harrat al-Sham Nested Dry-Stone Compound & Flanking Cairn Ring",
+        "region": "Harrat al-Sham Core (W-Central), Jordan/Syria",
+        "status": "S2-VERIFIED BASALT COMPOUND",
+        "zoom": 17,
+        "cvScore": 319.27,
+        "scale": "48 \u00d7 42 m outer (24 \u00d7 22 m inner + 18 m W ring) \u00b7 647.8 m ASL \u00b7 3.4\u00b0 \u00b7 >5 km wild \u00b7 S2",
+        "notes": "Verified at z=17, z=18 & ESA Sentinel-2 (mean=87.9): Crisp nested sub-circular dry-stone basalt compound on a low ridge (TPI +2.48 m) with an eccentric inner enclosure, internal radial partitions, an 18 m flanking circular ring to the west, and peripheral cairns. 7.20 km clear of TI-B26A-001; 0 APAAME/EAMENA/literature hits."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -9.126281,
+          18.384054
+        ]
+      },
+      "properties": {
+        "id": "TI-B34C-001",
+        "batch": "B34C",
+        "grade": "A",
+        "gradeRank": 2,
+        "category": "Prehistoric Archaeology",
+        "name": "Dhar Tichitt East Escarpment Rim Multi-Cell Stone Compound Complex",
+        "region": "Dhar Tichitt East Escarpment, Mauritania",
+        "status": "S2-VERIFIED TICHITT COMPOUND",
+        "zoom": 17,
+        "cvScore": 280.0,
+        "scale": "~130 \u00d7 95 m complex (~12\u201315 cells, 15\u201330 m each) \u00b7 254.7 m ASL \u00b7 3.0\u00b0 \u00b7 >5 km wild \u00b7 S2",
+        "notes": "Verified at z=17 optical & ESA Sentinel-2 cloudless z=13: Cluster of ~12\u201315 conjoined dry-stone circular and sub-circular courtyard enclosures perched on the dark sandstone escarpment rim overlooking a sandy wadi pass (TPI -11.16 m). >5.0 km from mapped roads in CivMask; 0 archaeological literature/inventory hits."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -112.89363,
+          43.358418
+        ]
+      },
+      "properties": {
+        "id": "TI-B35B-001",
+        "batch": "B35B",
+        "grade": "A",
+        "gradeRank": 2,
+        "category": "Lava-Tube Skylight / Bare Basalt Collapse Pit",
+        "name": "Cerro Grande North-Central Basalt Collapse Pit",
+        "region": "Idaho Snake River Plain",
+        "status": "S2-VERIFIED LAVA SKYLIGHT",
+        "zoom": 17,
+        "cvScore": 68.32,
+        "scale": "20.8 \u00d7 12.2 m \u00b7 1,562.8 m ASL \u00b7 0.9\u00b0 \u00b7 TPI -5.48 m \u00b7 1.78 km wild \u00b7 S2",
+        "notes": "Verified at z=17, z=18 & ESA Sentinel-2 (mean=42.7): Sharp ~20.8\u00d712.2 m pitch-black sub-rectangular collapse pit / lava-tube skylight on flat, treeless Snake River Plain basalt in Cerro Grande North-Central margin with an adjacent smaller collapse depression along trend (OOD 24.0, Contrast 68.32). 0 catalog hits."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          41.252117,
+          12.321387
+        ]
+      },
+      "properties": {
+        "id": "TI-B40B-001",
+        "batch": "B40B",
+        "grade": "A-",
+        "gradeRank": 3,
+        "category": "Prehistoric Archaeology",
+        "name": "Afar Basalt Escarpment Dry-Stone Enclosure & Ring Cluster",
+        "region": "Afar Basalt Escarpment (Horn of Africa)",
+        "status": "S2-VERIFIED BASALT ENCLOSURES",
+        "zoom": 17,
+        "cvScore": 168.57,
+        "scale": "6\u20138 rings (12\u201322 m each, ~112 m cluster) \u00b7 598.6 m ASL \u00b7 5.6\u00b0 \u00b7 TPI -1.96 m \u00b7 >5.0 km wild \u00b7 S2",
+        "notes": "Verified at z=17, z=18 (0.58 m/px) & ESA Sentinel-2 (mean=107.1): Cluster of 6\u20138 sharply bounded circular, oval, and D-shaped weathered basalt dry-stone enclosures along an Afar basalt terrace margin overlooking a sandy basin (OOD 44.43, v9.4 Exotic Score 168.57). Zero modern roofs or vehicle tracks."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          41.27203,
+          12.720893
+        ]
+      },
+      "properties": {
+        "id": "TI-B41B-001",
+        "batch": "B41B",
+        "grade": "A-",
+        "gradeRank": 3,
+        "category": "Prehistoric Archaeology",
+        "name": "Central Afar Basalt Horst Dry-Stone Enclosure & Ring Cluster",
+        "region": "Central Afar Basalt Horst (Horn of Africa)",
+        "status": "S2-VERIFIED BASALT ENCLOSURES",
+        "zoom": 17,
+        "cvScore": 177.72,
+        "scale": "6\u20138 NW rings + outer enclosures (~111.8 m cluster) \u00b7 390.0 m ASL \u00b7 3.9\u00b0 \u00b7 TPI -2.17 m \u00b7 >5.0 km wild \u00b7 S2",
+        "notes": "Verified at z=17, z=18 (0.58 m/px) & ESA Sentinel-2 (mean=77.9): Tight NW cluster of 6\u20138 conjoined weathered basalt dry-stone rings plus outer circular/oval enclosures (~8\u201315 m each) flanking a pale silty-sand basin on a remote Central Afar basalt horst (OOD 44.27, v9.4 Exotic Score 177.72), 44.5 km N of TI-B40B-001."
+      }
+    }
+  ]
+}

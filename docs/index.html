@@ -236,8 +236,8 @@
       <section id="panel-ai" class="tab-panel flex-1 flex flex-col overflow-hidden">
         <div class="p-3 border-b border-slate-800/80 bg-slate-900/40 space-y-2">
           <div class="flex items-center justify-between">
-            <span class="text-[11px] font-bold uppercase tracking-wider text-pink-300">SWARM v9.8 · B1–B40</span>
-            <span class="font-mono-tech text-[10px] text-slate-400">108,786 opt · 17,394 DEM · 23,158 Civ · 2,191 S2 · 2,240 sec (151,529 fused)</span>
+            <span class="text-[11px] font-bold uppercase tracking-wider text-pink-300">SWARM v9.9 · B1–B41</span>
+            <span class="font-mono-tech text-[10px] text-slate-400">111,726 opt · 17,934 DEM · 24,658 Civ · 2,227 S2 · 2,300 sec (156,545 fused)</span>
           </div>
           <div class="grid grid-cols-4 gap-1 text-center font-mono-tech">
             <div class="bg-slate-950 border border-amber-500/40 rounded-lg py-1">
@@ -898,6 +898,22 @@
     "cvScore": 90,
     "scale": "~80\u2013100 m clusters (North & South)",
     "notes": "Flagship find: Two unmistakable clusters of 6\u20138 interconnected dark basalt dry-stone circular/polygonal enclosures bordering a pale desert mudflat (qa'). Visually confirmed at z=17 (~1.01 m/px); zero web-search hits."
+  },
+  {
+    "id": "TI-B41B-001",
+    "batch": "B41B",
+    "grade": "A-",
+    "gradeRank": 3,
+    "category": "Prehistoric Archaeology",
+    "name": "Central Afar Basalt Horst Dry-Stone Enclosure & Ring Cluster",
+    "region": "Central Afar Basalt Horst (Horn of Africa)",
+    "status": "S2-VERIFIED BASALT ENCLOSURES",
+    "lat": 12.720893,
+    "lng": 41.27203,
+    "zoom": 17,
+    "cvScore": 177.72,
+    "scale": "6\u20138 NW rings + outer enclosures (~111.8 m cluster) \u00b7 390.0 m ASL \u00b7 3.9\u00b0 \u00b7 TPI -2.17 m \u00b7 >5.0 km wild \u00b7 S2",
+    "notes": "Verified at z=17, z=18 (0.58 m/px) & ESA Sentinel-2 (mean=77.9): Tight NW cluster of 6\u20138 conjoined weathered basalt dry-stone rings plus outer circular/oval enclosures (~8\u201315 m each) flanking a pale silty-sand basin on a remote Central Afar basalt horst (OOD 44.27, v9.4 Exotic Score 177.72), 44.5 km N of TI-B40B-001."
   },
   {
     "id": "TI-B40B-001",
@@ -1750,6 +1766,11 @@
 ];
 
       const AI_REJECTIONS = [
+  {
+    "sector": "Batch 41 (3-Agent Swarm, v9.4 Exotic Detectors, 60 sectors, 35/36 rejected)",
+    "coords": "Saudi-Yemen Harrat Rahat & Najran (41A), Eritrea-Djibouti-Ethiopia Afar Rift & Danakil (41B), Tibetan Plateau Changtang & Qaidam (41C)",
+    "reason": "97.2% batch rigor (1 Grade A- find retained: TI-B41B-001 Central Afar Basalt Horst Dry-Stone Enclosure & Ring Cluster; 5,016 fused tiles; 29,920 canopy_exg & 5,831 track_anisotropy gated): basalt outcrops & farms (41A), pastoralist corrals & salt pans (41B), thermokarst & evaporation ponds (41C)."
+  },
   {
     "sector": "Batch 40 (3-Agent Swarm, v9.4 Exotic Detectors, 60 sectors, 35/36 rejected)",
     "coords": "Algeria-Niger-Mali Hoggar & Tanezrouft (40A), Horn of Africa Afar & Ogaden (40B), Patagonia Mesetas & Somuncura (40C)",
@@ -2627,7 +2648,7 @@
       <description><![CDATA[<b>Category:</b> ${esc(d.category)}<br/><b>Region:</b> ${esc(d.region)}<br/><b>Scale/Telemetry:</b> ${esc(d.scale)}<br/><b>Notes:</b> ${esc(d.notes)}]]></description>
       <Point><coordinates>${d.lng},${d.lat},0</coordinates></Point>
     </Placemark>`).join('\n');
-        const kml = `<?xml version="1.0" encoding="UTF-8"?>\n<kml xmlns="http://www.opengis.net/kml/2.2">\n<Document>\n  <name>Terra Incognita v9.8 — Graded Orbital Anomalies</name>\n${placemarks}\n</Document>\n</kml>`;
+        const kml = `<?xml version="1.0" encoding="UTF-8"?>\n<kml xmlns="http://www.opengis.net/kml/2.2">\n<Document>\n  <name>Terra Incognita v9.9 — Graded Orbital Anomalies</name>\n${placemarks}\n</Document>\n</kml>`;
         downloadFile(kml, 'terra_incognita_finds_v4.kml', 'application/vnd.google-earth.kml+xml');
         showToast(`Exported ${AI_DETECTIONS.length} graded finds as Google Earth 3D KML`);
       });
@@ -3115,7 +3136,7 @@
       lucide.createIcons();
   
     // =========================================================================
-    // 3. v9.8 GLOBAL 380-SECTOR SWARM COVERAGE FOOTPRINT OVERLAY
+    // 3. v9.9 GLOBAL 380-SECTOR SWARM COVERAGE FOOTPRINT OVERLAY
     // =========================================================================
     const SWARM_ZONES = [
       { name: 'Jordan & S. Syria Harrat al-Sham', lat: 32.25, lng: 37.65, r: 105000, sectors: 68, finds: '4 A+, 5 A, 2 A-, B+' },
