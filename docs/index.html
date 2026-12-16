@@ -236,8 +236,8 @@
       <section id="panel-ai" class="tab-panel flex-1 flex flex-col overflow-hidden">
         <div class="p-3 border-b border-slate-800/80 bg-slate-900/40 space-y-2">
           <div class="flex items-center justify-between">
-            <span class="text-[11px] font-bold uppercase tracking-wider text-pink-300">SWARM v11.4 · B1–B56</span>
-            <span class="font-mono-tech text-[10px] text-slate-400">155,710 opt · 26,034 DEM · 47,157 Civ · 2,767 S2 · 3,200 sec (231,668 fused)</span>
+            <span class="text-[11px] font-bold uppercase tracking-wider text-pink-300">SWARM v11.5 · B1–B57</span>
+            <span class="font-mono-tech text-[10px] text-slate-400">158,455 opt · 26,574 DEM · 48,657 Civ · 2,803 S2 · 3,260 sec (236,489 fused)</span>
           </div>
           <div class="grid grid-cols-4 gap-1 text-center font-mono-tech">
             <div class="bg-slate-950 border border-amber-500/40 rounded-lg py-1">
@@ -1784,6 +1784,11 @@
       window._terraAiDetections = AI_DETECTIONS;
       const AI_REJECTIONS = [
   {
+    "sector": "Batch 57 (3-Agent Swarm, v9.4 Exotic Detectors, 60 sectors, 36/36 rejected)",
+    "coords": "A\u00efr Massif\u2013T\u00e9n\u00e9r\u00e9 (57A), Salar de Uyuni\u2013Coipasa (57B), Gibson\u2013Great Victoria Desert (57C)",
+    "reason": "100.0% batch rigor (4,821 fused tiles; 11,284 canopy_exg & 18,733 track_anisotropy gated; 324 z=18 checks): granite inselbergs & dunes (57A), salar salt-crusts & glare-gated flats (57B), laterite breakaways & exploration tracks (57C)."
+  },
+  {
     "sector": "Batch 56 (3-Agent Swarm, v9.4 Exotic Detectors, 60 sectors, 36/36 rejected)",
     "coords": "Ahaggar\u2013Tassili n'Ajjer (56A), Kyzylkum\u2013Betpak-Dala (56B), Great Basin\u2013Black Rock & Owyhee (56C)",
     "reason": "100.0% batch rigor (5,016 fused tiles; 36,444 canopy_exg & 2,971 track_anisotropy gated; 324 z=18 checks): volcanic domes & sandstone canyons (56A), steppe clay pans & escarpments (56B), alkali playa rims & basalt plateaus (56C)."
@@ -2740,7 +2745,7 @@
       <description><![CDATA[<b>Category:</b> ${esc(d.category)}<br/><b>Region:</b> ${esc(d.region)}<br/><b>Scale/Telemetry:</b> ${esc(d.scale)}<br/><b>Notes:</b> ${esc(d.notes)}]]></description>
       <Point><coordinates>${d.lng},${d.lat},0</coordinates></Point>
     </Placemark>`).join('\n');
-        const kml = `<?xml version="1.0" encoding="UTF-8"?>\n<kml xmlns="http://www.opengis.net/kml/2.2">\n<Document>\n  <name>Terra Incognita v11.4 — Graded Orbital Anomalies</name>\n${placemarks}\n</Document>\n</kml>`;
+        const kml = `<?xml version="1.0" encoding="UTF-8"?>\n<kml xmlns="http://www.opengis.net/kml/2.2">\n<Document>\n  <name>Terra Incognita v11.5 — Graded Orbital Anomalies</name>\n${placemarks}\n</Document>\n</kml>`;
         downloadFile(kml, 'terra_incognita_finds_v4.kml', 'application/vnd.google-earth.kml+xml');
         showToast(`Exported ${AI_DETECTIONS.length} graded finds as Google Earth 3D KML`);
       });
