@@ -1577,13 +1577,85 @@
         "grade": "A-",
         "gradeRank": 3,
         "category": "Prehistoric Archaeology",
-        "name": "Afar Margin Dry-Stone Multi-Ring Compound & Keyhole Cluster",
-        "region": "Djibouti\u2013Ethiopia\u2013Somalia Afar Margin (DJIB-ASA-05)",
-        "status": "S2-VERIFIED BASALT ENCLOSURES",
-        "zoom": 17,
+        "name": "Afar Margin Multi-Ring Basaltic Compound Enclosures & Keyhole Cairns",
+        "region": "Djibouti\u2013Ethiopia\u2013Somalia Afar Margin",
+        "status": "S2-VERIFIED BASALT-RING",
+        "zoom": 18,
         "cvScore": 130.95,
-        "scale": "~5\u201340 m rings \u00b7 711 m ASL \u00b7 2.5\u00b0 \u00b7 TPI -2.72 m \u00b7 >5.0 km wild",
-        "notes": "Dense dry-stone basaltic multi-ring compound enclosures, keyhole/pendant stone rings, and satellite cairns (~5\u201340 m across) on an arid basalt terrace (ASL 711.0 m, Slope 2.5\u00b0, TPI -2.72 m, Wild >5.0 km)."
+        "scale": "~5\u201340 m multi-ring enclosures \u00b7 711.0 m ASL \u00b7 2.5\u00b0 \u00b7 TPI -2.72 m \u00b7 >5.0 km wild \u00b7 S2",
+        "notes": "v9.4 Basalt-Ring hit (DJIB-ASA-05 CAND-09): Dense cluster of dry-stone basaltic multi-ring compound enclosures, keyhole/pendant stone rings, and satellite cairns (~5\u201340 m across) on an arid basalt terrace (ASL 711.0 m, Slope 2.5\u00b0, Wild >5.0 km)."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          41.889324,
+          10.522413
+        ]
+      },
+      "properties": {
+        "id": "TI-B59A-001",
+        "batch": "B59A",
+        "grade": "A-",
+        "gradeRank": 3,
+        "category": "Prehistoric Archaeology",
+        "name": "West Issa Basalt Plain 8+ Cellular Dry-Stone Ring Cluster",
+        "region": "Afar\u2013Ali Sabieh Margin (Djibouti\u2013Ethiopia)",
+        "status": "Z18-VERIFIED BASALT-RING",
+        "zoom": 18,
+        "cvScore": 144.28,
+        "scale": "8+ rings (~10\u201325 m) \u00b7 665.0 m ASL \u00b7 2.3\u00b0 \u00b7 TPI -2.87 m \u00b7 >5.0 km wild \u00b7 z=18",
+        "notes": "v9.5 Basalt-Ring hit (AFR-TER-07 CAND-12): Dense cluster of 8+ crisp circular and cellular dry-stone ring enclosures (~10\u201325 m diameter) on a flat basalt terrace bench NE of wash margin (ASL 665.0 m, Slope 2.3\u00b0, TPI -2.87 m, Wild >5.0 km); verified at z=18 (0.59 m/px)."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          41.879711,
+          10.772772
+        ]
+      },
+      "properties": {
+        "id": "TI-B59A-002",
+        "batch": "B59A",
+        "grade": "B+",
+        "gradeRank": 4,
+        "category": "Prehistoric Archaeology",
+        "name": "West Afar\u2013Aysha Basalt Terrace Circular Stone-Ring Complex",
+        "region": "Afar\u2013Ali Sabieh Margin (Djibouti\u2013Ethiopia)",
+        "status": "Z18-VERIFIED BASALT-RING",
+        "zoom": 18,
+        "cvScore": 186.44,
+        "scale": "3+ rings (~15\u201322 m) \u00b7 616.0 m ASL \u00b7 2.6\u00b0 \u00b7 TPI +1.58 m \u00b7 >5.0 km wild \u00b7 z=18",
+        "notes": "v9.5 Basalt-Ring hit (AFR-TER-11 CAND-05): Three+ crisp circular dry-stone ring enclosures (~15\u201322 m diameter) on dark basalt terrace flanking a pale central clearing (ASL 616.0 m, Slope 2.6\u00b0, TPI +1.58 m, Wild >5.0 km); verified at z=18 (0.59 m/px)."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.757412,
+          27.387163
+        ]
+      },
+      "properties": {
+        "id": "TI-B59C-001",
+        "batch": "B59C",
+        "grade": "A-",
+        "gradeRank": 3,
+        "category": "Lava-Tube Skylight / Bare Basalt Collapse Pit",
+        "name": "Haruj al-Aswad Twin Bilobate Volcanic Collapse Pits / Skylights",
+        "region": "Haruj al-Aswad, Central Libya",
+        "status": "V9.5 SKYLIGHT VERIFIED",
+        "zoom": 17,
+        "cvScore": 391.82,
+        "scale": "~45\u201360 m twin pits \u00b7 713.3 m ASL \u00b7 7.0\u00b0 \u00b7 TPI -11.62 m \u00b7 >5.0 km wild \u00b7 S2",
+        "notes": "v9.5 Skylight hit (HRJ-NRH-01 CAND-01, v9.5 Score 361.20): Twin circular-to-bilobate volcanic collapse pits / sand-filled skylights (~45\u201360 m wide) with raised concentric basaltic rims set in dark lava flows on the Al-Haruj North-West Basalt Dome (ASL 713.3 m, Slope 7.0\u00b0, TPI -11.62 m, Wild >5.0 km)."
       }
     }
   ]
