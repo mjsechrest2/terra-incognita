@@ -236,8 +236,8 @@
       <section id="panel-ai" class="tab-panel flex-1 flex flex-col overflow-hidden">
         <div class="p-3 border-b border-slate-800/80 bg-slate-900/40 space-y-2">
           <div class="flex items-center justify-between">
-            <span class="text-[11px] font-bold uppercase tracking-wider text-pink-300">SWARM v10.9 · B1–B51</span>
-            <span class="font-mono-tech text-[10px] text-slate-400">141,040 opt · 23,334 DEM · 39,658 Civ · 2,587 S2 · 2,900 sec (206,619 fused)</span>
+            <span class="text-[11px] font-bold uppercase tracking-wider text-pink-300">SWARM v11.0 · B1–B52</span>
+            <span class="font-mono-tech text-[10px] text-slate-400">143,979 opt · 23,874 DEM · 41,158 Civ · 2,623 S2 · 2,960 sec (211,634 fused)</span>
           </div>
           <div class="grid grid-cols-4 gap-1 text-center font-mono-tech">
             <div class="bg-slate-950 border border-amber-500/40 rounded-lg py-1">
@@ -1781,7 +1781,13 @@
   }
 ];
 
+      window._terraAiDetections = AI_DETECTIONS;
       const AI_REJECTIONS = [
+  {
+    "sector": "Batch 52 (3-Agent Swarm, v9.4 Exotic Detectors, 60 sectors, 36/36 rejected)",
+    "coords": "Eastern Badia & Wadi Hauran Plateau (52A), Western Australian Little Sandy-Tanami & Kimberley Fringe (52B), Zemmour & Anti-Atlas-Draa Hammada (52C)",
+    "reason": "100.0% batch rigor (5,015 fused tiles; 16,712 canopy_exg & 13,178 track_anisotropy gated; 324 z=18 checks): wadi washes & limestone hammadas (52A), spinifex burn scars & salt-pan rims (52B), folded bedrock ridges & wadis (52C)."
+  },
   {
     "sector": "Batch 51 (3-Agent Swarm, v9.4 Exotic Detectors, 60 sectors, 36/36 rejected)",
     "coords": "Omani-Yemeni Rub' al Khali Margin & Dhofar (51A), Badain Jaran & Tengger-Yinshan Steppe (51B), Sonoran-Mojave & Pinacate Volcanic Field (51C)",
@@ -2714,7 +2720,7 @@
       <description><![CDATA[<b>Category:</b> ${esc(d.category)}<br/><b>Region:</b> ${esc(d.region)}<br/><b>Scale/Telemetry:</b> ${esc(d.scale)}<br/><b>Notes:</b> ${esc(d.notes)}]]></description>
       <Point><coordinates>${d.lng},${d.lat},0</coordinates></Point>
     </Placemark>`).join('\n');
-        const kml = `<?xml version="1.0" encoding="UTF-8"?>\n<kml xmlns="http://www.opengis.net/kml/2.2">\n<Document>\n  <name>Terra Incognita v10.9 — Graded Orbital Anomalies</name>\n${placemarks}\n</Document>\n</kml>`;
+        const kml = `<?xml version="1.0" encoding="UTF-8"?>\n<kml xmlns="http://www.opengis.net/kml/2.2">\n<Document>\n  <name>Terra Incognita v11.0 — Graded Orbital Anomalies</name>\n${placemarks}\n</Document>\n</kml>`;
         downloadFile(kml, 'terra_incognita_finds_v4.kml', 'application/vnd.google-earth.kml+xml');
         showToast(`Exported ${AI_DETECTIONS.length} graded finds as Google Earth 3D KML`);
       });
@@ -3142,9 +3148,12 @@
               <span class="font-mono-tech text-[10px] text-slate-500 shrink-0">${escapeHtml(item.scale)}</span>
             </div>
             <p class="text-[11px] text-slate-300/90 leading-relaxed">${escapeHtml(item.notes)}</p>
-            <div class="flex items-center justify-between pt-1.5 border-t border-slate-800/80">
+            <div class="flex items-center justify-between pt-1.5 border-t border-slate-800/80 gap-2">
               <span class="font-mono-tech text-[10px] text-pink-300">${item.lat.toFixed(5)}, ${item.lng.toFixed(5)}</span>
-              <a href="${googleEarthUrl(item.lat, item.lng, item.zoom)}" target="_blank" rel="noopener noreferrer" class="ai-earth-link text-[11px] text-cyan-300 hover:underline font-medium">Earth 3D &nearr;</a>
+              <div class="flex items-center gap-2">
+                <button type="button" data-x-id="${escapeHtml(item.id)}" title="Open X Showcase Kit" class="ai-x-btn px-2 py-0.5 rounded bg-slate-800 hover:bg-slate-700 border border-slate-700 hover:border-cyan-400/60 text-[11px] font-bold text-slate-200 transition">𝕏</button>
+                <a href="${googleEarthUrl(item.lat, item.lng, item.zoom)}" target="_blank" rel="noopener noreferrer" class="ai-earth-link text-[11px] text-cyan-300 hover:underline font-medium">Earth 3D &nearr;</a>
+              </div>
             </div>
           </div>
         `).join('');
@@ -3152,12 +3161,19 @@
 
       document.getElementById('ai-list').addEventListener('click', (e) => {
         if (e.target.closest('.ai-earth-link')) return;
+        const xBtn = e.target.closest('.ai-x-btn');
+        if (xBtn) {
+          e.stopPropagation();
+          if (typeof window.openTerraFindModal === 'function') window.openTerraFindModal(xBtn.dataset.xId, true);
+          return;
+        }
         const card = e.target.closest('.ai-card');
         if (!card) return;
         const item = AI_DETECTIONS.find(d => d.id === card.dataset.aiId);
         if (!item) return;
         map.flyTo([item.lat, item.lng], item.zoom, { duration: 1.25 });
         showToast(`Inspecting ${item.id}: ${item.name}`);
+        if (typeof window.openTerraFindModal === 'function') window.openTerraFindModal(item.id, false);
       });
 
       document.querySelectorAll('.ai-filter-btn').forEach(btn => {
@@ -3188,6 +3204,9 @@
         });
         renderAiList();
       });
+
+      window._terraAiDetections = AI_DETECTIONS;
+      window._terraMap = map;
 
       // =========================================================================
       // 14. INITIAL RENDER
@@ -3665,5 +3684,371 @@
   })();
   </script>
 
+
+  <!-- FIND DETAIL SHOWCASE MODAL & 1-CLICK X (TWITTER) KIT -->
+  <div id="modal-find-detail" class="hidden fixed inset-0 z-[1050] bg-slate-950/85 backdrop-blur-md flex items-center justify-center p-3 sm:p-6">
+    <div class="w-full max-w-2xl bg-[#070d18] border border-cyan-500/40 rounded-2xl shadow-2xl shadow-cyan-950/40 overflow-hidden flex flex-col max-h-[92vh]">
+      <div class="px-5 py-3.5 border-b border-slate-800/90 bg-slate-900/80 flex items-center justify-between gap-3">
+        <div class="flex items-center gap-2.5 min-w-0">
+          <span id="fd-grade" class="px-2 py-0.5 rounded border text-xs font-mono-tech font-extrabold bg-amber-500/20 text-amber-300 border-amber-500/50">A+</span>
+          <span id="fd-id" class="text-xs font-mono-tech font-bold text-cyan-300 tracking-wider">TI-B14A-001</span>
+          <span id="fd-cat" class="px-2 py-0.5 rounded bg-slate-800 text-pink-300 text-[10px] font-medium truncate">Prehistoric Archaeology</span>
+        </div>
+        <button id="btn-close-find-detail" class="p-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-300 hover:text-white transition" aria-label="Close">
+          <i data-lucide="x" class="w-4 h-4"></i>
+        </button>
+      </div>
+
+      <div class="p-5 space-y-4 overflow-y-auto">
+        <div>
+          <h2 id="fd-title" class="text-lg sm:text-xl font-bold text-slate-100 leading-snug">Discovery Title</h2>
+          <div id="fd-region" class="text-xs sm:text-sm text-slate-400 mt-1">Region</div>
+        </div>
+
+        <div class="grid grid-cols-2 sm:grid-cols-3 gap-2.5">
+          <div class="rounded-xl bg-slate-900/80 border border-slate-800 p-3">
+            <div class="text-[10px] font-mono-tech text-slate-500 uppercase tracking-wider">Coordinates</div>
+            <div id="fd-coords" class="text-xs font-mono-tech text-cyan-300 mt-0.5">0.0000, 0.0000</div>
+          </div>
+          <div class="rounded-xl bg-slate-900/80 border border-slate-800 p-3">
+            <div class="text-[10px] font-mono-tech text-slate-500 uppercase tracking-wider">Scale &amp; Elevation</div>
+            <div id="fd-scale" class="text-xs font-mono-tech text-slate-200 mt-0.5 truncate">—</div>
+          </div>
+          <div class="rounded-xl bg-slate-900/80 border border-slate-800 p-3 col-span-2 sm:col-span-1">
+            <div class="text-[10px] font-mono-tech text-slate-500 uppercase tracking-wider">CV Score</div>
+            <div id="fd-cv" class="text-xs font-mono-tech text-emerald-400 mt-0.5">—</div>
+          </div>
+        </div>
+
+        <div class="rounded-xl bg-slate-900/60 border border-slate-800/90 p-3.5">
+          <div class="text-[10px] font-mono-tech text-amber-300/90 uppercase tracking-wider mb-1.5">Forensic Audit Notes</div>
+          <p id="fd-notes" class="text-xs sm:text-sm text-slate-300 leading-relaxed"></p>
+        </div>
+
+        <!-- 1-Click X Showcase Kit -->
+        <div class="rounded-xl bg-gradient-to-br from-slate-900/95 via-slate-900/85 to-cyan-950/30 border border-cyan-500/30 p-4 space-y-3">
+          <div class="flex items-center justify-between gap-2">
+            <div class="flex items-center gap-2">
+              <span class="text-sm font-extrabold text-slate-100">𝕏</span>
+              <span class="text-xs font-bold uppercase tracking-wider text-cyan-300">1-Click X Discovery Showcase Kit</span>
+            </div>
+            <span id="fd-copied-badge" class="hidden px-2 py-0.5 rounded-full bg-emerald-500/20 border border-emerald-400/50 text-[10px] font-mono-tech font-bold text-emerald-300">Copied!</span>
+          </div>
+
+          <pre id="fd-x-preview" class="text-[11px] font-mono-tech text-slate-300 bg-slate-950/80 border border-slate-800 rounded-lg p-3 whitespace-pre-wrap break-words leading-relaxed"></pre>
+
+          <div class="flex flex-wrap items-center gap-2">
+            <a id="btn-x-post" href="#" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg bg-slate-100 hover:bg-white text-slate-950 text-xs font-bold transition shadow-lg">
+              <span>𝕏</span>
+              <span>Post to X</span>
+            </a>
+            <button id="btn-x-copy" type="button" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg bg-cyan-500/20 hover:bg-cyan-500/30 border border-cyan-400/50 text-cyan-200 text-xs font-semibold transition">
+              <span>Copy X Caption</span>
+            </button>
+            <button id="btn-x-card" type="button" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg bg-amber-500/20 hover:bg-amber-500/30 border border-amber-400/50 text-amber-200 text-xs font-semibold transition">
+              <span>Download X Card (PNG)</span>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="px-5 py-3 border-t border-slate-800/90 bg-slate-900/90 flex items-center justify-between gap-2">
+        <button id="btn-fd-holo" type="button" class="px-3 py-1.5 rounded-lg bg-fuchsia-500/20 hover:bg-fuchsia-500/30 border border-fuchsia-500/40 text-fuchsia-200 text-xs font-semibold transition">Open 3D Terrain Hologram</button>
+        <a id="btn-fd-earth" href="#" target="_blank" rel="noopener noreferrer" class="px-3 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 border border-slate-700 text-cyan-300 text-xs font-semibold transition">Open in Google Earth 3D &nearr;</a>
+      </div>
+    </div>
+  </div>
+
+  <script>
+  (function initXShowcaseKit() {
+    const modal = document.getElementById('modal-find-detail');
+    let currentFind = null;
+
+    function buildCleanSummary(notes) {
+      let s = String(notes || '').replace(/^v\d+\.\d+\s+[^:]+:\s*/i, '');
+      s = s.replace(/\s*Zero web\/APAAME\/EAMENA hits\.?/i, '').trim();
+      if (s.length > 125) s = s.slice(0, 122).replace(/\s+\S*$/, '') + '...';
+      return s;
+    }
+
+    function buildXCaption(f) {
+      const latStr = f.lat.toFixed(4);
+      const lngStr = f.lng.toFixed(4);
+      const cleanSummary = buildCleanSummary(f.notes);
+      return `🛰️ Orbital Discovery [${f.grade}]: ${f.name}
+
+📍 ${f.region} (${latStr}, ${lngStr})
+🔎 ${cleanSummary}
+
+Explore in 3D: https://mjsechrest2.github.io/terra-incognita/?find=${encodeURIComponent(f.id)}
+#TerraIncognita #SatelliteArchaeology`;
+    }
+
+    function openFindDetailModal(findId, flyMap = true) {
+      const list = window._terraAiDetections || [];
+      const f = list.find(d => d.id === findId);
+      if (!f) return false;
+      currentFind = f;
+
+      if (flyMap && window._terraMap) {
+        window._terraMap.flyTo([f.lat, f.lng], f.zoom || 17, { duration: 1.25 });
+      }
+
+      const gradeEl = document.getElementById('fd-grade');
+      gradeEl.textContent = f.grade;
+      gradeEl.className = f.grade === 'A+'
+        ? 'px-2 py-0.5 rounded border text-xs font-mono-tech font-extrabold bg-amber-500/20 text-amber-300 border-amber-500/50'
+        : 'px-2 py-0.5 rounded border text-xs font-mono-tech font-extrabold bg-cyan-500/20 text-cyan-300 border-cyan-500/50';
+
+      document.getElementById('fd-id').textContent = f.id;
+      document.getElementById('fd-cat').textContent = f.category || 'Orbital Anomaly';
+      document.getElementById('fd-title').textContent = f.name;
+      document.getElementById('fd-region').textContent = f.region;
+      document.getElementById('fd-coords').textContent = `${f.lat.toFixed(5)}, ${f.lng.toFixed(5)}`;
+      document.getElementById('fd-scale').textContent = f.scale || '—';
+      document.getElementById('fd-cv').textContent = f.cvScore != null ? `CV ${f.cvScore}` : '—';
+      document.getElementById('fd-notes').textContent = f.notes || '';
+
+      const caption = buildXCaption(f);
+      document.getElementById('fd-x-preview').textContent = caption;
+      document.getElementById('btn-x-post').href = `https://twitter.com/intent/tweet?text=${encodeURIComponent(caption)}`;
+      document.getElementById('fd-copied-badge').classList.add('hidden');
+
+      document.getElementById('btn-fd-earth').href = `https://earth.google.com/web/@${f.lat},${f.lng},600a,1200d,35y,0h,45t,0r`;
+
+      modal.classList.remove('hidden');
+      return true;
+    }
+
+    document.getElementById('btn-close-find-detail').addEventListener('click', () => {
+      modal.classList.add('hidden');
+    });
+    modal.addEventListener('click', (e) => {
+      if (e.target === modal) modal.classList.add('hidden');
+    });
+
+    document.getElementById('btn-fd-holo').addEventListener('click', () => {
+      if (!currentFind) return;
+      modal.classList.add('hidden');
+      if (typeof window.launchTerra3DHologram === 'function') {
+        window.launchTerra3DHologram(currentFind.lat, currentFind.lng);
+      }
+    });
+
+    document.getElementById('btn-x-copy').addEventListener('click', async () => {
+      if (!currentFind) return;
+      const caption = buildXCaption(currentFind);
+      try {
+        await navigator.clipboard.writeText(caption);
+      } catch (_) {
+        const ta = document.createElement('textarea');
+        ta.value = caption;
+        document.body.appendChild(ta);
+        ta.select();
+        document.execCommand('copy');
+        document.body.removeChild(ta);
+      }
+      const badge = document.getElementById('fd-copied-badge');
+      badge.classList.remove('hidden');
+      setTimeout(() => badge.classList.add('hidden'), 2200);
+    });
+
+    function ll2tile(lat, lng, z) {
+      const n = Math.pow(2, z);
+      const xf = (lng + 180) / 360 * n;
+      const latRad = lat * Math.PI / 180;
+      const yf = (1 - Math.log(Math.tan(latRad) + 1 / Math.cos(latRad)) / Math.PI) / 2 * n;
+      return { cx: Math.floor(xf), cy: Math.floor(yf), ox: (xf - Math.floor(xf)) * 256, oy: (yf - Math.floor(yf)) * 256 };
+    }
+
+    function loadTileCORS(url) {
+      return new Promise((resolve) => {
+        const img = new Image();
+        img.crossOrigin = 'anonymous';
+        img.onload = () => resolve(img);
+        img.onerror = () => resolve(null);
+        img.src = url;
+      });
+    }
+
+    function wrapLines(ctx, text, maxW) {
+      const words = text.split(/\s+/);
+      const lines = [];
+      let cur = '';
+      for (const w of words) {
+        const test = cur ? cur + ' ' + w : w;
+        if (ctx.measureText(test).width > maxW && cur) {
+          lines.push(cur);
+          cur = w;
+        } else {
+          cur = test;
+        }
+      }
+      if (cur) lines.push(cur);
+      return lines;
+    }
+
+    async function renderXCardCanvas(f) {
+      const W = 1200, H = 675;
+      const c = document.createElement('canvas');
+      c.width = W;
+      c.height = H;
+      const ctx = c.getContext('2d');
+
+      // Base dark obsidian background
+      ctx.fillStyle = '#03060c';
+      ctx.fillRect(0, 0, W, H);
+
+      // Fetch 3x3 ArcGIS z=17 tiles centered on (f.lat, f.lng)
+      const z = 17;
+      const { cx, cy, ox, oy } = ll2tile(f.lat, f.lng, z);
+      const jobs = [];
+      for (let dy = -1; dy <= 1; dy++) {
+        for (let dx = -1; dx <= 1; dx++) {
+          const url = `https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/${z}/${cy + dy}/${cx + dx}`;
+          jobs.push(loadTileCORS(url).then(img => ({ dx, dy, img })));
+        }
+      }
+      const tiles = await Promise.all(jobs);
+      const hasAnyTile = tiles.some(t => t.img !== null);
+
+      if (hasAnyTile) {
+        // Draw tiles on right-biased target center (x=820, y=337)
+        const targetX = 820, targetY = 337;
+        const scale = 1.15;
+        ctx.save();
+        for (const t of tiles) {
+          if (!t.img) continue;
+          const px = targetX + (t.dx * 256 - ox) * scale;
+          const py = targetY + (t.dy * 256 - oy) * scale;
+          ctx.drawImage(t.img, px, py, 256 * scale, 256 * scale);
+        }
+        ctx.restore();
+      } else {
+        // Clean fallback dark-radar background if CORS blocks tiles
+        const rg = ctx.createRadialGradient(840, 338, 20, 840, 338, 420);
+        rg.addColorStop(0, 'rgba(56,189,248,0.22)');
+        rg.addColorStop(0.5, 'rgba(15,23,42,0.75)');
+        rg.addColorStop(1, '#03060c');
+        ctx.fillStyle = rg;
+        ctx.fillRect(0, 0, W, H);
+        ctx.strokeStyle = 'rgba(56,189,248,0.18)';
+        ctx.lineWidth = 1;
+        for (let r = 80; r <= 360; r += 70) {
+          ctx.beginPath();
+          ctx.arc(840, 338, r, 0, Math.PI * 2);
+          ctx.stroke();
+        }
+      }
+
+      // Left dark gradient scrim for crisp typography
+      const scrim = ctx.createLinearGradient(0, 0, 860, 0);
+      scrim.addColorStop(0, 'rgba(3,6,12,0.97)');
+      scrim.addColorStop(0.58, 'rgba(3,6,12,0.88)');
+      scrim.addColorStop(0.85, 'rgba(3,6,12,0.35)');
+      scrim.addColorStop(1, 'rgba(3,6,12,0.0)');
+      ctx.fillStyle = scrim;
+      ctx.fillRect(0, 0, W, H);
+
+      // Subtle target reticle on satellite side
+      const rx = 820, ry = 337;
+      ctx.save();
+      ctx.strokeStyle = 'rgba(56,189,248,0.85)';
+      ctx.lineWidth = 2;
+      ctx.setLineDash([10, 8]);
+      ctx.beginPath(); ctx.arc(rx, ry, 92, 0, Math.PI * 2); ctx.stroke();
+      ctx.strokeStyle = 'rgba(245,158,11,0.9)';
+      ctx.setLineDash([5, 10]);
+      ctx.beginPath(); ctx.arc(rx, ry, 62, 0, Math.PI * 2); ctx.stroke();
+      ctx.setLineDash([]);
+      ctx.strokeStyle = 'rgba(248,250,252,0.9)';
+      ctx.beginPath();
+      ctx.moveTo(rx - 14, ry); ctx.lineTo(rx + 14, ry);
+      ctx.moveTo(rx, ry - 14); ctx.lineTo(rx, ry + 14);
+      ctx.stroke();
+      ctx.restore();
+
+      // Badge: [${f.grade}] ORBITAL DISCOVERY
+      const isAPlus = f.grade === 'A+';
+      ctx.fillStyle = isAPlus ? 'rgba(245,158,11,0.2)' : 'rgba(56,189,248,0.2)';
+      ctx.strokeStyle = isAPlus ? '#f59e0b' : '#38bdf8';
+      ctx.lineWidth = 1.5;
+      ctx.beginPath();
+      ctx.roundRect(56, 54, 290, 36, 8);
+      ctx.fill();
+      ctx.stroke();
+      ctx.fillStyle = isAPlus ? '#fbbf24' : '#38bdf8';
+      ctx.font = '700 15px "JetBrains Mono", monospace';
+      ctx.fillText(`[${f.grade}] ORBITAL DISCOVERY`, 74, 78);
+
+      // Find ID
+      ctx.fillStyle = '#38bdf8';
+      ctx.font = '700 18px "JetBrains Mono", monospace';
+      ctx.fillText(f.id, 56, 130);
+
+      // Bold Title (wrapped)
+      ctx.fillStyle = '#f8fafc';
+      ctx.font = '800 38px "Inter", system-ui, sans-serif';
+      const titleLines = wrapLines(ctx, f.name, 560).slice(0, 3);
+      let y = 182;
+      for (const ln of titleLines) {
+        ctx.fillText(ln, 56, y);
+        y += 46;
+      }
+
+      // Region
+      ctx.fillStyle = '#cbd5e1';
+      ctx.font = '500 21px "Inter", system-ui, sans-serif';
+      ctx.fillText(f.region, 56, y + 12);
+
+      // Coordinates & Scale/Elevation
+      ctx.fillStyle = '#94a3b8';
+      ctx.font = '600 16px "JetBrains Mono", monospace';
+      ctx.fillText(`COORDS: ${f.lat.toFixed(5)}, ${f.lng.toFixed(5)}`, 56, 470);
+      ctx.fillText(`SCALE:  ${(f.scale || '').slice(0, 48)}`, 56, 502);
+
+      // Footer
+      ctx.strokeStyle = 'rgba(56,189,248,0.35)';
+      ctx.lineWidth = 1;
+      ctx.beginPath(); ctx.moveTo(56, 595); ctx.lineTo(1144, 595); ctx.stroke();
+      ctx.fillStyle = '#f8fafc';
+      ctx.font = '700 17px "JetBrains Mono", monospace';
+      ctx.fillText('TERRA INCOGNITA  ·  mjsechrest2.github.io/terra-incognita', 56, 632);
+
+      return c;
+    }
+
+    document.getElementById('btn-x-card').addEventListener('click', async () => {
+      if (!currentFind) return;
+      const btn = document.getElementById('btn-x-card');
+      const orig = btn.textContent;
+      btn.textContent = 'Rendering PNG...';
+      btn.disabled = true;
+      try {
+        const canvas = await renderXCardCanvas(currentFind);
+        const url = canvas.toDataURL('image/png');
+        const a = document.createElement('a');
+        a.href = url;
+        a.download = `${currentFind.id}_X_Card.png`;
+        document.body.appendChild(a);
+        a.click();
+        document.body.removeChild(a);
+      } finally {
+        btn.textContent = orig;
+        btn.disabled = false;
+      }
+    });
+
+    window.openTerraFindModal = openFindDetailModal;
+    window.renderTerraXCardCanvas = renderXCardCanvas;
+
+    // URL Deep-Linking (?find=TI-...)
+    const params = new URLSearchParams(window.location.search);
+    const deepId = params.get('find');
+    if (deepId) {
+      setTimeout(() => openFindDetailModal(deepId, true), 250);
+    }
+  })();
+  </script>
 </body>
 </html>
