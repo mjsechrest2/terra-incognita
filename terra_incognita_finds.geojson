@@ -3684,6 +3684,122 @@
         "img": "img/finds/TI-B76E-003.jpg",
         "source": "ArcGIS World_Imagery (z=17, 4x4)"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          40.819091,
+          13.590644
+        ]
+      },
+      "properties": {
+        "id": "TI-B77A-001",
+        "batch": "B77A",
+        "grade": "B+",
+        "gradeRank": 4,
+        "category": "Circular Dry-Stone Ring / Cairn",
+        "name": "North Erta Ale\u2013Dallol Volcanic Terrace Circular Dry-Stone Ring",
+        "region": "Central Danakil Depression, Afar, Ethiopia",
+        "lat": 13.590644,
+        "lon": 40.819091,
+        "status": "Z=17 VERIFIED FIND",
+        "zoom": 17,
+        "cvScore": 0.0,
+        "scale": "~11 m outer diameter",
+        "summary": "",
+        "notes": "Isolated, high-symmetry dark basalt circular dry-stone ring wall (~11 m diameter) enclosing a pale sediment floor with subtle central mound/cairn on an arid volcanic tuff/basalt bench. No modern roads, tin roofs, active corrals, or vehicle tracks visible in surrounding 186 m frame. Rated B+ (strict grade) pending ground truth to exclude circular hornito/volcanic deflation mimic.",
+        "img": "img/finds/TI-B77A-001.jpg",
+        "source": "ArcGIS World_Imagery z=17"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          40.181519,
+          9.584628
+        ]
+      },
+      "properties": {
+        "id": "TI-B77C-001",
+        "batch": "B77C",
+        "grade": "A-",
+        "gradeRank": 3,
+        "category": "Multi-Cell Basalt Enclosure / Honeycomb Complex",
+        "name": "Southern Afar Multi-Cell Basalt Terrace Compound",
+        "region": "Southern Afar / Awash\u2013Metehara Basalt Fields (8.80\u00b0N\u201310.00\u00b0N, 39.80\u00b0E\u201341.00\u00b0E)",
+        "lat": 9.584628,
+        "lon": 40.181519,
+        "status": "Z=17 VERIFIED FIND",
+        "zoom": 17,
+        "cvScore": 0.0,
+        "scale": "Multi-compound dry-stone enclosure / ring (z=17)",
+        "summary": "",
+        "notes": "12\u201315 contiguous and satellite dark-walled circular dry-stone cells on a basalt shelf with a faint curved wall extending east and zero modern roofs or roads. High-priority candidate; could represent an abandoned protohistoric pastoral settlement or older stone compound.",
+        "img": "img/finds/TI-B77C-001.jpg",
+        "source": "ArcGIS World_Imagery z=17"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          40.632548,
+          9.4552
+        ]
+      },
+      "properties": {
+        "id": "TI-B77C-002",
+        "batch": "B77C",
+        "grade": "B",
+        "gradeRank": 5,
+        "category": "Concentric Dry-Stone Ring Cluster",
+        "name": "Awash Flank Concentric Ring Compound",
+        "region": "Southern Afar / Awash\u2013Metehara Basalt Fields (8.80\u00b0N\u201310.00\u00b0N, 39.80\u00b0E\u201341.00\u00b0E)",
+        "lat": 9.4552,
+        "lon": 40.632548,
+        "status": "Z=17 VERIFIED FIND",
+        "zoom": 17,
+        "cvScore": 0.0,
+        "scale": "Multi-compound dry-stone enclosure / ring (z=17)",
+        "summary": "",
+        "notes": "Three nested pale-center circular rings enclosed by sweeping outer stone/scrub arcs near a wadi flank, with a smaller secondary cluster to the southwest. No tin roofs or vehicle tracks; graded conservatively pending differentiation from traditional sub-recent Afar pastoral bomas.",
+        "img": "img/finds/TI-B77C-002.jpg",
+        "source": "ArcGIS World_Imagery z=17"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          40.900909,
+          9.705356
+        ]
+      },
+      "properties": {
+        "id": "TI-B77C-003",
+        "batch": "B77C",
+        "grade": "B-",
+        "gradeRank": 6,
+        "category": "Dry-Stone Enclosure Remnant",
+        "name": "Eastern Metehara Ridge Two-Cell Enclosure",
+        "region": "Southern Afar / Awash\u2013Metehara Basalt Fields (8.80\u00b0N\u201310.00\u00b0N, 39.80\u00b0E\u201341.00\u00b0E)",
+        "lat": 9.705356,
+        "lon": 40.900909,
+        "status": "Z=17 VERIFIED FIND",
+        "zoom": 17,
+        "cvScore": 0.0,
+        "scale": "Multi-compound dry-stone enclosure / ring (z=17)",
+        "summary": "",
+        "notes": "Small eroded two-cell polygonal dry-stone enclosure and faint northeast satellite ring on a rocky ridge slope, free of modern roofs or roads. Partially overgrown by thorn scrub.",
+        "img": "img/finds/TI-B77C-003.jpg",
+        "source": "ArcGIS World_Imagery z=17"
+      }
     }
   ]
 }

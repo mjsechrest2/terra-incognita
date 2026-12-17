@@ -752,5 +752,25 @@
       <description>[B] Clusters of small weathered circular/arcuate dry-stone enclosures and cairns perched along the dark basalt margin immediately south of a dry silt pan. Graded B due to smaller scale and a faint single-lane dirt track crossing the pan margin. (Southern Red Sea / Assab–Obock Coastal Basalt Belt)</description>
       <Point><coordinates>42.681885,12.353417,0</coordinates></Point>
     </Placemark>
+      <Placemark>
+      <name>TI-B77A-001 (B+): North Erta Ale–Dallol Volcanic Terrace Circular Dry-Stone Ring</name>
+      <description>[B+]  (Central Danakil Depression, Afar, Ethiopia)</description>
+      <Point><coordinates>40.819091,13.590644,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>TI-B77C-001 (A-): Southern Afar Multi-Cell Basalt Terrace Compound</name>
+      <description>[A-]  (Southern Afar / Awash–Metehara Basalt Fields (8.80°N–10.00°N, 39.80°E–41.00°E))</description>
+      <Point><coordinates>40.181519,9.584628,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>TI-B77C-002 (B): Awash Flank Concentric Ring Compound</name>
+      <description>[B]  (Southern Afar / Awash–Metehara Basalt Fields (8.80°N–10.00°N, 39.80°E–41.00°E))</description>
+      <Point><coordinates>40.632548,9.4552,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>TI-B77C-003 (B-): Eastern Metehara Ridge Two-Cell Enclosure</name>
+      <description>[B-]  (Southern Afar / Awash–Metehara Basalt Fields (8.80°N–10.00°N, 39.80°E–41.00°E))</description>
+      <Point><coordinates>40.900909,9.705356,0</coordinates></Point>
+    </Placemark>
   </Document>
 </kml>
