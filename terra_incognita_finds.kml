@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <kml xmlns="http://www.opengis.net/kml/2.2">
   <Document>
-    <name>Terra Incognita v12.5 — Graded Finds (Batches 1–67, 3,860 Sectors)</name>
+    <name>Terra Incognita v12.6 — Graded Finds (Batches 1–68, 4,100 Sectors)</name>
     <Placemark>
       <name>[A+] TI-B14A-001 — Burqu NW Qa&#x27;a Shoreline Multi-Cellular Basalt Jellyfish &amp; Enclosure Complex</name>
       <description><![CDATA[<b>Category:</b> Prehistoric Archaeology<br/><b>Region:</b> Black Desert (Harrat al-Sham), Jordan<br/><b>Scale:</b> ~350 m complex (twin ~45–60 m jellyfish rings) · 660 m ASL · 2.6° · &gt;10 km wild · S2<br/><b>Notes:</b> v7.2 S2-guided Basalt-Ring hit verified at z=17 and z=18 (0.50 m/px) &amp; ESA Sentinel-2 persistent: Dense ~350 m shoreline complex along a dark basalt promontory overlooking a pale qa&#x27;a mudflat with twin textbook petal-ringed (&#x27;jellyfish&#x27;) cellular enclosures (~45–60 m), crescentic rooms, and rectilinear compounds. Zero web/APAAME/EAMENA hits.]]></description>
@@ -396,6 +396,26 @@
       <name>[B+] TI-B67A-003 — Biji East Basalt Terrace Two-Cell Dry-Stone Enclosure</name>
       <description><![CDATA[<b>Category:</b> Prehistoric Archaeology<br/><b>Region:</b> Dire Dawa–Aysha South Basalt Piedmont (Ethiopia–Somaliland)<br/><b>Scale:</b> ~9×16 m two-cell enclosure (square cairn cell + trapezoidal cell) · 1,344.6 m ASL · 5.6° · &gt;5.0 km wild · z=18<br/><b>Notes:</b> v9.5 discovery (DSA-BJI-05 CAND-04, v9.5 Score 77.77; refined ~68 m SW of sector patch center): Isolated ~9×16 m two-cell dry-stone enclosure on bare piedmont terrace — southern square cell with centered ~4–5 m circular cairn/chamber plus northern trapezoidal cell (slope 5.6°, TPI -0.64 m, ASL 1,344.6 m, &gt;5.0 km from roads, no modern roofs/tracks, z=18 verified).]]></description>
       <Point><coordinates>42.90497,10.35268,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A] TI-B68B-001 — Tendaho–Teru SW Rim Tri-Lobed Cellular Dry-Stone Complex</name>
+      <description><![CDATA[<b>Category:</b> Prehistoric Archaeology<br/><b>Region:</b> Tendaho–Teru Basalt Margin, Afar, Ethiopia<br/><b>Scale:</b> Tri-lobed cellular complex + &gt;=5 circular rings (9–22 m) · 743.8 m ASL · 4.0° · &gt;5.0 km wild · z=18<br/><b>Notes:</b> v9.5 discovery (TND-N-03 CAND-07, v9.5 Score 145.85, 15.20 km from TI-B65A-001): Primary tri-lobed cellular dry-stone complex (ASL 743.8 m, Slope 4.0°, TPI +1.98 m, Wild &gt;5.0 km), flanked by &gt;=5 circular dry-stone enclosures (9–22 m) on dark basalt terraces above a dry wash (incl. ~18 m NW ring at 12.344980, 40.883667 and ~22 m eastern ring at 12.344561, 40.884832; z=18 verified).]]></description>
+      <Point><coordinates>40.884295,12.344729,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A-] TI-B68A-001 — Loyada–Holhol Paired Double-Ring &amp; Square Dry-Stone Enclosure</name>
+      <description><![CDATA[<b>Category:</b> Prehistoric Archaeology<br/><b>Region:</b> Afar–Aysha–Borama Core Basalt Belt (Ethiopia–Djibouti–Somaliland)<br/><b>Scale:</b> ~13 m + ~10 m figure-eight double-ring + ~14×14 m square enclosure · 414.8 m ASL · 6.9° · 1.91 km wild · z=18<br/><b>Notes:</b> v9.5 discovery (ADAB-30 CAND-14, v9.5 Score 120.62): Paired figure-eight double-ring circular dry-stone structures (11.18536, 42.95623, ~13 m + ~10 m diam, each with dark central stone cairn/dot) set 28 m west of a sharp ~14×14 m square dry-stone enclosure (11.18541, 42.95648) on a remote terrace above a wadi (ASL 414.8 m, Slope 6.9°, TPI -5.68 m, Wild 1.91 km). No tin roofs or vehicle tracks (z=18 verified).]]></description>
+      <Point><coordinates>42.95636,11.18539,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[B+] TI-B68A-002 — Ali Sabieh East Basalt Shelf Circular Enclosure Cluster</name>
+      <description><![CDATA[<b>Category:</b> Prehistoric Archaeology<br/><b>Region:</b> Afar–Aysha–Borama Core Basalt Belt (Ethiopia–Djibouti–Somaliland)<br/><b>Scale:</b> ~14 m enclosure + adjacent ring + 4–6 WNW rings · 986.2 m ASL · 5.3° · 2.91 km wild · z=18<br/><b>Notes:</b> v9.5 discovery (ADAB-29 CAND-11, v9.5 Score 127.25): Crisp ~14 m circular/polygonal dark basalt dry-stone enclosure on pale-to-dark terrace rim with smaller adjacent ring (11.11374, 42.62506) and secondary cluster of 4–6 cellular/circular stone rings ~110–150 m WNW (ASL 986.2 m, Slope 5.3°, TPI -1.05 m, Wild 2.91 km). No tin roofs or roads (z=18 verified).]]></description>
+      <Point><coordinates>42.62524,11.11371,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[B] TI-B68B-002 — Alayta–Erta Ale South Saddle Volcanic Crater-Bench Ring Pair</name>
+      <description><![CDATA[<b>Category:</b> Prehistoric Archaeology<br/><b>Region:</b> Afar–Danakil North Volcanic Crater Bench, Ethiopia<br/><b>Scale:</b> ~14 m east ovoid ring + ~12 m north ring · 699.0 m ASL · 3.4° · &gt;5.0 km wild · z=18<br/><b>Notes:</b> v9.5 discovery (AFD-N-03 CAND-05, v9.5 Score 176.79, 23.49 km from TI-B67A-001): Eastern freestanding ovoid/circular dry-stone ring (~14 m) paired with a second ~12 m northern ring (13.303931, 40.991074) perched inside a remote volcanic crater bench (ASL 699.0 m, Slope 3.4°, TPI -13.21 m, Wild &gt;5.0 km; z=18 verified).]]></description>
+      <Point><coordinates>40.991294,13.303038,0</coordinates></Point>
     </Placemark>
   </Document>
 </kml>

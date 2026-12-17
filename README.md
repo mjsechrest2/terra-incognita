@@ -1,13 +1,22 @@
-# Terra Incognita (v12.5) — Multi-Sensor Global Anomaly & Archaeological Discovery Portal
+# Terra Incognita (v12.6) — Multi-Sensor Global Anomaly & Archaeological Discovery Portal
 
 **Live Portal:** https://mjsechrest2.github.io/terra-incognita/
 
 Terra Incognita is an autonomous 6-channel orbital forensic discovery engine and interactive WebGIS/3D terrain portal scanning uncharted arid, volcanic, karst, and high-altitude frontier sectors worldwide.
 
-## Cumulative Audit Totals (v12.5 — Batches 1–67)
-- **Global Coverage:** **3,860** frontier sectors | **286,641** fused multi-sensor tiles (`187,848` ArcGIS World_Imagery optical `z=16–17` + `31,974` AWS Terrarium DEM `z=14` + `63,657` ArcGIS World_Transportation CivMask `z=14` + `3,162` ESA Sentinel-2 Cloudless `z=13`; plus `+342` separate `z=18` verification tiles in Batch 67)
-- **Graded Registry:** **2,310** visually audited candidates -> **78 active graded finds** (`52` Top Showcase `A+`–`A-`: `10` A+, `14` A, `28` A-; `26` Secondary `B+`–`B-`: `20` B+, `4` B, `2` B-) + **1 Calibration Control (`D`)** + **2,228 documented rejections** (**96.5% cumulative rigor**)
-- **GeoJSON / KML Archive (`terra_incognita_finds.{geojson,kml}`):** **79 records** (`78` active graded finds: `10` A+, `14` A, `28` A-, `20` B+, `4` B, `2` B- + `1` Calibration Control `D`).
+## Cumulative Audit Totals (v12.6 — Batches 1–68)
+- **Global Coverage:** **4,100** frontier sectors | **306,646** fused multi-sensor tiles (`199,603` ArcGIS World_Imagery optical `z=16–17` + `34,134` AWS Terrarium DEM `z=14` + `69,657` ArcGIS World_Transportation CivMask `z=14` + `3,252` ESA Sentinel-2 Cloudless `z=13`; plus `+342` separate `z=18` verification tiles in Batch 67)
+- **Graded Registry:** **2,400** visually audited candidates -> **82 active graded finds** (`54` Top Showcase `A+`–`A-`: `10` A+, `15` A, `29` A-; `28` Secondary `B+`–`B-`: `21` B+, `5` B, `2` B-) + **1 Calibration Control (`D`)** + **2,314 documented rejections** (**96.4% cumulative rigor**)
+- **GeoJSON / KML Archive (`terra_incognita_finds.{geojson,kml}`):** **83 records** (`82` active graded finds: `10` A+, `15` A, `29` A-, `21` B+, `5` B, `2` B- + `1` Calibration Control `D`).
+
+## Mega-Batch 68 Summary (68A–68F — 4 Retained Finds)
+- **240 sectors**, **20,005 fused tiles** (`11,755` opt incl. `5` cloud-gated in 68D + `2,160` DEM + `6,000` CivMask + `90` S2) + **810 separate `z=18` verification checks**.
+- **v9.5 Detector Filtering:** `102,970` `canopy_exg` & `26,601` `track_anisotropy` gated across 68A–68F.
+- **Audit Outcome:** **90 audited → 4 retained, 86 rejected (95.6% batch rigor)**:
+  - **`TI-B68B-001` (`A`, Top Showcase):** `12.344729, 40.884295` — Sector `TND-N-03`, Tendaho–Teru Basalt Margin, Ethiopia. Primary tri-lobed cellular dry-stone complex (`15.20 km` from `TI-B65A-001`, `ASL 743.8 m`, `Slope 4.0°`, `TPI +1.98 m`, `Wild >5.0 km`), flanked by `>=5` circular dry-stone enclosures (`9–22 m`) above a dry wash (`z=18` verified).
+  - **`TI-B68A-001` (`A-`, Top Showcase):** `11.18539, 42.95636` — Sector `ADAB-30`, Afar–Aysha–Borama Core Basalt Belt. Paired figure-eight double-ring circular dry-stone structures (`~13 m + ~10 m`) set `28 m` west of a sharp `~14×14 m` square dry-stone enclosure (`ASL 414.8 m`, `Slope 6.9°`, `TPI -5.68 m`, `Wild 1.91 km`, `z=18` verified).
+  - **`TI-B68A-002` (`B+`, Secondary):** `11.11371, 42.62524` — Sector `ADAB-29`, Afar–Aysha–Borama Core Basalt Belt. Crisp `~14 m` circular/polygonal dark basalt dry-stone enclosure with adjacent ring and secondary cluster of `4–6` stone rings `~110–150 m` WNW (`ASL 986.2 m`, `Slope 5.3°`, `TPI -1.05 m`, `Wild 2.91 km`, `z=18` verified).
+  - **`TI-B68B-002` (`B`, Secondary):** `13.303038, 40.991294` — Sector `AFD-N-03`, Afar–Danakil North Volcanic Crater Bench, Ethiopia. Eastern `~14 m` ovoid/circular dry-stone ring paired with a `~12 m` northern ring perched inside a remote volcanic crater bench (`23.49 km` from `TI-B67A-001`, `ASL 699.0 m`, `Slope 3.4°`, `TPI -13.21 m`, `Wild >5.0 km`, `z=18` verified).
 
 ## Batch 67 Summary (67A + 2 Bonus Re-Audits, 67B, 67C — 3 Retained Finds)
 - **60 sectors**, **5,016 fused tiles** (`2,940` opt + `540` DEM + `1,500` CivMask + `36` S2) + **342 separate `z=18` verification tiles** (`126` in 67A incl. `18` re-audit tiles; `108` each in 67B and 67C).
