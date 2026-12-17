@@ -887,5 +887,110 @@
     <description>Circular Stone Ring / Possible Funerary Cairn | Central Saudi Arabia / Harrat Khaybar Core–East Margin | Isolated ~16–18 m diameter pale dry-stone ring enclosing a dark flat interior on a dark gravel/basalt slope edge (~60 m north of an unpaved desert track). Clean circular symmetry with no modern roof glare; conservatively graded B pending higher-resolution multi-temporal verification.</description>
     <Point><coordinates>41.10701,25.857264,0</coordinates></Point>
   </Placemark>
+  <Placemark>
+    <name>TI-B82A-001 — Harrat Rahat North-East Annular Basalt Ring-Cairn</name>
+    <description>A | Ring Tomb / Bull's-Eye Cairn | Harrat Rahat South–West Escarpment, Saudi Arabia | Textbook circular dark basalt annular ring-tomb/wheel-cairn with bright pale central chamber fill on barren basalt plateau (secondary smaller ring-cairn visible ~350 m SE inside same sector); zero modern structures.</description>
+    <Point><coordinates>40.232449,22.506689,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>TI-B82A-002 — Harrat Rahat Ridge Ring-Tomb &amp; Linear Stone Alignment</name>
+    <description>A- | Pendant Tomb / Linear Alignment | Harrat Rahat South–West Escarpment, Saudi Arabia | Crisp dark circular basalt ring-tomb with central pit and curved SW tail appendage, adjacent triangular stone arrangement NNW, and ~600 m NNE–SSW linear stone/track alignment across basalt ridge (caution: verify whether linear feature is ancient wall or legacy track).</description>
+    <Point><coordinates>40.189748,22.40601,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>TI-B82A-003 — Harrat Rahat Ash-Knoll Twin-Cell Ring-Cairn</name>
+    <description>B+ | Tumulus / Double-Cell Ring-Cairn | Harrat Rahat South–West Escarpment, Saudi Arabia | Distinct circular dark basalt cairn/ring structure with twin pale interior cells perched on pale scoria/ash knoll; graded dirt tracks skirt around the mound perimeter, warranting multi-epoch check for modern disturbance.</description>
+    <Point><coordinates>40.233092,22.442447,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>TI-B82A-004 — Harrat Rahat Escarpment Concentric Ring-Cairn Cluster</name>
+    <description>B+ | Concentric Ring Tomb Cluster | Harrat Rahat South–West Escarpment, Saudi Arabia | Clear concentric dark-stone ring tomb with bright central cap flanked by smaller cairns and a faint circular enclosure further east near a narrow foot/vehicle track.</description>
+    <Point><coordinates>40.246632,22.356287,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>TI-B82B-001 — Harrat Bridge Keyhole Pendant Tomb</name>
+    <description>A+ | Keyhole Pendant Tomb | Central Saudi Arabia / Harrat Rahat East–Kishb Bridge | Textbook Arabian keyhole pendant funerary monument on undisturbed dark basalt mesa: sharp circular dry-stone ring head with a dead-straight linear stone tail extending ~70 m west. Zero modern disturbance.</description>
+    <Point><coordinates>41.430656,23.342118,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>TI-B82B-002 — Three-Chamber Subdivided Basalt Wheel Enclosure</name>
+    <description>A | Wheel Enclosure | Central Saudi Arabia / Harrat Rahat East–Kishb Bridge | Crisp oval/circular dark dry-stone perimeter wall with bright silt floor sharply partitioned into three internal chambers by intersecting basalt walls, perched isolated on an undisturbed harrat ridge flank.</description>
+    <Point><coordinates>40.672224,22.840644,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>TI-B82B-003 — Wadi-Spur Subdivided Rectangular Ruin</name>
+    <description>A- | Rectangular Stone Structure | Central Saudi Arabia / Harrat Rahat East–Kishb Bridge | Weathered rectilinear multi-room dry-stone enclosure perched on an eroded hillside spur above a vegetated wadi, flanked by a straight downslope retaining wall. Consistent with historic or pre-modern desert architecture.</description>
+    <Point><coordinates>40.564721,23.53577,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>TI-B82B-004 — Northern Plateau Ring-Cairn Necropolis</name>
+    <description>A- | Cairn / Ring Tomb Cluster | Central Saudi Arabia / Harrat Rahat East–Kishb Bridge | Cluster of four dark-centered circular cairn tombs with pale cleared basalt aprons plus a crisp oval perimeter ring along the upper basalt plateau north of the east-west dirt track; tomb cluster itself is intact.</description>
+    <Point><coordinates>40.608795,23.037916,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>TI-B82B-005 — Square-Chambered Basalt Ring Cairn</name>
+    <description>B+ | Ring Cairn / Chambered Tomb | Central Saudi Arabia / Harrat Rahat East–Kishb Bridge | Compact sub-circular pale stone/rubble apron surrounding a sharp dark rectilinear central dry-stone chamber directly on undisturbed dark basalt flow south of three circular silt pans.</description>
+    <Point><coordinates>40.409968,23.237777,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>TI-B82B-006 — Wadi-Terrace Paired D-Shaped Enclosures</name>
+    <description>B+ | Paired Stone Enclosures | Central Saudi Arabia / Harrat Rahat East–Kishb Bridge | Two adjacent dry-stone D-shaped/teardrop enclosures situated on a dark basalt terrace directly overlooking a braided wadi channel, showing crisp curved walls and pale silt interiors.</description>
+    <Point><coordinates>41.3714,23.0677,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>TI-B82B-007 — Dual Basalt Chambered Ring &amp; Cairn</name>
+    <description>B+ | Ring Enclosure Pair | Central Saudi Arabia / Harrat Rahat East–Kishb Bridge | Pair of distinct dry-stone features on dark basalt: a crisp divided oval chambered ring (lower-left) and a secondary circular stone-rimmed cairn ring ~590 m ENE across the lava field.</description>
+    <Point><coordinates>40.568326,22.783581,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>TI-B82B-008 — Harrat Island Circular Ring-Cairn Cluster</name>
+    <description>B | Ring / Cairn Scatter | Central Saudi Arabia / Harrat Rahat East–Kishb Bridge | Multiple small crisp circular and oval dry-stone rings scattered across weathered dark basalt islands amidst pale sand pans (most clearly defined circular ring at upper-center and oval ring at lower-right center).</description>
+    <Point><coordinates>40.468708,23.073059,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>TI-B82C-001 — Harrat Khaybar Monumental Keyhole Pendant Tomb</name>
+    <description>A+ | Keyhole Pendant Tomb | Central Saudi Arabia / Harrat Khaybar North-Ithnayn | Textbook E-W keyhole pendant tomb on dark basalt ridge north of highway; large dark circular head cairn on east end linked by ~130 m razor-straight narrow dry-stone tail to a western circular ring cairn. Faint dirt track crosses eastern tail section.</description>
+    <Point><coordinates>40.47953,26.01498,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>TI-B82C-002 — Harrat Khaybar Co-Axial Twin Pendant Tombs</name>
+    <description>A | Keyhole Pendant Tomb | Central Saudi Arabia / Harrat Khaybar North-Ithnayn | Paired co-axial dry-stone pendant tombs directly west of TI-B82C-001 on the same volcanic ridge; two circular dark stone head cairns with aligned linear stone tails facing along a WSW-ENE axis, lightly crossed by a pale dirt track.</description>
+    <Point><coordinates>40.47664,26.01489,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>TI-B82C-003 — Harrat Khaybar Clustered Concentric Ring Cairns</name>
+    <description>A- | Ring-Cairn Funerary Complex | Central Saudi Arabia / Harrat Khaybar North-Ithnayn | Tight cluster of 3-4 crisp concentric dark dry-stone ring cairns/enclosures with short connecting/tail stone alignments perched on a basalt outcrop immediately NE of TI-B82C-001.</description>
+    <Point><coordinates>40.48071,26.01648,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>TI-B82C-004 — Undisturbed Twin Bullseye Ring Cairns</name>
+    <description>A | Twin Ring Cairns | Central Saudi Arabia / Harrat Khaybar North-Ithnayn | Pristine, undisturbed pair of nearly identical circular dry-stone bullseye ring cairns (pale silt interiors, crisp dark basalt perimeter walls) positioned side-by-side E-W on an elevated basalt ridge with zero modern road impact; fainter semi-circular ring visible south.</description>
+    <Point><coordinates>40.28728,26.02795,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>TI-B82C-005 — Plateau Paired Dry-Stone Ring Cairns</name>
+    <description>B+ | Paired Ring Cairns | Central Saudi Arabia / Harrat Khaybar North-Ithnayn | Two sharp, isolated circular dry-stone ring cairns spaced E-W across an undisturbed gravelly plateau north of the basalt scarp, with a third fainter oval enclosure to the lower left. Zero modern disturbance.</description>
+    <Point><coordinates>40.02523,26.16599,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>TI-B82C-006 — East Corridor Dry-Stone Guiding Walls</name>
+    <description>B+ | Desert Kite / Guiding Walls | Central Saudi Arabia / Harrat Khaybar North-Ithnayn | Two remarkably continuous narrow dark dry-stone walls traversing basalt ridges NE-SW for several hundred meters, accompanied by a crisp crescent/horseshoe stone enclosure at the upper-right margin. Could represent desert kite guiding arms or pre-modern pastoral boundary walls.</description>
+    <Point><coordinates>40.628,25.89031,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>TI-B82C-007 — Saddle Circular Dry-Stone Ring Enclosure</name>
+    <description>B | Ring Enclosure | Central Saudi Arabia / Harrat Khaybar North-Ithnayn | Isolated circular dry-stone ring cairn/enclosure on a pale sandy saddle directly west of a modern dirt road bend; clear perimeter geometry but moderate grade due to track proximity.</description>
+    <Point><coordinates>40.6229,25.8876,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>TI-B82C-008 — Aligned Trio of Pale-Rimmed Ring Tumuli</name>
+    <description>B | Aligned Ring Tumuli | Central Saudi Arabia / Harrat Khaybar North-Ithnayn | Three crisp pale-rimmed circular dry-stone ring tumuli/cairns aligned NE-SW along a gentle basalt apron just SE of a dirt track.</description>
+    <Point><coordinates>40.3237,26.06357,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>TI-B82C-009 — Marginal Basalt Dry-Stone Wall &amp; Ring</name>
+    <description>B- | Linear Wall &amp; Ring Cairn | Central Saudi Arabia / Harrat Khaybar North-Ithnayn | Narrow dark dry-stone wall following a basalt/silt-pan margin with a small circular/oval ring cairn adjacent to a track in the lower left. Lower grade due to modest contrast and nearby modern vehicle disturbance.</description>
+    <Point><coordinates>40.40092,25.96742,0</coordinates></Point>
+  </Placemark>
 </Document>
 </kml>
