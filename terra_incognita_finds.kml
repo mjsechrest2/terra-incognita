@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <kml xmlns="http://www.opengis.net/kml/2.2">
   <Document>
-    <name>Terra Incognita v12.27 — 293 Active Graded Finds + 1 Control (294 Total)</name>
+    <name>Terra Incognita v12.28 — 309 Active Graded Finds + 1 Control (310 Total)</name>
     <Placemark>
       <name>[A+] TI-B14A-001 — Burqu NW Qa&#x27;a Shoreline Multi-Cellular Basalt Jellyfish &amp; Enclosure Complex</name>
       <description><![CDATA[<b>Category:</b> Prehistoric Archaeology<br/><b>Region:</b> Black Desert (Harrat al-Sham), Jordan<br/><b>Scale:</b> ~350 m complex (twin ~45–60 m jellyfish rings) · 660 m ASL · 2.6° · &gt;10 km wild · S2<br/><b>Notes:</b> v7.2 S2-guided Basalt-Ring hit verified at z=17 and z=18 (0.50 m/px) &amp; ESA Sentinel-2 persistent: Dense ~350 m shoreline complex along a dark basalt promontory overlooking a pale qa&#x27;a mudflat with twin textbook petal-ringed (&#x27;jellyfish&#x27;) cellular enclosures (~45–60 m), crescentic rooms, and rectilinear compounds. Zero web/APAAME/EAMENA hits.]]></description>
@@ -1567,6 +1567,102 @@ Pair of small but distinct multi-chamber dark-walled enclosures overlooking a pa
     <description>Grade: B- | Region: SW Syria / Al-Safa Northeast–Eastern Basalt Steppe | ~1040 m x 1040 m (z=17, 4x4 mosaic)
 Localized cluster of crisp pale-floored stone cells on the eastern basalt lobe edge above a silt bay, surrounded primarily by natural basalt ridge geology. Morphology only; no field verification or absolute dating claimed.</description>
     <Point><coordinates>37.570496,32.941844,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>[A-] TI-B89A-001 — Al-Safa Margin Cellular Honeycomb Cluster</name>
+    <description>Grade: A- | Region: SW Syria / Al-Safa Central-West &amp; Tulul al-Safa Flanks | ~1040 m x 1040 m (z=17, 4x4 mosaic)
+Orbital z=17 view shows two main tightly packed cellular clusters on the southwestern basalt lobes plus an additional branching walled complex along the northern rim. No modern buildings or roads cross the immediate wall fabrics. Morphology only; no field verification or absolute dating claimed.</description>
+    <Point><coordinates>37.369995,33.328233,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>[B+] TI-B89A-002 — Tulul al-Safa SE Outcrop Honeycomb Compound</name>
+    <description>Grade: B+ | Region: SW Syria / Al-Safa Central-West &amp; Tulul al-Safa Flanks | ~1040 m x 1040 m (z=17, 4x4 mosaic)
+Compact honeycomb cluster of roughly 15+ abutting circular to sub-circular enclosures visible in the southeastern corner of the mosaic frame. A faint unimproved dirt track crosses farther north, clear of the wall cluster. Grade kept conservative due to corner framing. Morphology only; no field verification or absolute dating claimed.</description>
+    <Point><coordinates>37.43866,33.160547,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>[B+] TI-B89A-003 — North Al-Safa Cellular Compound &amp; Linear Wall</name>
+    <description>Grade: B+ | Region: SW Syria / Al-Safa Central-West &amp; Tulul al-Safa Flanks | ~1040 m x 1040 m (z=17, 4x4 mosaic)
+Crisp stone-walled cellular complex sits along the far western basalt edge, with a sharp circular ring cairn/enclosure on the nearby ridge crest and a straight linear stone alignment cutting SE across the open silt pan below. No modern structures present. Morphology only; no field verification or absolute dating claimed.</description>
+    <Point><coordinates>37.350769,33.344296,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>[B+] TI-B89A-004 — Central-West Ridge Oval Enclosure &amp; Outlying Rings</name>
+    <description>Grade: B+ | Region: SW Syria / Al-Safa Central-West &amp; Tulul al-Safa Flanks | ~1040 m x 1040 m (z=17, 4x4 mosaic)
+Clear elongated oval perimeter wall with internal cross-wall occupies the north-central basalt ridge overlooking a pale silt basin, accompanied by smaller stone rings to the west-southwest. Very faint vehicle trails skirt the lower silt flat without intersecting the main ridge enclosure. Morphology only; no field verification or absolute dating claimed.</description>
+    <Point><coordinates>37.312317,33.280028,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>[B] TI-B89A-005 — Basalt Outlier Nested Ring Enclosure</name>
+    <description>Grade: B | Region: SW Syria / Al-Safa Central-West &amp; Tulul al-Safa Flanks | ~1040 m x 1040 m (z=17, 4x4 mosaic)
+South-central dark basalt island contains a visible nested circular wall outline alongside irregular polygonal cracks and partitions. Assigned a conservative B grade because natural basalt fracturing complicates separation of deliberate masonry from geological weathering. Morphology only; no field verification or absolute dating claimed.</description>
+    <Point><coordinates>37.254639,33.11915,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>[A+] TI-B89B-001 — Safawi–Ruwayshid Spoked Wheel &amp; NW Margin Cells</name>
+    <description>Grade: A+ | Region: NE Jordan / Safawi–Ruwayshid Interfluve | ~1040 m x 1040 m (z=17, 4x4 mosaic)
+Orbital imagery shows a distinct circular basalt-walled ring (~75–90 m diameter) divided internally by multiple radiating spoke walls, with small adjacent walled cells along the rim. Morphology only; no field verification or absolute dating claimed.</description>
+    <Point><coordinates>37.94128,32.3846,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>[A] TI-B89B-002 — Basalt Terrace Cellular Honeycomb Compound</name>
+    <description>Grade: A | Region: NE Jordan / Safawi–Ruwayshid Interfluve | ~1040 m x 1040 m (z=17, 4x4 mosaic)
+Two closely paired clusters of high-contrast dark basalt walls enclosing tightly packed pale circular and oval cells sit on opposing sides of an incised wadi, accompanied by an isolated walled oval enclosure directly northwest. Morphology only; no field verification or absolute dating claimed.</description>
+    <Point><coordinates>37.91656,32.19886,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>[A] TI-B89B-003 — Multi-Cluster Ring Enclosure &amp; Cellular Field</name>
+    <description>Grade: A | Region: NE Jordan / Safawi–Ruwayshid Interfluve | ~1040 m x 1040 m (z=17, 4x4 mosaic)
+Multiple discrete circular, oval, and conjoined figure-8 stone-walled rings are clearly visible across the southern basalt flanks and eastern terrace ridge, set back from pale silt flats. Morphology only; no field verification or absolute dating claimed.</description>
+    <Point><coordinates>38.00995,32.26623,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>[A-] TI-B89B-004 — SW Margin Conjoined Wheel &amp; Ring Compound</name>
+    <description>Grade: A- | Region: NE Jordan / Safawi–Ruwayshid Interfluve | ~1040 m x 1040 m (z=17, 4x4 mosaic)
+Interlocking dark basalt wall arcs form a tight cluster of oval and sub-circular enclosures (~40–80 m across) with clear internal partition lines along the SW basalt-silt margin. Morphology only; no field verification or absolute dating claimed.</description>
+    <Point><coordinates>37.91107,32.46111,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>[A-] TI-B89B-005 — Paired Wadi-Margin Cellular Honeycomb Clusters</name>
+    <description>Grade: A- | Region: NE Jordan / Safawi–Ruwayshid Interfluve | ~1040 m x 1040 m (z=17, 4x4 mosaic)
+High-contrast pale-floored cell clusters framed by dark basalt walls occupy the NE and west-central basalt terraces, with a crisp circular ring enclosure visible on the lower-central ridge. Morphology only; no field verification or absolute dating claimed.</description>
+    <Point><coordinates>37.90558,32.21745,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>[A-] TI-B89B-006 — Central Terrace Cellular Complex &amp; NW Linear Wall</name>
+    <description>Grade: A- | Region: NE Jordan / Safawi–Ruwayshid Interfluve | ~1040 m x 1040 m (z=17, 4x4 mosaic)
+Compact honeycomb-like cells framed by dark basalt walls line the central pale-margin interface, while a straight linear alignment extending toward a circular dark-rimmed feature sits on the NW plateau. Morphology only; no field verification or absolute dating claimed.</description>
+    <Point><coordinates>37.98248,32.32428,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>[B+] TI-B89B-007 — NW Basalt Rim Cellular Enclosure Cluster</name>
+    <description>Grade: B+ | Region: NE Jordan / Safawi–Ruwayshid Interfluve | ~1040 m x 1040 m (z=17, 4x4 mosaic)
+A tight grouping of sub-circular and oval stone-walled cells sits directly on the NW basalt-silt margin, showing crisp dark-on-light wall contrast without visible modern structures. Morphology only; no field verification or absolute dating claimed.</description>
+    <Point><coordinates>37.9248,32.40779,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>[B+] TI-B89B-008 — NE Plateau Divided Circular Enclosure Group</name>
+    <description>Grade: B+ | Region: NE Jordan / Safawi–Ruwayshid Interfluve | ~1040 m x 1040 m (z=17, 4x4 mosaic)
+Several closely spaced circular and lobed enclosures with dark basalt perimeter and partition walls occupy the upper-right basalt plateau overlooking pale silt; a faint linear track crosses far to the south. Morphology only; no field verification or absolute dating claimed.</description>
+    <Point><coordinates>37.96875,32.28945,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>[B+] TI-B89B-009 — NW Margin Paired Honeycomb Cell Clusters</name>
+    <description>Grade: B+ | Region: NE Jordan / Safawi–Ruwayshid Interfluve | ~1040 m x 1040 m (z=17, 4x4 mosaic)
+Distinct pale-floored oval and polygonal cells enclosed by dark basalt walls form paired clusters on the NW ridge edge facing a wide pale silt depression. Morphology only; no field verification or absolute dating claimed.</description>
+    <Point><coordinates>38.02094,32.21977,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>[B] TI-B89B-010 — Eastern Margin Compact Cellular Enclosure</name>
+    <description>Grade: B | Region: NE Jordan / Safawi–Ruwayshid Interfluve | ~1040 m x 1040 m (z=17, 4x4 mosaic)
+Compact dark basalt wall loops enclosing pale circular cells sit on the eastern ridge margin; lower-contrast edge traces and distant thin tracks occur elsewhere in the frame. Morphology only; no field verification or absolute dating claimed.</description>
+    <Point><coordinates>38.05389,32.16399,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>[B-] TI-B89B-011 — West Wadi-Margin Cellular Enclosure</name>
+    <description>Grade: B- | Region: NE Jordan / Safawi–Ruwayshid Interfluve | ~1040 m x 1040 m (z=17, 4x4 mosaic)
+Dark basalt cellular wall outlines are crisply preserved along the western edge of the frame beside a pale wadi floor; graded conservatively because the primary feature lies near the western mosaic margin and a thin dirt track follows the wadi flank. Morphology only; no field verification or absolute dating claimed.</description>
+    <Point><coordinates>37.95227,32.44952,0</coordinates></Point>
   </Placemark>
 </Document>
 </kml>
