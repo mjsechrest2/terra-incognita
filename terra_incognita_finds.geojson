@@ -1,6 +1,6 @@
 {
   "type": "FeatureCollection",
-  "name": "Terra Incognita v12.22 — 203 Active Graded Finds + 1 Control (204 Total)",
+  "name": "Terra Incognita v12.23 — 218 Active Graded Finds + 1 Control (219 Total)",
   "features": [
     {
       "type": "Feature",
@@ -5248,6 +5248,441 @@
         "summary": "Small crisp dark-walled ovoid enclosure on a pale basalt margin near intersecting straight linear basalt alignments.",
         "notes": "Observed at z=17 as a distinct ~20 m ovoid stone-walled enclosure on a pale sediment margin in the east-northeast quadrant, surrounded by intersecting straight linear dark-to-pale alignments across the basalt flow (ambiguous whether weathered dry-stone walls/kite arms or older compacted tracks). Conservative B- grade reflects modest enclosure scale and linear-feature ambiguity. Morphology only; no field verification or absolute dating claimed.",
         "img": "img/finds/TI-B83B-006.jpg",
+        "source": "ArcGIS World_Imagery z=17"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.96051,
+          32.472695
+        ]
+      },
+      "properties": {
+        "id": "TI-B84A-001",
+        "batch": "B84A",
+        "grade": "A",
+        "gradeRank": 2,
+        "category": "Basalt Cellular / Honeycomb Enclosure",
+        "name": "Ruwayshid West Multi-Cellular Basalt Wheel & Flanking Enclosure Complex",
+        "region": "NE Jordan–W Iraq / Harrat al-Shaam East (Ruwayshid–Burqu)",
+        "lat": 32.472695,
+        "lon": 37.96051,
+        "status": "Z=17 VERIFIED FIND",
+        "zoom": 17,
+        "cvScore": 88.4,
+        "scale": "~155 m × 110 m core complex (~380 m total cluster)",
+        "summary": "Multi-chambered dark basalt dry-stone enclosure complex with attached southern ovoid ring and flanking walled mounds between pale qa'a margins.",
+        "notes": "Observed morphology only: z=17 optical imagery shows a crisp dark-walled compound subdivided into 4–5 conjoined rounded-to-polygonal cells with pale cleared interiors in the lower-center, an attached southern ovoid ring (~65 m), a second dark-walled oval enclosure immediately northeast (~115 m), and three smaller discrete walled mounds along the western flank. No modern roads, buildings, or tracks intersect the core. No field verification or absolute dating claimed.",
+        "img": "img/finds/TI-B84A-001.jpg",
+        "source": "ArcGIS World_Imagery z=17"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.946777,
+          32.29642
+        ]
+      },
+      "properties": {
+        "id": "TI-B84A-002",
+        "batch": "B84A",
+        "grade": "A-",
+        "gradeRank": 3,
+        "category": "Basalt Cellular / Honeycomb Enclosure",
+        "name": "Burqu SE Qa'a-Margin Multi-Cellular Basalt Honeycomb Compound",
+        "region": "NE Jordan–W Iraq / Harrat al-Shaam East (Ruwayshid–Burqu)",
+        "lat": 32.29642,
+        "lon": 37.946777,
+        "status": "Z=17 VERIFIED FIND",
+        "zoom": 17,
+        "cvScore": 88.4,
+        "scale": "~95 m × 60 m primary compound",
+        "summary": "Compact multi-cellular dark-walled basalt compound on a basalt island immediately west of a pale qa'a mudpan, with small satellite rings.",
+        "notes": "Observed morphology only: z=17 optical imagery shows ~8–10 contiguous rounded-to-polygonal dark basalt walls framing pale silt interiors on a dark basalt rise west of a bright mudpan. A smaller detached twin-cell ring sits ~100 m northeast, with additional minor cellular wall remnants near the southwestern edge. No modern tracks cut the primary compound. No field verification or absolute dating claimed.",
+        "img": "img/finds/TI-B84A-002.jpg",
+        "source": "ArcGIS World_Imagery z=17"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.905579,
+          32.168638
+        ]
+      },
+      "properties": {
+        "id": "TI-B84A-003",
+        "batch": "B84A",
+        "grade": "A-",
+        "gradeRank": 3,
+        "category": "Basalt Cellular / Honeycomb Enclosure",
+        "name": "East Harrat Linear Qa'a-Margin Cellular Basalt Pocket Cluster",
+        "region": "NE Jordan–W Iraq / Harrat al-Shaam East (Ruwayshid–Burqu)",
+        "lat": 32.168638,
+        "lon": 37.905579,
+        "status": "Z=17 VERIFIED FIND",
+        "zoom": 17,
+        "cvScore": 85.34,
+        "scale": "~160 m × 55 m N–S linear cluster",
+        "summary": "Elongated N–S cluster of 15–20 tightly packed circular and polygonal cleared pockets ringed by dark basalt cobble walls along a pale silt margin.",
+        "notes": "Observed morphology only: z=17 optical imagery shows a sharp N–S array of pale-floored circular-to-polygonal pockets bordered by dark basalt rings along the eastern qa'a edge, plus a detached twin-cell pocket just south and a dark-rimmed circular basalt mound to the west. Thin dirt vehicle tracks cross the surrounding plain, including one crossing the southern edge of the array; graded conservatively. No field verification or absolute dating claimed.",
+        "img": "img/finds/TI-B84A-003.jpg",
+        "source": "ArcGIS World_Imagery z=17"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.944031,
+          32.324276
+        ]
+      },
+      "properties": {
+        "id": "TI-B84A-004",
+        "batch": "B84A",
+        "grade": "B+",
+        "gradeRank": 4,
+        "category": "Basalt Cellular / Honeycomb Enclosure",
+        "name": "Ruwayshid SW Basalt-Margin Cellular Honeycomb Cluster",
+        "region": "NE Jordan–W Iraq / Harrat al-Shaam East (Ruwayshid–Burqu)",
+        "lat": 32.324276,
+        "lon": 37.944031,
+        "status": "Z=17 VERIFIED FIND",
+        "zoom": 17,
+        "cvScore": 88.4,
+        "scale": "~50 m × 35 m NW cellular cluster",
+        "summary": "Tight cluster of 6–8 small rounded-to-polygonal dark-walled basalt cells on the NW basalt margin, with a faint sinuous trace to the south.",
+        "notes": "Observed morphology only: z=17 optical imagery resolves a tight, high-contrast grouping of 6–8 pale-floored polygonal cells framed by dark basalt walls in the upper-left corner of the crop. A faint curved linear trace lies further south across pale silt below a single east–west dirt track. Retained conservatively on the basis of the crisp NW cellular cluster. No field verification or absolute dating claimed.",
+        "img": "img/finds/TI-B84A-004.jpg",
+        "source": "ArcGIS World_Imagery z=17"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.902832,
+          32.49123
+        ]
+      },
+      "properties": {
+        "id": "TI-B84A-005",
+        "batch": "B84A",
+        "grade": "B",
+        "gradeRank": 5,
+        "category": "Ring Cairn / Stone Enclosure",
+        "name": "Burqu East Sub-Circular Twin-Cell Basalt Ring Cairn",
+        "region": "NE Jordan–W Iraq / Harrat al-Shaam East (Ruwayshid–Burqu)",
+        "lat": 32.49123,
+        "lon": 37.902832,
+        "status": "Z=17 VERIFIED FIND",
+        "zoom": 17,
+        "cvScore": 88.4,
+        "scale": "~22 m × 16 m upper-center ring cairn",
+        "summary": "Small, crisp sub-circular internally subdivided dry-stone ring enclosure/cairn perched on a dark basalt rise.",
+        "notes": "Observed morphology only: z=17 optical imagery shows a crisp, subdivided oval ring cairn/enclosure (~22 m × 16 m) in the upper-center on dark basalt. A bright ~70 m ovoid clearing with a linear southeastern apron in the lower-center is of uncertain natural vs. cleared origin and does not drive the grade. No field verification or absolute dating claimed.",
+        "img": "img/finds/TI-B84A-005.jpg",
+        "source": "ArcGIS World_Imagery z=17"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.571869,
+          33.151349
+        ]
+      },
+      "properties": {
+        "id": "TI-B84B-001",
+        "batch": "B84B",
+        "grade": "A",
+        "gradeRank": 2,
+        "category": "Cellular/Honeycomb Basalt Compound",
+        "name": "Al-Safa Northeast Honeycomb Compound & Wall Complex",
+        "region": "Southern Syria / Al-Safa North–Tulul al-Safa Volcanic Field",
+        "lat": 33.151349,
+        "lon": 37.571869,
+        "status": "Z=17 VERIFIED FIND",
+        "zoom": 17,
+        "cvScore": 50.84,
+        "scale": "~512m × 512m (1.00 m/px)",
+        "summary": "Multi-component basalt enclosure system featuring a dense cellular/honeycomb cluster (~70m across), secondary circular compound, and connecting dry-stone perimeter walls bordering a pale silt pan.",
+        "notes": "Z=17 optical imagery shows a high-contrast dense cluster of 15+ tightly packed rounded dry-stone cells (~70m span) in the lower-left quadrant, a second multi-cell circular cluster (~60m) in the mid-left, a chain of smaller ring enclosures linked by a continuous meandering dry-stone wall, and an isolated ~25m circular ring enclosure along the northern basalt rim overlooking a bright white silt pan. Morphology indicates anthropogenic dry-stone construction; no field verification or absolute dating is claimed.",
+        "img": "img/finds/TI-B84B-001.jpg",
+        "source": "ArcGIS World_Imagery z=17"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.874237,
+          32.910721
+        ]
+      },
+      "properties": {
+        "id": "TI-B84B-002",
+        "batch": "B84B",
+        "grade": "A-",
+        "gradeRank": 3,
+        "category": "Cellular/Honeycomb Basalt Compound",
+        "name": "Western Al-Safa Multi-Cell Basalt Ridge Compound",
+        "region": "Southern Syria / Al-Safa North–Tulul al-Safa Volcanic Field",
+        "lat": 32.910721,
+        "lon": 36.874237,
+        "status": "Z=17 VERIFIED FIND",
+        "zoom": 17,
+        "cvScore": 52.92,
+        "scale": "~513m × 513m (1.00 m/px)",
+        "summary": "Crisp subdivided polygonal basalt compound flanked by 4–5 adjoining circular stone ring rooms set against a dark volcanic ridge.",
+        "notes": "Z=17 optical imagery reveals a sharp, subdivided sub-rectangular/polygonal dry-stone enclosure (~35m long) in the upper-right quadrant, flanked by at least 4–5 distinct circular/oval stone ring chambers (~12–20m diameter) nestled along the basalt slope. No modern paved roads, irrigated fields, or pylons are visible within the crop. Morphology only; no field verification or absolute dating is claimed.",
+        "img": "img/finds/TI-B84B-002.jpg",
+        "source": "ArcGIS World_Imagery z=17"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.218933,
+          33.421126
+        ]
+      },
+      "properties": {
+        "id": "TI-B84B-003",
+        "batch": "B84B",
+        "grade": "B+",
+        "gradeRank": 4,
+        "category": "Ring Enclosure",
+        "name": "Northern Al-Safa Circular Silt-Pan Ring Enclosure",
+        "region": "Southern Syria / Al-Safa North–Tulul al-Safa Volcanic Field",
+        "lat": 33.421126,
+        "lon": 37.218933,
+        "status": "Z=17 VERIFIED FIND",
+        "zoom": 17,
+        "cvScore": 54.97,
+        "scale": "~510m × 510m (1.00 m/px)",
+        "summary": "Solitary ~60m high-contrast circular dry-stone ring enclosure situated cleanly on an open pale silt flat.",
+        "notes": "Z=17 optical imagery displays a crisp, nearly circular dark-stone perimeter wall (~60m diameter) with strong contrast against the pale silt surface in the upper-right quadrant, including slightly thickened or segmented arcs along the southern margin. Graded conservatively as a secondary single-ring enclosure lacking attached radial spokes or cellular chambers. Morphology only; no field verification or absolute dating is claimed.",
+        "img": "img/finds/TI-B84B-003.jpg",
+        "source": "ArcGIS World_Imagery z=17"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.974487,
+          32.928013
+        ]
+      },
+      "properties": {
+        "id": "TI-B84B-004",
+        "batch": "B84B",
+        "grade": "B+",
+        "gradeRank": 4,
+        "category": "Cellular/Honeycomb Basalt Compound",
+        "name": "Southwest Al-Safa Compact Cellular Enclosure Cluster",
+        "region": "Southern Syria / Al-Safa North–Tulul al-Safa Volcanic Field",
+        "lat": 32.928013,
+        "lon": 36.974487,
+        "status": "Z=17 VERIFIED FIND",
+        "zoom": 17,
+        "cvScore": 60.38,
+        "scale": "~513m × 513m (1.00 m/px)",
+        "summary": "Compact ~45m × 35m cluster of ~6 adjoining polygonal/rounded dry-stone cells nestled in a shallow basin on dark basalt.",
+        "notes": "Z=17 optical imagery shows a distinct, tightly packed cluster of ~6 contiguous polygonal and oval dry-stone cells (~45m × 35m total footprint) in the right-middle quadrant within a slightly greener shallow depression bordered by dark basalt ridges, with small outlier ring features immediately east. Morphology only; no field verification or absolute dating is claimed.",
+        "img": "img/finds/TI-B84B-004.jpg",
+        "source": "ArcGIS World_Imagery z=17"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.174988,
+          33.139851
+        ]
+      },
+      "properties": {
+        "id": "TI-B84B-005",
+        "batch": "B84B",
+        "grade": "B",
+        "gradeRank": 5,
+        "category": "Cellular/Honeycomb Basalt Compound",
+        "name": "Central Al-Safa Marginal Cellular Cluster & Ring Wall",
+        "region": "Southern Syria / Al-Safa North–Tulul al-Safa Volcanic Field",
+        "lat": 33.139851,
+        "lon": 37.174988,
+        "status": "Z=17 VERIFIED FIND",
+        "zoom": 17,
+        "cvScore": 62.46,
+        "scale": "~512m × 512m (1.00 m/px)",
+        "summary": "Small cluster of 4–5 adjoining oval/circular dry-stone cells near the southeast edge paired with a sharp ~15m marginal ring enclosure.",
+        "notes": "Z=17 optical imagery shows 4–5 clustered circular/oval dry-stone cells (~12–20m each) near the lower-right margin and a crisp ~15m sub-rectangular/circular stone enclosure along the mid-right silt contact. Graded conservatively due to smaller footprint and partial framing near the crop edge. Morphology only; no field verification or absolute dating is claimed.",
+        "img": "img/finds/TI-B84B-005.jpg",
+        "source": "ArcGIS World_Imagery z=17"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.183228,
+          33.180089
+        ]
+      },
+      "properties": {
+        "id": "TI-B84B-006",
+        "batch": "B84B",
+        "grade": "B-",
+        "gradeRank": 6,
+        "category": "Ring Cairns / Small Enclosures",
+        "name": "North-Central Al-Safa Dispersed Ring Cairn Group",
+        "region": "Southern Syria / Al-Safa North–Tulul al-Safa Volcanic Field",
+        "lat": 33.180089,
+        "lon": 37.183228,
+        "status": "Z=17 VERIFIED FIND",
+        "zoom": 17,
+        "cvScore": 63.11,
+        "scale": "~512m × 512m (1.00 m/px)",
+        "summary": "Group of 3–4 small (~12–18m) crisp circular dark-stone ring features positioned along pale silt margins.",
+        "notes": "Z=17 optical imagery shows several small, sharp circular dark-stone rings (~12–18m diameter) distributed along the margins of pale silt flats in the upper-right and lower-right quadrants. Graded conservatively due to small individual scale and lack of connecting wall systems. Morphology only; no field verification or absolute dating is claimed.",
+        "img": "img/finds/TI-B84B-006.jpg",
+        "source": "ArcGIS World_Imagery z=17"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.026428,
+          31.723495
+        ]
+      },
+      "properties": {
+        "id": "TI-B84C-001",
+        "batch": "B84C",
+        "grade": "A+",
+        "gradeRank": 1,
+        "category": "Desert Kite / Honeycomb Compound",
+        "name": "Harrat al-Harrah North Dual Kite & Honeycomb Compound",
+        "region": "Northern Saudi Arabia / Harrat al-Harrah North (Turaif–Al-Qurayyat)",
+        "lat": 31.723495,
+        "lon": 38.026428,
+        "status": "Z=17 VERIFIED FIND",
+        "zoom": 17,
+        "cvScore": 61.82,
+        "scale": "~1040 m x 1040 m (z=17, 4x4 mosaic)",
+        "summary": "Textbook polygonal star-shaped desert kite with converging east-trending guiding walls paired across a wadi with a cellular basalt compound.",
+        "notes": "Observed morphology only: eastern quadrant shows a crisp polygonal stone-walled enclosure (~160–200 m across) with indented corner cells/points and two long converging linear guiding walls extending eastward across the pale silt slope. Across the northeast-trending dry wadi channel to the northwest sits a compact cellular/honeycomb cluster of ~12–15 interconnected sub-circular stone-walled chambers on darker basalt. No modern structures or paved roads visible inside the frame.",
+        "img": "img/finds/TI-B84C-001.jpg",
+        "source": "ArcGIS World_Imagery z=17"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.419434,
+          31.807561
+        ]
+      },
+      "properties": {
+        "id": "TI-B84C-002",
+        "batch": "B84C",
+        "grade": "A",
+        "gradeRank": 2,
+        "category": "Wheel Enclosure / Cellular Compound",
+        "name": "Al-Qurayyat Margin Spoked Wheel & Cellular Enclosure Pair",
+        "region": "Northern Saudi Arabia / Harrat al-Harrah North (Turaif–Al-Qurayyat)",
+        "lat": 31.807561,
+        "lon": 37.419434,
+        "status": "Z=17 VERIFIED FIND",
+        "zoom": 17,
+        "cvScore": 65.59,
+        "scale": "~1039 m x 1039 m (z=17, 4x4 mosaic)",
+        "summary": "Crisp partitioned stone wheel enclosure with radial interior cells and satellite cairns, accompanied by a second multi-cell enclosure on the eastern rim.",
+        "notes": "Observed morphology only: west-center dark basalt bench displays a clearly defined sub-circular partitioned wheel enclosure (~70–90 m across) subdivided into four to five interior cells, flanked by smaller satellite stone rings and ovoid outlines. Near the far eastern margin above a curving drainage rim lies a second compact multi-chambered cellular/cloverleaf stone enclosure. Distant faint track crosses the eastern side; monuments appear undisturbed.",
+        "img": "img/finds/TI-B84C-002.jpg",
+        "source": "ArcGIS World_Imagery z=17"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.130798,
+          31.728167
+        ]
+      },
+      "properties": {
+        "id": "TI-B84C-003",
+        "batch": "B84C",
+        "grade": "B+",
+        "gradeRank": 4,
+        "category": "Ring Cairns / Cellular Cluster",
+        "name": "Turaif Basin Ring-Cairn & Cellular Stone Cluster",
+        "region": "Northern Saudi Arabia / Harrat al-Harrah North (Turaif–Al-Qurayyat)",
+        "lat": 31.728167,
+        "lon": 38.130798,
+        "status": "Z=17 VERIFIED FIND",
+        "zoom": 17,
+        "cvScore": 60.98,
+        "scale": "~1040 m x 1040 m (z=17, 4x4 mosaic)",
+        "summary": "Dispersed cluster of ~15–20 small circular stone rings and sub-circular walled cells along a basalt ridge west of a dry mudpan.",
+        "notes": "Observed morphology only: mid-right basalt ridge immediately west of an elongated pale silt depression contains roughly 15–20 distinct circular and ovoid dry-stone ring structures and small clustered cells spread across ~200–250 m. Surrounding terrain shows natural basalt ridges and faint erosion rills with no modern structures, farms, or paved roads.",
+        "img": "img/finds/TI-B84C-003.jpg",
+        "source": "ArcGIS World_Imagery z=17"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.062134,
+          31.732839
+        ]
+      },
+      "properties": {
+        "id": "TI-B84C-004",
+        "batch": "B84C",
+        "grade": "B-",
+        "gradeRank": 6,
+        "category": "Cellular / Honeycomb Compound",
+        "name": "Harrat al-Harrah Wadi-Bend Cellular Compound",
+        "region": "Northern Saudi Arabia / Harrat al-Harrah North (Turaif–Al-Qurayyat)",
+        "lat": 31.732839,
+        "lon": 38.062134,
+        "status": "Z=17 VERIFIED FIND",
+        "zoom": 17,
+        "cvScore": 46.77,
+        "scale": "~1040 m x 1040 m (z=17, 4x4 mosaic)",
+        "summary": "Compact multi-cell stone enclosure tucked along the inner bend of a north-south dry wadi in the lower-right frame.",
+        "notes": "Observed morphology only: lower-right corner along the western edge of a north-south wadi bend reveals a compact cluster of ~7–9 interconnected rounded stone-walled cells (~60–80 m across) with dark walls contrasting against lighter infill. Graded conservatively due to edge framing and a faint narrow linear track traversing the frame northwest to southeast.",
+        "img": "img/finds/TI-B84C-004.jpg",
         "source": "ArcGIS World_Imagery z=17"
       }
     }
