@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <kml xmlns="http://www.opengis.net/kml/2.2">
   <Document>
-    <name>Terra Incognita v12.2 — Graded Finds (Batches 1–64, 3,680 Sectors)</name>
+    <name>Terra Incognita v12.3 — Graded Finds (Batches 1–65, 3,740 Sectors)</name>
     <Placemark>
       <name>[A+] TI-B14A-001 — Burqu NW Qa&#x27;a Shoreline Multi-Cellular Basalt Jellyfish &amp; Enclosure Complex</name>
       <description><![CDATA[<b>Category:</b> Prehistoric Archaeology<br/><b>Region:</b> Black Desert (Harrat al-Sham), Jordan<br/><b>Scale:</b> ~350 m complex (twin ~45–60 m jellyfish rings) · 660 m ASL · 2.6° · &gt;10 km wild · S2<br/><b>Notes:</b> v7.2 S2-guided Basalt-Ring hit verified at z=17 and z=18 (0.50 m/px) &amp; ESA Sentinel-2 persistent: Dense ~350 m shoreline complex along a dark basalt promontory overlooking a pale qa&#x27;a mudflat with twin textbook petal-ringed (&#x27;jellyfish&#x27;) cellular enclosures (~45–60 m), crescentic rooms, and rectilinear compounds. Zero web/APAAME/EAMENA hits.]]></description>
@@ -371,6 +371,11 @@
       <name>[B+] TI-B64C-003 — Awash East Basalt Terrace Weathered Circular Dry-Stone Enclosure Cluster</name>
       <description><![CDATA[<b>Category:</b> Prehistoric Archaeology<br/><b>Region:</b> Afar–Awash–Abhé Basin, Ethiopia<br/><b>Scale:</b> 4–5 circular/ovoid rings (~8–22 m) · 433.3 m ASL · 3.3° · &gt;5.0 km wild · z=18<br/><b>Notes:</b> v9.5 discovery (AAA-AWS-01 CAND-11, v9.5 Score 126.09): Weathered cluster of 4–5 circular/ovoid dry-stone enclosures (~8–22 m across) with dark basalt perimeter walls and pale cleared interiors north/NW of crosshair on a gentle terrace; faint braided footpaths nearby (slope 3.3°, ASL 433.3 m, TPI -4.16 m, Wild &gt;5.0 km, z=18 verified).]]></description>
       <Point><coordinates>41.04063,10.675622,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[B+] TI-B65A-001 — Teru East Basalt Plain Bench Multi-Cell Dry-Stone Enclosure Complex</name>
+      <description><![CDATA[<b>Category:</b> Prehistoric Archaeology<br/><b>Region:</b> Afar–Tendaho, Ethiopia<br/><b>Scale:</b> Multi-cell enclosures (~15–18 m + ~7 m rings) · 704.1 m ASL · 1.2° · &gt;5.0 km wild · z=18<br/><b>Notes:</b> v9.5 discovery (ATG-NC-03 CAND-10, v9.5 Score 96.84): Weathered multi-cell polygonal/circular dry-stone enclosures on dark SE/E basalt bench (~15–18 m + ~7 m rings and additional NE bench rings) plus scattered small stone-ring/cairn features on central flat (slope 1.2°, TPI +8.57 m, ASL 704.1 m, Wild &gt;5.0 km, z=18 verified). Caveat: one crisp ~20 m oval enclosure on the NE sandy shelf may be recent or reused pastoralist construction.]]></description>
+      <Point><coordinates>40.924587,12.475632,0</coordinates></Point>
     </Placemark>
   </Document>
 </kml>

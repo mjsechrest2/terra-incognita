@@ -1777,6 +1777,30 @@
         "scale": "4–5 circular/ovoid rings (~8–22 m) · 433.3 m ASL · 3.3° · >5.0 km wild · z=18",
         "notes": "v9.5 discovery (AAA-AWS-01 CAND-11, v9.5 Score 126.09): Weathered cluster of 4–5 circular/ovoid dry-stone enclosures (~8–22 m across) with dark basalt perimeter walls and pale cleared interiors north/NW of crosshair on a gentle terrace; faint braided footpaths nearby (slope 3.3°, ASL 433.3 m, TPI -4.16 m, Wild >5.0 km, z=18 verified)."
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          40.924587,
+          12.475632
+        ]
+      },
+      "properties": {
+        "id": "TI-B65A-001",
+        "batch": "B65A",
+        "grade": "B+",
+        "gradeRank": 4,
+        "category": "Prehistoric Archaeology",
+        "name": "Teru East Basalt Plain Bench Multi-Cell Dry-Stone Enclosure Complex",
+        "region": "Afar–Tendaho, Ethiopia",
+        "status": "Z=18 VERIFIED BENCH ENCLOSURES",
+        "zoom": 18,
+        "cvScore": 159.78,
+        "scale": "Multi-cell enclosures (~15–18 m + ~7 m rings) · 704.1 m ASL · 1.2° · >5.0 km wild · z=18",
+        "notes": "v9.5 discovery (ATG-NC-03 CAND-10, v9.5 Score 96.84): Weathered multi-cell polygonal/circular dry-stone enclosures on dark SE/E basalt bench (~15–18 m + ~7 m rings and additional NE bench rings) plus scattered small stone-ring/cairn features on central flat (slope 1.2°, TPI +8.57 m, ASL 704.1 m, Wild >5.0 km, z=18 verified). Caveat: one crisp ~20 m oval enclosure on the NE sandy shelf may be recent or reused pastoralist construction."
+      }
     }
   ]
 }
