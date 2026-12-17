@@ -992,5 +992,41 @@
     <description>B- | Linear Wall &amp; Ring Cairn | Central Saudi Arabia / Harrat Khaybar North-Ithnayn | Narrow dark dry-stone wall following a basalt/silt-pan margin with a small circular/oval ring cairn adjacent to a track in the lower left. Lower grade due to modest contrast and nearby modern vehicle disturbance.</description>
     <Point><coordinates>40.40092,25.96742,0</coordinates></Point>
   </Placemark>
+  <Placemark>
+    <name>TI-B83B-001 (A) — Braided Wadi Multi-Enclosure Basalt Complex</name>
+    <description>Grade: A | Region: South Syria–NE Jordan / Harrat al-Shaam Basalt Plateau | ~380 m complex (individual enclosures 15–50 m)
+Observed at z=17 as &gt;8 distinct dark-walled dry-stone cellular compounds and circular enclosures contrasting sharply against the dark basalt terrace overlooking a broad pale braided drainage corridor, including a multi-chambered ~45 m compound at the south-southwest margin, a paired concentric/double-ring enclosure mid-west, a linear string of cleared cells along the northwest rim, and additional walled rings on the opposite eastern bank. No modern paved roads, structures, or agricultural plots visible in the frame. Morphology consistent with ancient pastoral/habitation enclosure clusters; no field verification or absolute dating claimed.</description>
+    <Point><coordinates>37.83966,32.58848,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>TI-B83B-002 (A-) — Twin Cellular Basalt Compound Enclosures</name>
+    <description>Grade: A- | Region: South Syria–NE Jordan / Harrat al-Shaam Basalt Plateau | ~40–50 m per compound (~140 m span)
+Observed at z=17 as an upper-center multi-celled stone compound (~45–50 m across, 6+ internal chambers) and a center-right trefoil/three-lobed cellular enclosure (~40 m across) defined by sharp dark basalt walls enclosing pale cleared sediment floors. Surroundings are undisturbed basalt flow and sediment pans with no modern roads or structures. Morphology only; no field verification or absolute dating claimed.</description>
+    <Point><coordinates>37.80121,32.22355,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>TI-B83B-003 (A-) — Wadi-Flank Paired Cellular Stone Enclosures</name>
+    <description>Grade: A- | Region: South Syria–NE Jordan / Harrat al-Shaam Basalt Plateau | ~35–40 m per enclosure
+Observed at z=17 as a crisp 4-cell sub-triangular basalt enclosure (~35 m) on the northwest wadi bank with a faint curvilinear stone line extending northward into dark basalt, paired with a 5-cell rosette/lobed enclosure (~40 m) to the southwest on the same margin, plus a smaller partial cellular cluster at the far southeast edge. Minimal disturbance outside faint desert track lines. Morphology only; no field verification or absolute dating claimed.</description>
+    <Point><coordinates>37.67727,32.64371,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>TI-B83B-004 (B+) — Circular Ring Enclosure &amp; Compound Cluster</name>
+    <description>Grade: B+ | Region: South Syria–NE Jordan / Harrat al-Shaam Basalt Plateau | ~40 m circular ring (~160 m cluster span)
+Observed at z=17 in the northern half of the crop: a nearly circular ~40 m perimeter ring outline with a subtle interior feature (top-center), a ~45 m bright-floored irregular walled enclosure directly west-southwest of it, and a cluster of smaller stone-walled rings/lobed cairns immediately east-southeast. Moderate local contrast with slight atmospheric haze; no modern infrastructure visible. Morphology only; no field verification or absolute dating claimed.</description>
+    <Point><coordinates>37.48535,32.13812,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>TI-B83B-005 (B) — Linear-Aligned Multi-Cell Enclosure &amp; Ring Cairns</name>
+    <description>Grade: B | Region: South Syria–NE Jordan / Harrat al-Shaam Basalt Plateau | ~35–40 m compound; ~12 m ring cairn
+Observed at z=17 as a crisp 3-cell sub-linear basalt enclosure (~35–40 m long) positioned immediately west of a straight ~180 m north-south dark trench/dyke/wall alignment, plus a distinct circular stone ring (~12 m diameter) to the southwest and smaller satellite rings along the ridge. Note faint parallel north-south grading/tillage striations across parts of the eastern plain; enclosure itself appears preserved and weathered. Morphology only; no field verification or absolute dating claimed.</description>
+    <Point><coordinates>37.22168,32.39127,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>TI-B83B-006 (B-) — Isolated Ovoid Enclosure &amp; Linear Basalt Alignments</name>
+    <description>Grade: B- | Region: South Syria–NE Jordan / Harrat al-Shaam Basalt Plateau | ~20 m ovoid enclosure
+Observed at z=17 as a distinct ~20 m ovoid stone-walled enclosure on a pale sediment margin in the east-northeast quadrant, surrounded by intersecting straight linear dark-to-pale alignments across the basalt flow (ambiguous whether weathered dry-stone walls/kite arms or older compacted tracks). Conservative B- grade reflects modest enclosure scale and linear-feature ambiguity. Morphology only; no field verification or absolute dating claimed.</description>
+    <Point><coordinates>37.23267,32.19392,0</coordinates></Point>
+  </Placemark>
 </Document>
 </kml>
