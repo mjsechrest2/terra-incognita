@@ -772,5 +772,10 @@
       <description>[B-]  (Southern Afar / Awash–Metehara Basalt Fields (8.80°N–10.00°N, 39.80°E–41.00°E))</description>
       <Point><coordinates>40.900909,9.705356,0</coordinates></Point>
     </Placemark>
-  </Document>
+    <Placemark>
+    <name>TI-B78B-001 [A] — Harrat Khaybar–Ithnayn Pendant Tomb Alignment</name>
+    <description>Keyhole / Pendant Tomb Cluster | Central Saudi Arabia / Harrat Khaybar–Ithnayn Volcanic Margin (25.40°N–26.60°N, 39.70°E–40.90°E) | Textbook Neolithic/Bronze Age dry-stone funerary alignment on a basalt margin terrace above a wadi channel: two parallel concentric-ring keyhole pendant tombs with straight NW–SE stone tails, a third flanking pendant tomb to the east, adjacent dumbbell/cairn tombs, and satellite ringed cairns. Graded A (strict) due to minor modern rectangular enclosures/tracks uphill in the wider sector.</description>
+    <Point><coordinates>40.374722,25.662788,0</coordinates></Point>
+  </Placemark>
+</Document>
 </kml>
