@@ -1993,6 +1993,222 @@
         "scale": "~14 m east ovoid ring + ~12 m north ring · 699.0 m ASL · 3.4° · >5.0 km wild · z=18",
         "notes": "v9.5 discovery (AFD-N-03 CAND-05, v9.5 Score 176.79, 23.49 km from TI-B67A-001): Eastern freestanding ovoid/circular dry-stone ring (~14 m) paired with a second ~12 m northern ring (13.303931, 40.991074) perched inside a remote volcanic crater bench (ASL 699.0 m, Slope 3.4°, TPI -13.21 m, Wild >5.0 km; z=18 verified)."
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          41.1809,
+          10.83645
+        ]
+      },
+      "properties": {
+        "id": "TI-B69A-001",
+        "batch": "B69A",
+        "grade": "A-",
+        "gradeRank": 3,
+        "category": "Prehistoric Archaeology",
+        "name": "Gewane–Afar Basin Dispersed Basalt Enclosure Cluster",
+        "region": "Gewane–Afar Basin, Ethiopia",
+        "status": "Z=18 VERIFIED ENCLOSURE CLUSTER",
+        "zoom": 18,
+        "cvScore": 218.1,
+        "scale": "6+ circular/cellular basalt rings (~10–25 m each) · 477.8 m ASL · 1.8° · >5.0 km wild · z=18",
+        "notes": "v9.5 discovery (ADAA-16 CAND-04, Gewane–Afar Basin): Dispersed cluster of 6+ weathered circular/cellular basalt dry-stone enclosures (~10–25 m each) on gentle basalt plateau (slope 1.8°, TPI +3.68 m, ASL 477.8 m, Wild >5.0 km; z=18 verified). [raw score 218.1, v9.5 score 125.31]"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          41.75617,
+          11.35518
+        ]
+      },
+      "properties": {
+        "id": "TI-B69A-002",
+        "batch": "B69A",
+        "grade": "A-",
+        "gradeRank": 3,
+        "category": "Prehistoric Archaeology",
+        "name": "Dikhil–Abbe Basin Conjoined Multi-Cell Dry-Stone Complex",
+        "region": "Dikhil–Abbe Basin, Djibouti–Ethiopia Border",
+        "status": "Z=18 VERIFIED MULTI-CELL COMPLEX",
+        "zoom": 18,
+        "cvScore": 201.49,
+        "scale": "4–5 conjoined cells (~70 m N–S) + outlying ESE ring · 469.5 m ASL · 2.8° · >5.0 km wild · z=18",
+        "notes": "v9.5 discovery (ADAA-25 CAND-06, Dikhil–Abbe Basin): Conjoined 4–5 cell circular/oval dry-stone enclosure complex (~70 m N–S span) on basalt bench north of dry wash, with outlying ring ESE (~11.35472, 41.75718; slope 2.8°, ASL 469.5 m, Wild >5.0 km; z=18 verified). [raw score 201.49, v9.5 score 123.21]"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          43.12392,
+          10.26109
+        ]
+      },
+      "properties": {
+        "id": "TI-B69A-003",
+        "batch": "B69A",
+        "grade": "B+",
+        "gradeRank": 4,
+        "category": "Prehistoric Archaeology",
+        "name": "East Aysha–Borama Terrace-Rim Circular Dry-Stone Ring",
+        "region": "East Aysha–Borama, Ethiopia–Somaliland Border",
+        "status": "Z=18 VERIFIED RING ENCLOSURE",
+        "zoom": 18,
+        "cvScore": 226.62,
+        "scale": "~24 m circular dry-stone ring · 1,266.8 m ASL · 7.1° · >5.0 km wild · z=18",
+        "notes": "v9.5 discovery (ADAA-15 CAND-02, East Aysha–Borama): Isolated ~24 m circular dry-stone ring enclosure on terrace rim south of dry wadi (slope 7.1°, ASL 1,266.8 m, Wild >5.0 km, no nearby tracks; z=18 verified). [raw score 226.62, v9.5 score 139.86]"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          41.572657,
+          11.735934
+        ]
+      },
+      "properties": {
+        "id": "TI-B69B-001",
+        "batch": "B69B",
+        "grade": "A-",
+        "gradeRank": 3,
+        "category": "Prehistoric Archaeology",
+        "name": "Tendaho–Teru Basalt Terrace Dark-Walled Enclosure Cluster",
+        "region": "Tendaho–Teru, Afar, Ethiopia",
+        "status": "Z=18 VERIFIED ENCLOSURE CLUSTER",
+        "zoom": 18,
+        "cvScore": 258.85,
+        "scale": "5–6 dark-walled circular/sub-triangular rings (~8–15 m each) · 360.8 m ASL · 4.3° · 4.75 km wild · z=18",
+        "notes": "v9.5 discovery (TND-D-04 CAND-04, Tendaho–Teru): Cluster of 5–6 crisp dark-walled circular/sub-triangular dry-stone enclosures (~8–15 m diameter each) with cleared pale silt interiors on dark basalt terrace (360.8 m ASL, slope 4.3°, Wild 4.75 km; z=18 verified). [raw score 258.85, v9.5 score 187.2]"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          40.155078,
+          12.438337
+        ]
+      },
+      "properties": {
+        "id": "TI-B69B-002",
+        "batch": "B69B",
+        "grade": "B+",
+        "gradeRank": 4,
+        "category": "Prehistoric Archaeology",
+        "name": "Teru Sandy Terrace Twin Dry-Stone Enclosure Cluster",
+        "region": "Teru, Afar, Ethiopia",
+        "status": "Z=18 VERIFIED TWIN ENCLOSURE",
+        "zoom": 18,
+        "cvScore": 184.58,
+        "scale": "~10 m primary + ~7 m eastern ring + minor cairns · 691.7 m ASL · 4.0° · >5.0 km wild · z=18",
+        "notes": "v9.5 discovery (TER-D-01 CAND-11, Teru): Twin circular/sub-square dry-stone enclosure cluster (~10 m primary ring + ~7 m eastern ring, minor cairns) on pale sandy terrace below dark basalt hill (691.7 m ASL, slope 4.0°, Wild >5.0 km; z=18 verified). [raw score 184.58, v9.5 score 107.25]"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          40.802249,
+          9.968944
+        ]
+      },
+      "properties": {
+        "id": "TI-B69C-001",
+        "batch": "B69C",
+        "grade": "A-",
+        "gradeRank": 3,
+        "category": "Prehistoric Archaeology",
+        "name": "Middle Awash Rift Weathered Basalt Terrace Ring Enclosure",
+        "region": "Middle Awash Rift, Ethiopia",
+        "status": "Z=18 VERIFIED RING ENCLOSURE",
+        "zoom": 18,
+        "cvScore": 166.15,
+        "scale": "~24 m circular stone-course enclosure · slope 3.9° · TPI -2.13 m · >5.0 km wild · z=18",
+        "notes": "v9.5 discovery (HRT-M-04 CAND-11, Middle Awash Rift): Weathered circular dry-stone enclosure (~24 m diameter) with thick ruined stone-course perimeter wall (partially breached NE) and uniform pale interior on remote basalt terrace (Wild >5.0 km, slope 3.9°, TPI -2.13 m; z=18 verified). [raw score 166.15, v9.5 score 109.37]"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          40.354131,
+          9.352643
+        ]
+      },
+      "properties": {
+        "id": "TI-B69C-002",
+        "batch": "B69C",
+        "grade": "B",
+        "gradeRank": 5,
+        "category": "Prehistoric Archaeology",
+        "name": "Middle Awash Rift Isolated Continuous-Wall Ring Enclosure",
+        "region": "Middle Awash Rift, Ethiopia",
+        "status": "Z=18 VERIFIED RING ENCLOSURE",
+        "zoom": 18,
+        "cvScore": 193.06,
+        "scale": "~18 m circular dry-stone ring · slope 2.4° · TPI -4.29 m · >5.0 km wild · z=18",
+        "notes": "v9.5 discovery (DFN-M-03 CAND-07, Middle Awash Rift): Isolated weathered circular dry-stone enclosure (~18 m diameter) with continuous dark perimeter wall and flat pale interior (Wild >5.0 km, slope 2.4°, TPI -4.29 m; z=18 verified). [raw score 193.06, v9.5 score 107.72]"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          40.235694,
+          12.295098
+        ]
+      },
+      "properties": {
+        "id": "TI-B69D-001",
+        "batch": "B69D",
+        "grade": "B",
+        "gradeRank": 5,
+        "category": "Prehistoric Archaeology",
+        "name": "Raya–Korem South Margin Paired Wadi-Rim Dry-Stone Rings",
+        "region": "Raya–Korem South Margin, Ethiopia",
+        "status": "Z=18 VERIFIED RING PAIR",
+        "zoom": 18,
+        "cvScore": 167.71,
+        "scale": "~7 m east ring + ~4 m west ring · 684.0 m ASL · 1.4° · 2.85 km wild · z=18",
+        "notes": "v9.5 discovery (TGR-S-05 CAND-15, Raya–Korem South Margin): Paired circular/oval dry-stone rings overlooking wadi rim on flat arid bench (east ring ~7 m at 12.295092, 40.235721; west ring ~4 m at 12.295108, 40.235646; slope 1.4°, 684.0 m ASL, Wild 2.85 km; z=18 verified). [raw score 167.71, v9.5 score 121.2]"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.006587,
+          31.841671
+        ]
+      },
+      "properties": {
+        "id": "TI-B69F-001",
+        "batch": "B69F",
+        "grade": "A-",
+        "gradeRank": 3,
+        "category": "Prehistoric Archaeology",
+        "name": "South Azraq–Wisad Rim Basalt Ring Enclosure Cluster",
+        "region": "South Azraq–Wisad Rim, Harrat al-Sham, Jordan",
+        "status": "Z=18 VERIFIED ENCLOSURE CLUSTER",
+        "zoom": 18,
+        "cvScore": 178.22,
+        "scale": "~10+ circular/ovoid basalt rings (~8–22 m) · 656.7 m ASL · 3.8° · >5.0 km wild · z=18",
+        "notes": "v9.5 discovery (HS69-R05 CAND-06, South Azraq–Wisad Rim): Tight cluster of ~10+ dark-walled circular/ovoid dry-stone basalt ring enclosures (~8–22 m) spanning flat silt corridor between darker basalt benches (656.7 m ASL, slope 3.8°, TPI -5.83 m, Wild >5.0 km, 16.16 km SE of TI-B18A-001; z=18 verified). [raw score 178.22, v9.5 score 127.8]"
+      }
     }
   ]
 }

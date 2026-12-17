@@ -1,13 +1,27 @@
-# Terra Incognita (v12.6) — Multi-Sensor Global Anomaly & Archaeological Discovery Portal
+# Terra Incognita (v12.7) — Multi-Sensor Global Anomaly & Archaeological Discovery Portal
 
 **Live Portal:** https://mjsechrest2.github.io/terra-incognita/
 
 Terra Incognita is an autonomous 6-channel orbital forensic discovery engine and interactive WebGIS/3D terrain portal scanning uncharted arid, volcanic, karst, and high-altitude frontier sectors worldwide.
 
-## Cumulative Audit Totals (v12.6 — Batches 1–68)
-- **Global Coverage:** **4,100** frontier sectors | **306,646** fused multi-sensor tiles (`199,603` ArcGIS World_Imagery optical `z=16–17` + `34,134` AWS Terrarium DEM `z=14` + `69,657` ArcGIS World_Transportation CivMask `z=14` + `3,252` ESA Sentinel-2 Cloudless `z=13`; plus `+342` separate `z=18` verification tiles in Batch 67)
-- **Graded Registry:** **2,400** visually audited candidates -> **82 active graded finds** (`54` Top Showcase `A+`–`A-`: `10` A+, `15` A, `29` A-; `28` Secondary `B+`–`B-`: `21` B+, `5` B, `2` B-) + **1 Calibration Control (`D`)** + **2,314 documented rejections** (**96.4% cumulative rigor**)
-- **GeoJSON / KML Archive (`terra_incognita_finds.{geojson,kml}`):** **83 records** (`82` active graded finds: `10` A+, `15` A, `29` A-, `21` B+, `5` B, `2` B- + `1` Calibration Control `D`).
+## Cumulative Audit Totals (v12.7 — Batches 1–69)
+- **Global Coverage:** **4,340** frontier sectors | **326,654** fused multi-sensor tiles (`211,361` ArcGIS World_Imagery optical `z=16–17` + `36,294` AWS Terrarium DEM `z=14` + `75,657` ArcGIS World_Transportation CivMask `z=14` + `3,342` ESA Sentinel-2 Cloudless `z=13`; plus `+810` separate `z=18` verification checks in Mega-Batch 69)
+- **Graded Registry:** **2,490** visually audited candidates -> **91 active graded finds** (`59` Top Showcase `A+`–`A-`: `10` A+, `15` A, `34` A-; `32` Secondary `B+`–`B-`: `23` B+, `7` B, `2` B-) + **1 Calibration Control (`D`)** + **2,395 documented rejections** (**96.2% cumulative rigor**)
+- **GeoJSON / KML Archive (`terra_incognita_finds.{geojson,kml}`):** **92 records** (`91` active graded finds: `10` A+, `15` A, `34` A-, `23` B+, `7` B, `2` B- + `1` Calibration Control `D`).
+
+## Mega-Batch 69 Summary (69A–69F — 9 Retained Finds)
+- **240 sectors**, **20,008 fused tiles** (`11,758` opt incl. `2` cloud-gated in 69A + `2,160` DEM + `6,000` CivMask + `90` S2) + **810 separate `z=18` verification checks**.
+- **v9.5 Detector Filtering:** `123,140` `canopy_exg` & `23,980` `track_anisotropy` gated across 69A–69F (`2,993` `qaa_silt_gated` in 69F).
+- **Audit Outcome:** **90 audited → 9 retained, 81 rejected (90.0% batch rigor)**:
+  - **`TI-B69A-001` (`A-`, Top Showcase):** `10.836450, 41.180900` — Sector `ADAA-16` (`CAND-04`), Gewane–Afar Basin. Dispersed cluster of 6+ weathered circular/cellular basalt dry-stone enclosures (~10–25 m each) on gentle basalt plateau (`slope 1.8°`, `TPI +3.68 m`, `ASL 477.8 m`, `Wild >5.0 km`).
+  - **`TI-B69A-002` (`A-`, Top Showcase):** `11.355180, 41.756170` — Sector `ADAA-25` (`CAND-06`), Dikhil–Abbe Basin. Conjoined 4–5 cell circular/oval dry-stone enclosure complex (~70 m N–S span) with outlying ESE ring (`~11.35472, 41.75718`, `slope 2.8°`, `ASL 469.5 m`, `Wild >5.0 km`).
+  - **`TI-B69A-003` (`B+`, Secondary):** `10.261090, 43.123920` — Sector `ADAA-15` (`CAND-02`), East Aysha–Borama. Isolated ~24 m circular dry-stone ring enclosure on terrace rim south of dry wadi (`slope 7.1°`, `ASL 1,266.8 m`, `Wild >5.0 km`).
+  - **`TI-B69B-001` (`A-`, Top Showcase):** `11.735934, 41.572657` — Sector `TND-D-04` (`CAND-04`), Tendaho–Teru. Cluster of 5–6 crisp dark-walled circular/sub-triangular dry-stone enclosures (~8–15 m each) on dark basalt terrace (`360.8 m ASL`, `slope 4.3°`, `Wild 4.75 km`).
+  - **`TI-B69B-002` (`B+`, Secondary):** `12.438337, 40.155078` — Sector `TER-D-01` (`CAND-11`), Teru. Twin circular/sub-square dry-stone enclosure cluster (~10 m + ~7 m rings, minor cairns) on pale sandy terrace (`691.7 m ASL`, `slope 4.0°`, `Wild >5.0 km`).
+  - **`TI-B69C-001` (`A-`, Top Showcase):** `9.968944, 40.802249` — Sector `HRT-M-04` (`CAND-11`), Middle Awash Rift. Weathered circular dry-stone enclosure (~24 m diameter) with thick ruined stone-course wall (`Wild >5.0 km`, `slope 3.9°`, `TPI -2.13 m`).
+  - **`TI-B69C-002` (`B`, Secondary):** `9.352643, 40.354131` — Sector `DFN-M-03` (`CAND-07`), Middle Awash Rift. Isolated weathered circular dry-stone enclosure (~18 m diameter) with continuous dark perimeter wall (`Wild >5.0 km`, `slope 2.4°`, `TPI -4.29 m`).
+  - **`TI-B69D-001` (`B`, Secondary):** `12.295098, 40.235694` — Sector `TGR-S-05` (`CAND-15`), Raya–Korem South Margin. Paired circular/oval dry-stone rings overlooking wadi rim (`~7 m` east, `~4 m` west; `slope 1.4°`, `684.0 m ASL`, `Wild 2.85 km`).
+  - **`TI-B69F-001` (`A-`, Top Showcase):** `31.841671, 38.006587` — Sector `HS69-R05` (`CAND-06`), South Azraq–Wisad Rim. Tight cluster of ~10+ dark-walled circular/ovoid dry-stone basalt ring enclosures (~8–22 m) in silt corridor (`656.7 m ASL`, `slope 3.8°`, `TPI -5.83 m`, `Wild >5.0 km`, `16.16 km` SE of `TI-B18A-001`).
 
 ## Mega-Batch 68 Summary (68A–68F — 4 Retained Finds)
 - **240 sectors**, **20,005 fused tiles** (`11,755` opt incl. `5` cloud-gated in 68D + `2,160` DEM + `6,000` CivMask + `90` S2) + **810 separate `z=18` verification checks**.
