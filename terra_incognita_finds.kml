@@ -717,5 +717,40 @@
       <description>[B-] Single well-defined circular dark-walled dry-stone enclosure (~22 m diameter) perched on an arid basalt ridge crest overlooking a dry braided drainage, paired with a faint weathered companion ring ~120 m WSW. Remote with no roads or modern structures visible; secondary grade pending higher-resolution distinction between ancient ring-tomb/outpost and abandoned stone corral. (Western Afar / Tendaho–Chifra–Bati Basalt Escarpment)</description>
       <Point><coordinates>40.17018,12.13697,0</coordinates></Point>
     </Placemark>
+      <Placemark>
+      <name>TI-B76D-001 (A-): Erta Ale SW Basalt Margin Paired Ring-Cairns &amp; Terrace Enclosure Cluster</name>
+      <description>[A-] Razor-sharp circular dry-stone ring-tomb with central cairn/feature (~18 m diameter) on the basalt-flow margin, paired with a matching companion ring ~130 m ENE and at least four additional weathered circular stone rings along the lower-right basalt terrace and upper sandy pocket. Completely remote with no tin roofs, tracks, or modern habitation. (Northern Afar / Erta Ale &amp; Danakil Western Escarpment)</description>
+      <Point><coordinates>40.382309,12.508314,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>TI-B76D-002 (A-): Danakil East Escarpment Rim Multi-Ring Cairn &amp; Twin-Enclosure Field</name>
+      <description>[A-] Dense cluster of six or more sharp dark-walled circular dry-stone rings and cairns on the dark basalt bench overlooking a bright sandy playa, accompanied by a paired figure-8/twin ring on the eastern scarp rim and additional isolated rings along the upper basalt ridge. Remote escarpment terrain with zero roads or modern structures. (Northern Afar / Erta Ale &amp; Danakil Western Escarpment)</description>
+      <Point><coordinates>41.215897,12.376892,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>TI-B76D-003 (B+): Western Afar Basalt Terrace Multi-Cell Compound &amp; Dispersed Ring-Cairns</name>
+      <description>[B+] Multi-cell stone-walled rectangular/oval compound with adjacent ring enclosure on the western basalt margin, paired with a sharp circular dry-stone ring on the upper-left basalt cap and two additional weathered circular stone rings on the lower-right plateau overlooking a dry braided wadi. No tin roofs, vehicles, or tracks. (Northern Afar / Erta Ale &amp; Danakil Western Escarpment)</description>
+      <Point><coordinates>40.145416,12.263522,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>TI-B76D-004 (B+): Eastern Afar Basalt Spur Dispersed Ring-Cairn &amp; Enclosure Field</name>
+      <description>[B+] Broad scatter of approximately ten distinct circular and oval dark-walled dry-stone rings and cairns perched along a dark basalt spur crest and flanking slopes overlooking a bright alluvial flat. Remote with zero modern buildings or road cuts. (Northern Afar / Erta Ale &amp; Danakil Western Escarpment)</description>
+      <Point><coordinates>41.137619,12.258154,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>TI-B76E-001 (A): Assab–Obock Northern Basalt Spur Cairn &amp; Pendant-Ring Field</name>
+      <description>[A] Dense cluster of ~25–30 weathered circular dry-stone rings, thick-walled cairns/tumuli, and pendant-shaped stone enclosures arrayed along untouched dark basalt spurs overlooking a pale sandy basin. Zero modern roads, tin roofs, or active corrals. (Southern Red Sea / Assab–Obock Coastal Basalt Belt)</description>
+      <Point><coordinates>42.289124,12.926938,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>TI-B76E-002 (A-): Obock Inland East Terrace Multi-Cell Dry-Stone Compound</name>
+      <description>[A-] Unmistakable weathered figure-eight double-cell conjoined dry-stone enclosures, ~12 circular cairn/ring walls, and a rectilinear two-cell stone foundation perched on the east basalt ridge overlooking a dry wadi. Graded A- due to one tiny pale point visible across the wadi far to the west. (Southern Red Sea / Assab–Obock Coastal Basalt Belt)</description>
+      <Point><coordinates>42.797241,12.093039,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>TI-B76E-003 (B): Tadjoura–Assab Basalt Pan Margin Stone Ring &amp; Cairn Scatter</name>
+      <description>[B] Clusters of small weathered circular/arcuate dry-stone enclosures and cairns perched along the dark basalt margin immediately south of a dry silt pan. Graded B due to smaller scale and a faint single-lane dirt track crossing the pan margin. (Southern Red Sea / Assab–Obock Coastal Basalt Belt)</description>
+      <Point><coordinates>42.681885,12.353417,0</coordinates></Point>
+    </Placemark>
   </Document>
 </kml>

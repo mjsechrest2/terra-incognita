@@ -3481,6 +3481,209 @@
         "scale": "Multi-compound dry-stone enclosure / ring cluster (ArcGIS World_Imagery z=17)",
         "notes": "v12.14 Mega-Batch 76 Wave 1 (Western Afar / Tendaho\u2013Chifra\u2013Bati Basalt Escarpment): Single well-defined circular dark-walled dry-stone enclosure (~22 m diameter) perched on an arid basalt ridge crest overlooking a dry braided drainage, paired with a faint weathered companion ring ~120 m WSW. Remote with no roads or modern structures visible; secondary grade pending higher-resolution distinction between ancient ring-tomb/outpost and abandoned stone corral."
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          40.382309,
+          12.508314
+        ]
+      },
+      "properties": {
+        "id": "TI-B76D-001",
+        "batch": "B76D",
+        "grade": "A-",
+        "gradeRank": 3,
+        "category": "Ring-Cairn / Enclosure Cluster",
+        "name": "Erta Ale SW Basalt Margin Paired Ring-Cairns & Terrace Enclosure Cluster",
+        "region": "Northern Afar / Erta Ale & Danakil Western Escarpment",
+        "lat": 12.508314,
+        "lon": 40.382309,
+        "status": "Z=17 VERIFIED FIND",
+        "zoom": 17,
+        "cvScore": 99.5,
+        "scale": "~12\u201322 m rings across ~700 m basalt margin",
+        "summary": "Razor-sharp circular dry-stone ring-tomb with central cairn/feature (~18 m diameter) on the basalt-flow margin, paired with a matching companion ring ~130 m ENE and at least four additional weathered circular stone rings along the lower-right basalt terrace and upper sandy pocket. Completely remote with no tin roofs, tracks, or modern habitation.",
+        "notes": "ArcGIS World_Imagery z=17 visual audit; clear anthropogenic symmetry distinct from adjacent vesicular basalt.",
+        "img": "img/finds/TI-B76D-001.jpg",
+        "source": "ArcGIS World_Imagery z=17"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          41.215897,
+          12.376892
+        ]
+      },
+      "properties": {
+        "id": "TI-B76D-002",
+        "batch": "B76D",
+        "grade": "A-",
+        "gradeRank": 3,
+        "category": "Cairn / Multi-Ring Field",
+        "name": "Danakil East Escarpment Rim Multi-Ring Cairn & Twin-Enclosure Field",
+        "region": "Northern Afar / Erta Ale & Danakil Western Escarpment",
+        "lat": 12.376892,
+        "lon": 41.215897,
+        "status": "Z=17 VERIFIED FIND",
+        "zoom": 17,
+        "cvScore": 99.5,
+        "scale": "~10\u201318 m rings across ~650 m scarp bench",
+        "summary": "Dense cluster of six or more sharp dark-walled circular dry-stone rings and cairns on the dark basalt bench overlooking a bright sandy playa, accompanied by a paired figure-8/twin ring on the eastern scarp rim and additional isolated rings along the upper basalt ridge. Remote escarpment terrain with zero roads or modern structures.",
+        "notes": "ArcGIS World_Imagery z=17 visual audit; verified free of modern corrals, roads, and tin roofs.",
+        "img": "img/finds/TI-B76D-002.jpg",
+        "source": "ArcGIS World_Imagery z=17"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          40.145416,
+          12.263522
+        ]
+      },
+      "properties": {
+        "id": "TI-B76D-003",
+        "batch": "B76D",
+        "grade": "B+",
+        "gradeRank": 4,
+        "category": "Multi-Cell Compound & Cairn Field",
+        "name": "Western Afar Basalt Terrace Multi-Cell Compound & Dispersed Ring-Cairns",
+        "region": "Northern Afar / Erta Ale & Danakil Western Escarpment",
+        "lat": 12.263522,
+        "lon": 40.145416,
+        "status": "Z=17 VERIFIED FIND",
+        "zoom": 17,
+        "cvScore": 99.5,
+        "scale": "~10\u201335 m structures across ~750 m terrace",
+        "summary": "Multi-cell stone-walled rectangular/oval compound with adjacent ring enclosure on the western basalt margin, paired with a sharp circular dry-stone ring on the upper-left basalt cap and two additional weathered circular stone rings on the lower-right plateau overlooking a dry braided wadi. No tin roofs, vehicles, or tracks.",
+        "notes": "ArcGIS World_Imagery z=17 visual audit; secondary grade pending higher-resolution verification of western multi-cell compound wall courses.",
+        "img": "img/finds/TI-B76D-003.jpg",
+        "source": "ArcGIS World_Imagery z=17"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          41.137619,
+          12.258154
+        ]
+      },
+      "properties": {
+        "id": "TI-B76D-004",
+        "batch": "B76D",
+        "grade": "B+",
+        "gradeRank": 4,
+        "category": "Cairn / Ring Field",
+        "name": "Eastern Afar Basalt Spur Dispersed Ring-Cairn & Enclosure Field",
+        "region": "Northern Afar / Erta Ale & Danakil Western Escarpment",
+        "lat": 12.258154,
+        "lon": 41.137619,
+        "status": "Z=17 VERIFIED FIND",
+        "zoom": 17,
+        "cvScore": 99.5,
+        "scale": "~8\u201318 m rings across ~600 m spur crest",
+        "summary": "Broad scatter of approximately ten distinct circular and oval dark-walled dry-stone rings and cairns perched along a dark basalt spur crest and flanking slopes overlooking a bright alluvial flat. Remote with zero modern buildings or road cuts.",
+        "notes": "ArcGIS World_Imagery z=17 visual audit; dispersed cairn morphology consistent with pastoralist/prehistoric Afar escarpment sites.",
+        "img": "img/finds/TI-B76D-004.jpg",
+        "source": "ArcGIS World_Imagery z=17"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          42.289124,
+          12.926938
+        ]
+      },
+      "properties": {
+        "id": "TI-B76E-001",
+        "batch": "B76E",
+        "grade": "A",
+        "gradeRank": 2,
+        "category": "Cairn / Ring Enclosure Field",
+        "name": "Assab\u2013Obock Northern Basalt Spur Cairn & Pendant-Ring Field",
+        "region": "Southern Red Sea / Assab\u2013Obock Coastal Basalt Belt",
+        "lat": 12.926938,
+        "lon": 42.289124,
+        "status": "Z=17 VERIFIED FIND",
+        "zoom": 17,
+        "cvScore": 95.74,
+        "scale": "Multi-compound dry-stone enclosure / ring field (z=17)",
+        "summary": "Dense cluster of ~25\u201330 weathered circular dry-stone rings, thick-walled cairns/tumuli, and pendant-shaped stone enclosures arrayed along untouched dark basalt spurs overlooking a pale sandy basin. Zero modern roads, tin roofs, or active corrals.",
+        "notes": "Strongest 76E discovery; remote dark basalt spurs with crisp stone rings and tailed/pendant enclosures.",
+        "img": "img/finds/TI-B76E-001.jpg",
+        "source": "ArcGIS World_Imagery (z=17, 4x4)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          42.797241,
+          12.093039
+        ]
+      },
+      "properties": {
+        "id": "TI-B76E-002",
+        "batch": "B76E",
+        "grade": "A-",
+        "gradeRank": 3,
+        "category": "Multi-Cell Dry-Stone Compound",
+        "name": "Obock Inland East Terrace Multi-Cell Dry-Stone Compound",
+        "region": "Southern Red Sea / Assab\u2013Obock Coastal Basalt Belt",
+        "lat": 12.093039,
+        "lon": 42.797241,
+        "status": "Z=17 VERIFIED FIND",
+        "zoom": 17,
+        "cvScore": 116.54,
+        "scale": "Multi-compound dry-stone enclosure / ring field (z=17)",
+        "summary": "Unmistakable weathered figure-eight double-cell conjoined dry-stone enclosures, ~12 circular cairn/ring walls, and a rectilinear two-cell stone foundation perched on the east basalt ridge overlooking a dry wadi. Graded A- due to one tiny pale point visible across the wadi far to the west.",
+        "notes": "Top CV-scoring sector (#1, 116.54, 50 rings); ruined masonry fully weathered into east basalt ridge.",
+        "img": "img/finds/TI-B76E-002.jpg",
+        "source": "ArcGIS World_Imagery (z=17, 4x4)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          42.681885,
+          12.353417
+        ]
+      },
+      "properties": {
+        "id": "TI-B76E-003",
+        "batch": "B76E",
+        "grade": "B",
+        "gradeRank": 5,
+        "category": "Pan-Margin Cairn / Enclosure Scatter",
+        "name": "Tadjoura\u2013Assab Basalt Pan Margin Stone Ring & Cairn Scatter",
+        "region": "Southern Red Sea / Assab\u2013Obock Coastal Basalt Belt",
+        "lat": 12.353417,
+        "lon": 42.681885,
+        "status": "Z=17 VERIFIED FIND",
+        "zoom": 17,
+        "cvScore": 110.08,
+        "scale": "Multi-compound dry-stone enclosure / ring field (z=17)",
+        "summary": "Clusters of small weathered circular/arcuate dry-stone enclosures and cairns perched along the dark basalt margin immediately south of a dry silt pan. Graded B due to smaller scale and a faint single-lane dirt track crossing the pan margin.",
+        "notes": "Secondary candidate; genuine stone rings on southern ridge margin alongside minor dirt track.",
+        "img": "img/finds/TI-B76E-003.jpg",
+        "source": "ArcGIS World_Imagery (z=17, 4x4)"
+      }
     }
   ]
 }
