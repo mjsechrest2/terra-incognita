@@ -1,0 +1,511 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>Terra Incognita Finds v12.11 (B1–B73D · 100 Active Finds)</name>
+    <Placemark>
+      <name>[A+] TI-B14A-001 — Burqu NW Qa&#x27;a Shoreline Multi-Cellular Basalt Jellyfish &amp; Enclosure Complex</name>
+      <description><![CDATA[<b>Category:</b> Prehistoric Archaeology<br/><b>Region:</b> Black Desert (Harrat al-Sham), Jordan<br/><b>Scale:</b> ~350 m complex (twin ~45–60 m jellyfish rings) · 660 m ASL · 2.6° · &gt;10 km wild · S2<br/><b>Notes:</b> v7.2 S2-guided Basalt-Ring hit verified at z=17 and z=18 (0.50 m/px) &amp; ESA Sentinel-2 persistent: Dense ~350 m shoreline complex along a dark basalt promontory overlooking a pale qa&#x27;a mudflat with twin textbook petal-ringed (&#x27;jellyfish&#x27;) cellular enclosures (~45–60 m), crescentic rooms, and rectilinear compounds. Zero web/APAAME/EAMENA hits.]]></description>
+      <Point><coordinates>37.853866,32.685177,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A+] TI-B15A-001 — Safawi East Qa&#x27;a Spoked Basalt Wheel &amp; Twin Multi-Cellular Jellyfish Complex</name>
+      <description><![CDATA[<b>Category:</b> Prehistoric Archaeology<br/><b>Region:</b> Al-Safawi East / Black Desert, Jordan<br/><b>Scale:</b> ~220 m complex (~50 m spoked wheel + ~45 m &amp; ~35 m jellyfish clusters) · 776 m ASL · 0.9° · &gt;10 km wild · S2<br/><b>Notes:</b> v8.0 S2-guided Basalt-Ring hit verified at z=17 &amp; z=18 (0.50 m/px) and ESA Sentinel-2 persistent: Textbook ~50 m circular/ovoid partitioned basalt wheel with continuous dark dry-stone perimeter, central hub, and 3–4 radiating interior spokes, flanked NE (~45 m) and E (~35 m) by twin multi-cellular petal-ringed (&#x27;jellyfish&#x27;) dry-stone clusters. Zero APAAME/EAMENA/lit hits.]]></description>
+      <Point><coordinates>37.774569,32.345823,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A+] TI-B15A-002 — Safawi SE Qa&#x27;a Shoreline Basalt Jellyfish Monument &amp; Triple Honeycomb Settlement Complex</name>
+      <description><![CDATA[<b>Category:</b> Prehistoric Archaeology<br/><b>Region:</b> Al-Safawi SE / Black Desert, Jordan<br/><b>Scale:</b> ~300 m complex (~55 m circular jellyfish + 3 interlocking ~70–100 m honeycomb clusters) · 657 m ASL · 1.0° · &gt;10 km wild · S2<br/><b>Notes:</b> v8.0 S2-guided Basalt-Ring hit verified at z=17 &amp; z=18 (0.51 m/px) and ESA Sentinel-2 persistent: Unmistakable ~55 m circular basalt &#x27;jellyfish&#x27; monument (dark stone core ringed by 12+ pale cleared perimeter petal cells) paired with three dense interlocking honeycomb multi-cellular dry-stone settlement clusters (~70–100 m each) along a basalt headland. Zero APAAME/EAMENA/lit hits.]]></description>
+      <Point><coordinates>37.321125,32.132349,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A+] TI-B17D-001 — Al-Safa Volcanic Margin Quad-Cluster Spoked Basalt Wheel &amp; Honeycomb Jellyfish Complex</name>
+      <description><![CDATA[<b>Category:</b> Historic Ruins<br/><b>Region:</b> Al-Safa Volcanic Field / Northern Harrat al-Sham, Syria<br/><b>Scale:</b> ~250 m quad-cluster arc (~30 m W wheel, ~48 m N honeycomb jellyfish, ~35 m E spoked wheel, ~40 m SE honeycomb cluster + ~16 m ring cairn + ~120 m E-W wall) · 0.<br/><b>Notes:</b> v8.0 S2-guided Basalt-Ring hit (triggered at 32.956357, 37.161748) verified at z=17 and z=18 (0.50 m/px) and persistent on ESA Sentinel-2 z=13. Four distinct multi-cellular dry-stone basalt monuments arranged along a ~250 m arc on a low basalt rise bordering a pale playa/qa&#x27;a pan: a ~30 m West spoked wheel, a ~48 m North giant honeycomb/jellyfish cluster (12+ polygonal rooms), a ~35 m East spoked wheel with 5-6 radiating interior partitions and SE tail cells, and a ~40 m SE honeycomb cluster, accompanied by a central ~16 m circular ring cairn and a ~120 m straight E-W dry-stone wall to the south. Nearest prior find/sector: 6.66 km (B15A_09).]]></description>
+      <Point><coordinates>37.163669,32.957797,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A+] TI-B17E-001 — Ka&#x27;u, Hawaii — Collapsed Lava-Tube Skylight Chain (5+ aligned pits)</name>
+      <description><![CDATA[<b>Category:</b> Uncharted Caves &amp; Karst<br/><b>Region:</b> Ka&#x27;u, Hawaii<br/><b>Scale:</b> ~11.2 m · 2024 m ASL · 4.6° · &gt;10.0 km wild · S2<br/><b>Notes:</b> No prior public coordinate-level record found via Google Search; remote (&gt;2.4 km wild) SW Rift Zone pahoehoe lava-tube skylight chain.]]></description>
+      <Point><coordinates>-155.735021,19.20986,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A+] TI-B18A-001 — Harrat al-Sham Borderland Multi-Cluster Basalt Honeycomb &amp; Circular Enclosure Complex</name>
+      <description><![CDATA[<b>Category:</b> Historic Ruins<br/><b>Region:</b> Southern &amp; Eastern Harrat al-Sham<br/><b>Scale:</b> ~170 m x 88 m total complex (~115 m x 85 m main eastern honeycomb of 18+ cells; ~45 m x 35 m western cluster of 6+ cells; ~32 m intervening circular enclosure) <br/><b>Notes:</b> ]]></description>
+      <Point><coordinates>37.886353,31.945171,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A+] TI-B18A-002 — South-East Safawi Wadi-Margin Basalt Honeycomb Enclosure &amp; Spur Wall Complex</name>
+      <description><![CDATA[<b>Category:</b> Historic Ruins<br/><b>Region:</b> Southern &amp; Eastern Harrat al-Sham<br/><b>Scale:</b> ~98 m x 93 m main honeycomb cluster (12-14 basalt cells, ~18 m central ovoid cell) with eastern linear spur walls along silt wadi rim · 707 m ASL · 0.8° · 5.0 k<br/><b>Notes:</b> ]]></description>
+      <Point><coordinates>37.648087,31.927689,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A+] TI-B19A-001 — Eastern Harrat al-Sham NE-SW Multi-Cell Basalt Honeycomb &amp; Ovoid Enclosure Complex</name>
+      <description><![CDATA[<b>Category:</b> Historic Ruins<br/><b>Region:</b> Eastern Harrat al-Sham<br/><b>Scale:</b> ~175 m x 65 m main NE-SW basalt honeycomb (20+ interlocking stone cells) + ~50 m southern ovoid enclosure + satellite circular rings · 693 m ASL · 1.9° · 5.0 km<br/><b>Notes:</b> ]]></description>
+      <Point><coordinates>38.015614,32.243151,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A+] TI-B19A-002 — Eastern Harrat al-Sham Twin-Cluster Basalt Honeycomb &amp; Satellite Ring Complex</name>
+      <description><![CDATA[<b>Category:</b> Historic Ruins<br/><b>Region:</b> Eastern Harrat al-Sham<br/><b>Scale:</b> ~160 m x 115 m twin complex (~80 m x 65 m western 12+ cell honeycomb + ~115 m x 40 m eastern 10+ cell honeycomb + ~32 m N ring &amp; ~38 m SE enclosure) · 698 m ASL<br/><b>Notes:</b> ]]></description>
+      <Point><coordinates>38.025227,32.232697,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A+] TI-B2-001 — Azraq/Wisad Multi-Cell Basalt Stone Enclosure Complex</name>
+      <description><![CDATA[<b>Category:</b> Prehistoric Archaeology<br/><b>Region:</b> Black Desert (Harrat al-Sham), Jordan<br/><b>Scale:</b> ~80–100 m clusters (North &amp; South)<br/><b>Notes:</b> Flagship find: Two unmistakable clusters of 6–8 interconnected dark basalt dry-stone circular/polygonal enclosures bordering a pale desert mudflat (qa&#x27;). Visually confirmed at z=17 (~1.01 m/px); zero web-search hits.]]></description>
+      <Point><coordinates>37.452307,31.949613,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A] TI-B13A-001 — Burqu South Qa&#x27;a Twin-Island Basalt Cellular Enclosure Complex</name>
+      <description><![CDATA[<b>Category:</b> Prehistoric Archaeology<br/><b>Region:</b> Black Desert (Harrat al-Sham), Eastern Jordan<br/><b>Scale:</b> ~86–96 m main (~180 m twin-island) · 674 m ASL · 0.2° · S2<br/><b>Notes:</b> v7.1 Basalt-Ring Matched-Filter hit (~14 km S of Qasr Burqu, &gt;2.4 km wild, ESA Sentinel-2 persistent): Dry-stone dark basalt perimeter walls subdividing contiguous circular/ovoid cleared pale-floor chambers across twin basalt islands on a pale qa&#x27;a mudflat. Zero web/APAAME/EAMENA hits.]]></description>
+      <Point><coordinates>37.940179,32.491447,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A] TI-B14A-002 — Ruwayshid SW Basalt Island Cellular Complex &amp; Shoreline Ring Monument</name>
+      <description><![CDATA[<b>Category:</b> Prehistoric Archaeology<br/><b>Region:</b> Black Desert (Harrat al-Sham), Jordan<br/><b>Scale:</b> ~160 m basalt island complex + ~16 m ring · 719 m ASL · 8.0° · &gt;10 km wild · S2<br/><b>Notes:</b> v7.2 S2-guided Basalt-Ring hit verified at z=17 and z=18 (0.51 m/px) &amp; ESA Sentinel-2 persistent: Dark basalt island jutting into a pale qa&#x27;a pan capped by honeycomb cellular compartments and a double-chambered tip enclosure, paired with a textbook ~16 m circular shoreline basalt ring and pale-ringed cairn clusters. Zero web/APAAME/EAMENA hits.]]></description>
+      <Point><coordinates>37.918904,32.148856,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A] TI-B15A-003 — Burqu North / Southern Syria Qa&#x27;a Multi-Chambered Basalt Enclosure Chain &amp; Ring Complex</name>
+      <description><![CDATA[<b>Category:</b> Prehistoric Archaeology<br/><b>Region:</b> Burqu North / Southern Syria Harrat al-Sham<br/><b>Scale:</b> ~240 m complex (~65 m enclosure chain + ~25 m lobed enclosure + ~12 m ring) · 691 m ASL · 2.3° · &gt;10 km wild · S2<br/><b>Notes:</b> v8.0 S2-guided Basalt-Ring hit verified at z=17 &amp; z=18 (0.50 m/px) and ESA Sentinel-2 persistent: Crisp ~65 m chain of interconnected dry-stone basalt enclosures along the SE margin of a pale qa&#x27;a pan paired with a ~25 m lobed eastern enclosure and ~12 m northern circular ring. Zero APAAME/EAMENA/lit hits.]]></description>
+      <Point><coordinates>37.682344,32.780681,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A] TI-B18B-006 — Mauna Loa NE Rift Open-Clearing Skylight</name>
+      <description><![CDATA[<b>Category:</b> Uncharted Caves &amp; Karst<br/><b>Region:</b> Hawaii<br/><b>Scale:</b> 3.9° · 3.0 km wild<br/><b>Notes:</b> ]]></description>
+      <Point><coordinates>-155.338916,19.529176,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A] TI-B18F-001 — Gobaad Basalt Terrace Concentric Stone-Ring &amp; Cairn Necropolis</name>
+      <description><![CDATA[<b>Category:</b> Historic Ruins<br/><b>Region:</b> Gobaad Plain, Dikhil Region, Djibouti<br/><b>Scale:</b> ~55x40 m cluster (18-20+ concentric basalt stone rings 4-10 m with central cairns + 2 larger ~10-12 m circular enclosures) · 378 m ASL · 2.5° · 1.1 km wild · S2<br/><b>Notes:</b> ]]></description>
+      <Point><coordinates>42.146087,11.017984,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A] TI-B19B-001 — Great Rift / Bear Trap Margin Collapse Skylight</name>
+      <description><![CDATA[<b>Category:</b> Uncharted Caves &amp; Karst<br/><b>Region:</b> Idaho Snake River Plain<br/><b>Scale:</b> 1438 m ASL · 6.7° · 1.8 km wild<br/><b>Notes:</b> ]]></description>
+      <Point><coordinates>-113.386631,43.031082,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A] TI-B3-001 — Wisad East Shoreline Keyhole &amp; Basalt Ring Monument</name>
+      <description><![CDATA[<b>Category:</b> Prehistoric Archaeology<br/><b>Region:</b> Black Desert (Wisad Pools East), Jordan<br/><b>Scale:</b> ~25 m keyhole · ~18 m basalt ring<br/><b>Notes:</b> Razor-sharp partitioned oval/keyhole dry-stone monument sitting directly on pale mudflat shoreline, paired with a circular basalt stone ring enclosure on the adjacent dark bank. Zero web-search hits.]]></description>
+      <Point><coordinates>37.511015,31.928054,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A] TI-B4-001 — Burqu Badia Converging Desert-Kite Walls &amp; Basalt Enclosure</name>
+      <description><![CDATA[<b>Category:</b> Prehistoric Archaeology<br/><b>Region:</b> Qasr Burqu Frontier, Eastern Jordan<br/><b>Scale:</b> ~160 m converging V-walls + apex ring<br/><b>Notes:</b> Dark converging V-shaped dry-stone desert-kite guiding walls cutting across a pale mudflat toward a dark basalt enclosure apex. Visually confirmed at z=17 (~1.00 m/px); zero web-search hits.]]></description>
+      <Point><coordinates>37.944803,32.617762,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A] TI-B26A-001 — Al-Safa South Basalt Multi-Cellular Enclosure</name>
+      <description><![CDATA[<b>Category:</b> Prehistoric Archaeology<br/><b>Region:</b> Al-Safa South Basalt<br/><b>Scale:</b> ~45×42 m 4-cell compound (~26×18 m S ovoid + ~20×18 m N cell + ~10–14 m NE/W cells) · 625 m ASL · 2.6° · TPI -0.13 m · 5.5 km wild · S2<br/><b>Notes:</b> Crisp dark stacked-basalt multi-cellular stone enclosure complex in the N/NW quadrant of C10 (window center 32.963163, 37.518997; feature center 32.9639, 37.5187) with four conjoined polygonal/ovoid cells, internal cairn/hearth dots, and pale cleared silt interiors along the Al-Safa South Basalt margin (625.1 m ASL, slope 2.6 deg, TPI -0.13 m). Wild 5.5 km; S2 cloudless verified (mean 86.8); z=18 confirmed; 0 APAAME/EAMENA/literature hits.]]></description>
+      <Point><coordinates>37.5187,32.9639,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A] TI-B27B-001 — Mauna Loa Northeast Rift Upper Pahoehoe Skylight</name>
+      <description><![CDATA[<b>Category:</b> Uncharted Caves &amp; Karst<br/><b>Region:</b> Hawaii (Mauna Loa/Hualalai High-Altitude)<br/><b>Scale:</b> 6.8 × 13.5 m · 2,707 m ASL · 2.5° · TPI -0.60 m · 2.30 km wild · S2<br/><b>Notes:</b> Sharp ~6.8x13.5 m pitch-black oval lava-tube skylight centered on a flat, bright bare pahoehoe apron on Mauna Loa Northeast Rift (Elev 2707.2 m, Slope 2.5 deg, TPI -0.6 m, Contrast 104.56, Core 14.1, OOD 11.07, S2-verified mean 43.0, Wild 2.30 km, z=18 confirmed, 0 catalog hits).]]></description>
+      <Point><coordinates>-155.499984,19.579149,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A-] TI-B10-001 — Askja West Oxidized Volcanic Skylight / Fumarole Vent</name>
+      <description><![CDATA[<b>Category:</b> Uncharted Caves &amp; Karst<br/><b>Region:</b> Askja Western Lava Field, Central Iceland<br/><b>Scale:</b> ~10.4 m pit · 1,044 m ASL · 11.2° · &gt;2.4 km wild · S2<br/><b>Notes:</b> v6.1 PitDepth + DEM + Spectral + Sentinel-2 discovery (~6 km SW of TI-B4-002): Pitch-black vertical volcanic vent/skylight opening framed by a distinct rust-orange oxidized hydrothermal rim. Zero web hits.]]></description>
+      <Point><coordinates>-16.931477,65.054009,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A-] TI-B14A-003 — Burqu West Twin Circular Basalt Ring &amp; Wheel Enclosure Complex</name>
+      <description><![CDATA[<b>Category:</b> Prehistoric Archaeology<br/><b>Region:</b> Black Desert (Harrat al-Sham), Jordan<br/><b>Scale:</b> ~18 m ring + ~50 m wheel + ~70 m wall · 662 m ASL · 3.9° · &gt;10 km wild · S2<br/><b>Notes:</b> v7.2 S2-guided Basalt-Ring hit verified at z=17 and z=18 (0.50 m/px) &amp; ESA Sentinel-2 persistent: Crisp ~18 m dark-walled circular basalt ring atop a knoll paired with a ~50 m circular wheel enclosure and ~70 m curving eastern wall. Zero web/APAAME/EAMENA hits.]]></description>
+      <Point><coordinates>37.860324,32.58205,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A-] TI-B14B-001 — Trolladyngja North Collapsed Lava-Tube Skylight Chain</name>
+      <description><![CDATA[<b>Category:</b> Uncharted Caves &amp; Karst<br/><b>Region:</b> Central Iceland<br/><b>Scale:</b> ~4.3–12 m pits along ~95 m tube axis · 927 m ASL · 2.0° · TPI -0.39 m · S2<br/><b>Notes:</b> v7.2 BlackHatPit+DEM + z=17 optical zoom + Sentinel-2 discovery on the northern shield flank of Trolladyngja (&gt;2.4 km wild): Paired NW–SE chain of sharply bounded pitch-black pahoehoe roof-collapse skylight pits (RGB min 12) recessed along an inflated basaltic lava-tube ridge. Zero web/Icelandic speleology hits.]]></description>
+      <Point><coordinates>-17.354579,64.959168,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A-] TI-B15B-001 — Trolladyngja South Collapsed Lava-Tube Trench &amp; Skylight System</name>
+      <description><![CDATA[<b>Category:</b> Uncharted Caves &amp; Karst<br/><b>Region:</b> Central Iceland<br/><b>Scale:</b> ~4.4–14 m pitch-black trench along &gt;185 m sinuous axis · 1,046 m ASL · 1.4° · TPI -0.08 m · S2<br/><b>Notes:</b> v8.0 DeepVoid+DEM + z=17 optical zoom (0.51 m/px) + ESA Sentinel-2 discovery on the southern shield flank of Trolladyngja (&gt;2.4 km wild): Razor-sharp, sinuous SW–NE collapsed lava-tube trench (trench RGB min 4, skylight throat RGB min 11) with intact basaltic roof bridges across dead-flat pahoehoe terrain. Zero web/Icelandic speleology hits.]]></description>
+      <Point><coordinates>-17.225833,64.801848,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A-] TI-B15C-001 — West Lago Poopo Fossilized Dry-Stone Canchon &amp; Terrace Complex</name>
+      <description><![CDATA[<b>Category:</b> Prehistoric Archaeology<br/><b>Region:</b> Oruro Altiplano (West of Lago Poopo), Bolivia<br/><b>Scale:</b> ~350×180 m multi-celled terraced dry-stone complex · 3,872 m ASL · 1.7° · TPI -1.26 m · &gt;2.4 km wild · S2<br/><b>Notes:</b> v8.0 Andean structural hit &amp; ESA Sentinel-2 persistent: Dense, uncultivated fossilized complex of interconnected rectilinear dry-stone terraced enclosures (andenes/canchones) bounded by a curved containment wall between a stream valley and bedrock ridge flank at 3,872 m ASL. Matches regional Carangas/Oruro pre-Hispanic agricultural traditions; zero cataloged site hits.]]></description>
+      <Point><coordinates>-67.544857,-18.777362,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A-] TI-B17E-002 — Mauna Loa, Hawaii — Collapsed Lava-Tube Trench / Volcanic Rift Fissure</name>
+      <description><![CDATA[<b>Category:</b> Uncharted Caves &amp; Karst<br/><b>Region:</b> Mauna Loa, Hawaii<br/><b>Scale:</b> ~10.9 m · 2267 m ASL · 3.8° · &gt;10.0 km wild · S2<br/><b>Notes:</b> No prior public coordinate-level record found via Google Search; remote (&gt;2.4 km wild) NE Rift / Saddle collapsed trench.]]></description>
+      <Point><coordinates>-155.437038,19.599961,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A-] TI-B18D-001 — Harrat Rahat Isolated Annular Pendant Tomb</name>
+      <description><![CDATA[<b>Category:</b> Prehistoric Archaeology<br/><b>Region:</b> Harrat Rahat<br/><b>Scale:</b> 1271 m ASL · 3.1° · 9.5 km wild<br/><b>Notes:</b> ]]></description>
+      <Point><coordinates>40.065047,23.543727,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A-] TI-B2-002 — Dhofar Canyon Karst Collapse / Cave Alcove</name>
+      <description><![CDATA[<b>Category:</b> Uncharted Caves &amp; Karst<br/><b>Region:</b> Dhofar Limestone Plateau, Oman<br/><b>Scale:</b> ~50–65 m rim · deep dark abyss<br/><b>Notes:</b> Pitch-black recessed karst collapse pit / cave overhang nested inside a terraced limestone canyon ~15.2 km NE of Taiq Sinkhole. Zero web-search hits; high-priority Google Earth 3D speleology target.]]></description>
+      <Point><coordinates>54.677871,17.284615,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A-] TI-B3-002 — Tarapacá Desert Compound &amp; Caravan Trail Nexus</name>
+      <description><![CDATA[<b>Category:</b> Historic Ruins<br/><b>Region:</b> Tarapacá Pampa, Northern Chile<br/><b>Scale:</b> ~65 m × 45 m compound + 4 aligned bases<br/><b>Notes:</b> Ruined rectilinear desert compound flanked ~1 km west (-19.626824, -69.927893) by four aligned square foundations and intersecting diagonal desert caravan trails. Zero web-search hits.]]></description>
+      <Point><coordinates>-69.918451,-19.622781,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A-] TI-B4-002 — Ódáðahraun Lava-Tube Skylight Collapse Trench</name>
+      <description><![CDATA[<b>Category:</b> Uncharted Caves &amp; Karst<br/><b>Region:</b> Ódáðahraun Lava Field, Central Iceland<br/><b>Scale:</b> ~45 m × 10 m skylight trench<br/><b>Notes:</b> Sharp collapsed lava-tube/fissure skylight trench cutting a flat dark volcanic lava sheet with an adjacent snow-patch. Zero web-search hits; prime volcanic speleology candidate.]]></description>
+      <Point><coordinates>-16.814994,65.078636,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A-] TI-B6-001 — Nullarbor South Doline &amp; Blowhole Cluster</name>
+      <description><![CDATA[<b>Category:</b> Uncharted Caves &amp; Karst<br/><b>Region:</b> Nullarbor Limestone Plateau, South Australia<br/><b>Scale:</b> ~11.4 m pit · 110 m ASL · 0.2° flat<br/><b>Notes:</b> Multi-sensor Optical + DEM hit: Cluster of circular dark limestone dolines/blowholes on a dead-flat (0.2° slope) treeless karst plateau inside a shallow DEM depression basin. Zero web-search hits.]]></description>
+      <Point><coordinates>128.868041,-31.532522,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A-] TI-B7-001 — Askja North Collapsed Lava-Tube Skylight Fissure</name>
+      <description><![CDATA[<b>Category:</b> Uncharted Caves &amp; Karst<br/><b>Region:</b> Ódáðahraun Volcanic Field, Central Iceland<br/><b>Scale:</b> ~30 × 6.8 m · 842 m ASL · 10.7° · &gt;2.4 km wild<br/><b>Notes:</b> v4.0 Adaptive Follow-the-Signal hit (~7.4 km NE of TI-B4-002): Razor-sharp dark collapsed lava-tube skylight fissure cutting a flat basalt lava sheet (TPI 0.08 m, &gt;2.4 km from any mapped road). Zero web-search hits.]]></description>
+      <Point><coordinates>-16.731255,65.135299,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A-] TI-B9-001 — Wisad West Pan Linear Desert Wall &amp; Basalt Cairn Cluster</name>
+      <description><![CDATA[<b>Category:</b> Prehistoric Archaeology<br/><b>Region:</b> Black Desert, Jordan<br/><b>Scale:</b> ~200+ m wall + cairns · 622 m ASL · 3.6° · OOD 2.80σ · S2<br/><b>Notes:</b> v6.0 Singularity OOD-Rarity discovery (~10.2 km W of TI-B2-001 A+ complex, ESA Sentinel-2 persistent, &gt;2.4 km wild): Crisp diagonal prehistoric desert wall alignment paired with clustered circular basalt cairns/enclosures along a pale mudflat rim. Zero web hits.]]></description>
+      <Point><coordinates>37.343903,31.948666,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A-] TI-B9-002 — Bárðarbunga North Collapsed Volcanic Vent / Skylight Pit</name>
+      <description><![CDATA[<b>Category:</b> Uncharted Caves &amp; Karst<br/><b>Region:</b> Vatnajökull North Margin, Central Iceland<br/><b>Scale:</b> ~12.4 m pit · 1,052 m ASL · 6.7° · TPI -0.88 m · S2<br/><b>Notes:</b> v6.0 PitDepth + DEM + Sentinel-2 discovery (&gt;2.4 km wild): Pitch-black vertical collapse pit sitting on the rim of a deep volcanic/ice-cauldron depression (TPI -0.88 m). Confirmed persistent on ESA Sentinel-2; zero web hits.]]></description>
+      <Point><coordinates>-17.35666,64.853132,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A-] TI-B24A-001 — Al-Wisad South Multi-Cellular Basalt Enclosure Complex</name>
+      <description><![CDATA[<b>Category:</b> Prehistoric Archaeology<br/><b>Region:</b> Southern Harrat (Al-Wisad-S)<br/><b>Scale:</b> ~190 m complex (~55×50 m primary multi-cellular enclosure + ~14 m SE stone ring) · 793 m ASL · 3.5° · TPI -1.28 m · &gt;5.0 km wild · S2<br/><b>Notes:</b> Crisp dark stacked-basalt agglutinated multi-cellular enclosure complex in the NE quadrant with pale silt-filled sub-circular cells and dividing walls, accompanied by a smaller ~14 m circular stone-walled ring in the SE corner, set on a gentle basalt wadi margin (792.7 m ASL, slope 3.5 deg, TPI -1.28 m). Wild &gt;5.0 km; S2 cloudless verified (mean 81.9); z=18 confirmed; 0 APAAME/EAMENA/literature hits.]]></description>
+      <Point><coordinates>37.76413,32.017974,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A-] TI-B25A-001 — Al-Safa East Margin Bi-Cellular Basalt Enclosure</name>
+      <description><![CDATA[<b>Category:</b> Prehistoric Archaeology<br/><b>Region:</b> Al-Safa East Margin<br/><b>Scale:</b> ~35×30 m complex (twin conjoined ~30×16 m cells + ~10–12 m W clearing) · 614 m ASL · 4.4° · TPI +1.42 m · 6.55 km wild · S2<br/><b>Notes:</b> Crisp dark stacked-basalt bi-cellular stone enclosure in the NE quadrant of C09 (window center 33.197902, 37.480545; feature center 33.1987, 37.4818) with a sharp central dividing wall and annexed western stone clearing, set on a dark basaltic lava lobe along the Al-Safa East Margin (613.5 m ASL, slope 4.4 deg, TPI +1.42 m). Wild 6.55 km; S2 cloudless verified (mean 89.1); z=18 confirmed; 0 APAAME/EAMENA/literature hits.]]></description>
+      <Point><coordinates>37.4818,33.1987,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A-] TI-B26B-001 — Mauna Loa East Flank High-Altitude Pahoehoe Skylight</name>
+      <description><![CDATA[<b>Category:</b> Uncharted Caves &amp; Karst<br/><b>Region:</b> Hawaii (Mauna Loa/Hualalai High-Altitude)<br/><b>Scale:</b> 10.1 × 11.3 m · 2,850 m ASL · 6.4° · TPI -0.63 m · 2.31 km wild · S2<br/><b>Notes:</b> Sharp ~10.1x11.3 m pitch-black sub-circular lava-tube skylight at the terminus of a collapsed channel on bare light-toned pahoehoe lava on Mauna Loa East Flank (Elev 2850.4 m, Slope 6.4 deg, TPI -0.63 m, Contrast 72.82, Core 3.85, OOD 14.66, S2-verified mean 40.0, Wild 2.31 km, z=18 confirmed, 0 catalog hits).]]></description>
+      <Point><coordinates>-155.452933,19.519083,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A-] TI-B27B-002 — Mauna Loa Northwest Flank High-Altitude Collapse Pit</name>
+      <description><![CDATA[<b>Category:</b> Uncharted Caves &amp; Karst<br/><b>Region:</b> Hawaii (Mauna Loa/Hualalai High-Altitude)<br/><b>Scale:</b> 14.6 × 10.1 m · 2,538 m ASL · 19.3° · TPI -5.09 m · 2.30 km wild · S2<br/><b>Notes:</b> Crisp ~14.6x10.1 m pitch-black sub-circular collapse pit / lava-tube skylight on bare high-altitude pahoehoe on Mauna Loa Northwest Flank (Elev 2537.7 m, Slope 19.3 deg, TPI -5.09 m, Contrast 70.17, Core 8.49, OOD 21.12, S2-verified mean 50.7, Wild 2.30 km, z=18 confirmed, 0 catalog hits).]]></description>
+      <Point><coordinates>-155.65692,19.560847,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[B+] TI-B1-001 — Uwayrid Rectilinear Basalt Depression</name>
+      <description><![CDATA[<b>Category:</b> Geological / Structural<br/><b>Region:</b> Harrat Uwayrid Volcanic Margin, Saudi Arabia<br/><b>Scale:</b> ~75 m × 75 m square basin<br/><b>Notes:</b> Sharp ~75 m square-walled depression nested inside a dark basaltic saddle with pale interior fill (z=17, 1.07 m/px). Needs sub-0.5 m Google Earth 3D check to separate orthogonal basalt jointing from Neolithic dry-stone walling.]]></description>
+      <Point><coordinates>37.642658,26.823171,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[B+] TI-B13B-001 — Dyngjuháls Inflated-Pahoehoe Collapse Pit</name>
+      <description><![CDATA[<b>Category:</b> Uncharted Caves &amp; Karst<br/><b>Region:</b> SW Askja / Dyngjuháls, Central Iceland<br/><b>Scale:</b> ~5.5 m void · 945 m ASL · 3.1° · TPI +0.20 m · S2<br/><b>Notes:</b> v7.1 PitDepth + DEM + Sentinel-2 hit (&gt;2.4 km wild): Sharply bounded pitch-black sub-circular void (RGB min 2–4) recessed into a raised pahoehoe tumulus inflation lobe, consistent with a small lava-tube skylight or inflation collapse pit. Zero web hits.]]></description>
+      <Point><coordinates>-17.188776,64.960003,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[B+] TI-B14C-001 — Negreiros South Nitrate-Era Partitioned Compound &amp; Sunken Cistern Complex</name>
+      <description><![CDATA[<b>Category:</b> Historic Ruins<br/><b>Region:</b> Pampa del Tamarugal, Tarapaca, Northern Chile<br/><b>Scale:</b> ~70×55 m compound + ~35×35 m cistern (~180 m complex) · 1,148 m ASL · 0.6° · S2<br/><b>Notes:</b> v7.2 Andean structural hit &amp; Sentinel-2 persistent: Historic oficina salitrera masonry/adobe ruin complex featuring a walled ~70×55 m rectilinear compound with parallel internal bays and an adjacent ~35×35 m sunken square cistern (batea basin). Zero exact-coordinate web hits; conservatively graded B+ due to unmapped mine haul road ~0.18 km N.]]></description>
+      <Point><coordinates>-69.84394,-19.865761,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[B+] TI-B18B-008 — Hualālai SW Flank Elliptical Sink</name>
+      <description><![CDATA[<b>Category:</b> Uncharted Caves &amp; Karst<br/><b>Region:</b> Hawaii<br/><b>Scale:</b> 4.7° · 3.0 km wild<br/><b>Notes:</b> ]]></description>
+      <Point><coordinates>-155.903848,19.649673,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[B+] TI-B19B-002 — Ankarana Escarpment Base Karst Doline</name>
+      <description><![CDATA[<b>Category:</b> Uncharted Caves &amp; Karst<br/><b>Region:</b> Madagascar Ankarana / Tsingy Karst<br/><b>Scale:</b> 62 m ASL · 19.6° · 2.4 km wild<br/><b>Notes:</b> ]]></description>
+      <Point><coordinates>49.103726,-12.930451,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[B+] TI-B21B-001 — Great Rift North Basalt Collapse Pit</name>
+      <description><![CDATA[<b>Category:</b> Uncharted Caves &amp; Karst<br/><b>Region:</b> Snake River Plain East (ID)<br/><b>Scale:</b> 11.4 x 7.9 m · 1500 m ASL · 3.0° · 1.8 km wild · S2<br/><b>Notes:</b> Sharp-rimmed ~11.4x7.9 m basalt collapse pit along the Great Rift 2.64 km NNW of Kings Bowl Crater; bare pahoehoe/sagebrush margin (no tree canopy), high contrast (86.32), OOD-rarity 23.01, S2-verified (mean 49.0), 0 catalog hits on exact coordinates.]]></description>
+      <Point><coordinates>-113.226584,42.971885,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[B+] TI-B21C-001 — Harrat Rahat SW Sub-Circular Basalt Ring Enclosure &amp; Cairns</name>
+      <description><![CDATA[<b>Category:</b> Prehistoric Archaeology<br/><b>Region:</b> Harrat Rahat South-West<br/><b>Scale:</b> ~34 m x 31 m main ringwall (~1.5-2.0 m wall width); adjacent ~4-6 m dark stone cairns NE · 382 m ASL · 0.3° · 4.4 km wild · S2<br/><b>Notes:</b> Crisp sub-circular dry-stone basalt enclosure (~34x31 m) on flat alluvial/basalt margin (slope 0.3 deg, 382.0 m ASL), accompanied by small circular cairns to the NE. Verified at ArcGIS z=17 (~1.10 m/px; z=18 unavailable in this sector), ESA S2 Cloudless z=13 (mean=59.3), AWS Terrarium DEM z=14, and CivMask z=14 (4.44 km from nearest mapped road). 0 EAMENA/AAKSA/literature hits on exact coordinates.]]></description>
+      <Point><coordinates>39.542145,23.014662,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[B+] TI-B22B-001 — Brennisteinsfjoll Snow-Rimmed Basalt Collapse Fissure</name>
+      <description><![CDATA[<b>Category:</b> Uncharted Caves &amp; Karst<br/><b>Region:</b> Iceland (Reykjanes/Hekla/Krafla)<br/><b>Scale:</b> 6.3 x 11.5 m · 562 m ASL · 6.1° · 1.1 km wild · S2<br/><b>Notes:</b> Sharp-rimmed ~6.3x11.5 m snow-rimmed basalt collapse fissure in bare mossy lava field on Brennisteinsfjoll, Reykjanes (Elev 562.4 m, TPI -4.75 m, Slope 6.1 deg, Contrast 58.19, OOD 10.30, S2-verified mean 41.0, z=18 confirmed, 0 catalog hits).]]></description>
+      <Point><coordinates>-21.788925,63.939446,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[B+] TI-B23A-001 — Al-Wisad Multi-Ring Basalt Enclosure Cluster</name>
+      <description><![CDATA[<b>Category:</b> Prehistoric Archaeology<br/><b>Region:</b> Southern Harrat (Al-Wisad)<br/><b>Scale:</b> ~140 m cluster (~26×22 m primary ring + ~10–14 m NW satellite rings + N polygonal enclosure) · 921 m ASL · 3.7° · TPI -3.46 m · &gt;5.0 km wild · S2<br/><b>Notes:</b> Cluster of dark basalt stone-walled circular/sub-circular enclosures with pale silt-filled interiors and two smaller NW satellite rings, plus a northern polygonal enclosure and connecting low stone wall lines along a sheltered wadi margin (TPI -3.46 m). Wild 5.5 km; S2-verified (mean 89.1); z=18 confirmed; 0 APAAME/EAMENA/literature hits.]]></description>
+      <Point><coordinates>37.654266,32.105843,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[B+] TI-B23B-001 — Wapi South Bare-Basalt Collapse Fissure</name>
+      <description><![CDATA[<b>Category:</b> Uncharted Caves &amp; Karst<br/><b>Region:</b> Idaho (Snake River Plain South/West)<br/><b>Scale:</b> 9.6 × 4.4 m · 1,397 m ASL · 0.1° · TPI -1.49 m · 1.8 km wild · S2<br/><b>Notes:</b> Elongated ~9.6x4.4 m bare-basalt collapse fissure / lava-tube trench with sunlit northern rim and deep black interior on Wapi South Lava Margin, Snake River Plain, Idaho (Elev 1396.6 m, TPI -1.49 m, Slope 0.1 deg, Contrast 75.32, OOD 19.06, S2-verified mean 52.3, Wild 1.8 km, z=18 confirmed, 0 catalog hits).]]></description>
+      <Point><coordinates>-113.212969,42.788579,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[B+] TI-B4-003 — Dhofar NE Stepped-Terrace Karst Sinkhole</name>
+      <description><![CDATA[<b>Category:</b> Uncharted Caves &amp; Karst<br/><b>Region:</b> Dhofar Limestone Plateau NE, Oman<br/><b>Scale:</b> ~13.5 m circular pit<br/><b>Notes:</b> Clean circular dark limestone sinkhole/pit recessed on a stepped arid karst terrace ~25 km NE of Taiq Sinkhole. Zero web-search hits.]]></description>
+      <Point><coordinates>54.778819,17.334765,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[B+] TI-B6-002 — Dhofar Highland Twin Stone Cistern &amp; Courtyard</name>
+      <description><![CDATA[<b>Category:</b> Historic Ruins<br/><b>Region:</b> Dhofar Central Plateau (1,016 m ASL), Oman<br/><b>Scale:</b> ~28×18 m cistern + ~20×20 m court<br/><b>Notes:</b> Paired rectilinear dry-stone highland enclosures (dark walled cistern + pale courtyard) sitting at 1,016 m elevation on a saddle intersected by historic caravan tracks. Zero web-search hits.]]></description>
+      <Point><coordinates>54.577675,17.233151,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[B+] TI-B8-001 — Shubayka NW Basalt Shoreline Cairns &amp; Mudflat Earthwork</name>
+      <description><![CDATA[<b>Category:</b> Prehistoric Archaeology<br/><b>Region:</b> Black Desert (Qa’a Shubayka), Jordan<br/><b>Scale:</b> ~90 m complex · 744 m ASL · 2.4° · OOD 2.40σ · S2<br/><b>Notes:</b> v5.0 Sector-Relative OOD-Rarity discovery (2.40σ outlier, ESA Sentinel-2 persistent, &gt;2.4 km wild): Dark basalt rim enclosures/cairns paired with curvilinear mudflat earthworks and straight linear wall. Zero web hits on exact coordinates.]]></description>
+      <Point><coordinates>37.231293,32.427499,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[B+] TI-B26B-002 — Hualalai Southeast Flank Bare-Basalt Collapse Fissure</name>
+      <description><![CDATA[<b>Category:</b> Uncharted Caves &amp; Karst<br/><b>Region:</b> Hawaii (Mauna Loa/Hualalai High-Altitude)<br/><b>Scale:</b> 18.0 × 6.7 m · 1,780 m ASL · 10.3° · TPI -8.72 m · 2.30 km wild · S2<br/><b>Notes:</b> Crisp ~18.0x6.7 m pitch-black collapse fissure / lava-tube opening on bare high-altitude basalt above tree line on Hualalai Southeast Puu Laalaau Flank (Elev 1780.0 m, Slope 10.3 deg, TPI -8.72 m, Contrast 70.99, Core 6.67, OOD 20.31, S2-verified mean 35.0, Wild 2.30 km, z=18 confirmed, 0 catalog hits).]]></description>
+      <Point><coordinates>-155.808599,19.650135,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[B] TI-B18B-001 — Hualālai NW Rift Deep Pit Crater</name>
+      <description><![CDATA[<b>Category:</b> Uncharted Caves &amp; Karst<br/><b>Region:</b> Hawaii<br/><b>Scale:</b> 2.3° · 3.1 km wild<br/><b>Notes:</b> ]]></description>
+      <Point><coordinates>-155.943846,19.736541,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[B] TI-B18C-005 — Salinas Garci Mendoza Spur Circular Stone Enclosure</name>
+      <description><![CDATA[<b>Category:</b> Prehistoric Archaeology<br/><b>Region:</b> Atacama, Southern Peru, and Bolivian Altiplano Prehistoric Frontiers<br/><b>Scale:</b> 5.5° · 2.5 km wild<br/><b>Notes:</b> ]]></description>
+      <Point><coordinates>-67.65656,-19.74538,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[B] TI-B2-003 — Yucatán Karst Pit &amp; Rectilinear Wall Complex</name>
+      <description><![CDATA[<b>Category:</b> Uncharted Caves &amp; Karst<br/><b>Region:</b> Yucatán Karst Ring Margin, Mexico<br/><b>Scale:</b> ~13 m karst pit · rectilinear grid<br/><b>Notes:</b> Sharp ~13 m dark karst sinkhole/cenote intersecting overgrown rectilinear limestone boundary walls in dense Yucatán forest (possible historic hacienda/Maya land division + unmapped cenote). Zero web-search hits.]]></description>
+      <Point><coordinates>-89.309117,20.708061,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[B] TI-B8-002 — Cocklebiddy North Karst Depression &amp; Doline Basin</name>
+      <description><![CDATA[<b>Category:</b> Uncharted Caves &amp; Karst<br/><b>Region:</b> Nullarbor Plain, Western Australia<br/><b>Scale:</b> ~182 m basin · 110 m ASL · 2.7° · TPI -0.50 m · S2<br/><b>Notes:</b> v5.0 OOD-Rarity + DEM + Sentinel-2 discovery (1.73σ outlier, &gt;2.4 km wild): Pale calcrete collapse rim enclosing a genuine DEM depression (TPI -0.50 m) with dark karst solution pits visible on both ArcGIS and ESA Sentinel-2.]]></description>
+      <Point><coordinates>126.103821,-31.814563,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[B-] TI-B1-002 — Tamarugal Linear Corridor &amp; Semicircular Earthwork</name>
+      <description><![CDATA[<b>Category:</b> Historic Ruins<br/><b>Region:</b> Pampa del Tamarugal Rim, Northern Chile<br/><b>Scale:</b> ~140 m semicircular arc<br/><b>Notes:</b> Distinct artificial linear track flanked by a semicircular loop/embankment on flat desert pampa. Flagged for Google Earth 3D historical imagery review (historic nitrate/rail earthwork vs. modern infrastructure).]]></description>
+      <Point><coordinates>-69.504662,-20.277334,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[B-] TI-B18C-007 — Desaguadero Southern Ridge Relict Contour Terraces</name>
+      <description><![CDATA[<b>Category:</b> Prehistoric Archaeology<br/><b>Region:</b> Atacama, Southern Peru, and Bolivian Altiplano Prehistoric Frontiers<br/><b>Scale:</b> 13.6° · 2.5 km wild<br/><b>Notes:</b> ]]></description>
+      <Point><coordinates>-68.92204,-17.05153,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[D] TI-B1-CTRL — Harrat Khaybar White Tuff Ring &amp; Dark Plug</name>
+      <description><![CDATA[<b>Category:</b> Calibration Control<br/><b>Region:</b> Harrat Khaybar Basalt Field, Saudi Arabia<br/><b>Scale:</b> ~1.1 km white tuff ring<br/><b>Notes:</b> Known rare geological formation (white comendite tuff cone with dark basalt inner dome). Graded D (Control) solely to keep unknown showcase finds separate while preserving positive CV calibration.]]></description>
+      <Point><coordinates>39.933929,25.662881,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A] TI-B34A-001 — Harrat al-Sham Nested Dry-Stone Compound &amp; Flanking Cairn Ring</name>
+      <description><![CDATA[<b>Category:</b> Prehistoric Archaeology<br/><b>Region:</b> Harrat al-Sham Core (W-Central), Jordan/Syria<br/><b>Scale:</b> 48 × 42 m outer (24 × 22 m inner + 18 m W ring) · 647.8 m ASL · 3.4° · &gt;5 km wild · S2<br/><b>Notes:</b> Verified at z=17, z=18 &amp; ESA Sentinel-2 (mean=87.9): Crisp nested sub-circular dry-stone basalt compound on a low ridge (TPI +2.48 m) with an eccentric inner enclosure, internal radial partitions, an 18 m flanking circular ring to the west, and peripheral cairns. 7.20 km clear of TI-B26A-001; 0 APAAME/EAMENA/literature hits.]]></description>
+      <Point><coordinates>37.582389,32.927346,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A] TI-B34C-001 — Dhar Tichitt East Escarpment Rim Multi-Cell Stone Compound Complex</name>
+      <description><![CDATA[<b>Category:</b> Prehistoric Archaeology<br/><b>Region:</b> Dhar Tichitt East Escarpment, Mauritania<br/><b>Scale:</b> ~130 × 95 m complex (~12–15 cells, 15–30 m each) · 254.7 m ASL · 3.0° · &gt;5 km wild · S2<br/><b>Notes:</b> Verified at z=17 optical &amp; ESA Sentinel-2 cloudless z=13: Cluster of ~12–15 conjoined dry-stone circular and sub-circular courtyard enclosures perched on the dark sandstone escarpment rim overlooking a sandy wadi pass (TPI -11.16 m). &gt;5.0 km from mapped roads in CivMask; 0 archaeological literature/inventory hits.]]></description>
+      <Point><coordinates>-9.126281,18.384054,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A] TI-B35B-001 — Cerro Grande North-Central Basalt Collapse Pit</name>
+      <description><![CDATA[<b>Category:</b> Lava-Tube Skylight / Bare Basalt Collapse Pit<br/><b>Region:</b> Idaho Snake River Plain<br/><b>Scale:</b> 20.8 × 12.2 m · 1,562.8 m ASL · 0.9° · TPI -5.48 m · 1.78 km wild · S2<br/><b>Notes:</b> Verified at z=17, z=18 &amp; ESA Sentinel-2 (mean=42.7): Sharp ~20.8×12.2 m pitch-black sub-rectangular collapse pit / lava-tube skylight on flat, treeless Snake River Plain basalt in Cerro Grande North-Central margin with an adjacent smaller collapse depression along trend (OOD 24.0, Contrast 68.32). 0 catalog hits.]]></description>
+      <Point><coordinates>-112.89363,43.358418,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A-] TI-B40B-001 — Afar Basalt Escarpment Dry-Stone Enclosure &amp; Ring Cluster</name>
+      <description><![CDATA[<b>Category:</b> Prehistoric Archaeology<br/><b>Region:</b> Afar Basalt Escarpment (Horn of Africa)<br/><b>Scale:</b> 6–8 rings (12–22 m each, ~112 m cluster) · 598.6 m ASL · 5.6° · TPI -1.96 m · &gt;5.0 km wild · S2<br/><b>Notes:</b> Verified at z=17, z=18 (0.58 m/px) &amp; ESA Sentinel-2 (mean=107.1): Cluster of 6–8 sharply bounded circular, oval, and D-shaped weathered basalt dry-stone enclosures along an Afar basalt terrace margin overlooking a sandy basin (OOD 44.43, v9.4 Exotic Score 168.57). Zero modern roofs or vehicle tracks.]]></description>
+      <Point><coordinates>41.252117,12.321387,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A-] TI-B41B-001 — Central Afar Basalt Horst Dry-Stone Enclosure &amp; Ring Cluster</name>
+      <description><![CDATA[<b>Category:</b> Prehistoric Archaeology<br/><b>Region:</b> Central Afar Basalt Horst (Horn of Africa)<br/><b>Scale:</b> 6–8 NW rings + outer enclosures (~111.8 m cluster) · 390.0 m ASL · 3.9° · TPI -2.17 m · &gt;5.0 km wild · S2<br/><b>Notes:</b> Verified at z=17, z=18 (0.58 m/px) &amp; ESA Sentinel-2 (mean=77.9): Tight NW cluster of 6–8 conjoined weathered basalt dry-stone rings plus outer circular/oval enclosures (~8–15 m each) flanking a pale silty-sand basin on a remote Central Afar basalt horst (OOD 44.27, v9.4 Exotic Score 177.72), 44.5 km N of TI-B40B-001.]]></description>
+      <Point><coordinates>41.27203,12.720893,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A-] TI-B42B-001 — Garabil Desert Margin Tripartite Rectilinear Walled Enclosure</name>
+      <description><![CDATA[<b>Category:</b> Prehistoric Archaeology<br/><b>Region:</b> Badhyz &amp; Garabil Desert Margin, Turkmenistan<br/><b>Scale:</b> 28 × 28 m core + bilateral annexes (~50 × 30 m total) · 414.9 m ASL · 1.6° · TPI +7.47 m · &gt;5.0 km wild · S2<br/><b>Notes:</b> Verified at z=17 (0.95 m/px) &amp; ESA Sentinel-2 (mean=151.0): Sharply bounded tripartite rectilinear mudbrick/stone enclosure (~28 × 28 m central square with a south-facing entrance gap, flanked symmetrically on W and E by rounded-corner courtyard annexes spanning ~50 × 30 m) on an elevated Garabil ridge (OOD 18.74, v9.4 Exotic Score 214.31). Zero modern roofs or roads.]]></description>
+      <Point><coordinates>62.887073,37.052788,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A-] TI-B58C-001 — Afar Margin Multi-Ring Basaltic Compound Enclosures &amp; Keyhole Cairns</name>
+      <description><![CDATA[<b>Category:</b> Prehistoric Archaeology<br/><b>Region:</b> Djibouti–Ethiopia–Somalia Afar Margin<br/><b>Scale:</b> ~5–40 m multi-ring enclosures · 711.0 m ASL · 2.5° · TPI -2.72 m · &gt;5.0 km wild · S2<br/><b>Notes:</b> v9.4 Basalt-Ring hit (DJIB-ASA-05 CAND-09): Dense cluster of dry-stone basaltic multi-ring compound enclosures, keyhole/pendant stone rings, and satellite cairns (~5–40 m across) on an arid basalt terrace (ASL 711.0 m, Slope 2.5°, Wild &gt;5.0 km).]]></description>
+      <Point><coordinates>42.34251,10.756582,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A-] TI-B59A-001 — West Issa Basalt Plain 8+ Cellular Dry-Stone Ring Cluster</name>
+      <description><![CDATA[<b>Category:</b> Prehistoric Archaeology<br/><b>Region:</b> Afar–Ali Sabieh Margin (Djibouti–Ethiopia)<br/><b>Scale:</b> 8+ rings (~10–25 m) · 665.0 m ASL · 2.3° · TPI -2.87 m · &gt;5.0 km wild · z=18<br/><b>Notes:</b> v9.5 Basalt-Ring hit (AFR-TER-07 CAND-12): Dense cluster of 8+ crisp circular and cellular dry-stone ring enclosures (~10–25 m diameter) on a flat basalt terrace bench NE of wash margin (ASL 665.0 m, Slope 2.3°, TPI -2.87 m, Wild &gt;5.0 km); verified at z=18 (0.59 m/px).]]></description>
+      <Point><coordinates>41.889324,10.522413,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[B+] TI-B59A-002 — West Afar–Aysha Basalt Terrace Circular Stone-Ring Complex</name>
+      <description><![CDATA[<b>Category:</b> Prehistoric Archaeology<br/><b>Region:</b> Afar–Ali Sabieh Margin (Djibouti–Ethiopia)<br/><b>Scale:</b> 3+ rings (~15–22 m) · 616.0 m ASL · 2.6° · TPI +1.58 m · &gt;5.0 km wild · z=18<br/><b>Notes:</b> v9.5 Basalt-Ring hit (AFR-TER-11 CAND-05): Three+ crisp circular dry-stone ring enclosures (~15–22 m diameter) on dark basalt terrace flanking a pale central clearing (ASL 616.0 m, Slope 2.6°, TPI +1.58 m, Wild &gt;5.0 km); verified at z=18 (0.59 m/px).]]></description>
+      <Point><coordinates>41.879711,10.772772,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A-] TI-B59C-001 — Haruj al-Aswad Twin Bilobate Volcanic Collapse Pits / Skylights</name>
+      <description><![CDATA[<b>Category:</b> Lava-Tube Skylight / Bare Basalt Collapse Pit<br/><b>Region:</b> Haruj al-Aswad, Central Libya<br/><b>Scale:</b> ~45–60 m twin pits · 713.3 m ASL · 7.0° · TPI -11.62 m · &gt;5.0 km wild · S2<br/><b>Notes:</b> v9.5 Skylight hit (HRJ-NRH-01 CAND-01, v9.5 Score 361.20): Twin circular-to-bilobate volcanic collapse pits / sand-filled skylights (~45–60 m wide) with raised concentric basaltic rims set in dark lava flows on the Al-Haruj North-West Basalt Dome (ASL 713.3 m, Slope 7.0°, TPI -11.62 m, Wild &gt;5.0 km).]]></description>
+      <Point><coordinates>16.757412,27.387163,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A-] TI-B63B-001 — Shubayka North Basalt Multi-Cellular Enclosure (&#x27;Honeycomb/Jellyfish&#x27;) Complex</name>
+      <description><![CDATA[<b>Category:</b> Prehistoric Archaeology<br/><b>Region:</b> Harrat al-Shaam / Al-Safa–Zulif Black Desert, Jordan–Syria<br/><b>Scale:</b> ~65×45 m complex (7–8 chambers + satellites) · 815.4 m ASL · 6.1° · &gt;5.0 km wild · z=18<br/><b>Notes:</b> v9.5 discovery (HAS-NTH-03 CAND-10, re-centered ~84 m east of initial crosshair at 32.678364, 37.383063; 30.22 km from TI-B15A-003): Multi-cellular basalt dry-stone enclosure (&#x27;honeycomb/jellyfish&#x27;) complex (~65×45 m, 7–8 interlocking circular/ovoid cleared-interior chambers plus satellite rings) perched on a dark basalt promontory flanking a bright qa&#x27;a mudpan (ASL 815.4 m, slope 6.1°, TPI +3.39 m, Wild &gt;5.0 km, z=18 verified).]]></description>
+      <Point><coordinates>37.383063,32.678364,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[B+] TI-B63A-001 — Ali Sabieh West Basalt Terrace Circular &amp; Cellular Stone Ring Enclosures</name>
+      <description><![CDATA[<b>Category:</b> Prehistoric Archaeology<br/><b>Region:</b> Afar–Ali Sabieh West Basalt Terrace, Djibouti–Ethiopia Border<br/><b>Scale:</b> 6–15 m circular/cellular rings · 675.9 m ASL · 1.5° · 4.51 km wild · z=18<br/><b>Notes:</b> v9.5 discovery (ADA-AYS-05 CAND-03, v9.5 Score 148.85): Multiple weathered circular/cellular dry-stone ring enclosures (6–15 m) straddling a shallow dry wadi on a gentle basalt terrace (slope 1.5°, ASL 675.9 m, TPI -6.64 m, wild 4.51 km, z=18 verified), including a crisp circular ring upper-right and conjoined 3-ring cluster mid-left.]]></description>
+      <Point><coordinates>42.514858,11.121307,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A] TI-B64C-001 — Afambo SW Basalt Margin Multi-Cell Cellular Dry-Stone Enclosure Cluster</name>
+      <description><![CDATA[<b>Category:</b> Prehistoric Archaeology<br/><b>Region:</b> Afar–Awash–Abhé Basin, Ethiopia<br/><b>Scale:</b> 4–5 conjoined cells (~25–30 m) + ~22 m SW enclosure · 458.0 m ASL · 3.6° · &gt;5.0 km wild · z=18<br/><b>Notes:</b> v9.5 discovery (AAA-AWS-05 CAND-12, v9.5 Score 116.37): Textbook multi-cell cellular dry-stone enclosure cluster (4–5 conjoined cells, ~25–30 m) just NW of crosshair plus a prominent ~22 m circular/ovoid enclosure with satellite cells SW on dark basalt margin; zero tracks or modern structures (slope 3.6°, ASL 458.0 m, TPI -2.76 m, Wild &gt;5.0 km, z=18 verified).]]></description>
+      <Point><coordinates>41.480083,11.112548,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A-] TI-B64C-002 — Sardo–Asayita North Terrace Multi-Cell Dry-Stone Enclosure Cluster</name>
+      <description><![CDATA[<b>Category:</b> Prehistoric Archaeology<br/><b>Region:</b> Afar–Awash–Abhé Basin, Ethiopia<br/><b>Scale:</b> ~25–30 m double-cell + paired clusters · 552.0 m ASL · 3.7° · &gt;5.0 km wild · z=18<br/><b>Notes:</b> v9.5 discovery (AAA-AFR-01 CAND-03, v9.5 Score 99.41): Crisp multi-cell dry-stone enclosure cluster along dark basalt terrace edge bordering a pale flat (~25–30 m double-cell enclosure ~25 m NE, plus paired/cellular clusters east and NW) (slope 3.7°, ASL 552.0 m, TPI -9.96 m, Wild &gt;5.0 km, z=18 verified).]]></description>
+      <Point><coordinates>41.024151,12.186516,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[B+] TI-B64C-003 — Awash East Basalt Terrace Weathered Circular Dry-Stone Enclosure Cluster</name>
+      <description><![CDATA[<b>Category:</b> Prehistoric Archaeology<br/><b>Region:</b> Afar–Awash–Abhé Basin, Ethiopia<br/><b>Scale:</b> 4–5 circular/ovoid rings (~8–22 m) · 433.3 m ASL · 3.3° · &gt;5.0 km wild · z=18<br/><b>Notes:</b> v9.5 discovery (AAA-AWS-01 CAND-11, v9.5 Score 126.09): Weathered cluster of 4–5 circular/ovoid dry-stone enclosures (~8–22 m across) with dark basalt perimeter walls and pale cleared interiors north/NW of crosshair on a gentle terrace; faint braided footpaths nearby (slope 3.3°, ASL 433.3 m, TPI -4.16 m, Wild &gt;5.0 km, z=18 verified).]]></description>
+      <Point><coordinates>41.04063,10.675622,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[B+] TI-B65A-001 — Teru East Basalt Plain Bench Multi-Cell Dry-Stone Enclosure Complex</name>
+      <description><![CDATA[<b>Category:</b> Prehistoric Archaeology<br/><b>Region:</b> Afar–Tendaho, Ethiopia<br/><b>Scale:</b> Multi-cell enclosures (~15–18 m + ~7 m rings) · 704.1 m ASL · 1.2° · &gt;5.0 km wild · z=18<br/><b>Notes:</b> v9.5 discovery (ATG-NC-03 CAND-10, v9.5 Score 96.84): Weathered multi-cell polygonal/circular dry-stone enclosures on dark SE/E basalt bench (~15–18 m + ~7 m rings and additional NE bench rings) plus scattered small stone-ring/cairn features on central flat (slope 1.2°, TPI +8.57 m, ASL 704.1 m, Wild &gt;5.0 km, z=18 verified). Caveat: one crisp ~20 m oval enclosure on the NE sandy shelf may be recent or reused pastoralist construction.]]></description>
+      <Point><coordinates>40.924587,12.475632,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A-] TI-B66C-001 — Aysha South-East Basalt Terrace Concentric Dry-Stone Ring Enclosure Complex</name>
+      <description><![CDATA[<b>Category:</b> Prehistoric Archaeology<br/><b>Region:</b> Eastern Afar (Ethiopia–Somaliland Borderlands)<br/><b>Scale:</b> Concentric outer ring + inner square chamber &amp; cairn (+2 satellites) · 969.6 m ASL · 4.0° · 3.34 km wild · z=18<br/><b>Notes:</b> v9.5 discovery (EAS-AYS-01 CAND-08, v9.5 Score 100.13; offset ~190 m NE of primary monument): Concentric dry-stone ring funerary/enclosure complex confirmed at z=18 centered at 10.425521, 42.614250, featuring a crisp circular outer dry-stone wall enclosing an inner square/diamond chamber with central cairn, flanked by at least 2 satellite circular dry-stone ring enclosures on neighboring gentle basaltic terraces (slope 4.0°, TPI -5.32 m, ASL 969.6 m, wild 3.34 km, z=18 verified).]]></description>
+      <Point><coordinates>42.61425,10.425521,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A-] TI-B67A-001 — Erta Ale South Basalt Terrace Circular Dry-Stone Ring/Cairn</name>
+      <description><![CDATA[<b>Category:</b> Prehistoric Archaeology<br/><b>Region:</b> Danakil–Erta Ale South Margin, Afar, Ethiopia<br/><b>Scale:</b> ~12–13 m circular ring/cairn + satellite pit ~22 m NE · 0.58 m/px · z=18<br/><b>Notes:</b> Batch 66A CAND-04 re-audit (REAUDIT-A, offset ~18 m W of nominal 40.82571, ~120 m S of 66A trigger): Crisp ~12–13 m circular dry-stone ring/cairn with bright inner rim and dark central chamber on clean flat basalt terrace, plus small satellite dark ring/pit ~22 m NE (13.43961, 40.82567). No tracks, roofs, or canopy (0.581 m/px, z=18 verified).]]></description>
+      <Point><coordinates>40.82555,13.43945,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[B+] TI-B67A-002 — Danakil South Basalt Margin Circular Enclosure &amp; Ring Cluster</name>
+      <description><![CDATA[<b>Category:</b> Prehistoric Archaeology<br/><b>Region:</b> Danakil South Basalt Margin, Afar, Ethiopia<br/><b>Scale:</b> ~12–13 m enclosure + 4–5 small rings (~4–6 m) SW + arc W · 0.58 m/px · z=18<br/><b>Notes:</b> Batch 66A CAND-12 re-audit (REAUDIT-B, offset ~20 m E of nominal 40.43102, ~125 m SE of 66A trigger): Clean ~12–13 m circular dry-stone enclosure accompanied by 4–5 smaller (~4–6 m) basalt stone rings clustered ~25–35 m SW (12.66155, 40.43102–40.43115) and curved stone arc ~55 m west. Pale track ~170 m NW; no modern roofs (0.583 m/px, z=18 verified).]]></description>
+      <Point><coordinates>40.4312,12.6618,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[B+] TI-B67A-003 — Biji East Basalt Terrace Two-Cell Dry-Stone Enclosure</name>
+      <description><![CDATA[<b>Category:</b> Prehistoric Archaeology<br/><b>Region:</b> Dire Dawa–Aysha South Basalt Piedmont (Ethiopia–Somaliland)<br/><b>Scale:</b> ~9×16 m two-cell enclosure (square cairn cell + trapezoidal cell) · 1,344.6 m ASL · 5.6° · &gt;5.0 km wild · z=18<br/><b>Notes:</b> v9.5 discovery (DSA-BJI-05 CAND-04, v9.5 Score 77.77; refined ~68 m SW of sector patch center): Isolated ~9×16 m two-cell dry-stone enclosure on bare piedmont terrace — southern square cell with centered ~4–5 m circular cairn/chamber plus northern trapezoidal cell (slope 5.6°, TPI -0.64 m, ASL 1,344.6 m, &gt;5.0 km from roads, no modern roofs/tracks, z=18 verified).]]></description>
+      <Point><coordinates>42.90497,10.35268,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A] TI-B68B-001 — Tendaho–Teru SW Rim Tri-Lobed Cellular Dry-Stone Complex</name>
+      <description><![CDATA[<b>Category:</b> Prehistoric Archaeology<br/><b>Region:</b> Tendaho–Teru Basalt Margin, Afar, Ethiopia<br/><b>Scale:</b> Tri-lobed cellular complex + &gt;=5 circular rings (9–22 m) · 743.8 m ASL · 4.0° · &gt;5.0 km wild · z=18<br/><b>Notes:</b> v9.5 discovery (TND-N-03 CAND-07, v9.5 Score 145.85, 15.20 km from TI-B65A-001): Primary tri-lobed cellular dry-stone complex (ASL 743.8 m, Slope 4.0°, TPI +1.98 m, Wild &gt;5.0 km), flanked by &gt;=5 circular dry-stone enclosures (9–22 m) on dark basalt terraces above a dry wash (incl. ~18 m NW ring at 12.344980, 40.883667 and ~22 m eastern ring at 12.344561, 40.884832; z=18 verified).]]></description>
+      <Point><coordinates>40.884295,12.344729,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A-] TI-B68A-001 — Loyada–Holhol Paired Double-Ring &amp; Square Dry-Stone Enclosure</name>
+      <description><![CDATA[<b>Category:</b> Prehistoric Archaeology<br/><b>Region:</b> Afar–Aysha–Borama Core Basalt Belt (Ethiopia–Djibouti–Somaliland)<br/><b>Scale:</b> ~13 m + ~10 m figure-eight double-ring + ~14×14 m square enclosure · 414.8 m ASL · 6.9° · 1.91 km wild · z=18<br/><b>Notes:</b> v9.5 discovery (ADAB-30 CAND-14, v9.5 Score 120.62): Paired figure-eight double-ring circular dry-stone structures (11.18536, 42.95623, ~13 m + ~10 m diam, each with dark central stone cairn/dot) set 28 m west of a sharp ~14×14 m square dry-stone enclosure (11.18541, 42.95648) on a remote terrace above a wadi (ASL 414.8 m, Slope 6.9°, TPI -5.68 m, Wild 1.91 km). No tin roofs or vehicle tracks (z=18 verified).]]></description>
+      <Point><coordinates>42.95636,11.18539,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[B+] TI-B68A-002 — Ali Sabieh East Basalt Shelf Circular Enclosure Cluster</name>
+      <description><![CDATA[<b>Category:</b> Prehistoric Archaeology<br/><b>Region:</b> Afar–Aysha–Borama Core Basalt Belt (Ethiopia–Djibouti–Somaliland)<br/><b>Scale:</b> ~14 m enclosure + adjacent ring + 4–6 WNW rings · 986.2 m ASL · 5.3° · 2.91 km wild · z=18<br/><b>Notes:</b> v9.5 discovery (ADAB-29 CAND-11, v9.5 Score 127.25): Crisp ~14 m circular/polygonal dark basalt dry-stone enclosure on pale-to-dark terrace rim with smaller adjacent ring (11.11374, 42.62506) and secondary cluster of 4–6 cellular/circular stone rings ~110–150 m WNW (ASL 986.2 m, Slope 5.3°, TPI -1.05 m, Wild 2.91 km). No tin roofs or roads (z=18 verified).]]></description>
+      <Point><coordinates>42.62524,11.11371,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[B] TI-B68B-002 — Alayta–Erta Ale South Saddle Volcanic Crater-Bench Ring Pair</name>
+      <description><![CDATA[<b>Category:</b> Prehistoric Archaeology<br/><b>Region:</b> Afar–Danakil North Volcanic Crater Bench, Ethiopia<br/><b>Scale:</b> ~14 m east ovoid ring + ~12 m north ring · 699.0 m ASL · 3.4° · &gt;5.0 km wild · z=18<br/><b>Notes:</b> v9.5 discovery (AFD-N-03 CAND-05, v9.5 Score 176.79, 23.49 km from TI-B67A-001): Eastern freestanding ovoid/circular dry-stone ring (~14 m) paired with a second ~12 m northern ring (13.303931, 40.991074) perched inside a remote volcanic crater bench (ASL 699.0 m, Slope 3.4°, TPI -13.21 m, Wild &gt;5.0 km; z=18 verified).]]></description>
+      <Point><coordinates>40.991294,13.303038,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A-] TI-B69A-001 — Gewane–Afar Basin Dispersed Basalt Enclosure Cluster</name>
+      <description><![CDATA[<b>Category:</b> Prehistoric Archaeology<br/><b>Region:</b> Gewane–Afar Basin, Ethiopia<br/><b>Scale:</b> 6+ circular/cellular basalt rings (~10–25 m each) · 477.8 m ASL · 1.8° · &gt;5.0 km wild · z=18<br/><b>Notes:</b> v9.5 discovery (ADAA-16 CAND-04, Gewane–Afar Basin): Dispersed cluster of 6+ weathered circular/cellular basalt dry-stone enclosures (~10–25 m each) on gentle basalt plateau (slope 1.8°, TPI +3.68 m, ASL 477.8 m, Wild &gt;5.0 km; z=18 verified). [raw score 218.1, v9.5 score 125.31]]]></description>
+      <Point><coordinates>41.1809,10.83645,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A-] TI-B69A-002 — Dikhil–Abbe Basin Conjoined Multi-Cell Dry-Stone Complex</name>
+      <description><![CDATA[<b>Category:</b> Prehistoric Archaeology<br/><b>Region:</b> Dikhil–Abbe Basin, Djibouti–Ethiopia Border<br/><b>Scale:</b> 4–5 conjoined cells (~70 m N–S) + outlying ESE ring · 469.5 m ASL · 2.8° · &gt;5.0 km wild · z=18<br/><b>Notes:</b> v9.5 discovery (ADAA-25 CAND-06, Dikhil–Abbe Basin): Conjoined 4–5 cell circular/oval dry-stone enclosure complex (~70 m N–S span) on basalt bench north of dry wash, with outlying ring ESE (~11.35472, 41.75718; slope 2.8°, ASL 469.5 m, Wild &gt;5.0 km; z=18 verified). [raw score 201.49, v9.5 score 123.21]]]></description>
+      <Point><coordinates>41.75617,11.35518,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[B+] TI-B69A-003 — East Aysha–Borama Terrace-Rim Circular Dry-Stone Ring</name>
+      <description><![CDATA[<b>Category:</b> Prehistoric Archaeology<br/><b>Region:</b> East Aysha–Borama, Ethiopia–Somaliland Border<br/><b>Scale:</b> ~24 m circular dry-stone ring · 1,266.8 m ASL · 7.1° · &gt;5.0 km wild · z=18<br/><b>Notes:</b> v9.5 discovery (ADAA-15 CAND-02, East Aysha–Borama): Isolated ~24 m circular dry-stone ring enclosure on terrace rim south of dry wadi (slope 7.1°, ASL 1,266.8 m, Wild &gt;5.0 km, no nearby tracks; z=18 verified). [raw score 226.62, v9.5 score 139.86]]]></description>
+      <Point><coordinates>43.12392,10.26109,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A-] TI-B69B-001 — Tendaho–Teru Basalt Terrace Dark-Walled Enclosure Cluster</name>
+      <description><![CDATA[<b>Category:</b> Prehistoric Archaeology<br/><b>Region:</b> Tendaho–Teru, Afar, Ethiopia<br/><b>Scale:</b> 5–6 dark-walled circular/sub-triangular rings (~8–15 m each) · 360.8 m ASL · 4.3° · 4.75 km wild · z=18<br/><b>Notes:</b> v9.5 discovery (TND-D-04 CAND-04, Tendaho–Teru): Cluster of 5–6 crisp dark-walled circular/sub-triangular dry-stone enclosures (~8–15 m diameter each) with cleared pale silt interiors on dark basalt terrace (360.8 m ASL, slope 4.3°, Wild 4.75 km; z=18 verified). [raw score 258.85, v9.5 score 187.2]]]></description>
+      <Point><coordinates>41.572657,11.735934,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[B+] TI-B69B-002 — Teru Sandy Terrace Twin Dry-Stone Enclosure Cluster</name>
+      <description><![CDATA[<b>Category:</b> Prehistoric Archaeology<br/><b>Region:</b> Teru, Afar, Ethiopia<br/><b>Scale:</b> ~10 m primary + ~7 m eastern ring + minor cairns · 691.7 m ASL · 4.0° · &gt;5.0 km wild · z=18<br/><b>Notes:</b> v9.5 discovery (TER-D-01 CAND-11, Teru): Twin circular/sub-square dry-stone enclosure cluster (~10 m primary ring + ~7 m eastern ring, minor cairns) on pale sandy terrace below dark basalt hill (691.7 m ASL, slope 4.0°, Wild &gt;5.0 km; z=18 verified). [raw score 184.58, v9.5 score 107.25]]]></description>
+      <Point><coordinates>40.155078,12.438337,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A-] TI-B69C-001 — Middle Awash Rift Weathered Basalt Terrace Ring Enclosure</name>
+      <description><![CDATA[<b>Category:</b> Prehistoric Archaeology<br/><b>Region:</b> Middle Awash Rift, Ethiopia<br/><b>Scale:</b> ~24 m circular stone-course enclosure · slope 3.9° · TPI -2.13 m · &gt;5.0 km wild · z=18<br/><b>Notes:</b> v9.5 discovery (HRT-M-04 CAND-11, Middle Awash Rift): Weathered circular dry-stone enclosure (~24 m diameter) with thick ruined stone-course perimeter wall (partially breached NE) and uniform pale interior on remote basalt terrace (Wild &gt;5.0 km, slope 3.9°, TPI -2.13 m; z=18 verified). [raw score 166.15, v9.5 score 109.37]]]></description>
+      <Point><coordinates>40.802249,9.968944,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[B] TI-B69C-002 — Middle Awash Rift Isolated Continuous-Wall Ring Enclosure</name>
+      <description><![CDATA[<b>Category:</b> Prehistoric Archaeology<br/><b>Region:</b> Middle Awash Rift, Ethiopia<br/><b>Scale:</b> ~18 m circular dry-stone ring · slope 2.4° · TPI -4.29 m · &gt;5.0 km wild · z=18<br/><b>Notes:</b> v9.5 discovery (DFN-M-03 CAND-07, Middle Awash Rift): Isolated weathered circular dry-stone enclosure (~18 m diameter) with continuous dark perimeter wall and flat pale interior (Wild &gt;5.0 km, slope 2.4°, TPI -4.29 m; z=18 verified). [raw score 193.06, v9.5 score 107.72]]]></description>
+      <Point><coordinates>40.354131,9.352643,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[B] TI-B69D-001 — Raya–Korem South Margin Paired Wadi-Rim Dry-Stone Rings</name>
+      <description><![CDATA[<b>Category:</b> Prehistoric Archaeology<br/><b>Region:</b> Raya–Korem South Margin, Ethiopia<br/><b>Scale:</b> ~7 m east ring + ~4 m west ring · 684.0 m ASL · 1.4° · 2.85 km wild · z=18<br/><b>Notes:</b> v9.5 discovery (TGR-S-05 CAND-15, Raya–Korem South Margin): Paired circular/oval dry-stone rings overlooking wadi rim on flat arid bench (east ring ~7 m at 12.295092, 40.235721; west ring ~4 m at 12.295108, 40.235646; slope 1.4°, 684.0 m ASL, Wild 2.85 km; z=18 verified). [raw score 167.71, v9.5 score 121.2]]]></description>
+      <Point><coordinates>40.235694,12.295098,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A-] TI-B69F-001 — South Azraq–Wisad Rim Basalt Ring Enclosure Cluster</name>
+      <description><![CDATA[<b>Category:</b> Prehistoric Archaeology<br/><b>Region:</b> South Azraq–Wisad Rim, Harrat al-Sham, Jordan<br/><b>Scale:</b> ~10+ circular/ovoid basalt rings (~8–22 m) · 656.7 m ASL · 3.8° · &gt;5.0 km wild · z=18<br/><b>Notes:</b> v9.5 discovery (HS69-R05 CAND-06, South Azraq–Wisad Rim): Tight cluster of ~10+ dark-walled circular/ovoid dry-stone basalt ring enclosures (~8–22 m) spanning flat silt corridor between darker basalt benches (656.7 m ASL, slope 3.8°, TPI -5.83 m, Wild &gt;5.0 km, 16.16 km SE of TI-B18A-001; z=18 verified). [raw score 178.22, v9.5 score 127.8]]]></description>
+      <Point><coordinates>38.006587,31.841671,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A] TI-B70F-001 — Al-Qurayyat North Multi-Ring Basalt Enclosure &amp; Spur-Wall Complex</name>
+      <description><![CDATA[<b>Category:</b> Prehistoric Archaeology<br/><b>Region:</b> North Saudi Basalt Rim / Al-Qurayyat North, Saudi Arabia<br/><b>Scale:</b> NW twin-lobed ~25×18 m + ~14×10 m, ~60 m spur wall, W ~10 m, SE twin ~12–15 m · 669.1 m ASL · 2.7° · &gt;5.0 km wild · z=18<br/><b>Notes:</b> v9.5 discovery (HR70-N04 CAND-13, North Saudi Basalt Rim / Al-Qurayyat North): Crisp multi-ring dry-stone basalt enclosure complex on flat-topped ridge crest: NW twin-lobed/figure-8 enclosure (~25×18 m + ~14×10 m) linked by ~60 m linear guide/spur wall running SE, west polygonal ring (~10 m at 31.638329, 37.493784), SE twin rings (~12–15 m at 31.638046, 37.494423), plus eastern pale-floored ring (669.1 m ASL, slope 2.7°, TPI +1.35 m, Wild &gt;5.0 km, 32.26 km from TI-B3-001; z=18 verified). [raw score 169.29, v9.5 score 107.08]]]></description>
+      <Point><coordinates>37.49373,31.639005,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A-] TI-B70A-001 — Beylul–Assab North Paired Terrace Dry-Stone Rings &amp; Satellites</name>
+      <description><![CDATA[<b>Category:</b> Prehistoric Archaeology<br/><b>Region:</b> Beylul–Assab North, Eritrea<br/><b>Scale:</b> Paired ~7–8 m &amp; ~5.5 m rings + 3+ satellites (~4.5–5 m) · 74.0 m ASL · 4.7° · 3.74 km wild · z=18<br/><b>Notes:</b> v9.5 discovery (DTOA-39 CAND-14, Beylul–Assab North): Paired circular dry-stone ring enclosures (~7–8 m and ~5.5 m, dark basalt rims with flat pale interiors) on SE terrace bank of narrow wash, plus 3+ satellite rings (~4.5–5 m) along both banks (74.0 m ASL, slope 4.7°, TPI -8.03 m, Wild 3.74 km, 120.0 km from TI-B41B-001; z=18 verified). [raw score 187.87, v9.5 score 123.37]]]></description>
+      <Point><coordinates>42.23909,13.2471,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A-] TI-B70B-001 — Dire Dawa–Awbare Rim 4-Cell Orthogonal Ruin &amp; Ring-Cairn Complex</name>
+      <description><![CDATA[<b>Category:</b> Prehistoric Archaeology<br/><b>Region:</b> Dire Dawa–Awbare Rim, Ethiopia<br/><b>Scale:</b> 4-cell ruin ~25×20 m + 3 ring-cairns (~22–28 m) · 949.6 m ASL · 4.3° · &gt;5.0 km wild · z=18<br/><b>Notes:</b> v9.5 discovery (SOM-R7-01 CAND-06, Dire Dawa–Awbare Rim): 4-cell orthogonal dry-stone ruin (~25×20 m) with 3 associated concentric ring-cairns/tumuli (NW ~28 m at 9.728938, 41.577072; S ~22 m at 9.727516, 41.577625; SE ~24 m at 9.727938, 41.578521) and central square footings (949.6 m ASL, slope 4.3°, TPI +0.98 m, Wild &gt;5.0 km; z=18 verified). [raw score 173.67, v9.5 score 110.05]]]></description>
+      <Point><coordinates>41.578521,9.728557,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[B+] TI-B70A-002 — Northern Danakil–Eritrea Weathered Basalt Terrace Ring Cluster</name>
+      <description><![CDATA[<b>Category:</b> Prehistoric Archaeology<br/><b>Region:</b> Northern Danakil–Eritrea<br/><b>Scale:</b> 4–5 circular basalt rings (~7–9 m each) · 291.4 m ASL · 3.5° · &gt;5.0 km wild · z=18<br/><b>Notes:</b> v9.5 discovery (DTOA-35 CAND-07, Northern Danakil–Eritrea): Cluster of 4–5 distinct circular dry-stone ring enclosures (~7–9 m across each, dark raised basalt rims enclosing flat interiors) on weathered basalt terrace (291.4 m ASL, slope 3.5°, TPI +1.49 m, Wild &gt;5.0 km, 77.2 km from TI-B41B-001; z=18 verified). [raw score 208.48, v9.5 score 142.19]]]></description>
+      <Point><coordinates>41.9001,13.04865,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A-] TI-B71F-001 — Harrat Khaybar East Pendant Cairn Alignment</name>
+      <description><![CDATA[<b>Category:</b> Prehistoric Archaeology<br/><b>Region:</b> Harrat Khaybar Core / Khaybar Far East Rim, Saudi Arabia<br/><b>Scale:</b> 3-feature N–S alignment (~298 m span): N cairn ~137 m tail, S cairn ~42 m tail, central saddle ring · 1,155.6 m ASL · 5.8° · &gt;5.0 km wild · z=17<br/><b>Notes:</b> v9.5 discovery (HK71-K08 CAND-14, Harrat Khaybar Core / Khaybar Far East Rim): 3-feature Arabian funerary pendant cairn alignment on basalt ridges flanking a sandy saddle (~298 m total N–S span). Sub-features: North Pendant Cairn (25.628246, 40.411985, ~137 m straight basalt tail extending south), South Pendant Cairn (25.625566, 40.411781, ~42 m basalt tail extending northeast), and Central Saddle Ring Cairn (25.626949, 40.411620). 1,155.6 m ASL, slope 5.8°, TPI -3.71 m, Wild &gt;5.0 km. Crisp in optical z=17 (1.08 m/px); downgraded from A to A- solely because ArcGIS z=18 returns placeholder tiles there. [raw score 164.3, v9.5 score 114.34]]]></description>
+      <Point><coordinates>40.411883,25.626906,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+    <name>TI-B73D-001 · A- · Asaita SE Plain Basalt Ring Enclosure Cluster</name>
+    <description>v9.5 discovery (ATD-16 CAND-02, Asaita SE Plain, Afar Basalt Terraces): 6–8 dark basalt dry-stone ring enclosures including a conjoined figure-8 (~22 m) and oval compound (~26 m) with uniform pale interiors perched on a flat basalt terrace edge north of a sandy wash (372.6 m ASL, slope 6.3°, TPI −3.98 m, Wild &gt;5.0 km; z=18 verified at 0.59 m/px). Zero active huts, roofing, or roads.</description>
+    <Point><coordinates>41.524715,11.218311,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>TI-B73D-002 · A- · Manda South Terrace Multi-Ring Basalt Enclosure Scatter</name>
+    <description>v9.5 discovery (ATD-38 CAND-11, Manda S Terrace, Afar Basalt Terraces): Multi-ring basalt enclosure scatter including a horseshoe/double ring (~14 m) east of center and satellite ovals (~10–12 m) on flat benches flanking a sandy drainage (560.0 m ASL, slope 4.2°, TPI −0.96 m, Wild &gt;5.0 km; z=18 verified at 0.58 m/px). No active huts, kraal roofs, or modern infrastructure.</description>
+    <Point><coordinates>42.057552,12.056276,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>TI-B73D-003 · B+ · Gaggade South Basalt Spur Ruined Enclosure &amp; Cairns</name>
+    <description>v9.5 discovery (ATD-05 CAND-10, Gaggade South, Afar Basalt Terraces): Ruined oval dry-stone enclosure (~12 m), sinuous retaining walls, and small circular cairns/foundations on a flat basalt spur between two sandy wadis (484.6 m ASL, slope 3.6°, TPI +0.91 m, Wild &gt;5.0 km; z=18 verified at 0.59 m/px). Held at B+ due to faint linear footpath/track along western edge.</description>
+    <Point><coordinates>42.061672,10.945405,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>TI-B73D-004 · B+ · Logiya East Plateau Rim Basalt Ring Cluster</name>
+    <description>v9.5 discovery (ATD-36 CAND-01, Logiya E Terrace, Afar Basalt Terraces): 10+ circular basalt ring enclosures, cairns, and ruined stone foundations with pale interiors visible along the clear upper-right and left margins of an elevated basalt plateau (551.4 m ASL, slope 3.2°, TPI +14.18 m, Wild &gt;5.0 km; z=18 verified at 0.58 m/px). Held at B+ due to partial wispy cloud cover obscuring the center.</description>
+    <Point><coordinates>41.345501,12.06232,0</coordinates></Point>
+  </Placemark>
+</Document>
+</kml>
