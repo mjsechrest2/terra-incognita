@@ -797,5 +797,55 @@
     <description>Dry-Stone Ring Tomb / Enclosure Cluster | Northwestern Saudi Arabia / Harrat 'Uwayrid East Margin (26.80°N–28.00°N, 37.60°E–38.80°E) | Cluster of 5–6 weathered circular/oval dry-stone ring enclosures and cairn-tombs (including a concentric double-ring feature) perched along a dark basalt bench margin, with additional conjoined circular stone features on the lower-right basalt plateau edge.</description>
     <Point><coordinates>38.218399,27.592892,0</coordinates></Point>
   </Placemark>
+  <Placemark>
+    <name>TI-B80A-001 [A] — Harrat Kishb Margin Pendant-Mustatil Complex</name>
+    <description>Dry-Stone Linear Structure &amp; Ring-Cairn | Central Saudi Arabia / Harrat Kishb Volcanic Margin | Crisp parallel dark-basalt dry-stone walls (~75-85 m NE-SW) terminating at a circular ring-cairn (~12 m diameter) on the NE end and a squared winged cross-wall/gate on the SW end, situated on an undisturbed dark basaltic terrace beside a natural pale mudflat (qa').</description>
+    <Point><coordinates>40.6445,22.83107,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>TI-B80A-002 [B+] — NE Harrat Kishb Ring Enclosure with Radial Tail</name>
+    <description>Circular Stone Enclosure &amp; Cairn-Tail | Central Saudi Arabia / Harrat Kishb Volcanic Margin | Dark basalt circular stone enclosure (~50 m diameter) with internal rectangular partition, straight linear wall extending west (&gt;80 m), and an accompanying small cairn with linear stone tail to the NE. Graded B+ because later historic pastoral reuse of a prehistoric dry-stone enclosure cannot be ruled out at z=17.</description>
+    <Point><coordinates>41.6692,23.30538,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>TI-B80B-001 [B] — Harrat Lunayyir Basalt-Flat Stone Ring</name>
+    <description>Ring Enclosure | Harrat Lunayyir–Al-'Ula South Margin, NW Saudi Arabia | Crisp sub-circular dry-stone enclosure (~30–35 m diameter) on dark undisturbed basalt pavement with pale silt interior and faint footpath transect; no modern roofs or furrows. Retained as secondary candidate pending higher-resolution check against traditional pastoral pen morphology.</description>
+    <Point><coordinates>38.72255,25.02159,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>TI-B80B-002 [B+] — Wadi-Terrace Partitioned Stone Enclosure</name>
+    <description>Compound / Ring Enclosure | Harrat Lunayyir–Al-'Ula South Margin, NW Saudi Arabia | Well-defined D-shaped / sub-circular dry-stone enclosure (~50 m span) perched on an elevated terrace above a braided wadi channel, showing low weathered perimeter walling, faint internal division, and a secondary arc wall immediately to the north. Zero modern access roads or agricultural furrows.</description>
+    <Point><coordinates>37.79149,25.11031,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>TI-B80B-003 [A-] — Al-'Ula South Ridge-Line Funerary Cluster</name>
+    <description>Pendant &amp; Ring Tomb Cluster | Harrat Lunayyir–Al-'Ula South Margin, NW Saudi Arabia | Multi-feature funerary bench along a low ridge flank overlooking an alluvial plain: comprises a crisp concentric dark-stone ring tomb/keyhole cairn at the eastern end, a tailed pendant-style stone tomb running ENE along the lower contour, and at least two smaller circular ring cairns flanking the upper contour track. High-priority Arabian Neolithic/Bronze Age-type morphology.</description>
+    <Point><coordinates>38.64874,25.30107,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>TI-B80C-001 [A+] — Harrat Rahat Concentric Pendant Tomb &amp; Long Stone Tail</name>
+    <description>Keyhole Pendant Tomb | Western Saudi Arabia — Harrat Rahat Central-West Margin | Textbook concentric double-ring basalt tomb with central cairn and an exceptionally long (~220 m) beaded linear stone tail extending WNW across undisturbed volcanic terrain north of a sandy playa.</description>
+    <Point><coordinates>40.117725,23.739518,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>TI-B80C-002 [A+] — Harrat Rahat Paired Keyhole Pendant Tombs</name>
+    <description>Dual Pendant Tomb Complex | Western Saudi Arabia — Harrat Rahat Central-West Margin | Razor-sharp primary circular ring tomb with internal chamber/cairn divisions and a straight ~100 m south-pointing stone tail, paired with a second smaller pendant tomb ~160 m WSW on the adjacent basalt lobe.</description>
+    <Point><coordinates>40.364413,23.745548,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>TI-B80C-003 [A] — Harrat Rahat Ridge Cairn &amp; Linear Alignment Group</name>
+    <description>Pendant Tomb &amp; Linear Wall Cluster | Western Saudi Arabia — Harrat Rahat Central-West Margin | Cluster of at least three dark basalt circular cairn/ring tombs with crisp linear dry-stone wall/tail segments aligned NNE-SSW along an undisturbed volcanic ridge east of a wadi.</description>
+    <Point><coordinates>40.117028,23.237511,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>TI-B80C-004 [A-] — Harrat Rahat Multi-Chamber Wheel Enclosure</name>
+    <description>Cellular Stone Enclosure | Western Saudi Arabia — Harrat Rahat Central-West Margin | Distinct oval dry-stone basalt enclosure subdivided into six or more internal rectilinear/rounded chambers, positioned on a rocky basalt slope south of a light wadi track.</description>
+    <Point><coordinates>40.090528,23.148854,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>TI-B80C-005 [B+] — Harrat Rahat Long ENE-WSW Stone Wall Segment</name>
+    <description>Linear Stone Wall / Alignment | Western Saudi Arabia — Harrat Rahat Central-West Margin | Straight ~250 m dark basalt dry-stone wall oriented ENE-WSW across the plateau margin, accompanied by a shorter parallel segment and nearby small ring cairns; lightly crossed by dirt tracks elsewhere in the sector.</description>
+    <Point><coordinates>40.09586,23.01006,0</coordinates></Point>
+  </Placemark>
 </Document>
 </kml>

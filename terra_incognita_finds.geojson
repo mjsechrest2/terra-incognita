@@ -3945,6 +3945,296 @@
         "img": "img/finds/TI-B79C-001.jpg",
         "source": "ArcGIS World_Imagery z=17"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          40.6445,
+          22.83107
+        ]
+      },
+      "properties": {
+        "id": "TI-B80A-001",
+        "batch": "B80A",
+        "grade": "A",
+        "gradeRank": 2,
+        "category": "Dry-Stone Linear Structure & Ring-Cairn",
+        "name": "Harrat Kishb Margin Pendant-Mustatil Complex",
+        "region": "Central Saudi Arabia / Harrat Kishb Volcanic Margin",
+        "lat": 22.83107,
+        "lon": 40.6445,
+        "status": "Z=17 VERIFIED FIND",
+        "zoom": 17,
+        "cvScore": 67.57,
+        "scale": "Dry-Stone Linear Structure & Ring-Cairn (z=17)",
+        "summary": "",
+        "notes": "Crisp parallel dark-basalt dry-stone walls (~75-85 m NE-SW) terminating at a circular ring-cairn (~12 m diameter) on the NE end and a squared winged cross-wall/gate on the SW end, situated on an undisturbed dark basaltic terrace beside a natural pale mudflat (qa').",
+        "img": "img/finds/TI-B80A-001.jpg",
+        "source": "ArcGIS World_Imagery z=17"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          41.6692,
+          23.30538
+        ]
+      },
+      "properties": {
+        "id": "TI-B80A-002",
+        "batch": "B80A",
+        "grade": "B+",
+        "gradeRank": 4,
+        "category": "Circular Stone Enclosure & Cairn-Tail",
+        "name": "NE Harrat Kishb Ring Enclosure with Radial Tail",
+        "region": "Central Saudi Arabia / Harrat Kishb Volcanic Margin",
+        "lat": 23.30538,
+        "lon": 41.6692,
+        "status": "Z=17 VERIFIED FIND",
+        "zoom": 17,
+        "cvScore": 89.93,
+        "scale": "Circular Stone Enclosure & Cairn-Tail (z=17)",
+        "summary": "",
+        "notes": "Dark basalt circular stone enclosure (~50 m diameter) with internal rectangular partition, straight linear wall extending west (>80 m), and an accompanying small cairn with linear stone tail to the NE. Graded B+ because later historic pastoral reuse of a prehistoric dry-stone enclosure cannot be ruled out at z=17.",
+        "img": "img/finds/TI-B80A-002.jpg",
+        "source": "ArcGIS World_Imagery z=17"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.72255,
+          25.02159
+        ]
+      },
+      "properties": {
+        "id": "TI-B80B-001",
+        "batch": "B80B",
+        "grade": "B",
+        "gradeRank": 5,
+        "category": "Ring Enclosure",
+        "name": "Harrat Lunayyir Basalt-Flat Stone Ring",
+        "region": "Harrat Lunayyir–Al-'Ula South Margin, NW Saudi Arabia",
+        "lat": 25.02159,
+        "lon": 38.72255,
+        "status": "Z=17 VERIFIED FIND",
+        "zoom": 17,
+        "cvScore": 26.44,
+        "scale": "Ring Enclosure (z=17)",
+        "summary": "",
+        "notes": "Crisp sub-circular dry-stone enclosure (~30–35 m diameter) on dark undisturbed basalt pavement with pale silt interior and faint footpath transect; no modern roofs or furrows. Retained as secondary candidate pending higher-resolution check against traditional pastoral pen morphology.",
+        "img": "img/finds/TI-B80B-001.jpg",
+        "source": "ArcGIS World_Imagery z=17"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.79149,
+          25.11031
+        ]
+      },
+      "properties": {
+        "id": "TI-B80B-002",
+        "batch": "B80B",
+        "grade": "B+",
+        "gradeRank": 4,
+        "category": "Compound / Ring Enclosure",
+        "name": "Wadi-Terrace Partitioned Stone Enclosure",
+        "region": "Harrat Lunayyir–Al-'Ula South Margin, NW Saudi Arabia",
+        "lat": 25.11031,
+        "lon": 37.79149,
+        "status": "Z=17 VERIFIED FIND",
+        "zoom": 17,
+        "cvScore": 18.3,
+        "scale": "Compound / Ring Enclosure (z=17)",
+        "summary": "",
+        "notes": "Well-defined D-shaped / sub-circular dry-stone enclosure (~50 m span) perched on an elevated terrace above a braided wadi channel, showing low weathered perimeter walling, faint internal division, and a secondary arc wall immediately to the north. Zero modern access roads or agricultural furrows.",
+        "img": "img/finds/TI-B80B-002.jpg",
+        "source": "ArcGIS World_Imagery z=17"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.64874,
+          25.30107
+        ]
+      },
+      "properties": {
+        "id": "TI-B80B-003",
+        "batch": "B80B",
+        "grade": "A-",
+        "gradeRank": 3,
+        "category": "Pendant & Ring Tomb Cluster",
+        "name": "Al-'Ula South Ridge-Line Funerary Cluster",
+        "region": "Harrat Lunayyir–Al-'Ula South Margin, NW Saudi Arabia",
+        "lat": 25.30107,
+        "lon": 38.64874,
+        "status": "Z=17 VERIFIED FIND",
+        "zoom": 17,
+        "cvScore": 16.44,
+        "scale": "Pendant & Ring Tomb Cluster (z=17)",
+        "summary": "",
+        "notes": "Multi-feature funerary bench along a low ridge flank overlooking an alluvial plain: comprises a crisp concentric dark-stone ring tomb/keyhole cairn at the eastern end, a tailed pendant-style stone tomb running ENE along the lower contour, and at least two smaller circular ring cairns flanking the upper contour track. High-priority Arabian Neolithic/Bronze Age-type morphology.",
+        "img": "img/finds/TI-B80B-003.jpg",
+        "source": "ArcGIS World_Imagery z=17"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          40.117725,
+          23.739518
+        ]
+      },
+      "properties": {
+        "id": "TI-B80C-001",
+        "batch": "B80C",
+        "grade": "A+",
+        "gradeRank": 1,
+        "category": "Keyhole Pendant Tomb",
+        "name": "Harrat Rahat Concentric Pendant Tomb & Long Stone Tail",
+        "region": "Western Saudi Arabia — Harrat Rahat Central-West Margin",
+        "lat": 23.739518,
+        "lon": 40.117725,
+        "status": "Z=17 VERIFIED FIND",
+        "zoom": 17,
+        "cvScore": 76.71,
+        "scale": "Keyhole Pendant Tomb (z=17)",
+        "summary": "",
+        "notes": "Textbook concentric double-ring basalt tomb with central cairn and an exceptionally long (~220 m) beaded linear stone tail extending WNW across undisturbed volcanic terrain north of a sandy playa.",
+        "img": "img/finds/TI-B80C-001.jpg",
+        "source": "ArcGIS World_Imagery z=17"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          40.364413,
+          23.745548
+        ]
+      },
+      "properties": {
+        "id": "TI-B80C-002",
+        "batch": "B80C",
+        "grade": "A+",
+        "gradeRank": 1,
+        "category": "Dual Pendant Tomb Complex",
+        "name": "Harrat Rahat Paired Keyhole Pendant Tombs",
+        "region": "Western Saudi Arabia — Harrat Rahat Central-West Margin",
+        "lat": 23.745548,
+        "lon": 40.364413,
+        "status": "Z=17 VERIFIED FIND",
+        "zoom": 17,
+        "cvScore": 73.35,
+        "scale": "Dual Pendant Tomb Complex (z=17)",
+        "summary": "",
+        "notes": "Razor-sharp primary circular ring tomb with internal chamber/cairn divisions and a straight ~100 m south-pointing stone tail, paired with a second smaller pendant tomb ~160 m WSW on the adjacent basalt lobe.",
+        "img": "img/finds/TI-B80C-002.jpg",
+        "source": "ArcGIS World_Imagery z=17"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          40.117028,
+          23.237511
+        ]
+      },
+      "properties": {
+        "id": "TI-B80C-003",
+        "batch": "B80C",
+        "grade": "A",
+        "gradeRank": 2,
+        "category": "Pendant Tomb & Linear Wall Cluster",
+        "name": "Harrat Rahat Ridge Cairn & Linear Alignment Group",
+        "region": "Western Saudi Arabia — Harrat Rahat Central-West Margin",
+        "lat": 23.237511,
+        "lon": 40.117028,
+        "status": "Z=17 VERIFIED FIND",
+        "zoom": 17,
+        "cvScore": 77.01,
+        "scale": "Pendant Tomb & Linear Wall Cluster (z=17)",
+        "summary": "",
+        "notes": "Cluster of at least three dark basalt circular cairn/ring tombs with crisp linear dry-stone wall/tail segments aligned NNE-SSW along an undisturbed volcanic ridge east of a wadi.",
+        "img": "img/finds/TI-B80C-003.jpg",
+        "source": "ArcGIS World_Imagery z=17"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          40.090528,
+          23.148854
+        ]
+      },
+      "properties": {
+        "id": "TI-B80C-004",
+        "batch": "B80C",
+        "grade": "A-",
+        "gradeRank": 3,
+        "category": "Cellular Stone Enclosure",
+        "name": "Harrat Rahat Multi-Chamber Wheel Enclosure",
+        "region": "Western Saudi Arabia — Harrat Rahat Central-West Margin",
+        "lat": 23.148854,
+        "lon": 40.090528,
+        "status": "Z=17 VERIFIED FIND",
+        "zoom": 17,
+        "cvScore": 68.67,
+        "scale": "Cellular Stone Enclosure (z=17)",
+        "summary": "",
+        "notes": "Distinct oval dry-stone basalt enclosure subdivided into six or more internal rectilinear/rounded chambers, positioned on a rocky basalt slope south of a light wadi track.",
+        "img": "img/finds/TI-B80C-004.jpg",
+        "source": "ArcGIS World_Imagery z=17"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          40.09586,
+          23.01006
+        ]
+      },
+      "properties": {
+        "id": "TI-B80C-005",
+        "batch": "B80C",
+        "grade": "B+",
+        "gradeRank": 4,
+        "category": "Linear Stone Wall / Alignment",
+        "name": "Harrat Rahat Long ENE-WSW Stone Wall Segment",
+        "region": "Western Saudi Arabia — Harrat Rahat Central-West Margin",
+        "lat": 23.01006,
+        "lon": 40.09586,
+        "status": "Z=17 VERIFIED FIND",
+        "zoom": 17,
+        "cvScore": 72.88,
+        "scale": "Linear Stone Wall / Alignment (z=17)",
+        "summary": "",
+        "notes": "Straight ~250 m dark basalt dry-stone wall oriented ENE-WSW across the plateau margin, accompanied by a shorter parallel segment and nearby small ring cairns; lightly crossed by dirt tracks elsewhere in the sector.",
+        "img": "img/finds/TI-B80C-005.jpg",
+        "source": "ArcGIS World_Imagery z=17"
+      }
     }
   ]
 }
