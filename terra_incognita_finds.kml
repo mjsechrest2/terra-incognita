@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <kml xmlns="http://www.opengis.net/kml/2.2">
   <Document>
-    <name>Terra Incognita v12.24 — 229 Active Graded Finds + 1 Control (230 Total)</name>
+    <name>Terra Incognita v12.25 — 251 Active Graded Finds + 1 Control (252 Total)</name>
     <Placemark>
       <name>[A+] TI-B14A-001 — Burqu NW Qa&#x27;a Shoreline Multi-Cellular Basalt Jellyfish &amp; Enclosure Complex</name>
       <description><![CDATA[<b>Category:</b> Prehistoric Archaeology<br/><b>Region:</b> Black Desert (Harrat al-Sham), Jordan<br/><b>Scale:</b> ~350 m complex (twin ~45–60 m jellyfish rings) · 660 m ASL · 2.6° · &gt;10 km wild · S2<br/><b>Notes:</b> v7.2 S2-guided Basalt-Ring hit verified at z=17 and z=18 (0.50 m/px) &amp; ESA Sentinel-2 persistent: Dense ~350 m shoreline complex along a dark basalt promontory overlooking a pale qa&#x27;a mudflat with twin textbook petal-ringed (&#x27;jellyfish&#x27;) cellular enclosures (~45–60 m), crescentic rooms, and rectilinear compounds. Zero web/APAAME/EAMENA hits.]]></description>
@@ -1183,6 +1183,138 @@ Multiple dark basalt circular mound rings surrounding bright central chambers vi
     <description>Grade: A- | Region: NW Saudi Arabia / Harrat Khaybar North | ~1040 m x 1040 m (z=17, 4x4 mosaic)
 Three prominent concentric circular stone-mound structures cleanly resolved in the northeast quadrant (~40–55 m apparent diameter at z=17), accompanied by several smaller circular pale-edged anomalies to the west. Zero modern infrastructure visible in frame. Morphology only; no field verification or absolute dating claimed.</description>
     <Point><coordinates>40.058899,26.256473,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>[A+] TI-B86A-001 — Al-Safa South Twin-Kite &amp; Spoked-Wheel Complex</name>
+    <description>Grade: A+ | Region: SW Syria / Al-Safa South Basalt Margin | ~1040 m x 1040 m (z=17, 4x4 mosaic)
+SW quadrant displays a large multi-cell honeycomb/spoked-wheel enclosure with dark basalt walls framing pale silt interiors; SE quadrant shows a crisp circular/polygonal enclosure with two long, straight converging guiding walls extending southeast; middle-left displays a spoked-wheel/cellular compound with two faint parallel/converging tail walls heading toward the pale playa margin. Upper-right basalt dome contains an additional ring cluster. No prominent modern roads or buildings visible. Morphology only; no field verification or absolute dating claimed.</description>
+    <Point><coordinates>37.155762,32.805745,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>[A] TI-B86A-002 — Al-Safa South Star-Shaped Desert Kite Enclosure</name>
+    <description>Grade: A | Region: SW Syria / Al-Safa South Basalt Margin | ~1040 m x 1040 m (z=17, 4x4 mosaic)
+SW quadrant exhibits classic kite-head geometry with crisp dark basalt walls forming a multi-lobed polygonal enclosure with corner hides and faint converging linear walls extending upslope. Center includes a distinct dark oval basin/enclosure alongside sparse small pastoral-like stone structures near the wadi junction and scattered small circular rings along the southern and SE wadi margins. Morphology only; no field verification or absolute dating claimed.</description>
+    <Point><coordinates>37.42218,32.7018,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>[A-] TI-B86A-003 — Al-Safa South Spoked-Wheel &amp; Ring-Cairn Cluster</name>
+    <description>Grade: A- | Region: SW Syria / Al-Safa South Basalt Margin | ~1040 m x 1040 m (z=17, 4x4 mosaic)
+Eastern margin contains a well-defined circular stone wheel divided by radiating internal spokes around a central hub. Southern-central basalt slope holds a tight cluster of dark-walled ring cairns/cellular enclosures with pale silt interiors. Graded conservatively due to several narrow desert vehicle tracks traversing the sector, including one passing beside the wheel. Morphology only; no field verification or absolute dating claimed.</description>
+    <Point><coordinates>37.128296,32.856518,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>[A-] TI-B86A-004 — Al-Safa South Linked Oval-Funnel &amp; Wadi Honeycomb Complex</name>
+    <description>Grade: A- | Region: SW Syria / Al-Safa South Basalt Margin | ~1040 m x 1040 m (z=17, 4x4 mosaic)
+East-central basalt slope shows a bright, distinct elongated double-walled corridor/funnel attached to a crisp oval stone enclosure, with a fainter polygonal enclosure below. South bank of the dry wadi holds a dense cellular honeycomb stone compound with pale silt cells and several smaller dark circular rings lining the terrace. Light desert tracks cross the western margin. Morphology only; no field verification or absolute dating claimed.</description>
+    <Point><coordinates>37.136536,32.634749,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>[B+] TI-B86A-005 — Al-Safa South Central Oval Compound &amp; Flanking Enclosures</name>
+    <description>Grade: B+ | Region: SW Syria / Al-Safa South Basalt Margin | ~1040 m x 1040 m (z=17, 4x4 mosaic)
+Center features a prominent oval stone-walled enclosure on a basalt/silt margin. Flanking dark basalt enclosures appear to the SSW (sub-rectangular), NE (polygonal/sub-circular), and SE corner (small oval ring), with faint linear basalt wall alignments connecting across the dark lava plateau. Minimal visible modern disturbance beyond faint tracks. Morphology only; no field verification or absolute dating claimed.</description>
+    <Point><coordinates>37.188721,32.676373,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>[B] TI-B86A-006 — Al-Safa South Basalt Ring Cluster &amp; Eastern Cellular Compound</name>
+    <description>Grade: B | Region: SW Syria / Al-Safa South Basalt Margin | ~1040 m x 1040 m (z=17, 4x4 mosaic)
+NE quadrant on dark basalt holds a circular cluster of small stone cells, with two parallel pale linear stone walls extending SW toward the braided wadi edge. Along the eastern margin, a compact cluster of pale-interior cellular honeycomb enclosures sits between the dark lava ridge and alluvial sheetwash. Morphology only; no field verification or absolute dating claimed.</description>
+    <Point><coordinates>37.153015,32.574592,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>[B-] TI-B86A-007 — Al-Safa South SE Cellular Honeycomb Enclosure Cluster</name>
+    <description>Grade: B- | Region: SW Syria / Al-Safa South Basalt Margin | ~1040 m x 1040 m (z=17, 4x4 mosaic)
+SE quadrant shows a crisp clustered complex of adjoining oval and polygonal stone-walled cells with bright silt interiors contrasting sharply against dark basalt, plus a secondary smaller ring group along the wadi edge further south. Graded conservatively because the remainder of the mosaic consists largely of natural basalt outcrop and pale silt patches. Morphology only; no field verification or absolute dating claimed.</description>
+    <Point><coordinates>37.405701,32.699489,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>[A+] TI-B86B-001 — Safawi Star Desert Kite &amp; Hide Network</name>
+    <description>Grade: A+ | Region: Eastern Jordan / Harrat al-Shaam Central (Safawi–Burqu) | ~1040 m x 1040 m (z=17, 4x4 mosaic)
+Upper-center star enclosure exhibits distinct polygonal perimeter walls, outward-bulging corner cells, and converging straight guiding walls across dark basalt slope. Secondary cellular clusters appear mid-left and lower-right. No modern vehicle hubs intersecting primary kite head. Morphology only; no field verification or absolute dating claimed.</description>
+    <Point><coordinates>37.570496,32.405473,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>[A+] TI-B86B-002 — Burqu Multi-Node Kite, Wheel &amp; Honeycomb Complex</name>
+    <description>Grade: A+ | Region: Eastern Jordan / Harrat al-Shaam Central (Safawi–Burqu) | ~1040 m x 1040 m (z=17, 4x4 mosaic)
+Multiple discrete stone-walled morphologies co-occur cleanly across a single basalt-to-playa margin: concentric spoked wheel upper-left, compact honeycomb clusters mid-left and lower-center, and an angular kite-like walled enclosure with converging tails below center. Morphology only; no field verification or absolute dating claimed.</description>
+    <Point><coordinates>37.586975,32.468061,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>[A+] TI-B86B-003 — Central Harrat Ring-Cairn &amp; Cellular Dome Complex</name>
+    <description>Grade: A+ | Region: Eastern Jordan / Harrat al-Shaam Central (Safawi–Burqu) | ~1040 m x 1040 m (z=17, 4x4 mosaic)
+Exceptional visual symmetry in the western ring-cairn halo framing an internally divided circular enclosure (~70–90 m across). Adjacent eastern cluster shows densely packed pale-floored stone cells with perimeter cairns; smaller curved wall segments lie on the southern slope. Morphology only; no field verification or absolute dating claimed.</description>
+    <Point><coordinates>37.271118,32.433295,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>[A] TI-B86B-004 — Spoked Basalt Wheel &amp; Twin Honeycomb Compound</name>
+    <description>Grade: A | Region: Eastern Jordan / Harrat al-Shaam Central (Safawi–Burqu) | ~1040 m x 1040 m (z=17, 4x4 mosaic)
+Circular wheel enclosure displays high-contrast dark stone rim and ~6–8 internal radial partitions over pale interior sediment. Neighboring upper-right cluster forms tightly abutting oval stone cells on dark basalt margin. Zero modern infrastructure visible. Morphology only; no field verification or absolute dating claimed.</description>
+    <Point><coordinates>37.54303,32.133757,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>[A] TI-B86B-005 — Harrat Oval Cellular Honeycomb Compound</name>
+    <description>Grade: A | Region: Eastern Jordan / Harrat al-Shaam Central (Safawi–Burqu) | ~1040 m x 1040 m (z=17, 4x4 mosaic)
+Primary mid-right feature comprises roughly a dozen tightly nested, dark-walled pale-interior cells forming a cohesive oval footprint. Additional discrete stone clusters occur at upper-center margin and along the southeastern playa edge. Morphology only; no field verification or absolute dating claimed.</description>
+    <Point><coordinates>37.608948,32.535236,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>[A] TI-B86B-006 — Multi-Node Basalt Ridge Cellular &amp; Ring Complex</name>
+    <description>Grade: A | Region: Eastern Jordan / Harrat al-Shaam Central (Safawi–Burqu) | ~1040 m x 1040 m (z=17, 4x4 mosaic)
+Strong morphological clustering across dark volcanic terrain adjoining a pale eastern qa' depression. Multiple stone-walled multi-cell compounds occupy ridge crests and lower margins, with a clear light-outlined circular ring feature near the bottom-left quadrant. Morphology only; no field verification or absolute dating claimed.</description>
+    <Point><coordinates>37.532043,32.180262,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>[A-] TI-B86B-007 — Eastern Basalt Ridge Triple Honeycomb Cluster</name>
+    <description>Grade: A- | Region: Eastern Jordan / Harrat al-Shaam Central (Safawi–Burqu) | ~1040 m x 1040 m (z=17, 4x4 mosaic)
+Upper-right compound displays sharp dark stone perimeter and interior partition walls enclosing pale sediment cells; upper-center ring cluster connects to a faint arcing linear stone wall. Minimal modern disturbance across the frame. Morphology only; no field verification or absolute dating claimed.</description>
+    <Point><coordinates>37.573242,32.133757,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>[A-] TI-B86B-008 — Sinuous Wall &amp; Multi-Unit Honeycomb Cluster</name>
+    <description>Grade: A- | Region: Eastern Jordan / Harrat al-Shaam Central (Safawi–Burqu) | ~1040 m x 1040 m (z=17, 4x4 mosaic)
+Multiple tight clusters of dark-walled oval cells sit clearly above pale drainage fans on the east-central flank, while a continuous meandering stone wall traverses the western and northern slopes. Only a minor distant track touches the extreme upper-left corner. Morphology only; no field verification or absolute dating claimed.</description>
+    <Point><coordinates>37.567749,32.454156,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>[A-] TI-B86B-009 — Curving Wadi Twin Honeycomb Compounds</name>
+    <description>Grade: A- | Region: Eastern Jordan / Harrat al-Shaam Central (Safawi–Burqu) | ~1040 m x 1040 m (z=17, 4x4 mosaic)
+Central-upper compound shows tightly nested stone cells directly above the incised pale wadi bend, with a smaller compact cellular group immediately south along the bank edge and a discrete circular walled ring at the lower-left edge. Morphology only; no field verification or absolute dating claimed.</description>
+    <Point><coordinates>37.567749,32.110496,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>[B+] TI-B86B-010 — Qa' Margin Linear Wall &amp; Cellular Compounds</name>
+    <description>Grade: B+ | Region: Eastern Jordan / Harrat al-Shaam Central (Safawi–Burqu) | ~1040 m x 1040 m (z=17, 4x4 mosaic)
+Continuous meandering stone wall line crosses much of the lower-middle frame; discrete pale-interior stone cell clusters appear at upper-right ridge crests and directly east of the qa' inlet. Morphology only; no field verification or absolute dating claimed.</description>
+    <Point><coordinates>37.606201,32.495864,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>[B+] TI-B86B-011 — Basalt Ridge Double-Lobed Honeycomb Compound</name>
+    <description>Grade: B+ | Region: Eastern Jordan / Harrat al-Shaam Central (Safawi–Burqu) | ~1040 m x 1040 m (z=17, 4x4 mosaic)
+Two closely adjacent multi-cell stone clusters stand out sharply in upper-left-center with dark rubble perimeter walls and light-toned interior fill. Remaining tile consists largely of natural basalt slopes and wadi rills. Morphology only; no field verification or absolute dating claimed.</description>
+    <Point><coordinates>37.504578,32.136083,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>[B+] TI-B86B-012 — Wadi-Rim Chain of Cellular Enclosures</name>
+    <description>Grade: B+ | Region: Eastern Jordan / Harrat al-Shaam Central (Safawi–Burqu) | ~1040 m x 1040 m (z=17, 4x4 mosaic)
+Multiple compact clusters of dark-walled oval enclosures hug the convex ridge line following the wadi arc from southwest to northeast. Clean orbital setting without modern road corridors. Morphology only; no field verification or absolute dating claimed.</description>
+    <Point><coordinates>37.581482,32.226743,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>[B] TI-B86B-013 — Oval Walled Basin Rim &amp; Ridge Enclosures</name>
+    <description>Grade: B | Region: Eastern Jordan / Harrat al-Shaam Central (Safawi–Burqu) | ~1040 m x 1040 m (z=17, 4x4 mosaic)
+Distinct pale flat pocket in the lower-right shows faint concentric stone-edged rimming; modest dark-walled cell clusters sit along the flanking basalt mound crests. Lower contrast and sparser density than A-tier finds. Morphology only; no field verification or absolute dating claimed.</description>
+    <Point><coordinates>37.43866,32.117475,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>[B-] TI-B86B-014 — Isolated Figure-8 Basalt Stone Enclosure</name>
+    <description>Grade: B- | Region: Eastern Jordan / Harrat al-Shaam Central (Safawi–Burqu) | ~1040 m x 1040 m (z=17, 4x4 mosaic)
+Single crisp double-ring enclosure clearly visible in mid-right quadrant with sharp dark wall outline and pale interior pockets. Retained as a secondary standalone morphology; remainder of frame is mostly natural basalt. Morphology only; no field verification or absolute dating claimed.</description>
+    <Point><coordinates>37.710571,32.229066,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>[B+] TI-B86C-001 — Harrat Khaybar Compact Cellular Compound (B86C-001)</name>
+    <description>Grade: B+ | Region: NW Saudi Arabia / Harrat Khaybar Central–South | ~1040 m x 1040 m (z=17, 4x4 mosaic)
+Identified in the SW margin of sector #056 (score 86.05) and re-centered at 25.39394, 39.85457; distinct dark dry-stone walls separate pale sediment floors with no modern roofing, fencing, or vehicles visible. An unpaved desert track curves ~150 m north of the cluster. Remaining 29 audited candidates were rejected as natural lava-flow lobes, braided wadis/tire tracks, basalt collapse features, or modern camp infrastructure. Morphology only; no field verification or absolute dating claimed.</description>
+    <Point><coordinates>39.85457,25.39394,0</coordinates></Point>
   </Placemark>
 </Document>
 </kml>
