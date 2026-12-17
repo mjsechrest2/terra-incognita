@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <kml xmlns="http://www.opengis.net/kml/2.2">
   <Document>
-    <name>Terra Incognita v12.1 — Graded Finds (Batches 1–63, 3,620 Sectors)</name>
+    <name>Terra Incognita v12.2 — Graded Finds (Batches 1–64, 3,680 Sectors)</name>
     <Placemark>
       <name>[A+] TI-B14A-001 — Burqu NW Qa&#x27;a Shoreline Multi-Cellular Basalt Jellyfish &amp; Enclosure Complex</name>
       <description><![CDATA[<b>Category:</b> Prehistoric Archaeology<br/><b>Region:</b> Black Desert (Harrat al-Sham), Jordan<br/><b>Scale:</b> ~350 m complex (twin ~45–60 m jellyfish rings) · 660 m ASL · 2.6° · &gt;10 km wild · S2<br/><b>Notes:</b> v7.2 S2-guided Basalt-Ring hit verified at z=17 and z=18 (0.50 m/px) &amp; ESA Sentinel-2 persistent: Dense ~350 m shoreline complex along a dark basalt promontory overlooking a pale qa&#x27;a mudflat with twin textbook petal-ringed (&#x27;jellyfish&#x27;) cellular enclosures (~45–60 m), crescentic rooms, and rectilinear compounds. Zero web/APAAME/EAMENA hits.]]></description>
@@ -356,6 +356,21 @@
       <name>[B+] TI-B63A-001 — Ali Sabieh West Basalt Terrace Circular &amp; Cellular Stone Ring Enclosures</name>
       <description><![CDATA[<b>Category:</b> Prehistoric Archaeology<br/><b>Region:</b> Afar–Ali Sabieh West Basalt Terrace, Djibouti–Ethiopia Border<br/><b>Scale:</b> 6–15 m circular/cellular rings · 675.9 m ASL · 1.5° · 4.51 km wild · z=18<br/><b>Notes:</b> v9.5 discovery (ADA-AYS-05 CAND-03, v9.5 Score 148.85): Multiple weathered circular/cellular dry-stone ring enclosures (6–15 m) straddling a shallow dry wadi on a gentle basalt terrace (slope 1.5°, ASL 675.9 m, TPI -6.64 m, wild 4.51 km, z=18 verified), including a crisp circular ring upper-right and conjoined 3-ring cluster mid-left.]]></description>
       <Point><coordinates>42.514858,11.121307,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A] TI-B64C-001 — Afambo SW Basalt Margin Multi-Cell Cellular Dry-Stone Enclosure Cluster</name>
+      <description><![CDATA[<b>Category:</b> Prehistoric Archaeology<br/><b>Region:</b> Afar–Awash–Abhé Basin, Ethiopia<br/><b>Scale:</b> 4–5 conjoined cells (~25–30 m) + ~22 m SW enclosure · 458.0 m ASL · 3.6° · &gt;5.0 km wild · z=18<br/><b>Notes:</b> v9.5 discovery (AAA-AWS-05 CAND-12, v9.5 Score 116.37): Textbook multi-cell cellular dry-stone enclosure cluster (4–5 conjoined cells, ~25–30 m) just NW of crosshair plus a prominent ~22 m circular/ovoid enclosure with satellite cells SW on dark basalt margin; zero tracks or modern structures (slope 3.6°, ASL 458.0 m, TPI -2.76 m, Wild &gt;5.0 km, z=18 verified).]]></description>
+      <Point><coordinates>41.480083,11.112548,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A-] TI-B64C-002 — Sardo–Asayita North Terrace Multi-Cell Dry-Stone Enclosure Cluster</name>
+      <description><![CDATA[<b>Category:</b> Prehistoric Archaeology<br/><b>Region:</b> Afar–Awash–Abhé Basin, Ethiopia<br/><b>Scale:</b> ~25–30 m double-cell + paired clusters · 552.0 m ASL · 3.7° · &gt;5.0 km wild · z=18<br/><b>Notes:</b> v9.5 discovery (AAA-AFR-01 CAND-03, v9.5 Score 99.41): Crisp multi-cell dry-stone enclosure cluster along dark basalt terrace edge bordering a pale flat (~25–30 m double-cell enclosure ~25 m NE, plus paired/cellular clusters east and NW) (slope 3.7°, ASL 552.0 m, TPI -9.96 m, Wild &gt;5.0 km, z=18 verified).]]></description>
+      <Point><coordinates>41.024151,12.186516,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[B+] TI-B64C-003 — Awash East Basalt Terrace Weathered Circular Dry-Stone Enclosure Cluster</name>
+      <description><![CDATA[<b>Category:</b> Prehistoric Archaeology<br/><b>Region:</b> Afar–Awash–Abhé Basin, Ethiopia<br/><b>Scale:</b> 4–5 circular/ovoid rings (~8–22 m) · 433.3 m ASL · 3.3° · &gt;5.0 km wild · z=18<br/><b>Notes:</b> v9.5 discovery (AAA-AWS-01 CAND-11, v9.5 Score 126.09): Weathered cluster of 4–5 circular/ovoid dry-stone enclosures (~8–22 m across) with dark basalt perimeter walls and pale cleared interiors north/NW of crosshair on a gentle terrace; faint braided footpaths nearby (slope 3.3°, ASL 433.3 m, TPI -4.16 m, Wild &gt;5.0 km, z=18 verified).]]></description>
+      <Point><coordinates>41.04063,10.675622,0</coordinates></Point>
     </Placemark>
   </Document>
 </kml>
