@@ -1801,6 +1801,30 @@
         "scale": "Multi-cell enclosures (~15–18 m + ~7 m rings) · 704.1 m ASL · 1.2° · >5.0 km wild · z=18",
         "notes": "v9.5 discovery (ATG-NC-03 CAND-10, v9.5 Score 96.84): Weathered multi-cell polygonal/circular dry-stone enclosures on dark SE/E basalt bench (~15–18 m + ~7 m rings and additional NE bench rings) plus scattered small stone-ring/cairn features on central flat (slope 1.2°, TPI +8.57 m, ASL 704.1 m, Wild >5.0 km, z=18 verified). Caveat: one crisp ~20 m oval enclosure on the NE sandy shelf may be recent or reused pastoralist construction."
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          42.61425,
+          10.425521
+        ]
+      },
+      "properties": {
+        "id": "TI-B66C-001",
+        "batch": "B66C",
+        "grade": "A-",
+        "gradeRank": 3,
+        "category": "Prehistoric Archaeology",
+        "name": "Aysha South-East Basalt Terrace Concentric Dry-Stone Ring Enclosure Complex",
+        "region": "Eastern Afar (Ethiopia–Somaliland Borderlands)",
+        "status": "Z=18 VERIFIED CONCENTRIC COMPLEX",
+        "zoom": 18,
+        "cvScore": 157.99,
+        "scale": "Concentric outer ring + inner square chamber & cairn (+2 satellites) · 969.6 m ASL · 4.0° · 3.34 km wild · z=18",
+        "notes": "v9.5 discovery (EAS-AYS-01 CAND-08, v9.5 Score 100.13; offset ~190 m NE of primary monument): Concentric dry-stone ring funerary/enclosure complex confirmed at z=18 centered at 10.425521, 42.614250, featuring a crisp circular outer dry-stone wall enclosing an inner square/diamond chamber with central cairn, flanked by at least 2 satellite circular dry-stone ring enclosures on neighboring gentle basaltic terraces (slope 4.0°, TPI -5.32 m, ASL 969.6 m, wild 3.34 km, z=18 verified)."
+      }
     }
   ]
 }
