@@ -847,5 +847,45 @@
     <description>Linear Stone Wall / Alignment | Western Saudi Arabia — Harrat Rahat Central-West Margin | Straight ~250 m dark basalt dry-stone wall oriented ENE-WSW across the plateau margin, accompanied by a shorter parallel segment and nearby small ring cairns; lightly crossed by dirt tracks elsewhere in the sector.</description>
     <Point><coordinates>40.09586,23.01006,0</coordinates></Point>
   </Placemark>
+  <Placemark>
+    <name>TI-B81A-001 [A-] — Harrat Rahat Cellular Stone Tomb Cluster</name>
+    <description>Multi-Chamber Dry-Stone Complex | Western Saudi Arabia / Harrat Rahat South-Central Margin | Compact multi-cell agglomerated dry-stone structure (~45 m across) with dark basalt curving perimeter walls and pale silt-filled ovoid chambers on low ridge edge overlooking ochre wash. Adjacent small cairn/enclosure scatter to the northeast; zero modern roofs, roads, or fences.</description>
+    <Point><coordinates>40.29476,22.1791,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>TI-B81A-002 [B+] — Harrat Rahat Ridge-Rim Ring &amp; Satellite Cairns</name>
+    <description>Dry-Stone Ring Enclosure | Western Saudi Arabia / Harrat Rahat South-Central Margin | Isolated sub-circular dry-stone ring enclosure (~25-30 m diameter) with continuous dark basalt wall and lighter interior infill perched on ridge above vegetated wadi channel, paired with 2-3 small circular ring/cairn features on the opposite basalt rim. Remote setting with no modern structures.</description>
+    <Point><coordinates>40.26454,22.76155,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>TI-B81A-003 [B+] — Harrat Rahat Basalt Ring &amp; Cairn Cluster</name>
+    <description>Ring Enclosure &amp; Cairn Group | Western Saudi Arabia / Harrat Rahat South-Central Margin | Prominent dark-walled circular enclosure (~35-40 m diameter) with lighter rim arc on its northwest flank, surrounded by clustered small stone cairns and dry-stone rubble footings near a faint track junction. Graded B+ due to faint pastoral track proximity.</description>
+    <Point><coordinates>40.45697,22.21037,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>TI-B81A-004 [B] — Harrat Rahat SW Terrace Ring Tomb</name>
+    <description>Circular Ring Tomb / Cairn | Western Saudi Arabia / Harrat Rahat South-Central Margin | Crisp isolated circular dry-stone ring tomb/enclosure with raised dark basalt perimeter and pale silt-filled center on a flat dark terrace, accompanied by minor rubble scatter upslope. No modern development.</description>
+    <Point><coordinates>40.27706,22.28345,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>TI-B81B-001 [A+] — Harrat Rahat Cross-Chambered Pendant Tomb</name>
+    <description>Tailed Pendant / Wheel Tomb | Western Saudi Arabia / Harrat Rahat N-W Margin | Textbook sub-circular dark dry-stone enclosure subdivided into four internal bright-sand quadrants with a well-preserved curved stone tail/avenue extending SW across basalt plain. Clear of nearby cloud patches and paved road east.</description>
+    <Point><coordinates>40.328128,23.626164,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>TI-B81B-002 [A-] — Harrat Rahat Double-Walled Desert Ring</name>
+    <description>Concentric Stone Ring Enclosure | Western Saudi Arabia / Harrat Rahat N-W Margin | Sharp concentric double-walled circular stone ring (~25-30m diameter) on flat desert gravel pavement accompanied by an arc of small bright stone cairns/pits immediately WSW. No modern infrastructure intersecting feature.</description>
+    <Point><coordinates>40.212858,24.152353,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>TI-B81B-003 [B] — Harrat Rahat Basalt-Margin Ring Complex</name>
+    <description>Cellular Dry-Stone Enclosure Cluster | Western Saudi Arabia / Harrat Rahat N-W Margin | Cluster of contiguous circular/polygonal dry-stone enclosures and low-relief rings built along a dark basalt flow lobe east of sandy clay pans; weathered condition consistent with prehistoric or early pastoralist stone architecture.</description>
+    <Point><coordinates>40.179276,23.628798,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>TI-B81C-001 [B] — Harrat Khaybar East-Margin Annular Ring</name>
+    <description>Circular Stone Ring / Possible Funerary Cairn | Central Saudi Arabia / Harrat Khaybar Core–East Margin | Isolated ~16–18 m diameter pale dry-stone ring enclosing a dark flat interior on a dark gravel/basalt slope edge (~60 m north of an unpaved desert track). Clean circular symmetry with no modern roof glare; conservatively graded B pending higher-resolution multi-temporal verification.</description>
+    <Point><coordinates>41.10701,25.857264,0</coordinates></Point>
+  </Placemark>
 </Document>
 </kml>

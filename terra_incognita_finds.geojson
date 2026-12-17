@@ -4235,6 +4235,238 @@
         "img": "img/finds/TI-B80C-005.jpg",
         "source": "ArcGIS World_Imagery z=17"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          40.29476,
+          22.1791
+        ]
+      },
+      "properties": {
+        "id": "TI-B81A-001",
+        "batch": "B81A",
+        "grade": "A-",
+        "gradeRank": 3,
+        "category": "Multi-Chamber Dry-Stone Complex",
+        "name": "Harrat Rahat Cellular Stone Tomb Cluster",
+        "region": "Western Saudi Arabia / Harrat Rahat South-Central Margin",
+        "lat": 22.1791,
+        "lon": 40.29476,
+        "status": "Z=17 VERIFIED FIND",
+        "zoom": 17,
+        "cvScore": 66.34,
+        "scale": "Multi-Chamber Dry-Stone Complex (z=17)",
+        "summary": "",
+        "notes": "Compact multi-cell agglomerated dry-stone structure (~45 m across) with dark basalt curving perimeter walls and pale silt-filled ovoid chambers on low ridge edge overlooking ochre wash. Adjacent small cairn/enclosure scatter to the northeast; zero modern roofs, roads, or fences.",
+        "img": "img/finds/TI-B81A-001.jpg",
+        "source": "ArcGIS World_Imagery z=17"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          40.26454,
+          22.76155
+        ]
+      },
+      "properties": {
+        "id": "TI-B81A-002",
+        "batch": "B81A",
+        "grade": "B+",
+        "gradeRank": 4,
+        "category": "Dry-Stone Ring Enclosure",
+        "name": "Harrat Rahat Ridge-Rim Ring & Satellite Cairns",
+        "region": "Western Saudi Arabia / Harrat Rahat South-Central Margin",
+        "lat": 22.76155,
+        "lon": 40.26454,
+        "status": "Z=17 VERIFIED FIND",
+        "zoom": 17,
+        "cvScore": 79.95,
+        "scale": "Dry-Stone Ring Enclosure (z=17)",
+        "summary": "",
+        "notes": "Isolated sub-circular dry-stone ring enclosure (~25-30 m diameter) with continuous dark basalt wall and lighter interior infill perched on ridge above vegetated wadi channel, paired with 2-3 small circular ring/cairn features on the opposite basalt rim. Remote setting with no modern structures.",
+        "img": "img/finds/TI-B81A-002.jpg",
+        "source": "ArcGIS World_Imagery z=17"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          40.45697,
+          22.21037
+        ]
+      },
+      "properties": {
+        "id": "TI-B81A-003",
+        "batch": "B81A",
+        "grade": "B+",
+        "gradeRank": 4,
+        "category": "Ring Enclosure & Cairn Group",
+        "name": "Harrat Rahat Basalt Ring & Cairn Cluster",
+        "region": "Western Saudi Arabia / Harrat Rahat South-Central Margin",
+        "lat": 22.21037,
+        "lon": 40.45697,
+        "status": "Z=17 VERIFIED FIND",
+        "zoom": 17,
+        "cvScore": 55.53,
+        "scale": "Ring Enclosure & Cairn Group (z=17)",
+        "summary": "",
+        "notes": "Prominent dark-walled circular enclosure (~35-40 m diameter) with lighter rim arc on its northwest flank, surrounded by clustered small stone cairns and dry-stone rubble footings near a faint track junction. Graded B+ due to faint pastoral track proximity.",
+        "img": "img/finds/TI-B81A-003.jpg",
+        "source": "ArcGIS World_Imagery z=17"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          40.27706,
+          22.28345
+        ]
+      },
+      "properties": {
+        "id": "TI-B81A-004",
+        "batch": "B81A",
+        "grade": "B",
+        "gradeRank": 5,
+        "category": "Circular Ring Tomb / Cairn",
+        "name": "Harrat Rahat SW Terrace Ring Tomb",
+        "region": "Western Saudi Arabia / Harrat Rahat South-Central Margin",
+        "lat": 22.28345,
+        "lon": 40.27706,
+        "status": "Z=17 VERIFIED FIND",
+        "zoom": 17,
+        "cvScore": 59.54,
+        "scale": "Circular Ring Tomb / Cairn (z=17)",
+        "summary": "",
+        "notes": "Crisp isolated circular dry-stone ring tomb/enclosure with raised dark basalt perimeter and pale silt-filled center on a flat dark terrace, accompanied by minor rubble scatter upslope. No modern development.",
+        "img": "img/finds/TI-B81A-004.jpg",
+        "source": "ArcGIS World_Imagery z=17"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          40.328128,
+          23.626164
+        ]
+      },
+      "properties": {
+        "id": "TI-B81B-001",
+        "batch": "B81B",
+        "grade": "A+",
+        "gradeRank": 1,
+        "category": "Tailed Pendant / Wheel Tomb",
+        "name": "Harrat Rahat Cross-Chambered Pendant Tomb",
+        "region": "Western Saudi Arabia / Harrat Rahat N-W Margin",
+        "lat": 23.626164,
+        "lon": 40.328128,
+        "status": "Z=17 VERIFIED FIND",
+        "zoom": 17,
+        "cvScore": 79.67,
+        "scale": "Tailed Pendant / Wheel Tomb (z=17)",
+        "summary": "",
+        "notes": "Textbook sub-circular dark dry-stone enclosure subdivided into four internal bright-sand quadrants with a well-preserved curved stone tail/avenue extending SW across basalt plain. Clear of nearby cloud patches and paved road east.",
+        "img": "img/finds/TI-B81B-001.jpg",
+        "source": "ArcGIS World_Imagery z=17"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          40.212858,
+          24.152353
+        ]
+      },
+      "properties": {
+        "id": "TI-B81B-002",
+        "batch": "B81B",
+        "grade": "A-",
+        "gradeRank": 3,
+        "category": "Concentric Stone Ring Enclosure",
+        "name": "Harrat Rahat Double-Walled Desert Ring",
+        "region": "Western Saudi Arabia / Harrat Rahat N-W Margin",
+        "lat": 24.152353,
+        "lon": 40.212858,
+        "status": "Z=17 VERIFIED FIND",
+        "zoom": 17,
+        "cvScore": 68.86,
+        "scale": "Concentric Stone Ring Enclosure (z=17)",
+        "summary": "",
+        "notes": "Sharp concentric double-walled circular stone ring (~25-30m diameter) on flat desert gravel pavement accompanied by an arc of small bright stone cairns/pits immediately WSW. No modern infrastructure intersecting feature.",
+        "img": "img/finds/TI-B81B-002.jpg",
+        "source": "ArcGIS World_Imagery z=17"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          40.179276,
+          23.628798
+        ]
+      },
+      "properties": {
+        "id": "TI-B81B-003",
+        "batch": "B81B",
+        "grade": "B",
+        "gradeRank": 5,
+        "category": "Cellular Dry-Stone Enclosure Cluster",
+        "name": "Harrat Rahat Basalt-Margin Ring Complex",
+        "region": "Western Saudi Arabia / Harrat Rahat N-W Margin",
+        "lat": 23.628798,
+        "lon": 40.179276,
+        "status": "Z=17 VERIFIED FIND",
+        "zoom": 17,
+        "cvScore": 69.55,
+        "scale": "Cellular Dry-Stone Enclosure Cluster (z=17)",
+        "summary": "",
+        "notes": "Cluster of contiguous circular/polygonal dry-stone enclosures and low-relief rings built along a dark basalt flow lobe east of sandy clay pans; weathered condition consistent with prehistoric or early pastoralist stone architecture.",
+        "img": "img/finds/TI-B81B-003.jpg",
+        "source": "ArcGIS World_Imagery z=17"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          41.10701,
+          25.857264
+        ]
+      },
+      "properties": {
+        "id": "TI-B81C-001",
+        "batch": "B81C",
+        "grade": "B",
+        "gradeRank": 5,
+        "category": "Circular Stone Ring / Possible Funerary Cairn",
+        "name": "Harrat Khaybar East-Margin Annular Ring",
+        "region": "Central Saudi Arabia / Harrat Khaybar Core–East Margin",
+        "lat": 25.857264,
+        "lon": 41.10701,
+        "status": "Z=17 VERIFIED FIND",
+        "zoom": 17,
+        "cvScore": 82.15,
+        "scale": "Circular Stone Ring / Possible Funerary Cairn (z=17)",
+        "summary": "",
+        "notes": "Isolated ~16–18 m diameter pale dry-stone ring enclosing a dark flat interior on a dark gravel/basalt slope edge (~60 m north of an unpaved desert track). Clean circular symmetry with no modern roof glare; conservatively graded B pending higher-resolution multi-temporal verification.",
+        "img": "img/finds/TI-B81C-001.jpg",
+        "source": "ArcGIS World_Imagery z=17"
+      }
     }
   ]
 }
