@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <kml xmlns="http://www.opengis.net/kml/2.2">
   <Document>
-    <name>Terra Incognita Finds v12.12 (B1–B74D · 105 Active Finds)</name>
+    <name>Terra Incognita Finds v12.13 (B1–B75 · 134 Active Finds)</name>
     <Placemark>
       <name>[A+] TI-B14A-001 — Burqu NW Qa&#x27;a Shoreline Multi-Cellular Basalt Jellyfish &amp; Enclosure Complex</name>
       <description><![CDATA[<b>Category:</b> Prehistoric Archaeology<br/><b>Region:</b> Black Desert (Harrat al-Sham), Jordan<br/><b>Scale:</b> ~350 m complex (twin ~45–60 m jellyfish rings) · 660 m ASL · 2.6° · &gt;10 km wild · S2<br/><b>Notes:</b> v7.2 S2-guided Basalt-Ring hit verified at z=17 and z=18 (0.50 m/px) &amp; ESA Sentinel-2 persistent: Dense ~350 m shoreline complex along a dark basalt promontory overlooking a pale qa&#x27;a mudflat with twin textbook petal-ringed (&#x27;jellyfish&#x27;) cellular enclosures (~45–60 m), crescentic rooms, and rectilinear compounds. Zero web/APAAME/EAMENA hits.]]></description>
@@ -531,6 +531,151 @@
     <name>TI-B74B-001 · B+ · Mille East Rim Basalt Terrace Ring Clusters</name>
     <description>v9.5 discovery (TDM-01 CAND-09, Mille E Rim, Ethiopia): 12 m dark basalt dry-stone ring enclosure (NE terrace) + northern cluster of 5–6 smaller circular rings/foundations (5–7 m) + SW cluster of 3–4 circular stone rings (5–8 m) flanking a sandy wadi (772.4 m ASL, slope 4.5°, TPI −4.98 m, Wild &gt;5.0 km; z=18 verified at 0.59 m/px). Held at B+ due to faint parallel livestock/footpath braids along western margin.</description>
     <Point><coordinates>41.228085,11.471445,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>TI-B75A-001 · A · ABA-SW-09 Basalt Ring Enclosure (CAND-14)</name>
+    <description>v9.5 deep-audit discovery (ABA-SW-09 CAND-14, Afambo / Lake Gamari / Lake Abbé SW Basalt Shelf, Ethiopia–Djibouti): Museum-grade ancient pastoralist settlement cluster crowning an elevated basalt mesa (ASL 837.4 m, TPI +4.60 m, Wild &gt;5.0 km). Three prominent ~18–25 m sub-polygonal compounds SW/W of center, NW conjoined pair, crisp central-NW ~16 m ring with satellite cairns. Zero tin roofs, zero modern huts, zero vehicle tracks.</description>
+    <Point><coordinates>40.898495,10.422482,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>TI-B75A-002 · A- · ABA-SW-29 Basalt Ring Enclosure (CAND-03)</name>
+    <description>v9.5 deep-audit discovery (ABA-SW-29 CAND-03, Afambo / Lake Gamari / Lake Abbé SW Basalt Shelf, Ethiopia–Djibouti): Crisp ~18 m double-ring/mounded enclosure SE of center, ~20 m ring far SE, and 2–3 crisp ~12–15 m rings along SW sandy wash margin. Deep desert patination, zero tin roofs or vehicle tracks.</description>
+    <Point><coordinates>41.379147,10.737693,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>TI-B75A-003 · A- · ABA-SW-22 Basalt Ring Enclosure (CAND-20)</name>
+    <description>v9.5 deep-audit discovery (ABA-SW-22 CAND-20, Afambo / Lake Gamari / Lake Abbé SW Basalt Shelf, Ethiopia–Djibouti): Dense cluster of ancient dry-stone basalt rings lining the entire W/NW terrace rim flanking a sandy apron (ASL 632.0 m, Slope 0.6 deg, Wild &gt;5.0 km), plus ~14 m ring NNW and faint ruined enclosure ~35 m E. Zero tin roofs or vehicle tracks; surfaced by deep-audit top-20 expansion.</description>
+    <Point><coordinates>41.467037,10.573716,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>TI-B75A-004 · B+ · ABA-SW-35 Basalt Ring Enclosure (CAND-09)</name>
+    <description>v9.5 deep-audit discovery (ABA-SW-35 CAND-09, Afambo / Lake Gamari / Lake Abbé SW Basalt Shelf, Ethiopia–Djibouti): Tight cluster of 4–5 small rings ~30–40 m WNW of crosshair plus 6–8 rounded stone rings/cairns ~60–80 m NE. Subtle ancient patination, no tin roofs or tracks (real_z18=8/9).</description>
+    <Point><coordinates>41.107922,10.910347,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>TI-B75A-005 · B- · ABA-SW-13 Basalt Ring Enclosure (CAND-18)</name>
+    <description>v9.5 deep-audit discovery (ABA-SW-13 CAND-18, Afambo / Lake Gamari / Lake Abbé SW Basalt Shelf, Ethiopia–Djibouti): Single unambiguous dark dry-stone ovoid ring at bottom-center (~125 m S of crosshair) on gentle basalt shelf (ASL 857.1 m, Slope 3.1 deg, Wild &gt;5.0 km). No modern roofs or tracks; retained as secondary B- lead.</description>
+    <Point><coordinates>41.36816,10.410326,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>TI-B75B-001 · A · YRG-TER-31 Basalt Ring Enclosure (R-1)</name>
+    <description>v9.5 deep-audit discovery (YRG-TER-31 R-1, Yangudi Rassa / Gewane East Basalt Terraces, Ethiopia): High-confidence ancient multi-cell basalt terrace compound wrapping a flat-topped raised bench (811.0 m ASL, slope 1.7 deg, wild &gt;5.0 km). Thick dark weathered basalt walls, zero modern roofs, zero vehicle tracks.</description>
+    <Point><coordinates>41.04475,10.250229,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>TI-B75B-002 · A- · YRG-TER-19 Basalt Ring Enclosure (R-2)</name>
+    <description>v9.5 deep-audit discovery (YRG-TER-19 R-2, Yangudi Rassa / Gewane East Basalt Terraces, Ethiopia): Tightly clustered ancient dry-stone basalt ring &amp; cairn compound nestled ~40-65 m NW of crosshair on a flat lava bench (739.9 m ASL, slope 0.7 deg, wild &gt;5.0 km). Weathered stone rims, no modern infrastructure.</description>
+    <Point><coordinates>40.812664,10.490006,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>TI-B75B-003 · A- · YRG-TER-02 Basalt Ring Enclosure (R-3)</name>
+    <description>v9.5 deep-audit discovery (YRG-TER-02 R-3, Yangudi Rassa / Gewane East Basalt Terraces, Ethiopia): Crisp southward-open horseshoe enclosure framed by a continuous string of smaller weathered basalt rings along a sandy terrace edge (800.0 m ASL, slope 3.8 deg, wild 1.51 km). No modern tracks or roofs.</description>
+    <Point><coordinates>40.706234,10.616237,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>TI-B75B-004 · B+ · YRG-TER-40 Basalt Ring Enclosure (R-4)</name>
+    <description>v9.5 deep-audit discovery (YRG-TER-40 R-4, Yangudi Rassa / Gewane East Basalt Terraces, Ethiopia): Crisp isolated circular dry-stone enclosure ~50 m SW of crosshair with subtle scattered ruined stone features across the surrounding arid terrace. Remote setting (wild &gt;5.0 km), weathered dark basalt perimeter.</description>
+    <Point><coordinates>40.803738,10.255634,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>TI-B75B-005 · B+ · YRG-TER-27 Basalt Ring Enclosure (R-5)</name>
+    <description>v9.5 deep-audit discovery (YRG-TER-27 R-5, Yangudi Rassa / Gewane East Basalt Terraces, Ethiopia): Two distinct weathered dark-basalt ring-compound clusters along the eastern/northeastern frame margin of an arid terrace (wild &gt;5.0 km). Retained as B+ because primary clusters sit near frame edge and warrant follow-up centering.</description>
+    <Point><coordinates>41.04269,10.835498,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>TI-B75B-006 · B · YRG-TER-33 Basalt Ring Enclosure (R-6)</name>
+    <description>v9.5 deep-audit discovery (YRG-TER-33 R-6, Yangudi Rassa / Gewane East Basalt Terraces, Ethiopia): Subtle weathered dark-basalt enclosure overlooking an incised wadi rim ~45 m NW of crosshair, paired with faint ruined wall outlines on the eastern bench (wild &gt;5.0 km).</description>
+    <Point><coordinates>40.932827,10.847637,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>TI-B75C-001 · A · AHG-B75C-23 Basalt Ring Enclosure (CAND-15)</name>
+    <description>v9.5 deep-audit discovery (AHG-B75C-23 CAND-15, Ali Sabieh / Holl-Holl / Guelile Basalt Hills, Djibouti–Ethiopia): Verified crisp z=18 (0.59 m/px); zero modern roofs, vehicles, or roads (Wild &gt;5.0 km). Highest OOD rarity (72.0) in Mega-Batch 75C.</description>
+    <Point><coordinates>42.992077,11.126023,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>TI-B75C-002 · A- · AHG-B75C-32 Basalt Ring Enclosure (CAND-17)</name>
+    <description>v9.5 deep-audit discovery (AHG-B75C-32 CAND-17, Ali Sabieh / Holl-Holl / Guelile Basalt Hills, Djibouti–Ethiopia): Verified crisp z=18 (0.59 m/px) on gentle plateau (Slope 3.1 deg, TPI +1.48 m, Wild &gt;5.0 km). Distinct non-natural linear alignment of conjoined rings.</description>
+    <Point><coordinates>43.104687,11.26276,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>TI-B75C-003 · B+ · AHG-B75C-02 Basalt Ring Enclosure (CAND-01)</name>
+    <description>v9.5 deep-audit discovery (AHG-B75C-02 CAND-01, Ali Sabieh / Holl-Holl / Guelile Basalt Hills, Djibouti–Ethiopia): Verified crisp z=18 (0.59 m/px) on raised basalt bench (TPI +9.15 m, Slope 3.2 deg, Wild &gt;5.0 km).</description>
+    <Point><coordinates>42.457867,10.83887,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>TI-B75C-004 · B+ · AHG-B75C-09 Basalt Ring Enclosure (CAND-06)</name>
+    <description>v9.5 deep-audit discovery (AHG-B75C-09 CAND-06, Ali Sabieh / Holl-Holl / Guelile Basalt Hills, Djibouti–Ethiopia): Verified crisp z=18 (0.59 m/px) on dead-flat basalt bench (Slope 0.9 deg, TPI +2.67 m, Wild &gt;5.0 km). Subtle low weathered walls on dark basalt.</description>
+    <Point><coordinates>42.33427,10.978437,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>TI-B75C-005 · B+ · AHG-B75C-34 Basalt Ring Enclosure (CAND-13)</name>
+    <description>v9.5 deep-audit discovery (AHG-B75C-34 CAND-13, Ali Sabieh / Holl-Holl / Guelile Basalt Hills, Djibouti–Ethiopia): Verified at crisp z=17 fallback (1.17 m/px; z=18 returned placeholders). Remote (Wild &gt;5.0 km). Held at B+ pending future high-res verification.</description>
+    <Point><coordinates>42.447567,11.419625,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>TI-B75C-006 · B · AHG-B75C-03 Basalt Ring Enclosure (CAND-04)</name>
+    <description>v9.5 deep-audit discovery (AHG-B75C-03 CAND-04, Ali Sabieh / Holl-Holl / Guelile Basalt Hills, Djibouti–Ethiopia): Verified crisp z=18 (0.59 m/px), Wild 3.97 km. Dispersed subtle basalt walls across rocky knoll.</description>
+    <Point><coordinates>42.55949,10.836172,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>TI-B75D-001 · A+ · AYD-BR-03 Basalt Ring Enclosure (CAND-03)</name>
+    <description>v9.5 deep-audit discovery (AYD-BR-03 CAND-03, Aysha / Shinile / Dewale Basalt Rim, Ethiopia–Somaliland): Exceptional multi-compound ancient settlement complex straddling both banks of a pale sandy wadi (ASL 758.8 m, Slope 2.2°, Wild &gt;5.0 km). Features a nested concentric double-ring on the NE bench, an orthogonal ~18 m compound beside it, a SE bluff double-ring, an open horseshoe wall, and conjoined rings running south. Zero modern huts or tin roofs.</description>
+    <Point><coordinates>42.152996,10.059628,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>TI-B75D-002 · A+ · AYD-BR-26 Basalt Ring Enclosure (CAND-10)</name>
+    <description>v9.5 deep-audit discovery (AYD-BR-26 CAND-10, Aysha / Shinile / Dewale Basalt Rim, Ethiopia–Somaliland): Museum-grade ancient basalt ring cluster on a flat lava bench (ASL 757.9 m, Slope 0.8°, TPI +1.24 m, Wild &gt;5.0 km). Textbook string of heavily patinated circular dry-stone enclosures lining the SE terrace rim, paired with a conjoined multi-lobe compound in the NE and central ring/cairn. Zero tin roofs, zero modern huts, zero vehicle tracks.</description>
+    <Point><coordinates>42.042446,10.571691,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>TI-B75D-003 · A · AYD-BR-37 Basalt Ring Enclosure (CAND-11)</name>
+    <description>v9.5 deep-audit discovery (AYD-BR-37 CAND-11, Aysha / Shinile / Dewale Basalt Rim, Ethiopia–Somaliland): Dense cellular honeycomb of patinated dark basalt dry-stone rings and conjoined compounds crowning a terrace margin above a pale sandy apron (ASL 720.6 m, Slope 2.8°, TPI +2.22 m, Wild &gt;5.0 km). Zero tin roofs, zero modern kraals, zero tracks.</description>
+    <Point><coordinates>42.428341,10.732971,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>TI-B75D-004 · B+ · AYD-BR-28 Basalt Ring Enclosure (CAND-05)</name>
+    <description>v9.5 deep-audit discovery (AYD-BR-28 CAND-05, Aysha / Shinile / Dewale Basalt Rim, Ethiopia–Somaliland): Clear dry-stone rectilinear foundation and oval enclosure on a dark basalt ridge bench (ASL 797.0 m, Slope 1.9°, TPI +2.00 m). Calibrated to B+ due to moderate proximity to road/rail corridor (Wild 1.51 km).</description>
+    <Point><coordinates>42.313671,10.574391,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>TI-B75D-005 · B- · AYD-BR-23 Basalt Ring Enclosure (CAND-06)</name>
+    <description>v9.5 deep-audit discovery (AYD-BR-23 CAND-06, Aysha / Shinile / Dewale Basalt Rim, Ethiopia–Somaliland): Secondary low-confidence retention (ASL 930.0 m, Slope 6.0°, TPI +1.88 m, Wild &gt;5.0 km). Preserved for the heavily weathered NW sub-rectangular dry-stone foundation; central teardrop enclosure has 6 dark interior features resembling either internal storage rings or a semi-recent pastoral kraal/boma.</description>
+    <Point><coordinates>42.702312,10.402897,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>TI-B75E-001 · A · MAW-BR-15 Basalt Ring Enclosure (CAND-06)</name>
+    <description>v9.5 deep-audit discovery (MAW-BR-15 CAND-06, Middle Awash / Angelele / Metehara North Basalt Rim, Ethiopia): Textbook ancient pastoralist/funerary double-ring complex on a remote dry lava bench overlooking a vegetated wadi (ASL 889.5 m, Slope 3.4°, TPI -0.62 m, Wild &gt;5.0 km, real_z18=9/9). Primary ~50–52 m ring shows continuous dark stone perimeter wall surrounding a prominent central cairn/mound; secondary ~28–30 m ring sits ~115 m NE along the same bench edge. Zero tin roofs, zero modern huts, zero roads or vehicle tracks.</description>
+    <Point><coordinates>40.724773,9.542013,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>TI-B75E-002 · A- · MAW-BR-02 Basalt Ring Enclosure (CAND-01)</name>
+    <description>v9.5 deep-audit discovery (MAW-BR-02 CAND-01, Middle Awash / Angelele / Metehara North Basalt Rim, Ethiopia): Crisp weathered prehistoric/pastoralist basalt ring scatter crowning an elevated volcanic bench (ASL 931.7 m, Slope 2.8°, TPI +4.69 m, Wild &gt;5.0 km, real_z18=9/9). Distinct conjoined figure-8 perimeter wall on the NNW margin with a single shrub at the pinch point, paired with a third ~28–30 m tumbled stone-ring compound on the WNW margin. Zero tin roofs, zero modern huts, zero roads. Crosshair sits slightly SE of the primary pair (upper ring partially clipped at crop top edge).</description>
+    <Point><coordinates>39.979763,9.35507,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>TI-B75F-001 · A · MIL-W-35 Basalt Ring Enclosure (CAND-12)</name>
+    <description>v9.5 deep-audit discovery (MIL-W-35 CAND-12, Mille West / Chifra / Kasagita Basalt Escarpment, Ethiopia): Museum-grade ancient pastoralist basalt ring cluster (ASL 778.4 m, Slope 4.9°, Wild &gt;5.0 km). NW quadrant features a prominent conjoined figure-8 pair (~16 m + ~10 m dia.) surrounded by 8–10 smaller satellite rings/cairns (~3–6 m dia.); SW-center has a crisp ~12–14 m thick-walled oval ring; SE quadrant has a second prominent conjoined double/figure-8 compound (~20 m + ~18 m lobes). Zero tin roofs, zero modern huts, zero vehicle tracks.</description>
+    <Point><coordinates>40.415783,11.947471,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>TI-B75F-002 · A- · MIL-W-09 Basalt Ring Enclosure (CAND-05)</name>
+    <description>v9.5 deep-audit discovery (MIL-W-09 CAND-05, Mille West / Chifra / Kasagita Basalt Escarpment, Ethiopia): Textbook concentric double-walled stone complex crowning an elevated basalt mesa bench ~100 m NE of crosshair (ASL 947.1 m, TPI +4.36 m, Wild &gt;5.0 km), accompanied by a secondary ~14 m circular stone ring/cairn cluster immediately SSE along the east rim. Zero modern huts, tin roofs, or vehicle tracks.</description>
+    <Point><coordinates>40.19125,11.423663,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>TI-B75F-003 · A- · MIL-W-22 Basalt Ring Enclosure (CAND-18)</name>
+    <description>v9.5 deep-audit discovery (MIL-W-22 CAND-18, Mille West / Chifra / Kasagita Basalt Escarpment, Ethiopia): Tight ridge-margin cluster of dark-walled dry-stone basalt enclosures overlooking an incised dry wadi (ASL 714.7 m, Slope 3.6°, Wild &gt;5.0 km). Includes 2 paired sub-circular/polygonal enclosures (~15 m &amp; ~13 m dia.) NW, an open horseshoe enclosure (~12 m dia.) east of the pair, a crisp ~12 m sub-rectangular ring at west-center crosshair, and 2–3 fainter rings/cairns along the SW bench edge. Zero modern structures, tin roofs, or tracks.</description>
+    <Point><coordinates>40.776958,11.595909,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>TI-B75F-004 · B+ · MIL-W-10 Basalt Ring Enclosure (CAND-16)</name>
+    <description>v9.5 deep-audit discovery (MIL-W-10 CAND-16, Mille West / Chifra / Kasagita Basalt Escarpment, Ethiopia): Distinctive cluster of circular stone rings crowning an elevated sandy ridge crest (ASL 898.6 m, TPI +7.65 m, Wild &gt;5.0 km). Rated B+ rather than A because the centered dark spots could represent stone-walled shade-tree rings or sub-modern pastoralist enclosures near faint linear boundary traces; merits temporal/ethnographic verification.</description>
+    <Point><coordinates>40.29974,11.415586,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>TI-B75F-005 · B · MIL-W-06 Basalt Ring Enclosure (CAND-14)</name>
+    <description>v9.5 deep-audit discovery (MIL-W-06 CAND-14, Mille West / Chifra / Kasagita Basalt Escarpment, Ethiopia): Isolated, crisp ~16 m circular/horseshoe dry-stone enclosure positioned right at the crosshair along the edge of a dark basalt cap bench (ASL 486.1 m, TPI +3.74 m, Wild &gt;5.0 km), with clean interior and zero modern huts/roofs. Subtle standalone feature rather than a multi-ring cluster.</description>
+    <Point><coordinates>40.782452,11.245251,0</coordinates></Point>
   </Placemark>
 </Document>
 </kml>
