@@ -3241,6 +3241,246 @@
         "scale": "Single subtle ~16 m circular/horseshoe dry-stone basalt enclosure at crosshair on basalt cap edge",
         "notes": "v9.5 deep-audit discovery (MIL-W-06 CAND-14, Mille West / Chifra / Kasagita Basalt Escarpment, Ethiopia): Isolated, crisp ~16 m circular/horseshoe dry-stone enclosure positioned right at the crosshair along the edge of a dark basalt cap bench (ASL 486.1 m, TPI +3.74 m, Wild >5.0 km), with clean interior and zero modern huts/roofs. Subtle standalone feature rather than a multi-ring cluster."
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          41.55373,
+          11.83039
+        ]
+      },
+      "properties": {
+        "id": "TI-B76A-001",
+        "name": "Dikhil North Basalt Plateau Ring-Field Complex",
+        "grade": "A",
+        "batch": "B76A",
+        "region": "Northern Afar / Lake Abbe & Dikhil Basalt Escarpment",
+        "lat": 11.83039,
+        "lon": 41.55373,
+        "summary": "Extensive remote plateau-top dispersion of weathered circular dry-stone enclosures and cairn-ring clusters spanning central pale volcanic rises and flanking basalt ridges, with zero modern roads or structures.",
+        "score": 4.738,
+        "img": "img/finds/TI-B76A-001.jpg",
+        "source": "ArcGIS World_Imagery z=17",
+        "gradeRank": 2,
+        "category": "Prehistoric Archaeology",
+        "status": "Z=17 VERIFIED FIND",
+        "zoom": 17,
+        "cvScore": 4.74,
+        "scale": "Multi-compound dry-stone enclosure / ring cluster (ArcGIS World_Imagery z=17)",
+        "notes": "v12.14 Mega-Batch 76 Wave 1 (Northern Afar / Lake Abbe & Dikhil Basalt Escarpment): Extensive remote plateau-top dispersion of weathered circular dry-stone enclosures and cairn-ring clusters spanning central pale volcanic rises and flanking basalt ridges, with zero modern roads or structures."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          41.50017,
+          11.75242
+        ]
+      },
+      "properties": {
+        "id": "TI-B76A-002",
+        "name": "Northern Afar Multi-Cell Compound & Ring Cluster",
+        "grade": "A-",
+        "batch": "B76A",
+        "region": "Northern Afar / Lake Abbe & Dikhil Basalt Escarpment",
+        "lat": 11.75242,
+        "lon": 41.50017,
+        "summary": "Dense ancient dry-stone complex featuring a large compound ring enclosure with satellite cells on the NE slope, a contiguous cellular chain west of a bisecting dirt track, and pale-floored circular rings along the central ridge.",
+        "score": 5.944,
+        "img": "img/finds/TI-B76A-002.jpg",
+        "source": "ArcGIS World_Imagery z=17",
+        "gradeRank": 3,
+        "category": "Prehistoric Archaeology",
+        "status": "Z=17 VERIFIED FIND",
+        "zoom": 17,
+        "cvScore": 5.94,
+        "scale": "Multi-compound dry-stone enclosure / ring cluster (ArcGIS World_Imagery z=17)",
+        "notes": "v12.14 Mega-Batch 76 Wave 1 (Northern Afar / Lake Abbe & Dikhil Basalt Escarpment): Dense ancient dry-stone complex featuring a large compound ring enclosure with satellite cells on the NE slope, a contiguous cellular chain west of a bisecting dirt track, and pale-floored circular rings along the central ridge."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          41.735,
+          11.54529
+        ]
+      },
+      "properties": {
+        "id": "TI-B76A-003",
+        "name": "Afar Wadi-Flanking Dry-Stone Ring Scatter",
+        "grade": "A-",
+        "batch": "B76A",
+        "region": "Northern Afar / Lake Abbe & Dikhil Basalt Escarpment",
+        "lat": 11.54529,
+        "lon": 41.735,
+        "summary": "Remote circular and ovoid dry-stone enclosures flanking both sides of a shallow vegetated wadi, including a crisp large ovoid ring in the SW quadrant, a distinct NW ring, and a small southern multi-cell cluster.",
+        "score": 4.944,
+        "img": "img/finds/TI-B76A-003.jpg",
+        "source": "ArcGIS World_Imagery z=17",
+        "gradeRank": 3,
+        "category": "Prehistoric Archaeology",
+        "status": "Z=17 VERIFIED FIND",
+        "zoom": 17,
+        "cvScore": 4.94,
+        "scale": "Multi-compound dry-stone enclosure / ring cluster (ArcGIS World_Imagery z=17)",
+        "notes": "v12.14 Mega-Batch 76 Wave 1 (Northern Afar / Lake Abbe & Dikhil Basalt Escarpment): Remote circular and ovoid dry-stone enclosures flanking both sides of a shallow vegetated wadi, including a crisp large ovoid ring in the SW quadrant, a distinct NW ring, and a small southern multi-cell cluster."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          41.67458,
+          11.36089
+        ]
+      },
+      "properties": {
+        "id": "TI-B76A-004",
+        "name": "Lake Abbe Margin Basalt-Rim Ring Cluster",
+        "grade": "B",
+        "batch": "B76A",
+        "region": "Northern Afar / Lake Abbe & Dikhil Basalt Escarpment",
+        "lat": 11.36089,
+        "lon": 41.67458,
+        "summary": "Weathered circular dry-stone enclosure and contiguous three-cell linear cluster positioned on the dark-basalt to pale-playa contact, accompanied by smaller faint ring outlines on the adjacent terrace.",
+        "score": 5.299,
+        "img": "img/finds/TI-B76A-004.jpg",
+        "source": "ArcGIS World_Imagery z=17",
+        "gradeRank": 5,
+        "category": "Prehistoric Archaeology",
+        "status": "Z=17 VERIFIED FIND",
+        "zoom": 17,
+        "cvScore": 5.3,
+        "scale": "Multi-compound dry-stone enclosure / ring cluster (ArcGIS World_Imagery z=17)",
+        "notes": "v12.14 Mega-Batch 76 Wave 1 (Northern Afar / Lake Abbe & Dikhil Basalt Escarpment): Weathered circular dry-stone enclosure and contiguous three-cell linear cluster positioned on the dark-basalt to pale-playa contact, accompanied by smaller faint ring outlines on the adjacent terrace."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          41.9973,
+          11.24576
+        ]
+      },
+      "properties": {
+        "id": "TI-B76A-005",
+        "name": "Dikhil Wadi-Confluence Cellular Stone Scatter",
+        "grade": "B-",
+        "batch": "B76A",
+        "region": "Northern Afar / Lake Abbe & Dikhil Basalt Escarpment",
+        "lat": 11.24576,
+        "lon": 41.9973,
+        "summary": "Modest dark-stone cellular cluster on the eastern ridge margin paired with two circular stone enclosures on the western slope and a curved wall outline on the upper-central basalt knob overlooking a wadi confluence.",
+        "score": 4.498,
+        "img": "img/finds/TI-B76A-005.jpg",
+        "source": "ArcGIS World_Imagery z=17",
+        "gradeRank": 6,
+        "category": "Prehistoric Archaeology",
+        "status": "Z=17 VERIFIED FIND",
+        "zoom": 17,
+        "cvScore": 4.5,
+        "scale": "Multi-compound dry-stone enclosure / ring cluster (ArcGIS World_Imagery z=17)",
+        "notes": "v12.14 Mega-Batch 76 Wave 1 (Northern Afar / Lake Abbe & Dikhil Basalt Escarpment): Modest dark-stone cellular cluster on the eastern ridge margin paired with two circular stone enclosures on the western slope and a curved wall outline on the upper-central basalt knob overlooking a wadi confluence."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          42.98813,
+          10.89939
+        ]
+      },
+      "properties": {
+        "id": "TI-B76B-001",
+        "name": "Zeila-Margin Trapezoidal Basalt Enclosure & Twin-Cell Complex",
+        "grade": "B+",
+        "batch": "B76B",
+        "region": "Eastern Djibouti\u2013Somaliland Coastal Basalt & Zeila\u2013Borama Margin (10.00\u00b0N\u201311.00\u00b0N, 42.80\u00b0E\u201343.80\u00b0E)",
+        "lat": 10.89939,
+        "lon": 42.98813,
+        "summary": "Multi-locus dry-stone cluster on an arid coastal basalt/alluvial margin near the Djibouti\u2013Somaliland border. Includes a distinct trapezoidal dark-basalt walled enclosure on the western edge, a conjoined figure-8 twin circular stone cell complex set inside a faint rectangular apron on the northeast ridge, weathered oval stone-lined enclosures along the central outcrop margin, and an isolated small rectangular foundation to the southwest. No modern tin roofs, paved roads, or active irrigated plots visible; graded B+ pending ground verification to distinguish ancient ruins from older pastoral stoneworks.",
+        "score": 207.55,
+        "img": "img/finds/TI-B76B-001.jpg",
+        "source": "ArcGIS World_Imagery z=17",
+        "gradeRank": 4,
+        "category": "Prehistoric Archaeology",
+        "status": "Z=17 VERIFIED FIND",
+        "zoom": 17,
+        "cvScore": 207.55,
+        "scale": "Multi-compound dry-stone enclosure / ring cluster (ArcGIS World_Imagery z=17)",
+        "notes": "v12.14 Mega-Batch 76 Wave 1 (Eastern Djibouti\u2013Somaliland Coastal Basalt & Zeila\u2013Borama Margin (10.00\u00b0N\u201311.00\u00b0N, 42.80\u00b0E\u201343.80\u00b0E)): Multi-locus dry-stone cluster on an arid coastal basalt/alluvial margin near the Djibouti\u2013Somaliland border. Includes a distinct trapezoidal dark-basalt walled enclosure on the western edge, a conjoined figure-8 twin circular stone cell complex set inside a faint rectangular apron on the northeast ridge, weathered oval stone-lined enclosures along the central outcrop margin, and an isolated small rectangular foundation to the southwest. No modern tin roofs, paved roads, or active irrigated plots visible; graded B+ pending ground verification to distinguish ancient ruins from older pastoral stoneworks."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          40.16713,
+          11.36854
+        ]
+      },
+      "properties": {
+        "id": "TI-B76C-001",
+        "name": "Ridge-Crest Multi-Compound Basalt Dry-Stone Enclosure Complex",
+        "grade": "A-",
+        "batch": "B76C",
+        "region": "Western Afar / Tendaho\u2013Chifra\u2013Bati Basalt Escarpment",
+        "lat": 11.36854,
+        "lon": 40.16713,
+        "summary": "Remote multi-element dry-stone complex spanning ~400 m along a Western Afar basalt ridge crest: includes a sweeping ~150 m irregular outer stone perimeter enclosure on the northwest flank, a sub-circular ~45 m oval enclosure north of center, a bipartite/double-lobed central stone compound with interior mounded feature, a western satellite ring, and a compact southern ring cluster. Zero tin roofs, vehicles, or road access; minor light interior patches warrant follow-up verification for possible seasonal reuse.",
+        "score": 55.6,
+        "img": "img/finds/TI-B76C-001.jpg",
+        "source": "ArcGIS World_Imagery z=17",
+        "gradeRank": 3,
+        "category": "Prehistoric Archaeology",
+        "status": "Z=17 VERIFIED FIND",
+        "zoom": 17,
+        "cvScore": 55.6,
+        "scale": "Multi-compound dry-stone enclosure / ring cluster (ArcGIS World_Imagery z=17)",
+        "notes": "v12.14 Mega-Batch 76 Wave 1 (Western Afar / Tendaho\u2013Chifra\u2013Bati Basalt Escarpment): Remote multi-element dry-stone complex spanning ~400 m along a Western Afar basalt ridge crest: includes a sweeping ~150 m irregular outer stone perimeter enclosure on the northwest flank, a sub-circular ~45 m oval enclosure north of center, a bipartite/double-lobed central stone compound with interior mounded feature, a western satellite ring, and a compact southern ring cluster. Zero tin roofs, vehicles, or road access; minor light interior patches warrant follow-up verification for possible seasonal reuse."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          40.17018,
+          12.13697
+        ]
+      },
+      "properties": {
+        "id": "TI-B76C-002",
+        "name": "Isolated Saddle-Crest Basalt Ring Enclosure",
+        "grade": "B-",
+        "batch": "B76C",
+        "region": "Western Afar / Tendaho\u2013Chifra\u2013Bati Basalt Escarpment",
+        "lat": 12.13697,
+        "lon": 40.17018,
+        "summary": "Single well-defined circular dark-walled dry-stone enclosure (~22 m diameter) perched on an arid basalt ridge crest overlooking a dry braided drainage, paired with a faint weathered companion ring ~120 m WSW. Remote with no roads or modern structures visible; secondary grade pending higher-resolution distinction between ancient ring-tomb/outpost and abandoned stone corral.",
+        "score": 57.1,
+        "img": "img/finds/TI-B76C-002.jpg",
+        "source": "ArcGIS World_Imagery z=17",
+        "gradeRank": 6,
+        "category": "Prehistoric Archaeology",
+        "status": "Z=17 VERIFIED FIND",
+        "zoom": 17,
+        "cvScore": 57.1,
+        "scale": "Multi-compound dry-stone enclosure / ring cluster (ArcGIS World_Imagery z=17)",
+        "notes": "v12.14 Mega-Batch 76 Wave 1 (Western Afar / Tendaho\u2013Chifra\u2013Bati Basalt Escarpment): Single well-defined circular dark-walled dry-stone enclosure (~22 m diameter) perched on an arid basalt ridge crest overlooking a dry braided drainage, paired with a faint weathered companion ring ~120 m WSW. Remote with no roads or modern structures visible; secondary grade pending higher-resolution distinction between ancient ring-tomb/outpost and abandoned stone corral."
+      }
     }
   ]
 }
