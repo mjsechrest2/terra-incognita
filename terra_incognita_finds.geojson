@@ -1,6 +1,6 @@
 {
   "type": "FeatureCollection",
-  "name": "Terra Incognita v12.25 — 251 Active Graded Finds + 1 Control (252 Total)",
+  "name": "Terra Incognita v12.26 — 265 Active Graded Finds + 1 Control (266 Total)",
   "features": [
     {
       "type": "Feature",
@@ -6640,6 +6640,412 @@
         "summary": "Compact cluster of 6–8 contiguous dark-basalt walled polygonal and sub-circular cells with pale silt-infilled interiors perched on a basalt shelf above a wadi margin.",
         "notes": "Identified in the SW margin of sector #056 (score 86.05) and re-centered at 25.39394, 39.85457; distinct dark dry-stone walls separate pale sediment floors with no modern roofing, fencing, or vehicles visible. An unpaved desert track curves ~150 m north of the cluster. Remaining 29 audited candidates were rejected as natural lava-flow lobes, braided wadis/tire tracks, basalt collapse features, or modern camp infrastructure. Morphology only; no field verification or absolute dating claimed.",
         "img": "img/finds/TI-B86C-001.jpg",
+        "source": "ArcGIS World_Imagery z=17"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.993713,
+          32.328917
+        ]
+      },
+      "properties": {
+        "id": "TI-B87A-001",
+        "batch": "B87A",
+        "grade": "A",
+        "gradeRank": 2,
+        "category": "Prehistoric Archaeology",
+        "name": "Harrat al-Shaam West Reticulated Compound Complex",
+        "region": "Eastern Jordan / Harrat al-Shaam West (Dayr al-Kahf)",
+        "lat": 32.328917,
+        "lon": 36.993713,
+        "status": "Z=17 VERIFIED FIND",
+        "zoom": 17,
+        "cvScore": 19.59,
+        "scale": "~1040 m x 1040 m (z=17, 4x4 mosaic)",
+        "summary": "Large multi-cell reticulated basalt stone-walled compound adjoining a sub-circular polygonal enclosure, with secondary cellular clusters and ring cairn.",
+        "notes": "NE quadrant contains a crisp multi-cell stone-walled network (~15+ interconnected enclosures) directly abutting a large sub-circular basalt perimeter wall. Additional cellular clusters sit along the central wadi bank and paired stone rings appear to the east and SE corner. No modern roads, buildings, or cultivation visible. Morphology only; no field verification or absolute dating claimed.",
+        "img": "img/finds/TI-B87A-001.jpg",
+        "source": "ArcGIS World_Imagery z=17"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.243652,
+          32.212801
+        ]
+      },
+      "properties": {
+        "id": "TI-B87A-002",
+        "batch": "B87A",
+        "grade": "A-",
+        "gradeRank": 3,
+        "category": "Prehistoric Archaeology",
+        "name": "Eastern Margin Basalt Outcrop Honeycomb Cluster",
+        "region": "Eastern Jordan / Harrat al-Shaam West (Dayr al-Kahf)",
+        "lat": 32.212801,
+        "lon": 37.243652,
+        "status": "Z=17 VERIFIED FIND",
+        "zoom": 17,
+        "cvScore": 14.96,
+        "scale": "~1040 m x 1040 m (z=17, 4x4 mosaic)",
+        "summary": "Dense concentration of dark basalt stone-walled cellular honeycomb compounds and concentric ring enclosures along an arid outcrop margin.",
+        "notes": "NW and north-central basalt margins display multiple tightly packed cellular stone-walled compounds alongside a crisp bright-centered circular ring cairn/enclosure and numerous smaller rings across the rocky apron. Clean desert context with no modern infrastructure visible. Morphology only; no field verification or absolute dating claimed.",
+        "img": "img/finds/TI-B87A-002.jpg",
+        "source": "ArcGIS World_Imagery z=17"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.922302,
+          32.229066
+        ]
+      },
+      "properties": {
+        "id": "TI-B87A-003",
+        "batch": "B87A",
+        "grade": "B+",
+        "gradeRank": 4,
+        "category": "Prehistoric Archaeology",
+        "name": "Wadi Meander Cellular Basalt Compound",
+        "region": "Eastern Jordan / Harrat al-Shaam West (Dayr al-Kahf)",
+        "lat": 32.229066,
+        "lon": 36.922302,
+        "status": "Z=17 VERIFIED FIND",
+        "zoom": 17,
+        "cvScore": 22.48,
+        "scale": "~1040 m x 1040 m (z=17, 4x4 mosaic)",
+        "summary": "Crisp 7-8 cell pale-floored basalt stone-walled honeycomb compound perched on the upper terrace overlooking a sinuous wadi.",
+        "notes": "NW quadrant holds a sharply defined cluster of contiguous rounded pale-interior cells framed by dark basalt walls above a winding drainage channel, with faint wall traces and a small isolated enclosure to the south. Graded B+ conservatively due to single primary cluster focus. Morphology only; no field verification or absolute dating claimed.",
+        "img": "img/finds/TI-B87A-003.jpg",
+        "source": "ArcGIS World_Imagery z=17"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.905823,
+          32.194209
+        ]
+      },
+      "properties": {
+        "id": "TI-B87A-004",
+        "batch": "B87A",
+        "grade": "B+",
+        "gradeRank": 4,
+        "category": "Prehistoric Archaeology",
+        "name": "Basalt Knoll Summit Ring & Flanking Cellular Enclosures",
+        "region": "Eastern Jordan / Harrat al-Shaam West (Dayr al-Kahf)",
+        "lat": 32.194209,
+        "lon": 36.905823,
+        "status": "Z=17 VERIFIED FIND",
+        "zoom": 17,
+        "cvScore": 35.48,
+        "scale": "~1040 m x 1040 m (z=17, 4x4 mosaic)",
+        "summary": "Concentric circular stone ring/wall encircling a dark basalt cone summit paired with two pale-floored cellular enclosure clusters.",
+        "notes": "SE quadrant exhibits a dark volcanic knoll ringed by a crisp circular wall outline with a compact multi-cell pale-interior stone compound on its northern apron, plus a second crisp cellular cluster to the north-center along a drainage head. No modern cultivation or buildings present. Morphology only; no field verification or absolute dating claimed.",
+        "img": "img/finds/TI-B87A-004.jpg",
+        "source": "ArcGIS World_Imagery z=17"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.919556,
+          32.284811
+        ]
+      },
+      "properties": {
+        "id": "TI-B87A-005",
+        "batch": "B87A",
+        "grade": "B",
+        "gradeRank": 5,
+        "category": "Prehistoric Archaeology",
+        "name": "Central Wadi Bank Cellular & Ring Enclosure Pair",
+        "region": "Eastern Jordan / Harrat al-Shaam West (Dayr al-Kahf)",
+        "lat": 32.284811,
+        "lon": 36.919556,
+        "status": "Z=17 VERIFIED FIND",
+        "zoom": 17,
+        "cvScore": 17.31,
+        "scale": "~1040 m x 1040 m (z=17, 4x4 mosaic)",
+        "summary": "Compact dark-walled cellular basalt compound paired with an adjacent circular stone ring along a shallow wadi margin.",
+        "notes": "Near center-right, a sharply bordered multi-cell cluster sits immediately west of an isolated circular stone enclosure on the bank of an incised wadi. Several smaller arc/ring features appear on the NE upland slope alongside faint linear stone alignments west of the channel. Morphology only; no field verification or absolute dating claimed.",
+        "img": "img/finds/TI-B87A-005.jpg",
+        "source": "ArcGIS World_Imagery z=17"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.985474,
+          32.31267
+        ]
+      },
+      "properties": {
+        "id": "TI-B87A-006",
+        "batch": "B87A",
+        "grade": "B-",
+        "gradeRank": 6,
+        "category": "Prehistoric Archaeology",
+        "name": "Twin Pale-Floored Cellular Basalt Enclosures",
+        "region": "Eastern Jordan / Harrat al-Shaam West (Dayr al-Kahf)",
+        "lat": 32.31267,
+        "lon": 36.985474,
+        "status": "Z=17 VERIFIED FIND",
+        "zoom": 17,
+        "cvScore": 16.6,
+        "scale": "~1040 m x 1040 m (z=17, 4x4 mosaic)",
+        "summary": "Small twin pale-interior cellular stone-walled enclosure clusters on the NW margin with a secondary basalt ridge cluster to the east.",
+        "notes": "NW corner exhibits two crisp, small pale-floored cellular stone-walled compounds and an additional tiny ring cluster on the NE rocky bank. Graded B- conservatively because the bulk of the sector is open arid terrain with faint track/erosion traces. Morphology only; no field verification or absolute dating claimed.",
+        "img": "img/finds/TI-B87A-006.jpg",
+        "source": "ArcGIS World_Imagery z=17"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.87561,
+          32.217449
+        ]
+      },
+      "properties": {
+        "id": "TI-B87A-007",
+        "batch": "B87A",
+        "grade": "B-",
+        "gradeRank": 6,
+        "category": "Prehistoric Archaeology",
+        "name": "Northern Rim Oval Stone Enclosure & Linear Wall Trace",
+        "region": "Eastern Jordan / Harrat al-Shaam West (Dayr al-Kahf)",
+        "lat": 32.217449,
+        "lon": 36.87561,
+        "status": "Z=17 VERIFIED FIND",
+        "zoom": 17,
+        "cvScore": 15.59,
+        "scale": "~1040 m x 1040 m (z=17, 4x4 mosaic)",
+        "summary": "Crisp oval dark-walled stone enclosure with faint flanking wall lines on the northern margin and eroded small rings on the SW slope.",
+        "notes": "North-central sector displays a well-defined dark basalt oval enclosure linked to faint linear wall traces along a shallow drainage rim, plus a minor eroded ring cluster on the SW slope. Graded B- conservatively due to sparse feature density and a faint dirt track along the far southern edge. Morphology only; no field verification or absolute dating claimed.",
+        "img": "img/finds/TI-B87A-007.jpg",
+        "source": "ArcGIS World_Imagery z=17"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.845154,
+          32.748013
+        ]
+      },
+      "properties": {
+        "id": "TI-B87B-001",
+        "batch": "B87B",
+        "grade": "A",
+        "gradeRank": 2,
+        "category": "Prehistoric Archaeology",
+        "name": "Harrat al-Shaam Basalt Honeycomb Compound",
+        "region": "NE Jordan–S Syria / Harrat al-Shaam East–Burqu Extension",
+        "lat": 32.748013,
+        "lon": 37.845154,
+        "status": "Z=17 VERIFIED FIND",
+        "zoom": 17,
+        "cvScore": 39.65,
+        "scale": "~1040 m x 1040 m (z=17, 4x4 mosaic)",
+        "summary": "Crisp multi-cell honeycomb stone-walled compound perched on a dark basalt ridge margin overlooking a pale mudflat (qa'a), accompanied by an adjacent ring cluster to the northwest.",
+        "notes": "Upper-center-left basalt lobe displays 10+ tightly clustered dark-walled polygonal and sub-circular cells contrasting sharply against lighter silt infill, with a secondary ring cairn cluster on the northwest knob. No modern roads, fences, or buildings visible within the frame. Morphology only; no field verification or absolute dating claimed.",
+        "img": "img/finds/TI-B87B-001.jpg",
+        "source": "ArcGIS World_Imagery z=17"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.880859,
+          32.646313
+        ]
+      },
+      "properties": {
+        "id": "TI-B87B-002",
+        "batch": "B87B",
+        "grade": "A-",
+        "gradeRank": 3,
+        "category": "Prehistoric Archaeology",
+        "name": "East Burqu Knoll Wheel & Ring Cluster",
+        "region": "NE Jordan–S Syria / Harrat al-Shaam East–Burqu Extension",
+        "lat": 32.646313,
+        "lon": 37.880859,
+        "status": "Z=17 VERIFIED FIND",
+        "zoom": 17,
+        "cvScore": 45.88,
+        "scale": "~1040 m x 1040 m (z=17, 4x4 mosaic)",
+        "summary": "Prominent circular and cellular stone-walled compound occupying a dark basalt knoll at upper center, flanked by smaller circular enclosures on southern basalt domes and faint curvilinear slope walls.",
+        "notes": "Upper-center basalt outcrop hosts a crisp multi-chambered circular/wheel-like enclosure complex; lower-center slope shows faint linear-to-curvilinear stone alignments, and the southernmost basalt dome contains smaller ring-like features. No modern settlements or active infrastructure in frame. Morphology only; no field verification or absolute dating claimed.",
+        "img": "img/finds/TI-B87B-002.jpg",
+        "source": "ArcGIS World_Imagery z=17"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.87262,
+          32.741082
+        ]
+      },
+      "properties": {
+        "id": "TI-B87B-003",
+        "batch": "B87B",
+        "grade": "B+",
+        "gradeRank": 4,
+        "category": "Prehistoric Archaeology",
+        "name": "Qa'a Margin Cellular Basalt Cluster",
+        "region": "NE Jordan–S Syria / Harrat al-Shaam East–Burqu Extension",
+        "lat": 32.741082,
+        "lon": 37.87262,
+        "status": "Z=17 VERIFIED FIND",
+        "zoom": 17,
+        "cvScore": 28.81,
+        "scale": "~1040 m x 1040 m (z=17, 4x4 mosaic)",
+        "summary": "Tight cluster of sub-circular and cellular dark basalt stone enclosures situated along the elevated margin directly bordering the northwestern pale mudflat.",
+        "notes": "Crisp dark-walled contiguous chambers appear along the basalt rim above the northwest playa edge, with smaller faint circular stone features visible on the southern basalt knoll. Surrounding basalt surface shows natural weathering and silt drainage pockets. Morphology only; no field verification or absolute dating claimed.",
+        "img": "img/finds/TI-B87B-003.jpg",
+        "source": "ArcGIS World_Imagery z=17"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.836914,
+          32.745703
+        ]
+      },
+      "properties": {
+        "id": "TI-B87B-004",
+        "batch": "B87B",
+        "grade": "B+",
+        "gradeRank": 4,
+        "category": "Prehistoric Archaeology",
+        "name": "West Basalt Double-Ring & Dome Cairn",
+        "region": "NE Jordan–S Syria / Harrat al-Shaam East–Burqu Extension",
+        "lat": 32.745703,
+        "lon": 37.836914,
+        "status": "Z=17 VERIFIED FIND",
+        "zoom": 17,
+        "cvScore": 31.82,
+        "scale": "~1040 m x 1040 m (z=17, 4x4 mosaic)",
+        "summary": "Well-defined double-ring and cellular stone enclosure along the far-western basalt margin paired with an isolated crisp ring enclosure on the southeastern dark basalt dome.",
+        "notes": "Far-left basalt ridge displays a circular stone ring with adjacent smaller cells overlooking pale silt; lower-right basalt dome shows a clear standalone ring wall. Well-separated from TI-B87B-001 (>0.008 deg) with distinct focal morphology. Morphology only; no field verification or absolute dating claimed.",
+        "img": "img/finds/TI-B87B-004.jpg",
+        "source": "ArcGIS World_Imagery z=17"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.897339,
+          32.720288
+        ]
+      },
+      "properties": {
+        "id": "TI-B87B-005",
+        "batch": "B87B",
+        "grade": "B",
+        "gradeRank": 5,
+        "category": "Prehistoric Archaeology",
+        "name": "Northeast Basalt Outcrop Cellular Cluster",
+        "region": "NE Jordan–S Syria / Harrat al-Shaam East–Burqu Extension",
+        "lat": 32.720288,
+        "lon": 37.897339,
+        "status": "Z=17 VERIFIED FIND",
+        "zoom": 17,
+        "cvScore": 46.8,
+        "scale": "~1040 m x 1040 m (z=17, 4x4 mosaic)",
+        "summary": "Compact cellular stone-walled cluster situated on a dark basalt outcrop at the far northeastern edge of the sector, with minor curvilinear features along the central-right mudflat border.",
+        "notes": "Upper-right corner contains a crisp dark-walled cellular cluster of packed polygonal chambers on exposed basalt; smaller pale-rimmed rock features appear beside the central-right playa. Conservative grade due to peripheral framing within the mosaic. Morphology only; no field verification or absolute dating claimed.",
+        "img": "img/finds/TI-B87B-005.jpg",
+        "source": "ArcGIS World_Imagery z=17"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.584229,
+          31.313755
+        ]
+      },
+      "properties": {
+        "id": "TI-B87C-001",
+        "batch": "B87C",
+        "grade": "B+",
+        "gradeRank": 4,
+        "category": "Prehistoric Archaeology",
+        "name": "Harrat al-Harrah Ridge Cellular Enclosure Cluster",
+        "region": "NW Saudi Arabia / Harrat al-Harrah West",
+        "lat": 31.313755,
+        "lon": 37.584229,
+        "status": "Z=17 VERIFIED FIND",
+        "zoom": 17,
+        "cvScore": 49.61,
+        "scale": "~1040 m x 1040 m (z=17, 4x4 mosaic)",
+        "summary": "Multi-chambered dark-basalt cellular enclosures, linked oval compounds, and sub-circular ringed structures distributed along the upper-right basalt ridge margin above a pale playa basin.",
+        "notes": "Upper-right quadrant shows a tight linear chain of 4-5 adjoining stone-walled cells (~15-25 m across), an adjacent subdivided oval enclosure, two crisp circular/spoked wall rings to the southeast, and a small rectangular walled feature on the slope. Note: a small modern camp/tent sits ~120 m north of the enclosures, so pastoral reuse of older walls cannot be ruled out from imagery alone. Morphology only; no field verification or absolute dating claimed.",
+        "img": "img/finds/TI-B87C-001.jpg",
+        "source": "ArcGIS World_Imagery z=17"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.026428,
+          31.524703
+        ]
+      },
+      "properties": {
+        "id": "TI-B87C-002",
+        "batch": "B87C",
+        "grade": "B",
+        "gradeRank": 5,
+        "category": "Prehistoric Archaeology",
+        "name": "Al-Qurayyat East Margin Basalt Ring Cluster",
+        "region": "NW Saudi Arabia / Harrat al-Harrah West",
+        "lat": 31.524703,
+        "lon": 38.026428,
+        "status": "Z=17 VERIFIED FIND",
+        "zoom": 17,
+        "cvScore": 58.63,
+        "scale": "~1040 m x 1040 m (z=17, 4x4 mosaic)",
+        "summary": "Compact cluster of 3-4 sub-circular and lobed dry-stone walled enclosures (~20-35 m across) with a short flanking stone wall perched on the lower-left dark basalt outcrop margin.",
+        "notes": "Visible in the southwest quadrant of the z=17 mosaic as crisp dark wall rings contrasting against pale sand/gravel fill, separated from faint desert vehicle tracks ~200 m north. No modern buildings or corrals visible immediately adjacent. Conservative B grade due to modest cluster footprint near the tile corner. Morphology only; no field verification or absolute dating claimed.",
+        "img": "img/finds/TI-B87C-002.jpg",
         "source": "ArcGIS World_Imagery z=17"
       }
     }
