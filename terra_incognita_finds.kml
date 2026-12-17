@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <kml xmlns="http://www.opengis.net/kml/2.2">
   <Document>
-    <name>Terra Incognita Finds v12.11 (B1–B73D · 100 Active Finds)</name>
+    <name>Terra Incognita Finds v12.12 (B1–B74D · 105 Active Finds)</name>
     <Placemark>
       <name>[A+] TI-B14A-001 — Burqu NW Qa&#x27;a Shoreline Multi-Cellular Basalt Jellyfish &amp; Enclosure Complex</name>
       <description><![CDATA[<b>Category:</b> Prehistoric Archaeology<br/><b>Region:</b> Black Desert (Harrat al-Sham), Jordan<br/><b>Scale:</b> ~350 m complex (twin ~45–60 m jellyfish rings) · 660 m ASL · 2.6° · &gt;10 km wild · S2<br/><b>Notes:</b> v7.2 S2-guided Basalt-Ring hit verified at z=17 and z=18 (0.50 m/px) &amp; ESA Sentinel-2 persistent: Dense ~350 m shoreline complex along a dark basalt promontory overlooking a pale qa&#x27;a mudflat with twin textbook petal-ringed (&#x27;jellyfish&#x27;) cellular enclosures (~45–60 m), crescentic rooms, and rectilinear compounds. Zero web/APAAME/EAMENA hits.]]></description>
@@ -506,6 +506,31 @@
     <name>TI-B73D-004 · B+ · Logiya East Plateau Rim Basalt Ring Cluster</name>
     <description>v9.5 discovery (ATD-36 CAND-01, Logiya E Terrace, Afar Basalt Terraces): 10+ circular basalt ring enclosures, cairns, and ruined stone foundations with pale interiors visible along the clear upper-right and left margins of an elevated basalt plateau (551.4 m ASL, slope 3.2°, TPI +14.18 m, Wild &gt;5.0 km; z=18 verified at 0.58 m/px). Held at B+ due to partial wispy cloud cover obscuring the center.</description>
     <Point><coordinates>41.345501,12.06232,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>TI-B74A-001 · A- · SW Basalt Shelf Multi-Ring Enclosure &amp; Cairn Complex</name>
+    <description>v9.5 discovery (B74A-02 CAND-02, SW Basalt Shelf 2, Dikhil/Hanle/Lac Abbé South): 8–12+ dark basalt dry-stone ring enclosures and cairns including ~25 m perimeter ring with satellite cairns, twin ~14 m horseshoe rings, ~18 m sub-oval stone foundation, and ~20 m outer ring flanking a sandy wash (647.6 m ASL, slope 3.1°, TPI +0.72 m, Wild &gt;5.0 km; z=18 verified at 0.59 m/px). Zero modern huts, roofs, or roads.</description>
+    <Point><coordinates>41.538448,10.621636,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>TI-B74A-002 · A- · SW Abbé Lavas Conjoined Figure-8 &amp; Ring Terrace Scatter</name>
+    <description>v9.5 discovery (B74A-18 CAND-10, SW Abbe Lavas, Dikhil/Hanle/Lac Abbé South): Conjoined figure-8 dry-stone ring (~16 m SW), ~12 m C-shaped ring (E edge), ~20 m circular enclosure (NW), plus multi-ring scatter ~120 m N in z=17 context across a flat lava terrace (564.3 m ASL, slope 2.2°, TPI -4.79 m, Wild &gt;5.0 km; z=18 verified at 0.59 m/px). No active huts, roofing, or roads.</description>
+    <Point><coordinates>41.635952,10.884725,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>TI-B74A-003 · B+ · Hanle SE Ridge Nested Basalt Ring Cluster</name>
+    <description>v9.5 discovery (B74A-34 CAND-09, Hanle SE Ridge, Djibouti): Multiple dark basalt dry-stone ring enclosures (~14–16 m) including a double/nested ring (NE) and circular ring with satellite cairn (SW) (703.4 m ASL, slope 4.5°, TPI -3.81 m, Wild &gt;5.0 km). Audited on crisp z=17 (1.17 m/px) because z=18 returned placeholders; held at B+ pending sub-meter check.</description>
+    <Point><coordinates>42.523098,11.340193,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>TI-B74A-004 · B+ · Hanle Central Ridge Multi-Cell Ruined Stone Compound</name>
+    <description>v9.5 discovery (B74A-38 CAND-14, Hanle Central Ridge, Djibouti): Multi-cell ruined dry-stone compound (~30 × 25 m) on E edge of sandy wadi plus small circular cairns/rings on W basalt bench (455.8 m ASL, slope 4.0°, TPI +1.64 m, Wild 4.80 km). Audited on crisp z=17 (1.17 m/px) because z=18 returned placeholders; held at B+ pending sub-meter check.</description>
+    <Point><coordinates>42.188015,11.430393,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>TI-B74B-001 · B+ · Mille East Rim Basalt Terrace Ring Clusters</name>
+    <description>v9.5 discovery (TDM-01 CAND-09, Mille E Rim, Ethiopia): 12 m dark basalt dry-stone ring enclosure (NE terrace) + northern cluster of 5–6 smaller circular rings/foundations (5–7 m) + SW cluster of 3–4 circular stone rings (5–8 m) flanking a sandy wadi (772.4 m ASL, slope 4.5°, TPI −4.98 m, Wild &gt;5.0 km; z=18 verified at 0.59 m/px). Held at B+ due to faint parallel livestock/footpath braids along western margin.</description>
+    <Point><coordinates>41.228085,11.471445,0</coordinates></Point>
   </Placemark>
 </Document>
 </kml>

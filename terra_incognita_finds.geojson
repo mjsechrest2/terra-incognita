@@ -1,6 +1,6 @@
 {
   "type": "FeatureCollection",
-  "name": "Terra Incognita Finds v12.11 (B1\u2013B73D)",
+  "name": "Terra Incognita Finds v12.12 (B1\u2013B74D)",
   "features": [
     {
       "type": "Feature",
@@ -2424,6 +2424,126 @@
         "cvScore": 195.1,
         "scale": "10+ circular basalt rings / cairns on plateau rim \u00b7 551.4 m ASL \u00b7 3.2\u00b0 \u00b7 >5.0 km wild \u00b7 z=18",
         "notes": "v9.5 discovery (ATD-36 CAND-01, Logiya E Terrace, Afar Basalt Terraces): 10+ circular basalt ring enclosures, cairns, and ruined stone foundations with pale interiors visible along the clear upper-right and left margins of an elevated basalt plateau (551.4 m ASL, slope 3.2\u00b0, TPI +14.18 m, Wild >5.0 km; z=18 verified at 0.58 m/px). Held at B+ due to partial wispy cloud cover obscuring the center."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          41.538448,
+          10.621636
+        ]
+      },
+      "properties": {
+        "id": "TI-B74A-001",
+        "batch": "B74A",
+        "grade": "A-",
+        "gradeRank": 3,
+        "category": "Prehistoric Archaeology",
+        "name": "SW Basalt Shelf Multi-Ring Enclosure & Cairn Complex",
+        "region": "Dikhil / Hanle / Lac Abb\u00e9 South, Ethiopia\u2013Djibouti",
+        "status": "Z=18 VERIFIED RING COMPLEX",
+        "zoom": 18,
+        "cvScore": 191.2,
+        "scale": "8\u201312+ basalt rings incl. ~25 m ring, twin ~14 m horseshoes, ~18 m oval \u00b7 647.6 m ASL \u00b7 3.1\u00b0 \u00b7 >5.0 km wild \u00b7 z=18",
+        "notes": "v9.5 discovery (B74A-02 CAND-02, SW Basalt Shelf 2, Dikhil/Hanle/Lac Abb\u00e9 South): 8\u201312+ dark basalt dry-stone ring enclosures and cairns including ~25 m perimeter ring with satellite cairns, twin ~14 m horseshoe rings, ~18 m sub-oval stone foundation, and ~20 m outer ring flanking a sandy wash (647.6 m ASL, slope 3.1\u00b0, TPI +0.72 m, Wild >5.0 km; z=18 verified at 0.59 m/px). Zero modern huts, roofs, or roads."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          41.635952,
+          10.884725
+        ]
+      },
+      "properties": {
+        "id": "TI-B74A-002",
+        "batch": "B74A",
+        "grade": "A-",
+        "gradeRank": 3,
+        "category": "Prehistoric Archaeology",
+        "name": "SW Abb\u00e9 Lavas Conjoined Figure-8 & Ring Terrace Scatter",
+        "region": "Dikhil / Hanle / Lac Abb\u00e9 South, Ethiopia\u2013Djibouti",
+        "status": "Z=18 VERIFIED RING SCATTER",
+        "zoom": 18,
+        "cvScore": 178.5,
+        "scale": "Figure-8 ring (~16 m), C-ring (~12 m), ~20 m enclosure + N scatter \u00b7 564.3 m ASL \u00b7 2.2\u00b0 \u00b7 >5.0 km wild \u00b7 z=18",
+        "notes": "v9.5 discovery (B74A-18 CAND-10, SW Abbe Lavas, Dikhil/Hanle/Lac Abb\u00e9 South): Conjoined figure-8 dry-stone ring (~16 m SW), ~12 m C-shaped ring (E edge), ~20 m circular enclosure (NW), plus multi-ring scatter ~120 m N in z=17 context across a flat lava terrace (564.3 m ASL, slope 2.2\u00b0, TPI -4.79 m, Wild >5.0 km; z=18 verified at 0.59 m/px). No active huts, roofing, or roads."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          42.523098,
+          11.340193
+        ]
+      },
+      "properties": {
+        "id": "TI-B74A-003",
+        "batch": "B74A",
+        "grade": "B+",
+        "gradeRank": 4,
+        "category": "Prehistoric Archaeology",
+        "name": "Hanle SE Ridge Nested Basalt Ring Cluster",
+        "region": "Dikhil / Hanle / Lac Abb\u00e9 South, Djibouti",
+        "status": "Z=17 FALLBACK RING CLUSTER",
+        "zoom": 17,
+        "cvScore": 174.1,
+        "scale": "Multiple rings (~14\u201316 m) incl. double/nested ring & cairn \u00b7 703.4 m ASL \u00b7 4.5\u00b0 \u00b7 >5.0 km wild \u00b7 z=17",
+        "notes": "v9.5 discovery (B74A-34 CAND-09, Hanle SE Ridge, Djibouti): Multiple dark basalt dry-stone ring enclosures (~14\u201316 m) including a double/nested ring (NE) and circular ring with satellite cairn (SW) (703.4 m ASL, slope 4.5\u00b0, TPI -3.81 m, Wild >5.0 km). Audited on crisp z=17 (1.17 m/px) because z=18 returned placeholders; held at B+ pending sub-meter check."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          42.188015,
+          11.430393
+        ]
+      },
+      "properties": {
+        "id": "TI-B74A-004",
+        "batch": "B74A",
+        "grade": "B+",
+        "gradeRank": 4,
+        "category": "Prehistoric Archaeology",
+        "name": "Hanle Central Ridge Multi-Cell Ruined Stone Compound",
+        "region": "Dikhil / Hanle / Lac Abb\u00e9 South, Djibouti",
+        "status": "Z=17 FALLBACK COMPOUND",
+        "zoom": 17,
+        "cvScore": 165.4,
+        "scale": "Multi-cell ruined compound (~30 \u00d7 25 m) & cairns \u00b7 455.8 m ASL \u00b7 4.0\u00b0 \u00b7 4.80 km wild \u00b7 z=17",
+        "notes": "v9.5 discovery (B74A-38 CAND-14, Hanle Central Ridge, Djibouti): Multi-cell ruined dry-stone compound (~30 \u00d7 25 m) on E edge of sandy wadi plus small circular cairns/rings on W basalt bench (455.8 m ASL, slope 4.0\u00b0, TPI +1.64 m, Wild 4.80 km). Audited on crisp z=17 (1.17 m/px) because z=18 returned placeholders; held at B+ pending sub-meter check."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          41.228085,
+          11.471445
+        ]
+      },
+      "properties": {
+        "id": "TI-B74B-001",
+        "batch": "B74B",
+        "grade": "B+",
+        "gradeRank": 4,
+        "category": "Prehistoric Archaeology",
+        "name": "Mille East Rim Basalt Terrace Ring Clusters",
+        "region": "Tendaho / Dubti / Mille East Basalt Rim, Ethiopia",
+        "status": "Z=18 VERIFIED RING CLUSTERS",
+        "zoom": 18,
+        "cvScore": 172.8,
+        "scale": "12 m ring + 5\u20136 N rings (5\u20137 m) + 3\u20134 SW rings (5\u20138 m) \u00b7 772.4 m ASL \u00b7 4.5\u00b0 \u00b7 >5.0 km wild \u00b7 z=18",
+        "notes": "v9.5 discovery (TDM-01 CAND-09, Mille E Rim, Ethiopia): 12 m dark basalt dry-stone ring enclosure (NE terrace) + northern cluster of 5\u20136 smaller circular rings/foundations (5\u20137 m) + SW cluster of 3\u20134 circular stone rings (5\u20138 m) flanking a sandy wadi (772.4 m ASL, slope 4.5\u00b0, TPI \u22124.98 m, Wild >5.0 km; z=18 verified at 0.59 m/px). Held at B+ due to faint parallel livestock/footpath braids along western margin."
       }
     }
   ]
