@@ -1,13 +1,22 @@
-# Terra Incognita (v12.7) — Multi-Sensor Global Anomaly & Archaeological Discovery Portal
+# Terra Incognita (v12.8) — Multi-Sensor Global Anomaly & Archaeological Discovery Portal
 
 **Live Portal:** https://mjsechrest2.github.io/terra-incognita/
 
 Terra Incognita is an autonomous 6-channel orbital forensic discovery engine and interactive WebGIS/3D terrain portal scanning uncharted arid, volcanic, karst, and high-altitude frontier sectors worldwide.
 
-## Cumulative Audit Totals (v12.7 — Batches 1–69)
-- **Global Coverage:** **4,340** frontier sectors | **326,654** fused multi-sensor tiles (`211,361` ArcGIS World_Imagery optical `z=16–17` + `36,294` AWS Terrarium DEM `z=14` + `75,657` ArcGIS World_Transportation CivMask `z=14` + `3,342` ESA Sentinel-2 Cloudless `z=13`; plus `+810` separate `z=18` verification checks in Mega-Batch 69)
-- **Graded Registry:** **2,490** visually audited candidates -> **91 active graded finds** (`59` Top Showcase `A+`–`A-`: `10` A+, `15` A, `34` A-; `32` Secondary `B+`–`B-`: `23` B+, `7` B, `2` B-) + **1 Calibration Control (`D`)** + **2,395 documented rejections** (**96.2% cumulative rigor**)
-- **GeoJSON / KML Archive (`terra_incognita_finds.{geojson,kml}`):** **92 records** (`91` active graded finds: `10` A+, `15` A, `34` A-, `23` B+, `7` B, `2` B- + `1` Calibration Control `D`).
+## Cumulative Audit Totals (v12.8 — Batches 1–70)
+- **Global Coverage:** **4,580** frontier sectors | **346,663** fused multi-sensor tiles (`223,120` ArcGIS World_Imagery optical `z=16–17` + `38,454` AWS Terrarium DEM `z=14` + `81,657` ArcGIS World_Transportation CivMask `z=14` + `3,432` ESA Sentinel-2 Cloudless `z=13`; plus `+810` separate `z=18` verification checks in Mega-Batch 70)
+- **Graded Registry:** **2,580** visually audited candidates -> **95 active graded finds** (`62` Top Showcase `A+`–`A-`: `10` A+, `16` A, `36` A-; `33` Secondary `B+`–`B-`: `24` B+, `7` B, `2` B-) + **1 Calibration Control (`D`)** + **2,481 documented rejections** (**96.2% cumulative rigor**)
+- **GeoJSON / KML Archive (`terra_incognita_finds.{geojson,kml}`):** **96 records** (`95` active graded finds: `10` A+, `16` A, `36` A-, `24` B+, `7` B, `2` B- + `1` Calibration Control `D`).
+
+## Mega-Batch 70 Summary (70A–70F — 4 Retained Finds)
+- **240 sectors**, **20,009 fused tiles** (`11,759` opt incl. `1` cloud-gated in 70A + `2,160` DEM + `6,000` CivMask + `90` S2) + **810 separate `z=18` verification checks**.
+- **v9.5 Detector Filtering:** `122,381` `canopy_exg` & `28,523` `track_anisotropy` gated across 70A–70F (`5,699` `qaa_silt_gated`: `3,341` in 70E + `2,358` in 70F).
+- **Audit Outcome:** **90 audited → 4 retained, 86 rejected (95.6% batch rigor)**:
+  - **`TI-B70F-001` (`A`, Top Showcase):** `31.639005, 37.493730` — Sector `HR70-N04` (`CAND-13`), North Saudi Basalt Rim / Al-Qurayyat North. Crisp multi-ring dry-stone basalt enclosure complex on flat-topped ridge crest: NW twin-lobed/figure-8 enclosure (~25×18 m + ~14×10 m) linked by ~60 m linear guide/spur wall running SE, west polygonal ring (~10 m at `31.638329, 37.493784`), SE twin rings (~12–15 m at `31.638046, 37.494423`), plus eastern pale-floored ring (`669.1 m` ASL, `slope 2.7°`, `TPI +1.35 m`, `Wild >5.0 km`, `32.26 km` from `TI-B3-001`, `z=18` verified).
+  - **`TI-B70A-001` (`A-`, Top Showcase):** `13.247100, 42.239090` — Sector `DTOA-39` (`CAND-14`), Beylul–Assab North. Paired circular dry-stone ring enclosures (~7–8 m and ~5.5 m, dark basalt rims with flat pale interiors) on SE terrace bank of narrow wash, plus 3+ satellite rings (~4.5–5 m) along both banks (`74.0 m` ASL, `slope 4.7°`, `Wild 3.74 km`, `z=18` verified).
+  - **`TI-B70B-001` (`A-`, Top Showcase):** `9.728557, 41.578521` — Sector `SOM-R7-01` (`CAND-06`), Dire Dawa–Awbare Rim. 4-cell orthogonal dry-stone ruin (~25×20 m) with 3 associated concentric ring-cairns/tumuli (NW ~28 m at `9.728938, 41.577072`, S ~22 m at `9.727516, 41.577625`, SE ~24 m at `9.727938, 41.578521`) and central square footings (`949.6 m` ASL, `slope 4.3°`, `TPI +0.98 m`, `Wild >5.0 km`, `z=18` verified).
+  - **`TI-B70A-002` (`B+`, Secondary):** `13.048650, 41.900100` — Sector `DTOA-35` (`CAND-07`), Northern Danakil–Eritrea. Cluster of 4–5 distinct circular dry-stone ring enclosures (~7–9 m across each, dark raised basalt rims enclosing flat interiors) on weathered basalt terrace (`291.4 m` ASL, `slope 3.5°`, `Wild >5.0 km`, `z=18` verified).
 
 ## Mega-Batch 69 Summary (69A–69F — 9 Retained Finds)
 - **240 sectors**, **20,008 fused tiles** (`11,758` opt incl. `2` cloud-gated in 69A + `2,160` DEM + `6,000` CivMask + `90` S2) + **810 separate `z=18` verification checks**.

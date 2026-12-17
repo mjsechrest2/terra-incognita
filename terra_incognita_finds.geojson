@@ -1,6 +1,6 @@
 {
   "type": "FeatureCollection",
-  "name": "Terra Incognita v12.5 — Graded Finds (Batches 1–67, 3,860 Sectors)",
+  "name": "Terra Incognita v12.8 — Graded Finds (Batches 1–70, 4,580 Sectors)",
   "features": [
     {
       "type": "Feature",
@@ -2208,6 +2208,102 @@
         "cvScore": 178.22,
         "scale": "~10+ circular/ovoid basalt rings (~8–22 m) · 656.7 m ASL · 3.8° · >5.0 km wild · z=18",
         "notes": "v9.5 discovery (HS69-R05 CAND-06, South Azraq–Wisad Rim): Tight cluster of ~10+ dark-walled circular/ovoid dry-stone basalt ring enclosures (~8–22 m) spanning flat silt corridor between darker basalt benches (656.7 m ASL, slope 3.8°, TPI -5.83 m, Wild >5.0 km, 16.16 km SE of TI-B18A-001; z=18 verified). [raw score 178.22, v9.5 score 127.8]"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.49373,
+          31.639005
+        ]
+      },
+      "properties": {
+        "id": "TI-B70F-001",
+        "batch": "B70F",
+        "grade": "A",
+        "gradeRank": 2,
+        "category": "Prehistoric Archaeology",
+        "name": "Al-Qurayyat North Multi-Ring Basalt Enclosure & Spur-Wall Complex",
+        "region": "North Saudi Basalt Rim / Al-Qurayyat North, Saudi Arabia",
+        "status": "Z=18 VERIFIED ENCLOSURE COMPLEX",
+        "zoom": 18,
+        "cvScore": 169.29,
+        "scale": "NW twin-lobed ~25×18 m + ~14×10 m, ~60 m spur wall, W ~10 m, SE twin ~12–15 m · 669.1 m ASL · 2.7° · >5.0 km wild · z=18",
+        "notes": "v9.5 discovery (HR70-N04 CAND-13, North Saudi Basalt Rim / Al-Qurayyat North): Crisp multi-ring dry-stone basalt enclosure complex on flat-topped ridge crest: NW twin-lobed/figure-8 enclosure (~25×18 m + ~14×10 m) linked by ~60 m linear guide/spur wall running SE, west polygonal ring (~10 m at 31.638329, 37.493784), SE twin rings (~12–15 m at 31.638046, 37.494423), plus eastern pale-floored ring (669.1 m ASL, slope 2.7°, TPI +1.35 m, Wild >5.0 km, 32.26 km from TI-B3-001; z=18 verified). [raw score 169.29, v9.5 score 107.08]"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          42.23909,
+          13.2471
+        ]
+      },
+      "properties": {
+        "id": "TI-B70A-001",
+        "batch": "B70A",
+        "grade": "A-",
+        "gradeRank": 3,
+        "category": "Prehistoric Archaeology",
+        "name": "Beylul–Assab North Paired Terrace Dry-Stone Rings & Satellites",
+        "region": "Beylul–Assab North, Eritrea",
+        "status": "Z=18 VERIFIED RING CLUSTER",
+        "zoom": 18,
+        "cvScore": 187.87,
+        "scale": "Paired ~7–8 m & ~5.5 m rings + 3+ satellites (~4.5–5 m) · 74.0 m ASL · 4.7° · 3.74 km wild · z=18",
+        "notes": "v9.5 discovery (DTOA-39 CAND-14, Beylul–Assab North): Paired circular dry-stone ring enclosures (~7–8 m and ~5.5 m, dark basalt rims with flat pale interiors) on SE terrace bank of narrow wash, plus 3+ satellite rings (~4.5–5 m) along both banks (74.0 m ASL, slope 4.7°, TPI -8.03 m, Wild 3.74 km, 120.0 km from TI-B41B-001; z=18 verified). [raw score 187.87, v9.5 score 123.37]"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          41.578521,
+          9.728557
+        ]
+      },
+      "properties": {
+        "id": "TI-B70B-001",
+        "batch": "B70B",
+        "grade": "A-",
+        "gradeRank": 3,
+        "category": "Prehistoric Archaeology",
+        "name": "Dire Dawa–Awbare Rim 4-Cell Orthogonal Ruin & Ring-Cairn Complex",
+        "region": "Dire Dawa–Awbare Rim, Ethiopia",
+        "status": "Z=18 VERIFIED RUIN & CAIRNS",
+        "zoom": 18,
+        "cvScore": 173.67,
+        "scale": "4-cell ruin ~25×20 m + 3 ring-cairns (~22–28 m) · 949.6 m ASL · 4.3° · >5.0 km wild · z=18",
+        "notes": "v9.5 discovery (SOM-R7-01 CAND-06, Dire Dawa–Awbare Rim): 4-cell orthogonal dry-stone ruin (~25×20 m) with 3 associated concentric ring-cairns/tumuli (NW ~28 m at 9.728938, 41.577072; S ~22 m at 9.727516, 41.577625; SE ~24 m at 9.727938, 41.578521) and central square footings (949.6 m ASL, slope 4.3°, TPI +0.98 m, Wild >5.0 km; z=18 verified). [raw score 173.67, v9.5 score 110.05]"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          41.9001,
+          13.04865
+        ]
+      },
+      "properties": {
+        "id": "TI-B70A-002",
+        "batch": "B70A",
+        "grade": "B+",
+        "gradeRank": 4,
+        "category": "Prehistoric Archaeology",
+        "name": "Northern Danakil–Eritrea Weathered Basalt Terrace Ring Cluster",
+        "region": "Northern Danakil–Eritrea",
+        "status": "Z=18 VERIFIED RING CLUSTER",
+        "zoom": 18,
+        "cvScore": 208.48,
+        "scale": "4–5 circular basalt rings (~7–9 m each) · 291.4 m ASL · 3.5° · >5.0 km wild · z=18",
+        "notes": "v9.5 discovery (DTOA-35 CAND-07, Northern Danakil–Eritrea): Cluster of 4–5 distinct circular dry-stone ring enclosures (~7–9 m across each, dark raised basalt rims enclosing flat interiors) on weathered basalt terrace (291.4 m ASL, slope 3.5°, TPI +1.49 m, Wild >5.0 km, 77.2 km from TI-B41B-001; z=18 verified). [raw score 208.48, v9.5 score 142.19]"
       }
     }
   ]
