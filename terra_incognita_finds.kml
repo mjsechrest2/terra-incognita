@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <kml xmlns="http://www.opengis.net/kml/2.2">
   <Document>
-    <name>Terra Incognita v12.4 — Graded Finds (Batches 1–66, 3,800 Sectors)</name>
+    <name>Terra Incognita v12.5 — Graded Finds (Batches 1–67, 3,860 Sectors)</name>
     <Placemark>
       <name>[A+] TI-B14A-001 — Burqu NW Qa&#x27;a Shoreline Multi-Cellular Basalt Jellyfish &amp; Enclosure Complex</name>
       <description><![CDATA[<b>Category:</b> Prehistoric Archaeology<br/><b>Region:</b> Black Desert (Harrat al-Sham), Jordan<br/><b>Scale:</b> ~350 m complex (twin ~45–60 m jellyfish rings) · 660 m ASL · 2.6° · &gt;10 km wild · S2<br/><b>Notes:</b> v7.2 S2-guided Basalt-Ring hit verified at z=17 and z=18 (0.50 m/px) &amp; ESA Sentinel-2 persistent: Dense ~350 m shoreline complex along a dark basalt promontory overlooking a pale qa&#x27;a mudflat with twin textbook petal-ringed (&#x27;jellyfish&#x27;) cellular enclosures (~45–60 m), crescentic rooms, and rectilinear compounds. Zero web/APAAME/EAMENA hits.]]></description>
@@ -381,6 +381,21 @@
       <name>[A-] TI-B66C-001 — Aysha South-East Basalt Terrace Concentric Dry-Stone Ring Enclosure Complex</name>
       <description><![CDATA[<b>Category:</b> Prehistoric Archaeology<br/><b>Region:</b> Eastern Afar (Ethiopia–Somaliland Borderlands)<br/><b>Scale:</b> Concentric outer ring + inner square chamber &amp; cairn (+2 satellites) · 969.6 m ASL · 4.0° · 3.34 km wild · z=18<br/><b>Notes:</b> v9.5 discovery (EAS-AYS-01 CAND-08, v9.5 Score 100.13; offset ~190 m NE of primary monument): Concentric dry-stone ring funerary/enclosure complex confirmed at z=18 centered at 10.425521, 42.614250, featuring a crisp circular outer dry-stone wall enclosing an inner square/diamond chamber with central cairn, flanked by at least 2 satellite circular dry-stone ring enclosures on neighboring gentle basaltic terraces (slope 4.0°, TPI -5.32 m, ASL 969.6 m, wild 3.34 km, z=18 verified).]]></description>
       <Point><coordinates>42.61425,10.425521,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A-] TI-B67A-001 — Erta Ale South Basalt Terrace Circular Dry-Stone Ring/Cairn</name>
+      <description><![CDATA[<b>Category:</b> Prehistoric Archaeology<br/><b>Region:</b> Danakil–Erta Ale South Margin, Afar, Ethiopia<br/><b>Scale:</b> ~12–13 m circular ring/cairn + satellite pit ~22 m NE · 0.58 m/px · z=18<br/><b>Notes:</b> Batch 66A CAND-04 re-audit (REAUDIT-A, offset ~18 m W of nominal 40.82571, ~120 m S of 66A trigger): Crisp ~12–13 m circular dry-stone ring/cairn with bright inner rim and dark central chamber on clean flat basalt terrace, plus small satellite dark ring/pit ~22 m NE (13.43961, 40.82567). No tracks, roofs, or canopy (0.581 m/px, z=18 verified).]]></description>
+      <Point><coordinates>40.82555,13.43945,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[B+] TI-B67A-002 — Danakil South Basalt Margin Circular Enclosure &amp; Ring Cluster</name>
+      <description><![CDATA[<b>Category:</b> Prehistoric Archaeology<br/><b>Region:</b> Danakil South Basalt Margin, Afar, Ethiopia<br/><b>Scale:</b> ~12–13 m enclosure + 4–5 small rings (~4–6 m) SW + arc W · 0.58 m/px · z=18<br/><b>Notes:</b> Batch 66A CAND-12 re-audit (REAUDIT-B, offset ~20 m E of nominal 40.43102, ~125 m SE of 66A trigger): Clean ~12–13 m circular dry-stone enclosure accompanied by 4–5 smaller (~4–6 m) basalt stone rings clustered ~25–35 m SW (12.66155, 40.43102–40.43115) and curved stone arc ~55 m west. Pale track ~170 m NW; no modern roofs (0.583 m/px, z=18 verified).]]></description>
+      <Point><coordinates>40.4312,12.6618,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[B+] TI-B67A-003 — Biji East Basalt Terrace Two-Cell Dry-Stone Enclosure</name>
+      <description><![CDATA[<b>Category:</b> Prehistoric Archaeology<br/><b>Region:</b> Dire Dawa–Aysha South Basalt Piedmont (Ethiopia–Somaliland)<br/><b>Scale:</b> ~9×16 m two-cell enclosure (square cairn cell + trapezoidal cell) · 1,344.6 m ASL · 5.6° · &gt;5.0 km wild · z=18<br/><b>Notes:</b> v9.5 discovery (DSA-BJI-05 CAND-04, v9.5 Score 77.77; refined ~68 m SW of sector patch center): Isolated ~9×16 m two-cell dry-stone enclosure on bare piedmont terrace — southern square cell with centered ~4–5 m circular cairn/chamber plus northern trapezoidal cell (slope 5.6°, TPI -0.64 m, ASL 1,344.6 m, &gt;5.0 km from roads, no modern roofs/tracks, z=18 verified).]]></description>
+      <Point><coordinates>42.90497,10.35268,0</coordinates></Point>
     </Placemark>
   </Document>
 </kml>

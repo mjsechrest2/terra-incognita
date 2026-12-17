@@ -1,13 +1,21 @@
-# Terra Incognita (v12.4) — Multi-Sensor Global Anomaly & Archaeological Discovery Portal
+# Terra Incognita (v12.5) — Multi-Sensor Global Anomaly & Archaeological Discovery Portal
 
 **Live Portal:** https://mjsechrest2.github.io/terra-incognita/
 
 Terra Incognita is an autonomous 6-channel orbital forensic discovery engine and interactive WebGIS/3D terrain portal scanning uncharted arid, volcanic, karst, and high-altitude frontier sectors worldwide.
 
-## Cumulative Audit Totals (v12.4 — Batches 1–66)
-- **Global Coverage:** **3,800** frontier sectors | **281,625** fused multi-sensor tiles (`184,908` ArcGIS World_Imagery optical `z=16–17` + `31,434` AWS Terrarium DEM `z=14` + `62,157` ArcGIS World_Transportation CivMask `z=14` + `3,126` ESA Sentinel-2 Cloudless `z=13`; plus `+324` separate `z=18` verification tiles in Batch 66; `3` optical cloud-gated in 66B)
-- **Graded Registry:** **2,272** visually audited candidates -> **75 active graded finds** (`51` Top Showcase `A+`–`A-`: `10` A+, `14` A, `27` A-; `24` Secondary `B+`–`B-`: `18` B+, `4` B, `2` B-) + **1 Calibration Control (`D`)** + **2,193 documented rejections** (**96.5% cumulative rigor**)
-- **GeoJSON / KML Archive (`terra_incognita_finds.{geojson,kml}`):** **76 records** (`75` active graded finds: `10` A+, `14` A, `27` A-, `18` B+, `4` B, `2` B- + `1` Calibration Control `D`).
+## Cumulative Audit Totals (v12.5 — Batches 1–67)
+- **Global Coverage:** **3,860** frontier sectors | **286,641** fused multi-sensor tiles (`187,848` ArcGIS World_Imagery optical `z=16–17` + `31,974` AWS Terrarium DEM `z=14` + `63,657` ArcGIS World_Transportation CivMask `z=14` + `3,162` ESA Sentinel-2 Cloudless `z=13`; plus `+342` separate `z=18` verification tiles in Batch 67)
+- **Graded Registry:** **2,310** visually audited candidates -> **78 active graded finds** (`52` Top Showcase `A+`–`A-`: `10` A+, `14` A, `28` A-; `26` Secondary `B+`–`B-`: `20` B+, `4` B, `2` B-) + **1 Calibration Control (`D`)** + **2,228 documented rejections** (**96.5% cumulative rigor**)
+- **GeoJSON / KML Archive (`terra_incognita_finds.{geojson,kml}`):** **79 records** (`78` active graded finds: `10` A+, `14` A, `28` A-, `20` B+, `4` B, `2` B- + `1` Calibration Control `D`).
+
+## Batch 67 Summary (67A + 2 Bonus Re-Audits, 67B, 67C — 3 Retained Finds)
+- **60 sectors**, **5,016 fused tiles** (`2,940` opt + `540` DEM + `1,500` CivMask + `36` S2) + **342 separate `z=18` verification tiles** (`126` in 67A incl. `18` re-audit tiles; `108` each in 67B and 67C).
+- **v9.5 Detector Filtering:** `27,207` `canopy_exg` & `9,640` `track_anisotropy` gated across 67A–67C.
+- **Audit Outcome:** **38 audited (36 sector candidates + 2 bonus re-audits) → 3 retained, 35 rejected (92.1% batch rigor)**:
+  - **`TI-B67A-001` (`A-`, Top Showcase):** `13.43945, 40.82555` — Batch 66A `CAND-04` re-audit, Erta Ale South Basalt Terrace, Ethiopia. Crisp ~12–13 m circular dry-stone ring/cairn with bright inner rim and dark central chamber on clean basalt terrace, plus small satellite dark ring/pit ~22 m NE (`13.43961, 40.82567`). No tracks, roofs, or canopy (`0.58 m/px`, `z=18` verified).
+  - **`TI-B67A-002` (`B+`, Secondary):** `12.66180, 40.43120` — Batch 66A `CAND-12` re-audit, Danakil South Basalt Margin, Ethiopia. Clean ~12–13 m circular dry-stone enclosure accompanied by 4–5 smaller (~4–6 m) basalt stone rings clustered ~25–35 m SW and curved stone arc ~55 m west (`0.58 m/px`, `z=18` verified).
+  - **`TI-B67A-003` (`B+`, Secondary):** `10.35268, 42.90497` — Sector `DSA-BJI-05`, Dire Dawa–Aysha South Basalt Piedmont, Ethiopia–Somaliland. Isolated ~9×16 m two-cell dry-stone enclosure (square south cell with centered ~4–5 m circular cairn/chamber + trapezoidal north cell) on bare piedmont terrace (`>5.0 km` from roads, no modern roofs/tracks, `z=18` verified).
 
 ## Batch 66 Summary (66A, 66B, 66C — 1 Retained Find)
 - **60 sectors**, **5,013 fused tiles** (`2,937` opt + `540` DEM + `1,500` CivMask + `36` S2; `3` optical cloud-gated in 66B) + **324 separate `z=18` verification tiles** (`108` each in 66A, 66B, 66C).
