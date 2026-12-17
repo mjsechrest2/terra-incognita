@@ -1,6 +1,6 @@
 {
   "type": "FeatureCollection",
-  "name": "Terra_Incognita_v94",
+  "name": "Terra_Incognita_v121",
   "features": [
     {
       "type": "Feature",
@@ -1656,6 +1656,54 @@
         "cvScore": 391.82,
         "scale": "~45\u201360 m twin pits \u00b7 713.3 m ASL \u00b7 7.0\u00b0 \u00b7 TPI -11.62 m \u00b7 >5.0 km wild \u00b7 S2",
         "notes": "v9.5 Skylight hit (HRJ-NRH-01 CAND-01, v9.5 Score 361.20): Twin circular-to-bilobate volcanic collapse pits / sand-filled skylights (~45\u201360 m wide) with raised concentric basaltic rims set in dark lava flows on the Al-Haruj North-West Basalt Dome (ASL 713.3 m, Slope 7.0\u00b0, TPI -11.62 m, Wild >5.0 km)."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.383063,
+          32.678364
+        ]
+      },
+      "properties": {
+        "id": "TI-B63B-001",
+        "batch": "B63B",
+        "grade": "A-",
+        "gradeRank": 3,
+        "category": "Prehistoric Archaeology",
+        "name": "Shubayka North Basalt Multi-Cellular Enclosure ('Honeycomb/Jellyfish') Complex",
+        "region": "Harrat al-Shaam / Al-Safa\u2013Zulif Black Desert, Jordan\u2013Syria",
+        "status": "Z=18 VERIFIED BASALT COMPLEX",
+        "zoom": 18,
+        "cvScore": 155.25,
+        "scale": "~65\u00d745 m complex (7\u20138 chambers + satellites) \u00b7 815.4 m ASL \u00b7 6.1\u00b0 \u00b7 >5.0 km wild \u00b7 z=18",
+        "notes": "v9.5 discovery (HAS-NTH-03 CAND-10, re-centered ~84 m east of initial crosshair at 32.678364, 37.383063; 30.22 km from TI-B15A-003): Multi-cellular basalt dry-stone enclosure ('honeycomb/jellyfish') complex (~65\u00d745 m, 7\u20138 interlocking circular/ovoid cleared-interior chambers plus satellite rings) perched on a dark basalt promontory flanking a bright qa'a mudpan (ASL 815.4 m, slope 6.1\u00b0, TPI +3.39 m, Wild >5.0 km, z=18 verified)."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          42.514858,
+          11.121307
+        ]
+      },
+      "properties": {
+        "id": "TI-B63A-001",
+        "batch": "B63A",
+        "grade": "B+",
+        "gradeRank": 4,
+        "category": "Prehistoric Archaeology",
+        "name": "Ali Sabieh West Basalt Terrace Circular & Cellular Stone Ring Enclosures",
+        "region": "Afar\u2013Ali Sabieh West Basalt Terrace, Djibouti\u2013Ethiopia Border",
+        "status": "Z=18 VERIFIED RING CLUSTER",
+        "zoom": 18,
+        "cvScore": 203.33,
+        "scale": "6\u201315 m circular/cellular rings \u00b7 675.9 m ASL \u00b7 1.5\u00b0 \u00b7 4.51 km wild \u00b7 z=18",
+        "notes": "v9.5 discovery (ADA-AYS-05 CAND-03, v9.5 Score 148.85): Multiple weathered circular/cellular dry-stone ring enclosures (6\u201315 m) straddling a shallow dry wadi on a gentle basalt terrace (slope 1.5\u00b0, ASL 675.9 m, TPI -6.64 m, wild 4.51 km, z=18 verified), including a crisp circular ring upper-right and conjoined 3-ring cluster mid-left."
       }
     }
   ]
