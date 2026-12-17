@@ -1,0 +1,68 @@
+{
+  "schema_version": "2.0.0",
+  "registry_version": "v12.21-canonical-1",
+  "generated_at": "2026-12-17T18:48:14Z",
+  "source_commit": "a1d9bf2bbdbb78bab11c6492474b99fa42ce6ca6",
+  "measured_from_registry": {
+    "total_registered_entries": 198,
+    "active_candidates": 197,
+    "negative_controls": 1,
+    "pending_review": 197,
+    "human_reviewed": 0,
+    "field_verified": 0,
+    "sensor_verified_dem": 0,
+    "top_showcase_A_plus_to_A_minus": 113,
+    "secondary_B_plus_to_B_minus": 84,
+    "by_grade": {
+      "A+": 17,
+      "A": 32,
+      "A-": 64,
+      "B+": 55,
+      "B": 21,
+      "B-": 8,
+      "C": 0,
+      "D": 1
+    },
+    "by_verification_status": {
+      "HUMAN_REVIEW_PENDING": 197,
+      "NEGATIVE_CONTROL": 1
+    },
+    "by_domain": {
+      "archaeological": 168,
+      "cave_karst": 28,
+      "geological": 2
+    },
+    "by_country": {
+      "Australia": 2,
+      "Bolivia": 1,
+      "Chile": 5,
+      "Djibouti": 4,
+      "Eritrea": 1,
+      "Ethiopia": 79,
+      "Iceland": 8,
+      "Jordan": 6,
+      "Libya": 1,
+      "Mauritania": 1,
+      "Mexico": 1,
+      "Oman": 3,
+      "Saudi Arabia": 66,
+      "Unknown": 20
+    },
+    "data_quality_flags": {
+      "EMPTY_NOTES": 13,
+      "LEGACY_UNBOUNDED_SCORE_GT_100": 82,
+      "MIGRATED_FROM_LEGACY_GEOJSON": 198,
+      "MISSING_LOCAL_THUMBNAIL": 135
+    }
+  },
+  "historical_manually_reported_totals": {
+    "status": "HISTORICAL_UNVERIFIED_PENDING_FULL_LEDGER",
+    "note": "Reported from prior batch logs (B1-B82). Not yet reconstructed from a single raw tile ledger; do not treat rejection rate as detection accuracy.",
+    "sectors_surveyed_reported": 9120,
+    "core_fused_tiles_reported": 494360,
+    "optical_tiles_reported": 332393,
+    "audited_candidates_reported": 3540,
+    "rejected_candidates_reported": 3342,
+    "rejection_rate_pct": 94.4
+  }
+}

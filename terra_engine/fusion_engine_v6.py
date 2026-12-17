@@ -14,11 +14,16 @@ import cv2
 import numpy as np
 from PIL import Image, ImageDraw
 
-sys.path.insert(0, "/tmp/terra_v5/engine")
-from fusion_engine_v5 import (
-    fetch_optical_tile, fetch_dem_tile, fetch_civ_tile, fetch_s2_tile,
-    latlng_to_tile, analyze_tile_v5, score_sector_ood, render_5panel_sheet,
-)
+try:
+    from .fusion_engine_v5 import (
+        fetch_optical_tile, fetch_dem_tile, fetch_civ_tile, fetch_s2_tile,
+        latlng_to_tile, analyze_tile_v5, score_sector_ood, render_5panel_sheet,
+    )
+except ImportError:
+    from terra_engine.fusion_engine_v5 import (
+        fetch_optical_tile, fetch_dem_tile, fetch_civ_tile, fetch_s2_tile,
+        latlng_to_tile, analyze_tile_v5, score_sector_ood, render_5panel_sheet,
+    )
 
 BATCH9_SECTORS = [
     # High-Yield Prehistoric Stone Monuments, Desert Kites & Mustatils
@@ -96,13 +101,13 @@ def run_batch9(out_dir="/tmp/terra_v6/out", workers=48):
                 tile_records.append(res)
 
     ood_hits = score_sector_ood(tile_records)
-    ood_map = {r["key"]: r.get("rarity_z", 0.0) for r in tile_records}
+    ood_map = {r["key"]: r.get("sector_anomaly_score", r.get("rarity_z", 0.0)) for r in tile_records}
 
     best_cv = {}
     for r in tile_records:
         h = r["hit"]
         if h is not None:
-            h["rarity_z"] = ood_map.get(r["key"], 0.0)
+            h["sector_anomaly_score"] = ood_map.get(r["key"], 0.0)
             if h["sector"] not in best_cv or h["score"] > best_cv[h["sector"]]["score"]:
                 best_cv[h["sector"]] = h
 
@@ -139,7 +144,7 @@ def run_batch9(out_dir="/tmp/terra_v6/out", workers=48):
         "optical_tiles_valid": len(opt_cache),
         "dem_tiles_valid": len(dem_cache),
         "civ_mask_tiles_valid": len(civ_cache),
-        "sentinel2_tiles_verified": len(s2_cache),
+        "sentinel2_tiles_available": len(s2_cache),
         "elapsed_sec": round(t_total, 2),
         "tiles_per_sec": round(len(opt_cache) / max(0.01, t_total), 1),
         "hits": all_top,
@@ -150,7 +155,7 @@ def run_batch9(out_dir="/tmp/terra_v6/out", workers=48):
     print(json.dumps({k: v for k, v in summary.items() if k != "hits"}, indent=2))
     print(f"Top Batch 9 Hits ({len(all_top)}):")
     for idx, h in enumerate(all_top, 1):
-        print(f" #{idx} {h['sector']} [{h['detector']}] score={h['score']} ood={h.get('rarity_z',0)} {h['lat']}, {h['lng']} ~{h['diam_m']}m elev={h['elev_m']}m slope={h['slope_deg']}deg tpi={h['tpi_m']}m")
+        print(f" #{idx} {h['sector']} [{h['detector']}] score={h['score']} ood={h.get('sector_anomaly_score', 0)} {h['lat']}, {h['lng']} ~{h['diam_m']}m elev={h['elev_m']}m slope={h['slope_deg']}deg tpi={h['tpi_m']}m")
 
 
 if __name__ == "__main__":

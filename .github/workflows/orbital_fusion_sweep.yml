@@ -1,4 +1,4 @@
-name: Terra Incognita v6.0 SINGULARITY — 20-Shard Orbital + Autonomous VLM Triage
+name: Terra Incognita — Scheduled Multi-Sensor Discovery Sweep (No Competing Deploy)
 
 on:
   schedule:
@@ -6,108 +6,140 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: write
-  pages: write
-  id-token: write
+  contents: read
   issues: write
+
+concurrency:
+  group: "orbital-fusion-sweep"
+  cancel-in-progress: false
 
 jobs:
   orbital-fusion-sweep:
     runs-on: ubuntu-latest
+    timeout-minutes: 25
     strategy:
       fail-fast: false
       matrix:
         shard: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - name: Checkout repository
+        uses: actions/checkout@v4
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
         with:
           python-version: '3.11'
-      - run: pip install --no-cache-dir numpy opencv-python-headless pillow
-      - name: Run 6-Channel OOD + Sentinel-2 Shard ${{ matrix.shard }}/20
+      - name: Install pinned dependencies
+        run: pip install --no-cache-dir -r requirements.txt
+      - name: Run shard ${{ matrix.shard }}/20 (controlled concurrency)
         run: |
           python3 terra_engine/fusion_engine_v5.py \
             --shard ${{ matrix.shard }} \
             --total-shards 20 \
             --out-dir sweep_out/shard_${{ matrix.shard }} \
-            --workers 48
-      - uses: actions/upload-artifact@v4
+            --workers 12
+      - name: Upload shard artifact
+        uses: actions/upload-artifact@v4
         with:
           name: orbital-shard-${{ matrix.shard }}
           path: sweep_out/shard_${{ matrix.shard }}
           retention-days: 30
 
-  vlm-triage-and-deploy:
+  vlm-triage-and-report:
     needs: orbital-fusion-sweep
     runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+    timeout-minutes: 15
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/download-artifact@v4
+      - name: Checkout repository
+        uses: actions/checkout@v4
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Download shard artifacts
+        uses: actions/download-artifact@v4
         with:
           pattern: orbital-shard-*
           path: merged_shards
-      - name: Autonomous VLM Zero-Shot Visual Triage (Gemini Vision) & Telemetry Merge
+      - name: Candidate-Specific VLM Triage (fail-safe REVIEW_REQUIRED)
         id: triage
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: |
           python3 - << 'EOF'
-          import glob, json, os, sys
+          import glob, hashlib, json, os, sys
           sys.path.insert(0, "terra_engine")
           from vlm_triage import triage_candidate
 
           summaries = sorted(glob.glob("merged_shards/*/summary_shard_*.json"))
-          accepted = []
+          vlm_accepted = []
+          review_required = []
+          seen_fp = set()
           total_opt = total_dem = total_civ = total_s2 = 0
+
           for p in summaries:
-              d = json.load(open(p))
+              d = json.load(open(p, encoding="utf-8"))
               total_opt += d.get("optical_tiles_valid", 0)
               total_dem += d.get("dem_tiles_valid", 0)
               total_civ += d.get("civ_mask_tiles_valid", 0)
-              total_s2 += d.get("sentinel2_tiles_verified", 0)
-              shard_dir = os.path.dirname(p)
-              imgs = glob.glob(os.path.join(shard_dir, "*.jpg"))
-              sheet = imgs[0] if imgs else ""
+              total_s2 += d.get("sentinel2_tiles_available", 0)
               for h in d.get("cave_hits", []) + d.get("arch_hits", []) + d.get("ood_hits", []):
-                  if h.get("score", 0) >= 74.0:
-                      verdict = triage_candidate(sheet, h)
-                      h["vlm_triage"] = verdict
-                      if verdict.get("verdict") == "ACCEPT":
-                          accepted.append(h)
+                  if h.get("score", 0) < 74.0:
+                      continue
+                  # Stable candidate fingerprint to avoid duplicate alerts
+                  fp = hashlib.sha256(f"{h.get('sector')}:{h.get('detector')}:{h.get('lat')}:{h.get('lng')}".encode()).hexdigest()[:16]
+                  if fp in seen_fp:
+                      continue
+                  seen_fp.add(fp)
+                  h["fingerprint"] = fp
+                  # NEVER fall back to first-found montage image; require explicit candidate-specific image
+                  cand_img = h.get("forensic_image_path", "")
+                  verdict = triage_candidate(cand_img, h)
+                  h["vlm_triage"] = verdict
+                  if verdict.get("vlm_reviewed") and verdict.get("verdict") == "ACCEPT":
+                      vlm_accepted.append(h)
+                  elif verdict.get("verdict") == "REVIEW_REQUIRED":
+                      review_required.append(h)
 
-          os.makedirs("docs", exist_ok=True)
-          json.dump({"optical": total_opt, "dem": total_dem, "civ": total_civ, "s2": total_s2, "accepted": accepted[:12]}, open("docs/latest_triage.json", "w"), indent=2)
-          with open(os.environ["GITHUB_OUTPUT"], "a") as gho:
-              gho.write(f"accepted_count={len(accepted)}\n")
+          os.makedirs("triage_out", exist_ok=True)
+          json.dump({
+              "optical_tiles_valid": total_opt,
+              "dem_tiles_valid": total_dem,
+              "civ_mask_tiles_valid": total_civ,
+              "sentinel2_tiles_available": total_s2,
+              "vlm_accepted": vlm_accepted,
+              "review_required_count": len(review_required),
+          }, open("triage_out/latest_triage.json", "w", encoding="utf-8"), indent=2)
+          with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as gho:
+              gho.write(f"vlm_accepted_count={len(vlm_accepted)}\n")
+              gho.write(f"review_required_count={len(review_required)}\n")
           EOF
-      - name: Open GitHub Issue Breakthrough Alert (VLM-Verified Only)
-        if: steps.triage.outputs.accepted_count != '0'
+      - name: Upload triage report artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: latest-triage-report
+          path: triage_out/latest_triage.json
+          retention-days: 30
+      - name: Open or Update Issue Alert (VLM-Reviewed Only, Deduplicated)
+        if: steps.triage.outputs.vlm_accepted_count != '0'
         uses: actions/github-script@v7
         with:
           script: |
             const fs = require('fs');
-            const data = JSON.parse(fs.readFileSync('docs/latest_triage.json', 'utf8'));
-            const body = data.accepted.map(h =>
-              `- **[${h.vlm_triage.grade}] ${h.sector}** (\`${h.detector}\`, Score ${h.score}): \`${h.lat}, ${h.lng}\` — ${h.vlm_triage.rationale} [Google Earth 3D](https://earth.google.com/web/@${h.lat},${h.lng},120a,450d,35y,0h,0t,0r)`
-            ).join('\n');
-            await github.rest.issues.create({
+            const data = JSON.parse(fs.readFileSync('triage_out/latest_triage.json', 'utf8'));
+            const openIssues = await github.rest.issues.listForRepo({
               owner: context.repo.owner,
               repo: context.repo.repo,
-              title: `[Terra Incognita v6.0 SINGULARITY] ${data.accepted.length} VLM-Verified Anomalies`,
-              body: `### Autonomous 20-Shard + VLM Vision Triage Report\nScanned **${data.optical}** optical + **${data.dem}** DEM + **${data.civ}** CivMask + **${data.s2}** Sentinel-2 tiles.\n\n${body}`
+              state: 'open',
+              per_page: 50,
             });
-      - name: Deploy Singularity Portal & GIS Feeds to GitHub Pages
-        run: |
-          mkdir -p _site
-          cp index.html _site/index.html
-          cp -f terra_incognita_finds.geojson _site/ 2>/dev/null || true
-          cp -f terra_incognita_finds.kml _site/ 2>/dev/null || true
-          cp -f docs/latest_triage.json _site/ 2>/dev/null || true
-      - uses: actions/upload-pages-artifact@v3
-        with:
-          path: '_site'
-      - id: deployment
-        uses: actions/deploy-pages@v4
+            const lines = data.vlm_accepted.map(h =>
+              `- **[${h.vlm_triage.grade}] ${h.sector}** (\`${h.detector}\`, fp \`${h.fingerprint}\`, Score ${h.score}): \`${h.lat}, ${h.lng}\` — ${h.vlm_triage.rationale}`
+            );
+            const title = `[Terra Incognita Sweep] VLM-Reviewed Candidates Requiring Human Audit`;
+            const body = `### Automated Sweep Triage Report\nOptical valid: **${data.optical_tiles_valid}** | DEM valid: **${data.dem_tiles_valid}** | CivMask valid: **${data.civ_mask_tiles_valid}** | S2-2021 available: **${data.sentinel2_tiles_available}** | Review-required queue: **${data.review_required_count}**\n\n${lines.join('\n')}\n\n*Note: VLM triage is not expert archaeological verification. Human review is required.*`;
+            const existing = openIssues.data.find(i => i.title === title);
+            if (existing) {
+              await github.rest.issues.update({ owner: context.repo.owner, repo: context.repo.repo, issue_number: existing.number, body });
+            } else {
+              await github.rest.issues.create({ owner: context.repo.owner, repo: context.repo.repo, title, body });
+            }

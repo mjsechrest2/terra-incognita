@@ -1,0 +1,429 @@
+{
+  "generated_at": "2026-12-17T18:48:14Z",
+  "note": "Historical archives are preserved untouched for auditability. Identical SHA-256 blobs indicate copied snapshot labels rather than distinct discoveries.",
+  "duplicate_geojson_groups": [
+    [
+      "terra_incognita_finds_v100.geojson",
+      "terra_incognita_finds_v101.geojson",
+      "terra_incognita_finds_v102.geojson",
+      "terra_incognita_finds_v103.geojson",
+      "terra_incognita_finds_v104.geojson",
+      "terra_incognita_finds_v105.geojson",
+      "terra_incognita_finds_v106.geojson",
+      "terra_incognita_finds_v107.geojson",
+      "terra_incognita_finds_v108.geojson",
+      "terra_incognita_finds_v109.geojson",
+      "terra_incognita_finds_v110.geojson",
+      "terra_incognita_finds_v111.geojson",
+      "terra_incognita_finds_v112.geojson",
+      "terra_incognita_finds_v113.geojson",
+      "terra_incognita_finds_v114.geojson",
+      "terra_incognita_finds_v115.geojson"
+    ],
+    [
+      "terra_incognita_finds_v117.geojson",
+      "terra_incognita_finds_v118.geojson",
+      "terra_incognita_finds_v119.geojson",
+      "terra_incognita_finds_v120.geojson"
+    ],
+    [
+      "terra_incognita_finds_v87.geojson",
+      "terra_incognita_finds_v88.geojson",
+      "terra_incognita_finds_v89.geojson",
+      "terra_incognita_finds_v90.geojson",
+      "terra_incognita_finds_v91.geojson"
+    ],
+    [
+      "terra_incognita_finds_v94.geojson",
+      "terra_incognita_finds_v95.geojson",
+      "terra_incognita_finds_v96.geojson",
+      "terra_incognita_finds_v97.geojson"
+    ]
+  ],
+  "snapshots": [
+    {
+      "file": "terra_incognita_finds_v100.geojson",
+      "sha256": "407692a25db93ded06158e29d8947dd160711b7bdc3e73edc1bd2b17f8aada59",
+      "feature_count": 65,
+      "collection_name": "Terra_Incognita_v94"
+    },
+    {
+      "file": "terra_incognita_finds_v101.geojson",
+      "sha256": "407692a25db93ded06158e29d8947dd160711b7bdc3e73edc1bd2b17f8aada59",
+      "feature_count": 65,
+      "collection_name": "Terra_Incognita_v94"
+    },
+    {
+      "file": "terra_incognita_finds_v102.geojson",
+      "sha256": "407692a25db93ded06158e29d8947dd160711b7bdc3e73edc1bd2b17f8aada59",
+      "feature_count": 65,
+      "collection_name": "Terra_Incognita_v94"
+    },
+    {
+      "file": "terra_incognita_finds_v103.geojson",
+      "sha256": "407692a25db93ded06158e29d8947dd160711b7bdc3e73edc1bd2b17f8aada59",
+      "feature_count": 65,
+      "collection_name": "Terra_Incognita_v94"
+    },
+    {
+      "file": "terra_incognita_finds_v104.geojson",
+      "sha256": "407692a25db93ded06158e29d8947dd160711b7bdc3e73edc1bd2b17f8aada59",
+      "feature_count": 65,
+      "collection_name": "Terra_Incognita_v94"
+    },
+    {
+      "file": "terra_incognita_finds_v105.geojson",
+      "sha256": "407692a25db93ded06158e29d8947dd160711b7bdc3e73edc1bd2b17f8aada59",
+      "feature_count": 65,
+      "collection_name": "Terra_Incognita_v94"
+    },
+    {
+      "file": "terra_incognita_finds_v106.geojson",
+      "sha256": "407692a25db93ded06158e29d8947dd160711b7bdc3e73edc1bd2b17f8aada59",
+      "feature_count": 65,
+      "collection_name": "Terra_Incognita_v94"
+    },
+    {
+      "file": "terra_incognita_finds_v107.geojson",
+      "sha256": "407692a25db93ded06158e29d8947dd160711b7bdc3e73edc1bd2b17f8aada59",
+      "feature_count": 65,
+      "collection_name": "Terra_Incognita_v94"
+    },
+    {
+      "file": "terra_incognita_finds_v108.geojson",
+      "sha256": "407692a25db93ded06158e29d8947dd160711b7bdc3e73edc1bd2b17f8aada59",
+      "feature_count": 65,
+      "collection_name": "Terra_Incognita_v94"
+    },
+    {
+      "file": "terra_incognita_finds_v109.geojson",
+      "sha256": "407692a25db93ded06158e29d8947dd160711b7bdc3e73edc1bd2b17f8aada59",
+      "feature_count": 65,
+      "collection_name": "Terra_Incognita_v94"
+    },
+    {
+      "file": "terra_incognita_finds_v110.geojson",
+      "sha256": "407692a25db93ded06158e29d8947dd160711b7bdc3e73edc1bd2b17f8aada59",
+      "feature_count": 65,
+      "collection_name": "Terra_Incognita_v94"
+    },
+    {
+      "file": "terra_incognita_finds_v111.geojson",
+      "sha256": "407692a25db93ded06158e29d8947dd160711b7bdc3e73edc1bd2b17f8aada59",
+      "feature_count": 65,
+      "collection_name": "Terra_Incognita_v94"
+    },
+    {
+      "file": "terra_incognita_finds_v112.geojson",
+      "sha256": "407692a25db93ded06158e29d8947dd160711b7bdc3e73edc1bd2b17f8aada59",
+      "feature_count": 65,
+      "collection_name": "Terra_Incognita_v94"
+    },
+    {
+      "file": "terra_incognita_finds_v113.geojson",
+      "sha256": "407692a25db93ded06158e29d8947dd160711b7bdc3e73edc1bd2b17f8aada59",
+      "feature_count": 65,
+      "collection_name": "Terra_Incognita_v94"
+    },
+    {
+      "file": "terra_incognita_finds_v114.geojson",
+      "sha256": "407692a25db93ded06158e29d8947dd160711b7bdc3e73edc1bd2b17f8aada59",
+      "feature_count": 65,
+      "collection_name": "Terra_Incognita_v94"
+    },
+    {
+      "file": "terra_incognita_finds_v115.geojson",
+      "sha256": "407692a25db93ded06158e29d8947dd160711b7bdc3e73edc1bd2b17f8aada59",
+      "feature_count": 65,
+      "collection_name": "Terra_Incognita_v94"
+    },
+    {
+      "file": "terra_incognita_finds_v117.geojson",
+      "sha256": "db2426b4dbfc09e777df0a62fc5e490d257988b251e04ba176c1e9d2de0f3130",
+      "feature_count": 69,
+      "collection_name": "Terra_Incognita_v94"
+    },
+    {
+      "file": "terra_incognita_finds_v118.geojson",
+      "sha256": "db2426b4dbfc09e777df0a62fc5e490d257988b251e04ba176c1e9d2de0f3130",
+      "feature_count": 69,
+      "collection_name": "Terra_Incognita_v94"
+    },
+    {
+      "file": "terra_incognita_finds_v119.geojson",
+      "sha256": "db2426b4dbfc09e777df0a62fc5e490d257988b251e04ba176c1e9d2de0f3130",
+      "feature_count": 69,
+      "collection_name": "Terra_Incognita_v94"
+    },
+    {
+      "file": "terra_incognita_finds_v120.geojson",
+      "sha256": "db2426b4dbfc09e777df0a62fc5e490d257988b251e04ba176c1e9d2de0f3130",
+      "feature_count": 69,
+      "collection_name": "Terra_Incognita_v94"
+    },
+    {
+      "file": "terra_incognita_finds_v121.geojson",
+      "sha256": "3fae1bb8fd61d7ab206ecf65dc0dc4fb1bb133497389823c103573303239be31",
+      "feature_count": 71,
+      "collection_name": "Terra_Incognita_v121"
+    },
+    {
+      "file": "terra_incognita_finds_v1211.geojson",
+      "sha256": "05031caeeadbe6dba0db4db0ffe7d6dbb55d8b958c631bcda7b77114450fa487",
+      "feature_count": 101,
+      "collection_name": "Terra Incognita Finds v12.11 (B1\u2013B73D)"
+    },
+    {
+      "file": "terra_incognita_finds_v1212.geojson",
+      "sha256": "acc81e42c412d2ed82707ab56c420d5947f64b6b25a10ed01db174a1d007ad81",
+      "feature_count": 106,
+      "collection_name": "Terra Incognita Finds v12.12 (B1\u2013B74D)"
+    },
+    {
+      "file": "terra_incognita_finds_v1213.geojson",
+      "sha256": "f828ab8e9ee1f2db08ee6447151fe99ce3273a6c2a5cce2a78be914eb90c5031",
+      "feature_count": 135,
+      "collection_name": "Terra Incognita Finds v12.13 (B1\u2013B75 \u00b7 134 Active Finds)"
+    },
+    {
+      "file": "terra_incognita_finds_v1214.geojson",
+      "sha256": "eb988b20ff047fb847b625f81e2f3a4e8979234c63ad3a920128a63ce16ea319",
+      "feature_count": 143,
+      "collection_name": "Terra Incognita Finds v12.13 (B1\u2013B75 \u00b7 134 Active Finds)"
+    },
+    {
+      "file": "terra_incognita_finds_v1215.geojson",
+      "sha256": "c7de62d487208568af072f810c79c4df32bc56c823db39fa8752d72b90e1646b",
+      "feature_count": 150,
+      "collection_name": "Terra Incognita Finds v12.13 (B1\u2013B75 \u00b7 134 Active Finds)"
+    },
+    {
+      "file": "terra_incognita_finds_v1216.geojson",
+      "sha256": "f29a7f9df6c619527ab1bc5b561b7912d480614aec0c452c4a3b9db1a79486b5",
+      "feature_count": 154,
+      "collection_name": "Terra Incognita Finds v12.13 (B1\u2013B75 \u00b7 134 Active Finds)"
+    },
+    {
+      "file": "terra_incognita_finds_v1217.geojson",
+      "sha256": "444b32ee463fad7229c6fd50da6cb9d32d6031aeee497040b3a8feab00232993",
+      "feature_count": 155,
+      "collection_name": "Terra Incognita Finds v12.13 (B1\u2013B75 \u00b7 134 Active Finds)"
+    },
+    {
+      "file": "terra_incognita_finds_v1218.geojson",
+      "sha256": "9cd7f066f26178f1b03c9039a65f942cac64086e262b714aca089dd930df61e8",
+      "feature_count": 159,
+      "collection_name": "Terra Incognita Finds v12.13 (B1\u2013B75 \u00b7 134 Active Finds)"
+    },
+    {
+      "file": "terra_incognita_finds_v1219.geojson",
+      "sha256": "c0d3adaa900eb88a7eab4483c80c6a3e689282200d30ed51a6c32f8435f6077b",
+      "feature_count": 169,
+      "collection_name": "Terra Incognita Finds v12.13 (B1\u2013B75 \u00b7 134 Active Finds)"
+    },
+    {
+      "file": "terra_incognita_finds_v122.geojson",
+      "sha256": "02925ec60f7d0f184bc01284b2f8cd7088892be8a5c151c0fc52578df3e0229a",
+      "feature_count": 74,
+      "collection_name": "Terra_Incognita_v121"
+    },
+    {
+      "file": "terra_incognita_finds_v1220.geojson",
+      "sha256": "66b8eb854ab317490838ad65dd40215b4501f59f1cd409693823d4bfaee7e3a1",
+      "feature_count": 177,
+      "collection_name": "Terra Incognita Finds v12.13 (B1\u2013B75 \u00b7 134 Active Finds)"
+    },
+    {
+      "file": "terra_incognita_finds_v1221.geojson",
+      "sha256": "731020daa4f056f05a5068029db0e544f04c98c2f28ff63b3c7faa946d05252f",
+      "feature_count": 198,
+      "collection_name": "Terra Incognita Finds v12.13 (B1\u2013B75 \u00b7 134 Active Finds)"
+    },
+    {
+      "file": "terra_incognita_finds_v123.geojson",
+      "sha256": "71a6ead6c2a1c7ebe195dce9c93e4a54ac444fec14be1a6af674aca18dfe2372",
+      "feature_count": 75,
+      "collection_name": "Terra_Incognita_v121"
+    },
+    {
+      "file": "terra_incognita_finds_v124.geojson",
+      "sha256": "1a12184c6fb765be10bf211c91a83ca18b0e0bd3135c035a7822a329a4c3d58d",
+      "feature_count": 76,
+      "collection_name": "Terra_Incognita_v121"
+    },
+    {
+      "file": "terra_incognita_finds_v125.geojson",
+      "sha256": "9df2c0d93132b10230ac2ba25c979644e0f092cc25fab9d3b7bf89c34800172b",
+      "feature_count": 79,
+      "collection_name": "Terra Incognita v12.5 \u2014 Graded Finds (Batches 1\u201367, 3,860 Sectors)"
+    },
+    {
+      "file": "terra_incognita_finds_v126.geojson",
+      "sha256": "c7252bede79bb085ac7c59b888869b66698f7cf448fd23eeb99ec4c785f35a20",
+      "feature_count": 83,
+      "collection_name": "Terra Incognita v12.5 \u2014 Graded Finds (Batches 1\u201367, 3,860 Sectors)"
+    },
+    {
+      "file": "terra_incognita_finds_v127.geojson",
+      "sha256": "c75adce062509c6cb17c0abdf742654d01633c9703faa317530bab4e8bf4520a",
+      "feature_count": 92,
+      "collection_name": "Terra Incognita v12.5 \u2014 Graded Finds (Batches 1\u201367, 3,860 Sectors)"
+    },
+    {
+      "file": "terra_incognita_finds_v128.geojson",
+      "sha256": "a56424e78578975c0a4eeee698091000f46ff55f6e17fd80e7a40b18000df4e1",
+      "feature_count": 96,
+      "collection_name": "Terra Incognita v12.8 \u2014 Graded Finds (Batches 1\u201370, 4,580 Sectors)"
+    },
+    {
+      "file": "terra_incognita_finds_v129.geojson",
+      "sha256": "6f911984d9e55f8a55a5017b110c639da9e9d62e22345cd7bbb79a0f96991fde",
+      "feature_count": 97,
+      "collection_name": "Terra Incognita v12.8 \u2014 Graded Finds (Batches 1\u201370, 4,580 Sectors)"
+    },
+    {
+      "file": "terra_incognita_finds_v71.geojson",
+      "sha256": "c3e747e11c143e17938148c490616f525126c63434f53509539f31ec47fa2bd1",
+      "feature_count": 21,
+      "collection_name": "Terra Incognita Verified Orbital Anomalies (v4.0)"
+    },
+    {
+      "file": "terra_incognita_finds_v72.geojson",
+      "sha256": "dba605826b2f9d6ede971cd849de4003e657acbabbea6c376b4c1e3e691b1c02",
+      "feature_count": 26,
+      "collection_name": "Terra Incognita Verified Orbital Anomalies (v4.0)"
+    },
+    {
+      "file": "terra_incognita_finds_v73.geojson",
+      "sha256": "73fa3080ec0f1d9b531965dff0b36c1da40f07c8b996449efdef116d7d0fb8f0",
+      "feature_count": 31,
+      "collection_name": "Terra Incognita Verified Orbital Anomalies (v4.0)"
+    },
+    {
+      "file": "terra_incognita_finds_v79.geojson",
+      "sha256": "421ae8132fc8385c807adf64e9ba2f36967986c4f384107716b409110ca72d6c",
+      "feature_count": 49,
+      "collection_name": "Terra_Incognita_v79"
+    },
+    {
+      "file": "terra_incognita_finds_v80.geojson",
+      "sha256": "0d6ed91f0533fd20e0fa31d1d7176edf79d86827ff036f020663dc3e756116cb",
+      "feature_count": 50,
+      "collection_name": "Terra_Incognita_v80"
+    },
+    {
+      "file": "terra_incognita_finds_v81.geojson",
+      "sha256": "4aef919947a2b5b0dbfd174166ccbc985f016d061452be810aee3accffece600",
+      "feature_count": 52,
+      "collection_name": "Terra_Incognita_v81"
+    },
+    {
+      "file": "terra_incognita_finds_v82.geojson",
+      "sha256": "4c10d84fc4116258c28517c49f29c922bc3031ed958d892a7faee1d579b79f91",
+      "feature_count": 53,
+      "collection_name": "Terra_Incognita_v82"
+    },
+    {
+      "file": "terra_incognita_finds_v83.geojson",
+      "sha256": "a59fdb4595a0e1ea8892ad0633d1e15c8c65ea52f737a4663e589f32b01e0085",
+      "feature_count": 54,
+      "collection_name": "Terra_Incognita_v83"
+    },
+    {
+      "file": "terra_incognita_finds_v84.geojson",
+      "sha256": "4cf603be7a23c0aea1d11b08b0ea94c769b64dc0845d8362183dbcd5ba3fd2ac",
+      "feature_count": 57,
+      "collection_name": "Terra_Incognita_v84"
+    },
+    {
+      "file": "terra_incognita_finds_v85.geojson",
+      "sha256": "8c7eff87b0c53c3a83f66ab1bf55b17239bed90315b81eff18803bee5dcb4195",
+      "feature_count": 59,
+      "collection_name": "Terra_Incognita_v85"
+    },
+    {
+      "file": "terra_incognita_finds_v86.geojson",
+      "sha256": "c76df3667f115fc24d749007fc40f299728a5ca2b906392669fbe4c3fe14079b",
+      "feature_count": 59,
+      "collection_name": "Terra_Incognita_v86"
+    },
+    {
+      "file": "terra_incognita_finds_v87.geojson",
+      "sha256": "e6bd878a453df1ddd98372dec5bbe35ad415fbbc0c4e71c0c72357a4448c332d",
+      "feature_count": 59,
+      "collection_name": "Terra_Incognita_v87"
+    },
+    {
+      "file": "terra_incognita_finds_v88.geojson",
+      "sha256": "e6bd878a453df1ddd98372dec5bbe35ad415fbbc0c4e71c0c72357a4448c332d",
+      "feature_count": 59,
+      "collection_name": "Terra_Incognita_v87"
+    },
+    {
+      "file": "terra_incognita_finds_v89.geojson",
+      "sha256": "e6bd878a453df1ddd98372dec5bbe35ad415fbbc0c4e71c0c72357a4448c332d",
+      "feature_count": 59,
+      "collection_name": "Terra_Incognita_v87"
+    },
+    {
+      "file": "terra_incognita_finds_v90.geojson",
+      "sha256": "e6bd878a453df1ddd98372dec5bbe35ad415fbbc0c4e71c0c72357a4448c332d",
+      "feature_count": 59,
+      "collection_name": "Terra_Incognita_v87"
+    },
+    {
+      "file": "terra_incognita_finds_v91.geojson",
+      "sha256": "e6bd878a453df1ddd98372dec5bbe35ad415fbbc0c4e71c0c72357a4448c332d",
+      "feature_count": 59,
+      "collection_name": "Terra_Incognita_v87"
+    },
+    {
+      "file": "terra_incognita_finds_v92.geojson",
+      "sha256": "0c760f3a5b8a1fa6784e49b0a4918a328bf84d0169f7c84248d3e6d7ddbd3f95",
+      "feature_count": 61,
+      "collection_name": "Terra_Incognita_v92"
+    },
+    {
+      "file": "terra_incognita_finds_v93.geojson",
+      "sha256": "d2edfa92915d35616165b273f32fb126c9a26a636ad1dd9bea20f41f008a6f39",
+      "feature_count": 62,
+      "collection_name": "Terra_Incognita_v93"
+    },
+    {
+      "file": "terra_incognita_finds_v94.geojson",
+      "sha256": "3de0ceb3b0657a1c6c11ffe4ec8866e9aecc2c042074885ce33887d6d0e2b525",
+      "feature_count": 62,
+      "collection_name": "Terra_Incognita_v94"
+    },
+    {
+      "file": "terra_incognita_finds_v95.geojson",
+      "sha256": "3de0ceb3b0657a1c6c11ffe4ec8866e9aecc2c042074885ce33887d6d0e2b525",
+      "feature_count": 62,
+      "collection_name": "Terra_Incognita_v94"
+    },
+    {
+      "file": "terra_incognita_finds_v96.geojson",
+      "sha256": "3de0ceb3b0657a1c6c11ffe4ec8866e9aecc2c042074885ce33887d6d0e2b525",
+      "feature_count": 62,
+      "collection_name": "Terra_Incognita_v94"
+    },
+    {
+      "file": "terra_incognita_finds_v97.geojson",
+      "sha256": "3de0ceb3b0657a1c6c11ffe4ec8866e9aecc2c042074885ce33887d6d0e2b525",
+      "feature_count": 62,
+      "collection_name": "Terra_Incognita_v94"
+    },
+    {
+      "file": "terra_incognita_finds_v98.geojson",
+      "sha256": "2dbb6cfa6af0e99a64115af55af1e16b800c06ba629cefdb4ebbdc2127185b63",
+      "feature_count": 63,
+      "collection_name": "Terra_Incognita_v94"
+    },
+    {
+      "file": "terra_incognita_finds_v99.geojson",
+      "sha256": "15bb2f33dfdd0d13146d5410b5194fa3cc921c9389d9748b01d3fba477f6aa19",
+      "feature_count": 64,
+      "collection_name": "Terra_Incognita_v94"
+    }
+  ]
+}

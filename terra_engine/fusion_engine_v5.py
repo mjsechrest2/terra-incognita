@@ -11,6 +11,7 @@ Channels fused per tile / candidate:
   6. ESA Sentinel-2 Cloudless (z=13)        -> Independent cross-sensor satellite persistence check on top candidates
 """
 import argparse
+import hashlib
 import http.client
 import json
 import math
@@ -24,7 +25,7 @@ import cv2
 import numpy as np
 from PIL import Image, ImageDraw
 
-UA = "Mozilla/5.0 (compatible; Google-Agent; +https://developers.google.com/crawling/docs/crawlers-fetchers/google-agent)"
+UA = "TerraIncognitaResearchPipeline/2.0 (+https://github.com/mjsechrest2/terra-incognita)"
 OPT_HOST = "server.arcgisonline.com"
 OPT_PATH = "/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}"
 DEM_HOST = "s3.amazonaws.com"
@@ -71,14 +72,33 @@ def _get_conn(attr, host):
     return conn
 
 
-def _fetch_raw(attr, host, path, min_bytes=120):
-    for _ in range(2):
+def validate_tile_coords(z, x, y):
+    if not (0 <= int(z) <= 22):
+        return False
+    n = 1 << int(z)
+    return 0 <= int(x) < n and 0 <= int(y) < n
+
+
+def sha256_bytes(data):
+    return hashlib.sha256(data).hexdigest() if data else None
+
+
+def _fetch_raw(attr, host, path, min_bytes=120, max_retries=3, expected_prefix="image/"):
+    for attempt in range(max_retries):
         try:
             conn = _get_conn(attr, host)
             conn.request("GET", path, headers={"User-Agent": UA, "Connection": "keep-alive"})
             resp = conn.getresponse()
+            ctype = (resp.getheader("Content-Type") or "").lower()
+            retry_after = resp.getheader("Retry-After")
             data = resp.read()
+            if resp.status == 429 or 500 <= resp.status < 600:
+                delay = float(retry_after) if (retry_after and retry_after.isdigit()) else (0.5 * (2 ** attempt))
+                time.sleep(min(delay, 8.0))
+                continue
             if resp.status != 200 or len(data) < min_bytes:
+                return None
+            if expected_prefix and ctype and not ctype.startswith(expected_prefix):
                 return None
             return data
         except Exception:
@@ -87,6 +107,8 @@ def _fetch_raw(attr, host, path, min_bytes=120):
             except Exception:
                 pass
             setattr(_tls, attr, None)
+            if attempt + 1 < max_retries:
+                time.sleep(0.5 * (2 ** attempt))
     return None
 
 
@@ -147,18 +169,19 @@ def decode_terrarium_dem(png_bytes):
 
 
 def decode_civ_distance_m(png_bytes, lat, z_civ=14):
+    """Return (distance_grid_m_or_None, status_str). Never substitutes 9999 for unknown distance."""
     if not png_bytes:
-        return None
+        return None, "TILE_UNAVAILABLE"
     arr = np.frombuffer(png_bytes, dtype=np.uint8)
     img = cv2.imdecode(arr, cv2.IMREAD_UNCHANGED)
     if img is None or img.ndim != 3 or img.shape[2] < 4:
-        return None
+        return None, "TILE_INVALID"
     alpha = img[:, :, 3]
     if not np.any(alpha > 10):
-        return np.full((256, 256), 9999.0, dtype=np.float32)
+        return None, "NO_MAPPED_FEATURES"
     non_road = (alpha <= 10).astype(np.uint8)
     dist_px = cv2.distanceTransform(non_road, cv2.DIST_L2, 5)
-    return dist_px * float(mpp(lat, z_civ))
+    return dist_px * float(mpp(lat, z_civ)), "MEASURED_DISTANCE"
 
 
 def compute_fft_anisotropy(gray_patch):
@@ -207,11 +230,12 @@ def analyze_tile_v5(payload):
             slope_grid = cv2.resize(slope_full[y0:y0 + sub_size, x0:x0 + sub_size], (256, 256), interpolation=cv2.INTER_LINEAR)
             tpi_grid = cv2.resize(tpi_full[y0:y0 + sub_size, x0:x0 + sub_size], (256, 256), interpolation=cv2.INTER_LINEAR)
 
-    # Channel 3: Civilization Road Mask
+    # Channel 3: Transportation Mask (explicit availability state, never 9999)
     civ_dist_grid = None
+    civ_status = "TILE_UNAVAILABLE"
     if civ_bytes:
-        civ_full = decode_civ_distance_m(civ_bytes, lat_c, z_aux)
-        if civ_full is not None:
+        civ_full, civ_status = decode_civ_distance_m(civ_bytes, lat_c, z_aux)
+        if civ_full is not None and civ_status == "MEASURED_DISTANCE":
             scale = 2 ** (z - z_aux)
             sub_size = 256 // scale
             x0, y0 = (tx % scale) * sub_size, (ty % scale) * sub_size
@@ -233,10 +257,11 @@ def analyze_tile_v5(payload):
     lap_var = float(cv2.Laplacian(gray, cv2.CV_32F).var())
     fft_global = compute_fft_anisotropy(clahe)
 
-    elev_c = float(elev_grid[128, 128]) if elev_grid is not None else 0.0
-    slope_c = float(slope_grid[128, 128]) if slope_grid is not None else 0.0
-    tpi_c = float(tpi_grid[128, 128]) if tpi_grid is not None else 0.0
-    civ_c = float(civ_dist_grid[128, 128]) if civ_dist_grid is not None else 9999.0
+    dem_available = elev_grid is not None and slope_grid is not None and tpi_grid is not None
+    elev_c = float(elev_grid[128, 128]) if dem_available else None
+    slope_c = float(slope_grid[128, 128]) if dem_available else None
+    tpi_c = float(tpi_grid[128, 128]) if dem_available else None
+    civ_c = float(civ_dist_grid[128, 128]) if civ_dist_grid is not None else None
     exg_p85 = float(np.percentile(exg, 85))
 
     emb = [
@@ -244,7 +269,7 @@ def analyze_tile_v5(payload):
         float(A.mean()), float(A.std()), float(B_l.mean()), float(B_l.std()),
         float(gmag.mean()), float(np.percentile(gmag, 90)), math.log1p(lap_var),
         fft_global, float(exg.mean()), exg_p85, float(redness.mean()), float(redness.std()),
-        slope_c, tpi_c,
+        slope_c if slope_c is not None else 0.0, tpi_c if tpi_c is not None else 0.0,
     ]
 
     best_hit = None
@@ -268,15 +293,18 @@ def analyze_tile_v5(payload):
             cx, cy = x + w // 2, y + h // 2
             if cx < 16 or cx > 240 or cy < 16 or cy > 240:
                 continue
-            civ_m = float(civ_dist_grid[cy, cx]) if civ_dist_grid is not None else 9999.0
-            if civ_m < 120.0:
+            civ_m = float(civ_dist_grid[cy, cx]) if civ_dist_grid is not None else None
+            if civ_status == "MEASURED_DISTANCE" and civ_m is not None and civ_m < 120.0:
                 continue
             roi_exg = exg[max(0, y - 4):min(256, y + h + 4), max(0, x - 4):min(256, x + w + 4)]
             if float(np.percentile(roi_exg, 80)) > 0.045:
                 continue
-            slope_deg = float(slope_grid[cy, cx]) if slope_grid is not None else 0.0
-            elev_m = float(elev_grid[cy, cx]) if elev_grid is not None else 0.0
-            tpi_m = float(tpi_grid[cy, cx]) if tpi_grid is not None else 0.0
+            if not dem_available:
+                # Cave/karst terrain confirmation requires valid DEM data
+                continue
+            slope_deg = float(slope_grid[cy, cx])
+            elev_m = float(elev_grid[cy, cx])
+            tpi_m = float(tpi_grid[cy, cx])
             if slope_deg > 20.0 or tpi_m > 0.25:
                 continue
             inner_mask = np.zeros((256, 256), dtype=np.uint8)
@@ -302,11 +330,11 @@ def analyze_tile_v5(payload):
                     "z": z, "tx": tx, "ty": ty, "cx": cx, "cy": cy,
                     "diam_m": round(diam_m, 1), "elev_m": round(elev_m, 1),
                     "slope_deg": round(slope_deg, 1), "tpi_m": round(tpi_m, 2),
-                    "civ_dist_m": round(min(9999.0, civ_m), 0), "fft_aniso": round(fft_global, 2),
+                    "civ_dist_m": round(civ_m, 0) if civ_m is not None else None, "civ_status": civ_status, "dem_status": "AVAILABLE", "fft_aniso": round(fft_global, 2),
                     "bbox": [x, y, w, h],
                 }
     else:
-        if exg_p85 <= 0.055 and civ_c >= 140.0 and slope_c <= 20.0:
+        if exg_p85 <= 0.055 and (civ_c is None or civ_c >= 140.0) and (slope_c is None or slope_c <= 20.0):
             edges = cv2.Canny(cv2.GaussianBlur(clahe, (3, 3), 0), 55, 145)
             lines = cv2.HoughLinesP(edges, 1, np.pi / 180.0, threshold=26, minLineLength=18, maxLineGap=6)
             if lines is not None and len(lines) >= 3:
@@ -330,9 +358,9 @@ def analyze_tile_v5(payload):
                 if junctions >= 2 and fft_global >= 1.11:
                     xs, ys = [p[0] for p in endpoints], [p[1] for p in endpoints]
                     cx, cy = int(np.median(xs)), int(np.median(ys))
-                    loc_civ = float(civ_dist_grid[cy, cx]) if civ_dist_grid is not None else 9999.0
-                    loc_slope = float(slope_grid[cy, cx]) if slope_grid is not None else 0.0
-                    if loc_civ >= 140.0 and loc_slope <= 18.0:
+                    loc_civ = float(civ_dist_grid[cy, cx]) if civ_dist_grid is not None else None
+                    loc_slope = float(slope_grid[cy, cx]) if dem_available else None
+                    if (loc_civ is None or loc_civ >= 140.0) and (loc_slope is None or loc_slope <= 18.0):
                         score = min(97.0, 32.0 + min(28.0, junctions * 4.2) + (fft_global - 1.0) * 34.0 + min(12.0, len(segs) * 0.6))
                         lat_h, lng_h = tile_pixel_to_latlng(tx, ty, cx, cy, z)
                         best_hit = {
@@ -340,9 +368,14 @@ def analyze_tile_v5(payload):
                             "score": round(score, 1), "lat": round(lat_h, 6), "lng": round(lng_h, 6),
                             "z": z, "tx": tx, "ty": ty, "cx": cx, "cy": cy,
                             "diam_m": round(max(12.0, (max(xs) - min(xs)) * px_m), 1),
-                            "elev_m": round(elev_c, 1), "slope_deg": round(loc_slope, 1),
-                            "tpi_m": round(tpi_c, 2), "civ_dist_m": round(min(9999.0, loc_civ), 0),
+                            "elev_m": round(elev_c, 1) if elev_c is not None else None,
+                            "slope_deg": round(loc_slope, 1) if loc_slope is not None else None,
+                            "tpi_m": round(tpi_c, 2) if tpi_c is not None else None,
+                            "dem_status": "AVAILABLE" if dem_available else "UNAVAILABLE",
+                            "civ_dist_m": round(loc_civ, 0) if loc_civ is not None else None,
+                            "civ_status": civ_status,
                             "fft_aniso": round(fft_global, 2), "lines": line_pts[:14],
+                            "sensor_incomplete": (not dem_available) or civ_status in ("TILE_UNAVAILABLE", "TILE_INVALID"),
                         }
 
     return {
@@ -351,10 +384,12 @@ def analyze_tile_v5(payload):
         "mode": mode,
         "lat": round(lat_c, 6),
         "lng": round(lng_c, 6),
-        "elev_m": round(elev_c, 1),
-        "slope_deg": round(slope_c, 1),
-        "tpi_m": round(tpi_c, 2),
-        "civ_dist_m": round(min(9999.0, civ_c), 0),
+        "elev_m": round(elev_c, 1) if elev_c is not None else None,
+        "slope_deg": round(slope_c, 1) if slope_c is not None else None,
+        "tpi_m": round(tpi_c, 2) if tpi_c is not None else None,
+        "dem_status": "AVAILABLE" if dem_available else "UNAVAILABLE",
+        "civ_dist_m": round(civ_c, 0) if civ_c is not None else None,
+        "civ_status": civ_status,
         "exg_p85": round(exg_p85, 3),
         "fft_aniso": round(fft_global, 2),
         "emb": emb,
@@ -383,23 +418,23 @@ def score_sector_ood(tile_records):
         best_idx = int(np.argmax(rarity_scores))
         r = recs[best_idx]
         rz = float(rarity_scores[best_idx])
-        r["rarity_z"] = round(rz, 2)
+        r["sector_anomaly_score"] = round(rz, 2)
         for i, rec in enumerate(recs):
-            rec["rarity_z"] = round(float(rarity_scores[i]), 2)
+            rec["sector_anomaly_score"] = round(float(rarity_scores[i]), 2)
 
         # Surface pure OOD outliers on flat, road-free, non-vegetated wilderness tiles
-        if rz >= 1.65 and r["civ_dist_m"] >= 140.0 and r["slope_deg"] <= 16.0 and r["exg_p85"] <= 0.055:
+        if rz >= 1.65 and (r["civ_dist_m"] is None or r["civ_dist_m"] >= 140.0) and (r["slope_deg"] is None or r["slope_deg"] <= 16.0) and r["exg_p85"] <= 0.055:
             z, tx, ty = r["key"]
             ood_hits.append({
                 "sector": sname, "mode": r["mode"], "detector": "OOD-Rarity",
                 "score": round(min(96.0, 50.0 + rz * 11.5), 1),
-                "rarity_z": round(rz, 2),
+                "sector_anomaly_score": round(rz, 2),
                 "lat": r["lat"], "lng": r["lng"], "z": z, "tx": tx, "ty": ty, "cx": 128, "cy": 128,
                 "diam_m": round(256 * mpp(r["lat"], z) * 0.35, 1),
                 "elev_m": r["elev_m"], "slope_deg": r["slope_deg"], "tpi_m": r["tpi_m"],
                 "civ_dist_m": r["civ_dist_m"], "fft_aniso": r["fft_aniso"],
             })
-    return sorted(ood_hits, key=lambda x: x["rarity_z"], reverse=True)
+    return sorted(ood_hits, key=lambda x: x["sector_anomaly_score"], reverse=True)
 
 
 def render_5panel_sheet(hits, opt_cache, dem_cache, civ_cache, s2_cache, out_path, title):
@@ -488,12 +523,22 @@ def render_5panel_sheet(hits, opt_cache, dem_cache, civ_cache, s2_cache, out_pat
         for k, panel in enumerate((p1, p2, p3, p4, p5)):
             sheet.paste(panel, (4 + k * (pw + 4), y_off))
 
-        civ_str = "WILD (>2.4km)" if h["civ_dist_m"] >= 9000 else f"Road {int(h['civ_dist_m'])}m"
-        rz_str = f" | OOD {h['rarity_z']}s" if "rarity_z" in h else ""
+        civ_status_local = h.get("civ_status", "UNKNOWN")
+        if civ_status_local == "MEASURED_DISTANCE" and h.get("civ_dist_m") is not None:
+            civ_str = f"Road {int(h['civ_dist_m'])}m"
+        elif civ_status_local == "NO_MAPPED_FEATURES":
+            civ_str = "No mapped transport features"
+        else:
+            civ_str = f"Transport {civ_status_local}"
+        elev_str = f"{h['elev_m']}m" if h.get("elev_m") is not None else "N/A"
+        slope_str = f"{h['slope_deg']}deg" if h.get("slope_deg") is not None else "N/A"
+        tpi_str = f"{h['tpi_m']}m" if h.get("tpi_m") is not None else "N/A"
+        s2_str = "S2-2021: CORROBORATED" if s2_b else "S2-2021: UNAVAILABLE"
+        sas_str = f" | SAS {h['sector_anomaly_score']}" if "sector_anomaly_score" in h else ""
         cap = (
-            f"#{idx+1} [{h['detector']}] {h['sector']} | Score {h['score']}{rz_str} | "
+            f"#{idx+1} [{h['detector']}] {h['sector']} | Score {h['score']}{sas_str} | "
             f"{h['lat']:.5f}, {h['lng']:.5f} | ~{h['diam_m']}m | "
-            f"Elev {h['elev_m']}m | Slope {h['slope_deg']}deg | TPI {h['tpi_m']}m | {civ_str} | S2-Verified"
+            f"Elev {elev_str} | Slope {slope_str} | TPI {tpi_str} | {civ_str} | {s2_str}"
         )
         draw.text((8, y_off + ph + 6), cap, fill=(215, 228, 245))
 
@@ -553,14 +598,14 @@ def run_sweep_v5(shard_id=0, total_shards=1, out_dir="/tmp/terra_v5/out", worker
 
     # Channel 5: Sector-Relative OOD Rarity Ranking
     ood_hits = score_sector_ood(tile_records)
-    ood_map = {r["key"]: r.get("rarity_z", 0.0) for r in tile_records}
+    ood_map = {r["key"]: r.get("sector_anomaly_score", 0.0) for r in tile_records}
 
     # Combine classic CV hits (per-sector top-1) + top pure OOD hits
     best_cv = {}
     for r in tile_records:
         h = r["hit"]
         if h is not None:
-            h["rarity_z"] = ood_map.get(r["key"], 0.0)
+            h["sector_anomaly_score"] = ood_map.get(r["key"], 0.0)
             if h["sector"] not in best_cv or h["score"] > best_cv[h["sector"]]["score"]:
                 best_cv[h["sector"]] = h
 
@@ -604,7 +649,7 @@ def run_sweep_v5(shard_id=0, total_shards=1, out_dir="/tmp/terra_v5/out", worker
         "optical_tiles_valid": len(opt_cache),
         "dem_tiles_valid": len(dem_cache),
         "civ_mask_tiles_valid": len(civ_cache),
-        "sentinel2_tiles_verified": len(s2_cache),
+        "sentinel2_tiles_available": len(s2_cache),
         "elapsed_sec": round(t_total, 2),
         "aux_sec": round(t_aux, 2),
         "optical_sec": round(t_opt, 2),
@@ -622,7 +667,7 @@ def run_sweep_v5(shard_id=0, total_shards=1, out_dir="/tmp/terra_v5/out", worker
     for label, group in [("Cave", cave_hits), ("Arch", arch_hits), ("OOD-Rarity", top_ood)]:
         print(f"Top {label} Hits ({len(group)}):")
         for h in group:
-            print(" ", h["sector"], h["detector"], h["score"], f"ood={h.get('rarity_z',0)}", h["lat"], h["lng"], f"~{h['diam_m']}m", f"elev={h['elev_m']}m", f"slope={h['slope_deg']}deg", f"tpi={h['tpi_m']}m")
+            print(" ", h["sector"], h["detector"], h["score"], f"sas={h.get('sector_anomaly_score',0)}", h["lat"], h["lng"], f"~{h['diam_m']}m", f"elev={h['elev_m']}m", f"slope={h['slope_deg']}deg", f"tpi={h['tpi_m']}m")
 
 
 if __name__ == "__main__":
@@ -633,3 +678,9 @@ if __name__ == "__main__":
     ap.add_argument("--workers", type=int, default=48)
     args = ap.parse_args()
     run_sweep_v5(args.shard, args.total_shards, args.out_dir, args.workers)
+
+
+def render_candidate_sheet(hit, opt_cache, dem_cache, civ_cache, s2_cache, out_path):
+    """Render ONE candidate-specific 5-panel forensic image (never shared with other candidates)."""
+    title = f"TERRA INCOGNITA — CANDIDATE {hit.get('candidate_id', hit.get('sector'))} ({hit.get('detector')})"
+    return render_5panel_sheet([hit], opt_cache, dem_cache, civ_cache, s2_cache, out_path, title)
