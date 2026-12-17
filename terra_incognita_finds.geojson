@@ -2305,6 +2305,30 @@
         "scale": "4–5 circular basalt rings (~7–9 m each) · 291.4 m ASL · 3.5° · >5.0 km wild · z=18",
         "notes": "v9.5 discovery (DTOA-35 CAND-07, Northern Danakil–Eritrea): Cluster of 4–5 distinct circular dry-stone ring enclosures (~7–9 m across each, dark raised basalt rims enclosing flat interiors) on weathered basalt terrace (291.4 m ASL, slope 3.5°, TPI +1.49 m, Wild >5.0 km, 77.2 km from TI-B41B-001; z=18 verified). [raw score 208.48, v9.5 score 142.19]"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          40.411883,
+          25.626906
+        ]
+      },
+      "properties": {
+        "id": "TI-B71F-001",
+        "batch": "B71F",
+        "grade": "A-",
+        "gradeRank": 3,
+        "category": "Prehistoric Archaeology",
+        "name": "Harrat Khaybar East Pendant Cairn Alignment",
+        "region": "Harrat Khaybar Core / Khaybar Far East Rim, Saudi Arabia",
+        "status": "Z=17 VERIFIED PENDANT CAIRN ALIGNMENT",
+        "zoom": 17,
+        "cvScore": 164.3,
+        "scale": "3-feature N–S alignment (~298 m span): N cairn ~137 m tail, S cairn ~42 m tail, central saddle ring · 1,155.6 m ASL · 5.8° · >5.0 km wild · z=17",
+        "notes": "v9.5 discovery (HK71-K08 CAND-14, Harrat Khaybar Core / Khaybar Far East Rim): 3-feature Arabian funerary pendant cairn alignment on basalt ridges flanking a sandy saddle (~298 m total N–S span). Sub-features: North Pendant Cairn (25.628246, 40.411985, ~137 m straight basalt tail extending south), South Pendant Cairn (25.625566, 40.411781, ~42 m basalt tail extending northeast), and Central Saddle Ring Cairn (25.626949, 40.411620). 1,155.6 m ASL, slope 5.8°, TPI -3.71 m, Wild >5.0 km. Crisp in optical z=17 (1.08 m/px); downgraded from A to A- solely because ArcGIS z=18 returns placeholder tiles there. [raw score 164.3, v9.5 score 114.34]"
+      }
     }
   ]
 }

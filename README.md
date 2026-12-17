@@ -1,13 +1,19 @@
-# Terra Incognita (v12.8) — Multi-Sensor Global Anomaly & Archaeological Discovery Portal
+# Terra Incognita (v12.9) — Multi-Sensor Global Anomaly & Archaeological Discovery Portal
 
 **Live Portal:** https://mjsechrest2.github.io/terra-incognita/
 
 Terra Incognita is an autonomous 6-channel orbital forensic discovery engine and interactive WebGIS/3D terrain portal scanning uncharted arid, volcanic, karst, and high-altitude frontier sectors worldwide.
 
-## Cumulative Audit Totals (v12.8 — Batches 1–70)
-- **Global Coverage:** **4,580** frontier sectors | **346,663** fused multi-sensor tiles (`223,120` ArcGIS World_Imagery optical `z=16–17` + `38,454` AWS Terrarium DEM `z=14` + `81,657` ArcGIS World_Transportation CivMask `z=14` + `3,432` ESA Sentinel-2 Cloudless `z=13`; plus `+810` separate `z=18` verification checks in Mega-Batch 70)
-- **Graded Registry:** **2,580** visually audited candidates -> **95 active graded finds** (`62` Top Showcase `A+`–`A-`: `10` A+, `16` A, `36` A-; `33` Secondary `B+`–`B-`: `24` B+, `7` B, `2` B-) + **1 Calibration Control (`D`)** + **2,481 documented rejections** (**96.2% cumulative rigor**)
-- **GeoJSON / KML Archive (`terra_incognita_finds.{geojson,kml}`):** **96 records** (`95` active graded finds: `10` A+, `16` A, `36` A-, `24` B+, `7` B, `2` B- + `1` Calibration Control `D`).
+## Cumulative Audit Totals (v12.9 — Batches 1–71)
+- **Global Coverage:** **4,820** frontier sectors | **366,665** fused multi-sensor tiles (`234,872` ArcGIS World_Imagery optical `z=16–17` + `40,614` AWS Terrarium DEM `z=14` + `87,657` ArcGIS World_Transportation CivMask `z=14` + `3,522` ESA Sentinel-2 Cloudless `z=13`; plus `+810` separate `z=18` verification checks in Mega-Batch 71, `170/240` sectors `z=18`-verified)
+- **Graded Registry:** **2,670** visually audited candidates -> **96 active graded finds** (`63` Top Showcase `A+`–`A-`: `10` A+, `16` A, `37` A-; `33` Secondary `B+`–`B-`: `24` B+, `7` B, `2` B-) + **1 Calibration Control (`D`)** + **2,570 documented rejections** (**96.3% cumulative rigor**)
+- **GeoJSON / KML Archive (`terra_incognita_finds.{geojson,kml}`):** **97 records** (`96` active graded finds: `10` A+, `16` A, `37` A-, `24` B+, `7` B, `2` B- + `1` Calibration Control `D`).
+
+## Mega-Batch 71 Summary (71A–71F — 1 Retained Find)
+- **240 sectors** (`170/240` `z=18`-verified), **20,002 core fused tiles** (`11,752` opt incl. `8` cloud-gated in 71C + `2,160` DEM + `6,000` CivMask + `90` S2) + **810 separate `z=18` verification checks**.
+- **v9.5 Detector Filtering:** `108,336` `canopy_exg` & `28,563` `track_anisotropy` gated across 71A–71F (`7,329` `qaa_silt_gated`: `2,281` in 71D + `3,089` in 71E + `1,959` in 71F).
+- **Audit Outcome:** **90 audited → 1 retained, 89 rejected (98.9% batch rigor)**:
+  - **`TI-B71F-001` (`A-`, Top Showcase):** `25.626906, 40.411883` — Sector `HK71-K08` (`CAND-14`), Harrat Khaybar Core / Khaybar Far East Rim. 3-feature Arabian funerary pendant cairn alignment on basalt ridges flanking a sandy saddle (~298 m total N–S span): North Pendant Cairn (`25.628246, 40.411985`, ~137 m straight basalt tail extending south), South Pendant Cairn (`25.625566, 40.411781`, ~42 m basalt tail extending northeast), Central Saddle Ring Cairn (`25.626949, 40.411620`; `1,155.6 m` ASL, `slope 5.8°`, `TPI -3.71 m`, `Wild >5.0 km`). Crisp in optical `z=17` (`1.08 m/px`); downgraded from `A` to `A-` solely because ArcGIS `z=18` returns placeholder tiles there.
 
 ## Mega-Batch 70 Summary (70A–70F — 4 Retained Finds)
 - **240 sectors**, **20,009 fused tiles** (`11,759` opt incl. `1` cloud-gated in 70A + `2,160` DEM + `6,000` CivMask + `90` S2) + **810 separate `z=18` verification checks**.
