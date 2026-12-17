@@ -1,0 +1,193 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://mjsechrest2.github.io/terra-incognita/data/registry.schema.json",
+  "title": "Terra Incognita Canonical Candidate Record",
+  "description": "Authoritative research-grade schema for orbital archaeological and geological anomaly candidates.",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "generated_at",
+    "source_commit",
+    "records"
+  ],
+  "properties": {
+    "schema_version": { "type": "string" },
+    "registry_version": { "type": "string" },
+    "generated_at": { "type": "string" },
+    "source_commit": { "type": "string" },
+    "records": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/CandidateRecord" }
+    }
+  },
+  "$defs": {
+    "CandidateRecord": {
+      "type": "object",
+      "additionalProperties": true,
+      "required": [
+        "id",
+        "batch_id",
+        "coordinates",
+        "geometry",
+        "region",
+        "country",
+        "observed_morphology",
+        "interpretation_hypothesis",
+        "alternative_explanations",
+        "category",
+        "detection_algorithm",
+        "algorithm_version",
+        "raw_detector_score",
+        "score_scale",
+        "priority_grade",
+        "verification_status",
+        "sensor_evidence",
+        "image_refs",
+        "terrain",
+        "road_proximity",
+        "source_imagery",
+        "acquisition_dates",
+        "citations",
+        "reviewer",
+        "prior_art_review",
+        "location_sensitivity",
+        "notes",
+        "data_quality_flags",
+        "last_modified"
+      ],
+      "properties": {
+        "id": { "type": "string", "pattern": "^TI-[A-Z0-9]+-(?:[0-9]+|CTRL[0-9]*)$" },
+        "batch_id": { "type": "string", "minLength": 1 },
+        "name": { "type": "string" },
+        "coordinates": {
+          "type": "object",
+          "required": ["lon", "lat", "crs"],
+          "properties": {
+            "lon": { "type": "number", "minimum": -180, "maximum": 180 },
+            "lat": { "type": "number", "minimum": -90, "maximum": 90 },
+            "crs": { "type": "string", "const": "EPSG:4326" }
+          }
+        },
+        "geometry": {
+          "type": "object",
+          "required": ["type", "coordinates"],
+          "properties": {
+            "type": { "enum": ["Point", "Polygon", "MultiPolygon"] },
+            "coordinates": { "type": "array" }
+          }
+        },
+        "region": { "type": "string", "minLength": 1 },
+        "country": { "type": ["string", "null"] },
+        "observed_morphology": { "type": "string" },
+        "interpretation_hypothesis": { "type": "string" },
+        "alternative_explanations": {
+          "type": "array",
+          "items": { "type": "string" }
+        },
+        "category": { "type": "string", "minLength": 1 },
+        "detection_algorithm": { "type": "string" },
+        "algorithm_version": { "type": "string" },
+        "raw_detector_score": { "type": ["number", "null"] },
+        "score_scale": { "type": "string" },
+        "priority_grade": { "enum": ["A+", "A", "A-", "B+", "B", "B-", "C", "D"] },
+        "grade_rank": { "type": "integer", "minimum": 1, "maximum": 8 },
+        "verification_status": {
+          "enum": [
+            "MACHINE_DETECTED",
+            "AUTOMATED_REVIEWED",
+            "HUMAN_REVIEW_PENDING",
+            "HUMAN_REVIEWED",
+            "INDEPENDENTLY_REVIEWED",
+            "FIELD_VERIFIED",
+            "DATED_OR_CHARACTERIZED",
+            "REJECTED",
+            "INCONCLUSIVE",
+            "NEGATIVE_CONTROL"
+          ]
+        },
+        "sensor_evidence": {
+          "type": "object",
+          "required": ["optical", "dem", "transportation_mask", "sentinel2"],
+          "properties": {
+            "optical": { "type": "string" },
+            "dem": { "type": "string" },
+            "transportation_mask": { "type": "string" },
+            "sentinel2": { "type": "string" }
+          }
+        },
+        "image_refs": {
+          "type": "array",
+          "items": { "type": "string" }
+        },
+        "terrain": {
+          "type": "object",
+          "required": ["elevation_m", "slope_deg", "tpi_m", "status"],
+          "properties": {
+            "elevation_m": { "type": ["number", "null"] },
+            "slope_deg": { "type": ["number", "null"] },
+            "tpi_m": { "type": ["number", "null"] },
+            "status": { "enum": ["AVAILABLE", "UNAVAILABLE"] }
+          }
+        },
+        "road_proximity": {
+          "type": "object",
+          "required": ["status", "distance_m"],
+          "properties": {
+            "status": {
+              "enum": [
+                "MEASURED_DISTANCE",
+                "NO_MAPPED_FEATURES",
+                "TILE_UNAVAILABLE",
+                "TILE_INVALID",
+                "UNKNOWN"
+              ]
+            },
+            "distance_m": { "type": ["number", "null"] }
+          }
+        },
+        "source_imagery": { "type": "string" },
+        "acquisition_dates": {
+          "type": "object",
+          "required": ["optical", "dem", "sentinel2"],
+          "properties": {
+            "optical": { "type": ["string", "null"] },
+            "dem": { "type": ["string", "null"] },
+            "sentinel2": { "type": ["string", "null"] }
+          }
+        },
+        "citations": {
+          "type": "array",
+          "items": { "type": "string" }
+        },
+        "reviewer": {
+          "type": "object",
+          "required": ["identity", "review_date", "review_type"],
+          "properties": {
+            "identity": { "type": ["string", "null"] },
+            "review_date": { "type": ["string", "null"] },
+            "review_type": { "type": "string" }
+          }
+        },
+        "prior_art_review": {
+          "type": "object",
+          "required": ["status", "databases_consulted", "search_date", "conclusion"],
+          "properties": {
+            "status": { "enum": ["NOT_PERFORMED", "IN_PROGRESS", "COMPLETED", "UNVERIFIED_HISTORICAL"] },
+            "databases_consulted": { "type": "array", "items": { "type": "string" } },
+            "search_date": { "type": ["string", "null"] },
+            "conclusion": { "type": ["string", "null"] }
+          }
+        },
+        "location_sensitivity": {
+          "enum": ["STANDARD_PUBLIC", "PUBLIC_GENERALIZED", "RESTRICTED_PRECISE", "EMBARGOED"]
+        },
+        "notes": { "type": "string" },
+        "data_quality_flags": {
+          "type": "array",
+          "items": { "type": "string" }
+        },
+        "last_modified": { "type": "string" }
+      }
+    }
+  }
+}

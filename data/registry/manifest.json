@@ -1,0 +1,17 @@
+{
+  "registry_version": "v12.21-canonical-1",
+  "schema_version": "2.0.0",
+  "generated_at": "2026-12-17T18:48:14Z",
+  "source_commit": "a1d9bf2bbdbb78bab11c6492474b99fa42ce6ca6",
+  "record_count": 198,
+  "checksums_sha256": {
+    "data/registry/registry.json": "6a11fd606ee93de957783675b3475bb3241e26920cc13e3a8e5f5a00545e52d7",
+    "terra_incognita_finds.geojson": "6aa822a621dd83faf43e47e4f7002483fb154f909738c7a8877e24bd0f2f24e9",
+    "terra_incognita_finds.kml": "1b36bfaba443663aadfdd2187e01d54eb9a63195522f3dd8c82a4bb1f869338e",
+    "docs/data/registry.json": "6a11fd606ee93de957783675b3475bb3241e26920cc13e3a8e5f5a00545e52d7",
+    "docs/data/registry.geojson": "6aa822a621dd83faf43e47e4f7002483fb154f909738c7a8877e24bd0f2f24e9",
+    "docs/data/registry.kml": "1b36bfaba443663aadfdd2187e01d54eb9a63195522f3dd8c82a4bb1f869338e",
+    "docs/data/registry.csv": "1403a113d110207e822ae99dcc7840df49b8d6c1a38b14f953e9ee866fa1142f",
+    "docs/data/stats.json": "547222de1e7b5275b9bdc2e39d4ea842377e02906388302ace56e6efa40c894a"
+  }
+}
