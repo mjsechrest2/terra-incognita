@@ -3829,6 +3829,122 @@
         "img": "img/finds/TI-B78B-001.jpg",
         "source": "ArcGIS World_Imagery z=17"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          40.172389,
+          25.262987
+        ]
+      },
+      "properties": {
+        "id": "TI-B79A-001",
+        "batch": "B79A",
+        "grade": "A",
+        "gradeRank": 2,
+        "category": "Dry-Stone Enclosure / Cairn Ring Complex",
+        "name": "Harrat Khaybar Qa'-Margin Multi-Ring Cluster",
+        "region": "Central Saudi Arabia / Harrat Khaybar South–East Margin (24.60°N–25.40°N, 40.00°E–41.20°E)",
+        "lat": 25.262987,
+        "lon": 40.172389,
+        "status": "Z=17 VERIFIED FIND",
+        "zoom": 17,
+        "cvScore": 90.16,
+        "scale": "Multi-ring basalt enclosure cluster (z=17)",
+        "summary": "",
+        "notes": "Cluster of 3–4 crisp contiguous dark-basalt dry-stone rings (~13–19 m diameter) built along the northern lip of a boomerang-shaped pale silt pan (qa'), paired with an opposing circular stone enclosure (~21–26 m diameter) on the southern rim. Textbook Harrat Khaybar pastoralist/funerary architecture; zero modern structures.",
+        "img": "img/finds/TI-B79A-001.jpg",
+        "source": "ArcGIS World_Imagery z=17"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          40.104057,
+          24.613166
+        ]
+      },
+      "properties": {
+        "id": "TI-B79A-002",
+        "batch": "B79A",
+        "grade": "B+",
+        "gradeRank": 4,
+        "category": "Circular Ring Cairn / Funerary Tomb",
+        "name": "South-East Basalt Ridge Bullseye Cairn",
+        "region": "Central Saudi Arabia / Harrat Khaybar South–East Margin (24.60°N–25.40°N, 40.00°E–41.20°E)",
+        "lat": 24.613166,
+        "lon": 40.104057,
+        "status": "Z=17 VERIFIED FIND",
+        "zoom": 17,
+        "cvScore": 84.22,
+        "scale": "Isolated circular bullseye ring cairn (z=17)",
+        "summary": "",
+        "notes": "Isolated, symmetrical circular stone ring/bullseye cairn (~17–19 m diameter) with a pale rim and recessed dark core perched atop a rugged basaltic ridge crest with zero vehicle tracks. Strong Bronze Age ring-tomb candidate; retained conservatively as B+ pending higher-resolution imagery.",
+        "img": "img/finds/TI-B79A-002.jpg",
+        "source": "ArcGIS World_Imagery z=17"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.82396,
+          24.38392
+        ]
+      },
+      "properties": {
+        "id": "TI-B79B-001",
+        "batch": "B79B",
+        "grade": "B",
+        "gradeRank": 5,
+        "category": "Cairn Alignment",
+        "name": "Harrat Rahat NE Terrace Cairn Alignment",
+        "region": "Central Saudi Arabia / Harrat Rahat North–East Margin (23.40°N–24.60°N, 39.80°E–41.00°E)",
+        "lat": 24.38392,
+        "lon": 39.82396,
+        "status": "Z=17 VERIFIED FIND",
+        "zoom": 17,
+        "cvScore": 64.71,
+        "scale": "350 m cairn/mound alignment (z=17)",
+        "summary": "",
+        "notes": "Curving alignment of 20+ evenly spaced pale stone cairn/mound features spanning ~350 m ESE–WNW along a gravel terrace east of the dark Harrat Rahat basalt escarpment. Retained conservatively at Grade B pending higher-resolution verification to rule out buried pipeline markers or ephemeral survey stations.",
+        "img": "img/finds/TI-B79B-001.jpg",
+        "source": "ArcGIS World_Imagery z=17"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.218399,
+          27.592892
+        ]
+      },
+      "properties": {
+        "id": "TI-B79C-001",
+        "batch": "B79C",
+        "grade": "B+",
+        "gradeRank": 4,
+        "category": "Dry-Stone Ring Tomb / Enclosure Cluster",
+        "name": "Harrat 'Uwayrid East Margin Ring-Tomb Cluster",
+        "region": "Northwestern Saudi Arabia / Harrat 'Uwayrid East Margin (26.80°N–28.00°N, 37.60°E–38.80°E)",
+        "lat": 27.592892,
+        "lon": 38.218399,
+        "status": "Z=17 VERIFIED FIND",
+        "zoom": 17,
+        "cvScore": 82.12,
+        "scale": "Basalt bench ring-tomb cluster (z=17)",
+        "summary": "",
+        "notes": "Cluster of 5–6 weathered circular/oval dry-stone ring enclosures and cairn-tombs (including a concentric double-ring feature) perched along a dark basalt bench margin, with additional conjoined circular stone features on the lower-right basalt plateau edge.",
+        "img": "img/finds/TI-B79C-001.jpg",
+        "source": "ArcGIS World_Imagery z=17"
+      }
     }
   ]
 }

@@ -777,5 +777,25 @@
     <description>Keyhole / Pendant Tomb Cluster | Central Saudi Arabia / Harrat Khaybar–Ithnayn Volcanic Margin (25.40°N–26.60°N, 39.70°E–40.90°E) | Textbook Neolithic/Bronze Age dry-stone funerary alignment on a basalt margin terrace above a wadi channel: two parallel concentric-ring keyhole pendant tombs with straight NW–SE stone tails, a third flanking pendant tomb to the east, adjacent dumbbell/cairn tombs, and satellite ringed cairns. Graded A (strict) due to minor modern rectangular enclosures/tracks uphill in the wider sector.</description>
     <Point><coordinates>40.374722,25.662788,0</coordinates></Point>
   </Placemark>
+  <Placemark>
+    <name>TI-B79A-001 [A] — Harrat Khaybar Qa'-Margin Multi-Ring Cluster</name>
+    <description>Dry-Stone Enclosure / Cairn Ring Complex | Central Saudi Arabia / Harrat Khaybar South–East Margin (24.60°N–25.40°N, 40.00°E–41.20°E) | Cluster of 3–4 crisp contiguous dark-basalt dry-stone rings (~13–19 m diameter) built along the northern lip of a boomerang-shaped pale silt pan (qa'), paired with an opposing circular stone enclosure (~21–26 m diameter) on the southern rim. Textbook Harrat Khaybar pastoralist/funerary architecture; zero modern structures.</description>
+    <Point><coordinates>40.172389,25.262987,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>TI-B79A-002 [B+] — South-East Basalt Ridge Bullseye Cairn</name>
+    <description>Circular Ring Cairn / Funerary Tomb | Central Saudi Arabia / Harrat Khaybar South–East Margin (24.60°N–25.40°N, 40.00°E–41.20°E) | Isolated, symmetrical circular stone ring/bullseye cairn (~17–19 m diameter) with a pale rim and recessed dark core perched atop a rugged basaltic ridge crest with zero vehicle tracks. Strong Bronze Age ring-tomb candidate; retained conservatively as B+ pending higher-resolution imagery.</description>
+    <Point><coordinates>40.104057,24.613166,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>TI-B79B-001 [B] — Harrat Rahat NE Terrace Cairn Alignment</name>
+    <description>Cairn Alignment | Central Saudi Arabia / Harrat Rahat North–East Margin (23.40°N–24.60°N, 39.80°E–41.00°E) | Curving alignment of 20+ evenly spaced pale stone cairn/mound features spanning ~350 m ESE–WNW along a gravel terrace east of the dark Harrat Rahat basalt escarpment. Retained conservatively at Grade B pending higher-resolution verification to rule out buried pipeline markers or ephemeral survey stations.</description>
+    <Point><coordinates>39.82396,24.38392,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>TI-B79C-001 [B+] — Harrat 'Uwayrid East Margin Ring-Tomb Cluster</name>
+    <description>Dry-Stone Ring Tomb / Enclosure Cluster | Northwestern Saudi Arabia / Harrat 'Uwayrid East Margin (26.80°N–28.00°N, 37.60°E–38.80°E) | Cluster of 5–6 weathered circular/oval dry-stone ring enclosures and cairn-tombs (including a concentric double-ring feature) perched along a dark basalt bench margin, with additional conjoined circular stone features on the lower-right basalt plateau edge.</description>
+    <Point><coordinates>38.218399,27.592892,0</coordinates></Point>
+  </Placemark>
 </Document>
 </kml>
