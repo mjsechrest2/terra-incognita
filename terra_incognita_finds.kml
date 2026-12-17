@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <kml xmlns="http://www.opengis.net/kml/2.2">
   <Document>
-    <name>Terra Incognita v12.23 — 218 Active Graded Finds + 1 Control (219 Total)</name>
+    <name>Terra Incognita v12.24 — 229 Active Graded Finds + 1 Control (230 Total)</name>
     <Placemark>
       <name>[A+] TI-B14A-001 — Burqu NW Qa&#x27;a Shoreline Multi-Cellular Basalt Jellyfish &amp; Enclosure Complex</name>
       <description><![CDATA[<b>Category:</b> Prehistoric Archaeology<br/><b>Region:</b> Black Desert (Harrat al-Sham), Jordan<br/><b>Scale:</b> ~350 m complex (twin ~45–60 m jellyfish rings) · 660 m ASL · 2.6° · &gt;10 km wild · S2<br/><b>Notes:</b> v7.2 S2-guided Basalt-Ring hit verified at z=17 and z=18 (0.50 m/px) &amp; ESA Sentinel-2 persistent: Dense ~350 m shoreline complex along a dark basalt promontory overlooking a pale qa&#x27;a mudflat with twin textbook petal-ringed (&#x27;jellyfish&#x27;) cellular enclosures (~45–60 m), crescentic rooms, and rectilinear compounds. Zero web/APAAME/EAMENA hits.]]></description>
@@ -1117,6 +1117,72 @@ Observed morphology only: mid-right basalt ridge immediately west of an elongate
     <description>Grade: B- | Region: Northern Saudi Arabia / Harrat al-Harrah North (Turaif–Al-Qurayyat) | ~1040 m x 1040 m (z=17, 4x4 mosaic)
 Observed morphology only: lower-right corner along the western edge of a north-south wadi bend reveals a compact cluster of ~7–9 interconnected rounded stone-walled cells (~60–80 m across) with dark walls contrasting against lighter infill. Graded conservatively due to edge framing and a faint narrow linear track traversing the frame northwest to southeast.</description>
     <Point><coordinates>38.062134,31.732839,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>[A] TI-B85A-001 — Harrat al-Harrah Multi-Chamber Compound Cluster</name>
+    <description>Grade: A | Region: NW Saudi Arabia / Harrat al-Harrah South &amp; Central | ~1040 m x 1040 m (z=17, 4x4 mosaic)
+Upper-central portion of the mosaic displays a clear sub-circular enclosure with internal dark stone-wall subdivisions, a paired figure-8 cellular structure to its northwest, and a crisp circular ring enclosure directly north. High basalt-on-silt wall contrast with no modern infrastructure visible inside the cluster. Morphology only; no field verification or absolute dating claimed.</description>
+    <Point><coordinates>38.7117,31.089398,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>[A-] TI-B85A-002 — Harrat al-Harrah West-Rim Cellular Honeycomb Complex</name>
+    <description>Grade: A- | Region: NW Saudi Arabia / Harrat al-Harrah South &amp; Central | ~1040 m x 1040 m (z=17, 4x4 mosaic)
+Western edge of the mosaic preserves a dense cluster of interlocking sub-circular and polygonal stone-walled cells with a secondary scatter of small ring features extending toward the central basalt spur and eastern pale basin margin. No modern structures intrude on the walled cluster. Morphology only; no field verification or absolute dating claimed.</description>
+    <Point><coordinates>38.741913,31.096454,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>[B+] TI-B85A-003 — Harrat al-Harrah Wadi-Flank Enclosure Trio</name>
+    <description>Grade: B+ | Region: NW Saudi Arabia / Harrat al-Harrah South &amp; Central | ~1040 m x 1040 m (z=17, 4x4 mosaic)
+Mid-eastern basalt ridge contains a sub-oval divided enclosure west of the drainage channel and two circular/D-shaped stone-walled enclosures east of the channel, plus smaller faint stone rings upslope. No modern roads or compounds visible in the mosaic. Morphology only; no field verification or absolute dating claimed.</description>
+    <Point><coordinates>38.662262,31.07058,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>[A] TI-B85B-001 — Al-Azraq East Qa'a-Margin Multi-Cell Honeycomb Compound &amp; Ring Pair</name>
+    <description>Grade: A | Region: Eastern Jordan / Wadi al-Sirhan–Al-Azraq East Basalt Fringe | ~1040 m x 1040 m (z=17, 4x4 mosaic)
+High-contrast dry-stone cellular morphology anchored on a clean qa'a/basalt contact with no modern buildings or roads visible inside the frame. Morphology only; no field verification or absolute dating claimed.</description>
+    <Point><coordinates>37.460632,31.989442,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>[A-] TI-B85B-002 — Safawi SE Basalt Spoked Wheel Monument &amp; Margin Enclosure</name>
+    <description>Grade: A- | Region: Eastern Jordan / Wadi al-Sirhan–Al-Azraq East Basalt Fringe | ~1040 m x 1040 m (z=17, 4x4 mosaic)
+Crisp spoked wheel plan typical of Harrat al-Sham stone monuments; a faint unimproved desert track passes adjacent to the rim on the NW-SE axis. Morphology only; no field verification or absolute dating claimed.</description>
+    <Point><coordinates>37.63092,31.926524,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>[A-] TI-B85B-003 — NE Azraq Basalt Terrace Cellular Ring Cluster &amp; Wadi-Bank Enclosures</name>
+    <description>Grade: A- | Region: Eastern Jordan / Wadi al-Sirhan–Al-Azraq East Basalt Fringe | ~1040 m x 1040 m (z=17, 4x4 mosaic)
+Clear dry-stone wall relief and closed polygonal/circular cells set into arid basalt slopes without modern infrastructure. Morphology only; no field verification or absolute dating claimed.</description>
+    <Point><coordinates>37.570496,32.087229,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>[A-] TI-B85B-004 — North-Central Basalt Knoll Dual Cellular Compounds &amp; Ring Cairn Pair</name>
+    <description>Grade: A- | Region: Eastern Jordan / Wadi al-Sirhan–Al-Azraq East Basalt Fringe | ~1040 m x 1040 m (z=17, 4x4 mosaic)
+Well-defined pale silt infill inside dark basalt perimeter walls contrasting cleanly against surrounding dark volcanic cobble surfaces; free of modern structures. Morphology only; no field verification or absolute dating claimed.</description>
+    <Point><coordinates>37.260132,32.089556,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>[B+] TI-B85B-005 — East Azraq Basalt Slab Linked Cellular Enclosure Chain</name>
+    <description>Grade: B+ | Region: Eastern Jordan / Wadi al-Sirhan–Al-Azraq East Basalt Fringe | ~1040 m x 1040 m (z=17, 4x4 mosaic)
+Moderate-to-crisp dry-stone enclosure clustering adjacent to pale qa'a corridors; graded conservatively as B+ due to smaller overall cell scale and faint desert tracks crossing the eastern silt pan. Morphology only; no field verification or absolute dating claimed.</description>
+    <Point><coordinates>37.567749,31.938178,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>[B] TI-B85B-006 — West Azraq Fringe Quartet of Cellular Honeycomb Basalt Compounds</name>
+    <description>Grade: B | Region: Eastern Jordan / Wadi al-Sirhan–Al-Azraq East Basalt Fringe | ~1040 m x 1040 m (z=17, 4x4 mosaic)
+Western and southern honeycomb clusters retain clear prehistoric-style dry-stone morphology; graded conservatively as B due to modern linear utility/track lines and a walled modern compound intruding on the far eastern margin of the tile. Morphology only; no field verification or absolute dating claimed.</description>
+    <Point><coordinates>36.730042,31.835566,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>[A] TI-B85C-001 — Harrat Khaybar North Clustered Bullseye Cairns</name>
+    <description>Grade: A | Region: NW Saudi Arabia / Harrat Khaybar North | ~1040 m x 1040 m (z=17, 4x4 mosaic)
+Multiple dark basalt circular mound rings surrounding bright central chambers visible across the northeast quadrant at z=17, with faint linear basalt clearances nearby. Visually clean with no modern roads, farms, or tire-track hubs in frame. Morphology only; no field verification or absolute dating claimed.</description>
+    <Point><coordinates>40.163269,26.268788,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>[A-] TI-B85C-002 — Harrat Khaybar North Trio Ring Cairns</name>
+    <description>Grade: A- | Region: NW Saudi Arabia / Harrat Khaybar North | ~1040 m x 1040 m (z=17, 4x4 mosaic)
+Three prominent concentric circular stone-mound structures cleanly resolved in the northeast quadrant (~40–55 m apparent diameter at z=17), accompanied by several smaller circular pale-edged anomalies to the west. Zero modern infrastructure visible in frame. Morphology only; no field verification or absolute dating claimed.</description>
+    <Point><coordinates>40.058899,26.256473,0</coordinates></Point>
   </Placemark>
 </Document>
 </kml>
