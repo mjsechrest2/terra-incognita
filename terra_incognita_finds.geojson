@@ -1,6 +1,6 @@
 {
   "type": "FeatureCollection",
-  "name": "Terra Incognita v12.28 — 309 Active Graded Finds + 1 Control (310 Total)",
+  "name": "Terra Incognita v12.29 — 330 Active Graded Finds + 1 Control (331 Total)",
   "features": [
     {
       "type": "Feature",
@@ -8322,6 +8322,615 @@
         "summary": "Clear cellular stone-walled enclosure cluster perched along the western margin of a broad pale wadi channel.",
         "notes": "Dark basalt cellular wall outlines are crisply preserved along the western edge of the frame beside a pale wadi floor; graded conservatively because the primary feature lies near the western mosaic margin and a thin dirt track follows the wadi flank. Morphology only; no field verification or absolute dating claimed.",
         "img": "img/finds/TI-B89B-011.jpg",
+        "source": "ArcGIS World_Imagery z=17"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.257246,
+          33.249697
+        ]
+      },
+      "properties": {
+        "id": "TI-B90A-001",
+        "batch": "B90A",
+        "grade": "A+",
+        "gradeRank": 1,
+        "category": "Cellular Honeycomb Compound",
+        "name": "Al-Safa Margin Twin Honeycomb Compounds",
+        "region": "SW Syria / Jabal al-Druze–Al-Safa West-South Flanks",
+        "lat": 33.249697,
+        "lon": 37.257246,
+        "status": "Z=17 VERIFIED FIND",
+        "zoom": 17,
+        "cvScore": 77.34,
+        "scale": "~180–220 m compound span",
+        "summary": "Pair of sharply defined, multi-chamber dry-stone cellular compounds built directly along the eastern basalt lobe margin bordering a pale silt flat.",
+        "notes": "Two adjacent tightly packed clusters of dark basalt-walled polygonal/sub-circular cells (~8–15 cells each) with crisp wall-to-silt contrast and zero modern road intrusion. Morphology only; no field verification or absolute dating claimed.",
+        "img": "img/finds/TI-B90A-001.jpg",
+        "source": "ArcGIS World_Imagery z=17"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.191113,
+          33.220945
+        ]
+      },
+      "properties": {
+        "id": "TI-B90A-002",
+        "batch": "B90A",
+        "grade": "A",
+        "gradeRank": 2,
+        "category": "Cellular Compound / Ring Enclosure",
+        "name": "Jabal al-Druze NE Flank Cellular Cluster & Outlier Ring",
+        "region": "SW Syria / Jabal al-Druze–Al-Safa West-South Flanks",
+        "lat": 33.220945,
+        "lon": 37.191113,
+        "status": "Z=17 VERIFIED FIND",
+        "zoom": 17,
+        "cvScore": 74.11,
+        "scale": "~110–140 m main cluster",
+        "summary": "Tightly aggregated cellular dry-stone compound of 6+ interlocked sub-rectangular and circular chambers, paired with an isolated circular ring enclosure ~180 m southeast.",
+        "notes": "Crisp high-contrast basalt wall signatures on bright pale substrate along the volcanic shelf edge. Minimal modern disturbance. Morphology only; no field verification or absolute dating claimed.",
+        "img": "img/finds/TI-B90A-002.jpg",
+        "source": "ArcGIS World_Imagery z=17"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.279819,
+          33.034149
+        ]
+      },
+      "properties": {
+        "id": "TI-B90A-003",
+        "batch": "B90A",
+        "grade": "A-",
+        "gradeRank": 3,
+        "category": "Cairn / Ring Chain Cluster",
+        "name": "Al-Safa South Arcuate Ring Chain",
+        "region": "SW Syria / Jabal al-Druze–Al-Safa West-South Flanks",
+        "lat": 33.034149,
+        "lon": 37.279819,
+        "status": "Z=17 VERIFIED FIND",
+        "zoom": 17,
+        "cvScore": 56.42,
+        "scale": "~90–120 m crescent chain",
+        "summary": "Distinct crescent arc of ~9–10 contiguous circular dry-stone cells nestled between dark basaltic rises, with a separate oval walled enclosure to the west-southwest.",
+        "notes": "Uniformly proportioned ring cells arranged in a deliberate curved necklace planform; clear separation from adjacent volcanic tumuli. Morphology only; no field verification or absolute dating claimed.",
+        "img": "img/finds/TI-B90A-003.jpg",
+        "source": "ArcGIS World_Imagery z=17"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.287362,
+          33.066163
+        ]
+      },
+      "properties": {
+        "id": "TI-B90A-004",
+        "batch": "B90A",
+        "grade": "A-",
+        "gradeRank": 3,
+        "category": "Dry-Stone Enclosures",
+        "name": "SE Al-Safa Basalt Shelf Ring Pair & Enclosures",
+        "region": "SW Syria / Jabal al-Druze–Al-Safa West-South Flanks",
+        "lat": 33.066163,
+        "lon": 37.287362,
+        "status": "Z=17 VERIFIED FIND",
+        "zoom": 17,
+        "cvScore": 58.08,
+        "scale": "~100–160 m dispersed scatter",
+        "summary": "Cluster of crisp circular and sub-circular dark basalt-rimmed enclosures resting on flat basaltic shelves adjacent to pale desert silt basins.",
+        "notes": "Multiple sharp, single- and double-walled ring features visible across the shelf (additional twin enclosures appear to the northwest and east within the parent mosaic). Morphology only; no field verification or absolute dating claimed.",
+        "img": "img/finds/TI-B90A-004.jpg",
+        "source": "ArcGIS World_Imagery z=17"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.229565,
+          33.188816
+        ]
+      },
+      "properties": {
+        "id": "TI-B90A-005",
+        "batch": "B90A",
+        "grade": "B+",
+        "gradeRank": 4,
+        "category": "Ring Hut Cluster",
+        "name": "East Flank Clustered Ring Huts",
+        "region": "SW Syria / Jabal al-Druze–Al-Safa West-South Flanks",
+        "lat": 33.188816,
+        "lon": 37.229565,
+        "status": "Z=17 VERIFIED FIND",
+        "zoom": 17,
+        "cvScore": 76.68,
+        "scale": "~60–90 m cluster",
+        "summary": "Compact cluster of 4–5 crisp circular dry-stone ring enclosures anchored on the rim of a dark basaltic shelf overlooking pale silt pockets.",
+        "notes": "Clear circular wall geometry contrasting against lighter interior fill; smaller dispersed stone arcs visible elsewhere in the mosaic. Morphology only; no field verification or absolute dating claimed.",
+        "img": "img/finds/TI-B90A-005.jpg",
+        "source": "ArcGIS World_Imagery z=17"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.251441,
+          33.28184
+        ]
+      },
+      "properties": {
+        "id": "TI-B90A-006",
+        "batch": "B90A",
+        "grade": "B+",
+        "gradeRank": 4,
+        "category": "Cellular Enclosure / Isolated Ring",
+        "name": "North Al-Safa Silt-Basin Cellular Node & Ring",
+        "region": "SW Syria / Jabal al-Druze–Al-Safa West-South Flanks",
+        "lat": 33.28184,
+        "lon": 37.251441,
+        "status": "Z=17 VERIFIED FIND",
+        "zoom": 17,
+        "cvScore": 77.46,
+        "scale": "~55–80 m node",
+        "summary": "Compact multi-cell basalt enclosure tucked against a northern lobe edge, paired with a crisp isolated circular stone ring seated inside the adjacent pale silt flat.",
+        "notes": "High local contrast along the silt-basalt boundary with well-defined circular wall outlines and no visible modern tracks. Morphology only; no field verification or absolute dating claimed.",
+        "img": "img/finds/TI-B90A-006.jpg",
+        "source": "ArcGIS World_Imagery z=17"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.94952,
+          32.26856
+        ]
+      },
+      "properties": {
+        "id": "TI-B90B-001",
+        "batch": "B90B",
+        "grade": "A+",
+        "gradeRank": 1,
+        "category": "Desert Kite Complex",
+        "name": "Twin Star-Head Basalt Desert Kite Complex (South Harra Margin)",
+        "region": "NE Jordan / Ruwayshid–Burqu–Syrian Border Basalt Margin",
+        "lat": 32.26856,
+        "lon": 37.94952,
+        "status": "Z=17 VERIFIED FIND",
+        "zoom": 17,
+        "cvScore": 51.64,
+        "scale": "~1040 m × 1040 m (z=17, 4×4 tiles)",
+        "summary": "Pair of crisp star-shaped dry-stone basalt desert kite enclosures in the lower-right half of the sector, including an ~180–220 m northern head with 8+ circular corner hide cells and long diverging guiding walls plus an ~160 m southern head with radial guiding walls extending southeast.",
+        "notes": "Linear modern embankment/track runs SW–NE north of the northern kite without disturbing either enclosure core. Morphology only; no field verification or absolute dating claimed.",
+        "img": "img/finds/TI-B90B-001.jpg",
+        "source": "ArcGIS World_Imagery z=17"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.94403,
+          32.45879
+        ]
+      },
+      "properties": {
+        "id": "TI-B90B-002",
+        "batch": "B90B",
+        "grade": "A",
+        "gradeRank": 2,
+        "category": "Cellular Honeycomb Compound",
+        "name": "Qa'a Margin Basalt Cellular Honeycomb Compound",
+        "region": "NE Jordan / Ruwayshid–Burqu–Syrian Border Basalt Margin",
+        "lat": 32.45879,
+        "lon": 37.94403,
+        "status": "Z=17 VERIFIED FIND",
+        "zoom": 17,
+        "cvScore": 49.16,
+        "scale": "~1040 m × 1040 m (z=17, 4×4 tiles)",
+        "summary": "Densely packed, well-defined cellular honeycomb compound (~100 m × 80 m) of interlocking dark basalt dry-stone chambers on a low basalt outcrop along the southwest qa'a margin, with secondary clustered rings and a sub-rectangular stone enclosure on the east-central headland.",
+        "notes": "No modern structures or paved roads within the mosaic; faint desert vehicle tracks cross the open silt plain to the north. Morphology only; no field verification or absolute dating claimed.",
+        "img": "img/finds/TI-B90B-002.jpg",
+        "source": "ArcGIS World_Imagery z=17"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.94678,
+          32.48428
+        ]
+      },
+      "properties": {
+        "id": "TI-B90B-003",
+        "batch": "B90B",
+        "grade": "A",
+        "gradeRank": 2,
+        "category": "Cellular Compound & Ring Cluster",
+        "name": "East Qa'a Headland Honeycomb Compound & Wheel Ring",
+        "region": "NE Jordan / Ruwayshid–Burqu–Syrian Border Basalt Margin",
+        "lat": 32.48428,
+        "lon": 37.94678,
+        "status": "Z=17 VERIFIED FIND",
+        "zoom": 17,
+        "cvScore": 51.58,
+        "scale": "~1040 m × 1040 m (z=17, 4×4 tiles)",
+        "summary": "Agglomerated honeycomb cluster of interlocking circular and polygonal dry-stone chambers on the southeast basalt headland, paired with a crisp wheel-like circular stone enclosure on the east-central ridge and smaller isolated stone rings along the north and west basalt margins.",
+        "notes": "Clear dry-stone morphology against high-contrast pale silt pockets with no modern agricultural or structural disturbance. Morphology only; no field verification or absolute dating claimed.",
+        "img": "img/finds/TI-B90B-003.jpg",
+        "source": "ArcGIS World_Imagery z=17"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.05389,
+          32.43098
+        ]
+      },
+      "properties": {
+        "id": "TI-B90B-004",
+        "batch": "B90B",
+        "grade": "A-",
+        "gradeRank": 3,
+        "category": "Cellular Compound & Wall Network",
+        "name": "North-Central Basalt Cellular Enclosure & Wall Network",
+        "region": "NE Jordan / Ruwayshid–Burqu–Syrian Border Basalt Margin",
+        "lat": 32.43098,
+        "lon": 38.05389,
+        "status": "Z=17 VERIFIED FIND",
+        "zoom": 17,
+        "cvScore": 50.3,
+        "scale": "~1040 m × 1040 m (z=17, 4×4 tiles)",
+        "summary": "Branching network of dry-stone basalt enclosure rings, connecting courtyard walls, and small peripheral corrals framing a pale silt drainage margin in the north-central sector, accompanied by a radial/wheel-like cellular cluster along the far eastern edge.",
+        "notes": "Strong basalt-on-silt wall definition across multiple discrete pockets; eastern edge cluster partially cropped at tile boundary. Morphology only; no field verification or absolute dating claimed.",
+        "img": "img/finds/TI-B90B-004.jpg",
+        "source": "ArcGIS World_Imagery z=17"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.94678,
+          32.52366
+        ]
+      },
+      "properties": {
+        "id": "TI-B90B-005",
+        "batch": "B90B",
+        "grade": "A-",
+        "gradeRank": 3,
+        "category": "Enclosure & Shelter Alignment",
+        "name": "Wadi-Margin Cellular Compound & Linear Enclosure Chain",
+        "region": "NE Jordan / Ruwayshid–Burqu–Syrian Border Basalt Margin",
+        "lat": 32.52366,
+        "lon": 37.94678,
+        "status": "Z=17 VERIFIED FIND",
+        "zoom": 17,
+        "cvScore": 66.14,
+        "scale": "~1040 m × 1040 m (z=17, 4×4 tiles)",
+        "summary": "Crisp north-central dry-stone cellular enclosure with an attached linear wall corridor, complemented by a northwest–southeast chain of small cleared rectangular and circular stone shelters along the basalt ridge and an eastern ridge cluster with an isolated stone ring.",
+        "notes": "High contrast between dark basalt rubble walls and pale qa'a silt; faint unpaved track traverses the eastern plain. Morphology only; no field verification or absolute dating claimed.",
+        "img": "img/finds/TI-B90B-005.jpg",
+        "source": "ArcGIS World_Imagery z=17"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.97974,
+          32.41938
+        ]
+      },
+      "properties": {
+        "id": "TI-B90B-006",
+        "batch": "B90B",
+        "grade": "B+",
+        "gradeRank": 4,
+        "category": "Circular Enclosure Cluster",
+        "name": "Twin-Ring & Corral Cluster at Basalt–Qa'a Margin",
+        "region": "NE Jordan / Ruwayshid–Burqu–Syrian Border Basalt Margin",
+        "lat": 32.41938,
+        "lon": 37.97974,
+        "status": "Z=17 VERIFIED FIND",
+        "zoom": 17,
+        "cvScore": 64.15,
+        "scale": "~1040 m × 1040 m (z=17, 4×4 tiles)",
+        "summary": "Compact cluster of crisp dry-stone circular enclosures (including a conjoined figure-eight twin ring and smaller flanking stone rings) positioned along the southern basalt–qa'a margin, without modern buildings or farms.",
+        "notes": "Smaller footprint located near the lower-center edge of the mosaic; crisp closed-ring dry-stone wall morphology. Morphology only; no field verification or absolute dating claimed.",
+        "img": "img/finds/TI-B90B-006.jpg",
+        "source": "ArcGIS World_Imagery z=17"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.920706,
+          31.964688
+        ]
+      },
+      "properties": {
+        "id": "TI-B90C-001",
+        "batch": "B90C",
+        "grade": "A+",
+        "gradeRank": 1,
+        "category": "Prehistoric Archaeology",
+        "name": "Wadi Confluence Mega-Cellular Basalt Honeycomb Complex",
+        "region": "E Jordan–NW Saudi / Al-Azraq East–Wadi Sirhan–Harrat al-Harrah North",
+        "lat": 31.964688,
+        "lon": 37.920706,
+        "status": "Z=17 VERIFIED FIND",
+        "zoom": 17,
+        "cvScore": 17.55,
+        "scale": "~750 m complex (60+ adjoining cells; ~70 m central ring enclosure)",
+        "summary": "Sprawling multi-cellular dry-stone honeycomb compound flanking both banks of a sinuous Harrat basalt wadi confluence, including a large central ring enclosure and clustered satellite cells.",
+        "notes": "Dense crisp dry-stone cellular morphology on dark basalt terrace; zero modern buildings or paved roads. Morphology only; no field verification or absolute dating claimed.",
+        "img": "img/finds/TI-B90C-001.jpg",
+        "source": "ArcGIS World_Imagery z=17"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.768829,
+          31.973298
+        ]
+      },
+      "properties": {
+        "id": "TI-B90C-002",
+        "batch": "B90C",
+        "grade": "A+",
+        "gradeRank": 1,
+        "category": "Prehistoric Archaeology",
+        "name": "Twin Linked Cellular Basalt Honeycomb Compounds",
+        "region": "E Jordan–NW Saudi / Al-Azraq East–Wadi Sirhan–Harrat al-Harrah North",
+        "lat": 31.973298,
+        "lon": 37.768829,
+        "status": "Z=17 VERIFIED FIND",
+        "zoom": 17,
+        "cvScore": 31.48,
+        "scale": "~240 m twin complex (~15–20 cells NW + ~10 cells SE) with connecting wall",
+        "summary": "Two sharply defined adjoining multi-cellular basalt honeycomb compounds linked by a crisp curvilinear dry-stone wall segment, accompanied by a compact 3-cell satellite ring to the northeast.",
+        "notes": "Exceptionally crisp cell walls with pale silt interiors contrasting against dark basalt reg. Morphology only; no field verification or absolute dating claimed.",
+        "img": "img/finds/TI-B90C-002.jpg",
+        "source": "ArcGIS World_Imagery z=17"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.636027,
+          31.945007
+        ]
+      },
+      "properties": {
+        "id": "TI-B90C-003",
+        "batch": "B90C",
+        "grade": "A+",
+        "gradeRank": 1,
+        "category": "Prehistoric Archaeology",
+        "name": "Wadi-Bank Honeycomb Compound & Satellite Ring Cluster",
+        "region": "E Jordan–NW Saudi / Al-Azraq East–Wadi Sirhan–Harrat al-Harrah North",
+        "lat": 31.945007,
+        "lon": 37.636027,
+        "status": "Z=17 VERIFIED FIND",
+        "zoom": 17,
+        "cvScore": 2.04,
+        "scale": "~340 m multi-locus complex (~10-cell northern compound + ring/cairn cluster)",
+        "summary": "Three distinct, crisp dry-stone loci along a pale wadi bank in dark Harrat basalt: a ~10-cell honeycomb compound, a western circular enclosure/cairn scatter, and a compact 6-cell ovoid complex.",
+        "notes": "Crisp differential wall contrast along basalt plateau margin; no modern infrastructure. Morphology only; no field verification or absolute dating claimed.",
+        "img": "img/finds/TI-B90C-003.jpg",
+        "source": "ArcGIS World_Imagery z=17"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.957377,
+          31.998086
+        ]
+      },
+      "properties": {
+        "id": "TI-B90C-004",
+        "batch": "B90C",
+        "grade": "A",
+        "gradeRank": 2,
+        "category": "Prehistoric Archaeology",
+        "name": "Playa-Margin Compact Honeycomb Basalt Compound",
+        "region": "E Jordan–NW Saudi / Al-Azraq East–Wadi Sirhan–Harrat al-Harrah North",
+        "lat": 31.998086,
+        "lon": 37.957377,
+        "status": "Z=17 VERIFIED FIND",
+        "zoom": 17,
+        "cvScore": 7.0,
+        "scale": "~110 m compact compound (~12–15 tightly packed cells)",
+        "summary": "Razor-sharp, tightly packed multi-cellular basalt honeycomb compound seated immediately southwest of a curved pale silt basin on a dark Harrat terrace.",
+        "notes": "Cropped cleanly above a distant southern dirt track (~550 m south). Crisp cellular stone geometry. Morphology only; no field verification or absolute dating claimed.",
+        "img": "img/finds/TI-B90C-004.jpg",
+        "source": "ArcGIS World_Imagery z=17"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.961251,
+          31.689422
+        ]
+      },
+      "properties": {
+        "id": "TI-B90C-005",
+        "batch": "B90C",
+        "grade": "A",
+        "gradeRank": 2,
+        "category": "Prehistoric Archaeology",
+        "name": "Silt-Terrace Circular Basalt Ring & Wheel Cluster",
+        "region": "E Jordan–NW Saudi / Al-Azraq East–Wadi Sirhan–Harrat al-Harrah North",
+        "lat": 31.689422,
+        "lon": 37.961251,
+        "status": "Z=17 VERIFIED FIND",
+        "zoom": 17,
+        "cvScore": 3.07,
+        "scale": "~160 m cluster (~10–12 circular rings, 12–28 m each)",
+        "summary": "Tightly grouped cluster of ~10–12 crisp circular dry-stone rings and sub-circular enclosures positioned on a pale silt pocket overlooking a curving basalt wadi bend.",
+        "notes": "Weathered ring walls distinct from a linear dirt track passing northeast of the locus. Morphology only; no field verification or absolute dating claimed.",
+        "img": "img/finds/TI-B90C-005.jpg",
+        "source": "ArcGIS World_Imagery z=17"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.809534,
+          32.01348
+        ]
+      },
+      "properties": {
+        "id": "TI-B90C-006",
+        "batch": "B90C",
+        "grade": "A-",
+        "gradeRank": 3,
+        "category": "Prehistoric Archaeology",
+        "name": "Wadi-Loop Ridge Multi-Cell Enclosures & Figure-8 Ring",
+        "region": "E Jordan–NW Saudi / Al-Azraq East–Wadi Sirhan–Harrat al-Harrah North",
+        "lat": 32.01348,
+        "lon": 37.809534,
+        "status": "Z=17 VERIFIED FIND",
+        "zoom": 17,
+        "cvScore": 13.44,
+        "scale": "~480 m distributed ridge complex (multiple ~30–60 m enclosures)",
+        "summary": "Distributed basalt ridge complex inside and flanking a looping pale wadi, comprising an ~8-cell eastern honeycomb cluster, a northeast figure-8 twin ring, and a northern crest enclosure.",
+        "notes": "Zero modern roads or buildings inside the frame; clear curvilinear stone morphology. Morphology only; no field verification or absolute dating claimed.",
+        "img": "img/finds/TI-B90C-006.jpg",
+        "source": "ArcGIS World_Imagery z=17"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.768936,
+          31.904503
+        ]
+      },
+      "properties": {
+        "id": "TI-B90C-007",
+        "batch": "B90C",
+        "grade": "A-",
+        "gradeRank": 3,
+        "category": "Prehistoric Archaeology",
+        "name": "Qa'a Headland Multi-Cell Honeycomb Enclosure",
+        "region": "E Jordan–NW Saudi / Al-Azraq East–Wadi Sirhan–Harrat al-Harrah North",
+        "lat": 31.904503,
+        "lon": 37.768936,
+        "status": "Z=17 VERIFIED FIND",
+        "zoom": 17,
+        "cvScore": 40.8,
+        "scale": "~120 m headland complex (~8 adjoining cells)",
+        "summary": "Compact multi-cellular basalt honeycomb enclosure seated on a dark volcanic headland protruding into a bright qa'a mudflat pan.",
+        "notes": "Isolated from the diagonal track crossing northwest of the mudflat; sharp stone-to-silt contrast. Morphology only; no field verification or absolute dating claimed.",
+        "img": "img/finds/TI-B90C-007.jpg",
+        "source": "ArcGIS World_Imagery z=17"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.727566,
+          31.940855
+        ]
+      },
+      "properties": {
+        "id": "TI-B90C-008",
+        "batch": "B90C",
+        "grade": "B+",
+        "gradeRank": 4,
+        "category": "Prehistoric Archaeology",
+        "name": "Basalt Ridge Isolated Radial Wheel Ring",
+        "region": "E Jordan–NW Saudi / Al-Azraq East–Wadi Sirhan–Harrat al-Harrah North",
+        "lat": 31.940855,
+        "lon": 37.727566,
+        "status": "Z=17 VERIFIED FIND",
+        "zoom": 17,
+        "cvScore": 43.92,
+        "scale": "~32 m circular wheel ring with interior sub-chambers",
+        "summary": "Isolated crisp circular dry-stone wheel/jellyfish ring with pale interior sub-chambers set on a dark sloping Harrat basalt ridge.",
+        "notes": "Cropped cleanly north of the modern road near the southern sector boundary. Single distinct locus. Morphology only; no field verification or absolute dating claimed.",
+        "img": "img/finds/TI-B90C-008.jpg",
+        "source": "ArcGIS World_Imagery z=17"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.790587,
+          31.974335
+        ]
+      },
+      "properties": {
+        "id": "TI-B90C-009",
+        "batch": "B90C",
+        "grade": "B+",
+        "gradeRank": 4,
+        "category": "Prehistoric Archaeology",
+        "name": "Promontory Tri-Lobed Basalt Ring & Fan-Rim Cell Arc",
+        "region": "E Jordan–NW Saudi / Al-Azraq East–Wadi Sirhan–Harrat al-Harrah North",
+        "lat": 31.974335,
+        "lon": 37.790587,
+        "status": "Z=17 VERIFIED FIND",
+        "zoom": 17,
+        "cvScore": 21.89,
+        "scale": "~290 m ridge-and-fan locus (~40 m tri-lobed upper ring)",
+        "summary": "Crisp twin/tri-lobed dry-stone ring enclosure anchored on a dark basalt promontory above a pale wadi channel, paired with a weathered arc of smaller stone cells along the silt fan rim to the south.",
+        "notes": "Clean remote basalt terrain with zero modern structures. Morphology only; no field verification or absolute dating claimed.",
+        "img": "img/finds/TI-B90C-009.jpg",
         "source": "ArcGIS World_Imagery z=17"
       }
     }

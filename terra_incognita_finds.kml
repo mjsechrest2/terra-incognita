@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <kml xmlns="http://www.opengis.net/kml/2.2">
   <Document>
-    <name>Terra Incognita v12.28 — 309 Active Graded Finds + 1 Control (310 Total)</name>
+    <name>Terra Incognita v12.29 — 330 Active Graded Finds + 1 Control (331 Total)</name>
     <Placemark>
       <name>[A+] TI-B14A-001 — Burqu NW Qa&#x27;a Shoreline Multi-Cellular Basalt Jellyfish &amp; Enclosure Complex</name>
       <description><![CDATA[<b>Category:</b> Prehistoric Archaeology<br/><b>Region:</b> Black Desert (Harrat al-Sham), Jordan<br/><b>Scale:</b> ~350 m complex (twin ~45–60 m jellyfish rings) · 660 m ASL · 2.6° · &gt;10 km wild · S2<br/><b>Notes:</b> v7.2 S2-guided Basalt-Ring hit verified at z=17 and z=18 (0.50 m/px) &amp; ESA Sentinel-2 persistent: Dense ~350 m shoreline complex along a dark basalt promontory overlooking a pale qa&#x27;a mudflat with twin textbook petal-ringed (&#x27;jellyfish&#x27;) cellular enclosures (~45–60 m), crescentic rooms, and rectilinear compounds. Zero web/APAAME/EAMENA hits.]]></description>
@@ -1663,6 +1663,132 @@ Compact dark basalt wall loops enclosing pale circular cells sit on the eastern 
     <description>Grade: B- | Region: NE Jordan / Safawi–Ruwayshid Interfluve | ~1040 m x 1040 m (z=17, 4x4 mosaic)
 Dark basalt cellular wall outlines are crisply preserved along the western edge of the frame beside a pale wadi floor; graded conservatively because the primary feature lies near the western mosaic margin and a thin dirt track follows the wadi flank. Morphology only; no field verification or absolute dating claimed.</description>
     <Point><coordinates>37.95227,32.44952,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>[A+] TI-B90A-001 — Al-Safa Margin Twin Honeycomb Compounds</name>
+    <description>Grade: A+ | Region: SW Syria / Jabal al-Druze–Al-Safa West-South Flanks | ~180–220 m compound span
+Two adjacent tightly packed clusters of dark basalt-walled polygonal/sub-circular cells (~8–15 cells each) with crisp wall-to-silt contrast and zero modern road intrusion. Morphology only; no field verification or absolute dating claimed.</description>
+    <Point><coordinates>37.257246,33.249697,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>[A] TI-B90A-002 — Jabal al-Druze NE Flank Cellular Cluster &amp; Outlier Ring</name>
+    <description>Grade: A | Region: SW Syria / Jabal al-Druze–Al-Safa West-South Flanks | ~110–140 m main cluster
+Crisp high-contrast basalt wall signatures on bright pale substrate along the volcanic shelf edge. Minimal modern disturbance. Morphology only; no field verification or absolute dating claimed.</description>
+    <Point><coordinates>37.191113,33.220945,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>[A-] TI-B90A-003 — Al-Safa South Arcuate Ring Chain</name>
+    <description>Grade: A- | Region: SW Syria / Jabal al-Druze–Al-Safa West-South Flanks | ~90–120 m crescent chain
+Uniformly proportioned ring cells arranged in a deliberate curved necklace planform; clear separation from adjacent volcanic tumuli. Morphology only; no field verification or absolute dating claimed.</description>
+    <Point><coordinates>37.279819,33.034149,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>[A-] TI-B90A-004 — SE Al-Safa Basalt Shelf Ring Pair &amp; Enclosures</name>
+    <description>Grade: A- | Region: SW Syria / Jabal al-Druze–Al-Safa West-South Flanks | ~100–160 m dispersed scatter
+Multiple sharp, single- and double-walled ring features visible across the shelf (additional twin enclosures appear to the northwest and east within the parent mosaic). Morphology only; no field verification or absolute dating claimed.</description>
+    <Point><coordinates>37.287362,33.066163,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>[B+] TI-B90A-005 — East Flank Clustered Ring Huts</name>
+    <description>Grade: B+ | Region: SW Syria / Jabal al-Druze–Al-Safa West-South Flanks | ~60–90 m cluster
+Clear circular wall geometry contrasting against lighter interior fill; smaller dispersed stone arcs visible elsewhere in the mosaic. Morphology only; no field verification or absolute dating claimed.</description>
+    <Point><coordinates>37.229565,33.188816,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>[B+] TI-B90A-006 — North Al-Safa Silt-Basin Cellular Node &amp; Ring</name>
+    <description>Grade: B+ | Region: SW Syria / Jabal al-Druze–Al-Safa West-South Flanks | ~55–80 m node
+High local contrast along the silt-basalt boundary with well-defined circular wall outlines and no visible modern tracks. Morphology only; no field verification or absolute dating claimed.</description>
+    <Point><coordinates>37.251441,33.28184,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>[A+] TI-B90B-001 — Twin Star-Head Basalt Desert Kite Complex (South Harra Margin)</name>
+    <description>Grade: A+ | Region: NE Jordan / Ruwayshid–Burqu–Syrian Border Basalt Margin | ~1040 m × 1040 m (z=17, 4×4 tiles)
+Linear modern embankment/track runs SW–NE north of the northern kite without disturbing either enclosure core. Morphology only; no field verification or absolute dating claimed.</description>
+    <Point><coordinates>37.94952,32.26856,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>[A] TI-B90B-002 — Qa'a Margin Basalt Cellular Honeycomb Compound</name>
+    <description>Grade: A | Region: NE Jordan / Ruwayshid–Burqu–Syrian Border Basalt Margin | ~1040 m × 1040 m (z=17, 4×4 tiles)
+No modern structures or paved roads within the mosaic; faint desert vehicle tracks cross the open silt plain to the north. Morphology only; no field verification or absolute dating claimed.</description>
+    <Point><coordinates>37.94403,32.45879,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>[A] TI-B90B-003 — East Qa'a Headland Honeycomb Compound &amp; Wheel Ring</name>
+    <description>Grade: A | Region: NE Jordan / Ruwayshid–Burqu–Syrian Border Basalt Margin | ~1040 m × 1040 m (z=17, 4×4 tiles)
+Clear dry-stone morphology against high-contrast pale silt pockets with no modern agricultural or structural disturbance. Morphology only; no field verification or absolute dating claimed.</description>
+    <Point><coordinates>37.94678,32.48428,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>[A-] TI-B90B-004 — North-Central Basalt Cellular Enclosure &amp; Wall Network</name>
+    <description>Grade: A- | Region: NE Jordan / Ruwayshid–Burqu–Syrian Border Basalt Margin | ~1040 m × 1040 m (z=17, 4×4 tiles)
+Strong basalt-on-silt wall definition across multiple discrete pockets; eastern edge cluster partially cropped at tile boundary. Morphology only; no field verification or absolute dating claimed.</description>
+    <Point><coordinates>38.05389,32.43098,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>[A-] TI-B90B-005 — Wadi-Margin Cellular Compound &amp; Linear Enclosure Chain</name>
+    <description>Grade: A- | Region: NE Jordan / Ruwayshid–Burqu–Syrian Border Basalt Margin | ~1040 m × 1040 m (z=17, 4×4 tiles)
+High contrast between dark basalt rubble walls and pale qa'a silt; faint unpaved track traverses the eastern plain. Morphology only; no field verification or absolute dating claimed.</description>
+    <Point><coordinates>37.94678,32.52366,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>[B+] TI-B90B-006 — Twin-Ring &amp; Corral Cluster at Basalt–Qa'a Margin</name>
+    <description>Grade: B+ | Region: NE Jordan / Ruwayshid–Burqu–Syrian Border Basalt Margin | ~1040 m × 1040 m (z=17, 4×4 tiles)
+Smaller footprint located near the lower-center edge of the mosaic; crisp closed-ring dry-stone wall morphology. Morphology only; no field verification or absolute dating claimed.</description>
+    <Point><coordinates>37.97974,32.41938,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>[A+] TI-B90C-001 — Wadi Confluence Mega-Cellular Basalt Honeycomb Complex</name>
+    <description>Grade: A+ | Region: E Jordan–NW Saudi / Al-Azraq East–Wadi Sirhan–Harrat al-Harrah North | ~750 m complex (60+ adjoining cells; ~70 m central ring enclosure)
+Dense crisp dry-stone cellular morphology on dark basalt terrace; zero modern buildings or paved roads. Morphology only; no field verification or absolute dating claimed.</description>
+    <Point><coordinates>37.920706,31.964688,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>[A+] TI-B90C-002 — Twin Linked Cellular Basalt Honeycomb Compounds</name>
+    <description>Grade: A+ | Region: E Jordan–NW Saudi / Al-Azraq East–Wadi Sirhan–Harrat al-Harrah North | ~240 m twin complex (~15–20 cells NW + ~10 cells SE) with connecting wall
+Exceptionally crisp cell walls with pale silt interiors contrasting against dark basalt reg. Morphology only; no field verification or absolute dating claimed.</description>
+    <Point><coordinates>37.768829,31.973298,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>[A+] TI-B90C-003 — Wadi-Bank Honeycomb Compound &amp; Satellite Ring Cluster</name>
+    <description>Grade: A+ | Region: E Jordan–NW Saudi / Al-Azraq East–Wadi Sirhan–Harrat al-Harrah North | ~340 m multi-locus complex (~10-cell northern compound + ring/cairn cluster)
+Crisp differential wall contrast along basalt plateau margin; no modern infrastructure. Morphology only; no field verification or absolute dating claimed.</description>
+    <Point><coordinates>37.636027,31.945007,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>[A] TI-B90C-004 — Playa-Margin Compact Honeycomb Basalt Compound</name>
+    <description>Grade: A | Region: E Jordan–NW Saudi / Al-Azraq East–Wadi Sirhan–Harrat al-Harrah North | ~110 m compact compound (~12–15 tightly packed cells)
+Cropped cleanly above a distant southern dirt track (~550 m south). Crisp cellular stone geometry. Morphology only; no field verification or absolute dating claimed.</description>
+    <Point><coordinates>37.957377,31.998086,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>[A] TI-B90C-005 — Silt-Terrace Circular Basalt Ring &amp; Wheel Cluster</name>
+    <description>Grade: A | Region: E Jordan–NW Saudi / Al-Azraq East–Wadi Sirhan–Harrat al-Harrah North | ~160 m cluster (~10–12 circular rings, 12–28 m each)
+Weathered ring walls distinct from a linear dirt track passing northeast of the locus. Morphology only; no field verification or absolute dating claimed.</description>
+    <Point><coordinates>37.961251,31.689422,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>[A-] TI-B90C-006 — Wadi-Loop Ridge Multi-Cell Enclosures &amp; Figure-8 Ring</name>
+    <description>Grade: A- | Region: E Jordan–NW Saudi / Al-Azraq East–Wadi Sirhan–Harrat al-Harrah North | ~480 m distributed ridge complex (multiple ~30–60 m enclosures)
+Zero modern roads or buildings inside the frame; clear curvilinear stone morphology. Morphology only; no field verification or absolute dating claimed.</description>
+    <Point><coordinates>37.809534,32.01348,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>[A-] TI-B90C-007 — Qa'a Headland Multi-Cell Honeycomb Enclosure</name>
+    <description>Grade: A- | Region: E Jordan–NW Saudi / Al-Azraq East–Wadi Sirhan–Harrat al-Harrah North | ~120 m headland complex (~8 adjoining cells)
+Isolated from the diagonal track crossing northwest of the mudflat; sharp stone-to-silt contrast. Morphology only; no field verification or absolute dating claimed.</description>
+    <Point><coordinates>37.768936,31.904503,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>[B+] TI-B90C-008 — Basalt Ridge Isolated Radial Wheel Ring</name>
+    <description>Grade: B+ | Region: E Jordan–NW Saudi / Al-Azraq East–Wadi Sirhan–Harrat al-Harrah North | ~32 m circular wheel ring with interior sub-chambers
+Cropped cleanly north of the modern road near the southern sector boundary. Single distinct locus. Morphology only; no field verification or absolute dating claimed.</description>
+    <Point><coordinates>37.727566,31.940855,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>[B+] TI-B90C-009 — Promontory Tri-Lobed Basalt Ring &amp; Fan-Rim Cell Arc</name>
+    <description>Grade: B+ | Region: E Jordan–NW Saudi / Al-Azraq East–Wadi Sirhan–Harrat al-Harrah North | ~290 m ridge-and-fan locus (~40 m tri-lobed upper ring)
+Clean remote basalt terrain with zero modern structures. Morphology only; no field verification or absolute dating claimed.</description>
+    <Point><coordinates>37.790587,31.974335,0</coordinates></Point>
   </Placemark>
 </Document>
 </kml>
