@@ -1934,5 +1934,80 @@ Two compact cellular stone-walled clusters adjacent to an elongated hairpin encl
 Linear scattering of small stone-walled cellular rings along a shallow basalt wadi margin. Morphology only; no field verification or absolute dating claimed.</description>
     <Point><coordinates>36.947021,32.743392,0</coordinates></Point>
   </Placemark>
+  <Placemark>
+    <name>TI-B93A-001 — Harrat al-Harrah East Terrace Ring &amp; Cairn Cluster (A)</name>
+    <description>Dense cluster of roughly a dozen crisp circular and sub-rectangular dry-stone ring enclosures (~10–25 m diameter) arrayed across a basaltic terrace south of a pale depression containing a ~45 m circular ringed embankment. | Morphology only; no field verification or absolute dating claimed. High visual clarity with no visible modern roads, seismic lines, or buildings intersecting the terrace cluster. | Region: NW Saudi Arabia / Harrat al-Harrah East–Al-Uwayqilah Approach | Scale: ~650 m × 650 m crop (from 1040 m × 1040 m mosaic) | CV: 66.26</description>
+    <Point><coordinates>39.30359,30.82678,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>TI-B93A-002 — Al-Uwayqilah Approach Qa'a Margin Paired Enclosures (A-)</name>
+    <description>Paired circular and sub-oval walled enclosures (~50–65 m) with a smaller adjacent C-shaped ring seated inside a bright silt pan margin, accompanied by a scatter of smaller circular dry-stone rings along the SW basalt apron. | Morphology only; no field verification or absolute dating claimed. A faint vehicle track skirts the western side of the pan, so recent pastoral modification or reuse of the larger pan-margin enclosure cannot be ruled out. | Region: NW Saudi Arabia / Harrat al-Harrah East–Al-Uwayqilah Approach | Scale: ~1040 m × 1040 m | CV: 69.51</description>
+    <Point><coordinates>39.41895,30.9729,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>TI-B93A-003 — Qa'a Margin NW Basalt Rings &amp; Paired Pan Features (B+)</name>
+    <description>Several crisp circular dry-stone rings (~12–25 m diameter) along the NW basaltic terrace rim overlooking a silt pan containing two prominent dark paired arc/oval bermed features. | Morphology only; no field verification or absolute dating claimed. The two pan-interior features could reflect traditional or more recent earthen/stone hydraulic catchments (khubra); desert tracks cross the NW corner. | Region: NW Saudi Arabia / Harrat al-Harrah East–Al-Uwayqilah Approach | Scale: ~1040 m × 1040 m | CV: 64.78</description>
+    <Point><coordinates>39.2981,30.89987,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>TI-B93B-001 — Leja Southern Escarpment Tri-Complex Enclosures (A)</name>
+    <description>Three crisp, roadless dry-stone enclosure complexes anchored along basaltic flow lobes: a multi-cell rectilinear-to-polygonal compound at the SW margin, a subdivided rectilinear enclosure at south-center, and a sharply partitioned teardrop-shaped compound at SE with satellite stone pens. | No modern roads, roofs, or irrigated fields within the sector. High contrast basalt wall relief against lighter sediment hollows. Morphology only; no field verification or absolute dating claimed. | Region: SW Syria / Leja (Trachonitis) Volcanic Field | Scale: ~1025 m × 1025 m mosaic (focal compounds ~35–75 m) | CV: 85.91</description>
+    <Point><coordinates>36.389465,33.061622,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>TI-B93B-002 — Central Leja Dual Honeycomb &amp; Ring Enclosure (A)</name>
+    <description>Unusually pristine basalt sector containing an ~80 m sub-circular walled ring enclosure in a western volcanic hollow, two distinct razor-sharp multi-cell dry-stone honeycomb compounds in the NE quadrant (5–7 conjoined polygonal cells each), and a subdivided oval enclosure on the southern edge. | Completely roadless interior lava terrain with zero modern structures. Clear perimeter and internal partition walls throughout. Morphology only; no field verification or absolute dating claimed. | Region: SW Syria / Leja (Trachonitis) Volcanic Field | Scale: ~1025 m × 1025 m mosaic (ring ~80 m; compounds ~40–65 m) | CV: 80.95</description>
+    <Point><coordinates>36.515808,32.964891,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>TI-B93B-003 — Eastern Leja Dispersed Cellular Compound Cluster (A-)</name>
+    <description>Multiple isolated dry-stone multi-cell enclosures and small stone rings distributed across sediment flats within untouched fractured basalt, headlined by a crisp 4-cell compound at NNW, paired circular pens along the mid-west margin, a radial/subdivided wall feature on the east edge, and twin-cell units in the SE. | Zero modern roads or modern buildings visible. Wall geometry sharply differentiates from surrounding sinuous cooling ridges. Morphology only; no field verification or absolute dating claimed. | Region: SW Syria / Leja (Trachonitis) Volcanic Field | Scale: ~1025 m × 1025 m mosaic (individual clusters ~25–60 m) | CV: 80.51</description>
+    <Point><coordinates>36.513062,32.992539,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>TI-B93B-004 — SE Leja Eight-Cell Basalt Honeycomb Compound (A-)</name>
+    <description>Signature 8-cell tightly packed dry-stone cellular honeycomb compound isolated in the SW quadrant of an untouched basalt sheet, accompanied by smaller crisp twin-cell enclosures near the NW, NE, and far-SW margins. | Completely devoid of modern infrastructure or vehicle tracks. Tightly clustered polygonal cell walls show distinct high-contrast orbital relief. Morphology only; no field verification or absolute dating claimed. | Region: SW Syria / Leja (Trachonitis) Volcanic Field | Scale: ~1025 m × 1025 m mosaic (primary compound ~55 m) | CV: 79.7</description>
+    <Point><coordinates>36.578979,32.964891,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>TI-B93B-005 — NE Leja Lobate Walled Mound Enclosure Network (B+)</name>
+    <description>Extensive interconnected network of curvilinear dry-stone walls enclosing terraced basalt rises across the eastern half of the sector, complemented by a central ruined rectangular-to-oval compound and a tight 4-ring stone cluster on the western flat. | A narrow winding rural track traverses the western margin and modern village roofs appear at the extreme SE corner; the eastern lobate enclosure walls themselves are structurally distinct from modern field grids. Morphology only; no field verification or absolute dating claimed. | Region: SW Syria / Leja (Trachonitis) Volcanic Field | Scale: ~1025 m × 1025 m mosaic (lobate walls span ~450 m × 450 m) | CV: 80.02</description>
+    <Point><coordinates>36.482849,33.05932,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>TI-B93B-006 — Mid-Leja Northern Honeycomb &amp; Polygonal Enclosure (B+)</name>
+    <description>Roadless basalt shelf featuring a compact multi-cell dry-stone honeycomb compound at the NW corner, a crisp web-partitioned polygonal enclosure along the east-central ridge, scattered small circular stone features around central volcanic domes, and a concentric sub-circular enclosure at SE. | Zero modern roads or buildings. Primary NW compound sits partially near the tile corner. Morphology only; no field verification or absolute dating claimed. | Region: SW Syria / Leja (Trachonitis) Volcanic Field | Scale: ~1025 m × 1025 m mosaic (compounds ~35–70 m) | CV: 78.84</description>
+    <Point><coordinates>36.480103,32.967195,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>TI-B93B-007 — Inner Leja Rosette &amp; Twin-Cell Enclosure Field (B+)</name>
+    <description>Roadless volcanic field containing a crisp 6-cell rosette-like dry-stone honeycomb cluster in the SE quadrant, a 5-cell compound on the eastern margin, an elongated partitioned enclosure west of the rosette, and multiple isolated twin-cell enclosures in NW and SW pockets. | No modern tracks, buildings, or agricultural plots visible anywhere in the mosaic. Individual structures are small relative to the 1 km frame but sharply defined at z=17. Morphology only; no field verification or absolute dating claimed. | Region: SW Syria / Leja (Trachonitis) Volcanic Field | Scale: ~1025 m × 1025 m mosaic (clusters ~25–60 m) | CV: 77.24</description>
+    <Point><coordinates>36.546021,32.960282,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>TI-B93B-008 — Western Leja Red-Hollow Dry-Stone Enclosures (B)</name>
+    <description>Cluster of rectilinear and subdivided sub-oval dry-stone enclosures arranged along a winding terra rossa depression in the western half of an otherwise rugged basalt sheet, including a crisp rectangular compound at north-center and a partitioned square enclosure at mid-west. | Roadless setting with zero modern structures. Retained at B grade because lower wall relief and partial sediment burial make several perimeter segments less crisp than the A/A- finds. Morphology only; no field verification or absolute dating claimed. | Region: SW Syria / Leja (Trachonitis) Volcanic Field | Scale: ~1025 m × 1025 m mosaic (enclosures ~25–55 m) | CV: 82.93</description>
+    <Point><coordinates>36.419678,32.992539,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>TI-B93C-001 — Double-Ring Basalt Enclosure &amp; Companion Cairn (A)</name>
+    <description>Crisp concentric double-ring dry-stone enclosure with high-contrast dark basalt perimeter, bright inner shelf, and adjacent triangular cairn structure on a dark volcanic bench. | Morphology only; no field verification or absolute dating claimed. Clean natural-terrain separation with no modern roads, structures, or agricultural plots visible at z=17. | Region: NW Saudi Arabia / Harrat Khaybar North–Al-Ula Basalt Approach | Scale: ~22 m ring diameter | CV: 57.9</description>
+    <Point><coordinates>38.68198,26.61278,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>TI-B93C-002 — Bench-Edge Ring Enclosure with Adjoining Triangular Wall (A)</name>
+    <description>Razor-sharp circular dry-stone wall enclosure containing a central mound dot, flanked immediately southeast by an angular triangular dry-stone wall alignment along the rocky shelf edge. | Morphology only; no field verification or absolute dating claimed. Distinct circular perimeter contrasts clearly against surrounding basalt slope. | Region: NW Saudi Arabia / Harrat Khaybar North–Al-Ula Basalt Approach | Scale: ~24 m ring diameter | CV: 54.0</description>
+    <Point><coordinates>38.77383,26.44692,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>TI-B93C-003 — Harrat Approach Concentric Ring Cairn (North) (A-)</name>
+    <description>Symmetrical concentric dry-stone ring cairn with continuous dark outer basalt wall, recessed bright inner ring platform, and centered stone mound. | Morphology only; no field verification or absolute dating claimed. Achieved 1.00 radial gradient alignment across full 360-degree perimeter in precision CV rescan. | Region: NW Saudi Arabia / Harrat Khaybar North–Al-Ula Basalt Approach | Scale: ~22 m ring diameter | CV: 68.2</description>
+    <Point><coordinates>38.62405,26.41999,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>TI-B93C-004 — Harrat Approach Concentric Ring Cairn (South Rim) (B+)</name>
+    <description>Compact concentric dry-stone ring structure positioned near the southern basalt rim, exhibiting clear dark outer perimeter wall and centered inner ring feature. | Morphology only; no field verification or absolute dating claimed. Slightly lower visual contrast along southern frame edge; separated &gt;0.005 deg from TI-B93C-003. | Region: NW Saudi Arabia / Harrat Khaybar North–Al-Ula Basalt Approach | Scale: ~20 m ring diameter | CV: 62.5</description>
+    <Point><coordinates>38.61929,26.41675,0</coordinates></Point>
+  </Placemark>
 </Document>
 </kml>
