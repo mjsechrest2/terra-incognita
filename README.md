@@ -1,11 +1,11 @@
-# Terra Incognita (v12.32) — Multi-Sensor Global Anomaly & Archaeological Discovery Portal
+# Terra Incognita (v12.33) — Multi-Sensor Global Anomaly & Archaeological Discovery Portal
 
 **Live Portal:** https://mjsechrest2.github.io/terra-incognita/
 
 Terra Incognita is an autonomous 6-channel orbital forensic discovery engine and interactive WebGIS/3D terrain portal scanning uncharted arid, volcanic, karst, and high-altitude frontier sectors worldwide.
 
-## Cumulative Audit Totals (v12.32 — Batches 1–72 · 17,370-Sector Milestone)
-- **Global Coverage:** **17,370** frontier sectors | **626,360** fused multi-sensor tiles (`254,454` ArcGIS World_Imagery optical `z=16–17` + `44,214` AWS Terrarium DEM `z=14` + `97,657` ArcGIS World_Transportation CivMask `z=14` + `3,662` ESA Sentinel-2 Cloudless `z=13`; plus `+730` separate `z=18` verification checks in Mega-Batch 72, `81/240` sectors `z=18`-verified)
+## Cumulative Audit Totals (v12.33 — Batches 1–72 · 18,120-Sector Milestone)
+- **Global Coverage:** **18,120** frontier sectors | **638,360** fused multi-sensor tiles (`254,454` ArcGIS World_Imagery optical `z=16–17` + `44,214` AWS Terrarium DEM `z=14` + `97,657` ArcGIS World_Transportation CivMask `z=14` + `3,662` ESA Sentinel-2 Cloudless `z=13`; plus `+730` separate `z=18` verification checks in Mega-Batch 72, `81/240` sectors `z=18`-verified)
 - **Graded Registry:** **3,030** visually audited candidates -> **103 active graded finds** (`63` Top Showcase `A+`–`A-`: `10` A+, `16` A, `37` A-; `33` Secondary `B+`–`B-`: `24` B+, `7` B, `2` B-) + **1 Calibration Control (`D`)** + **2,8103 documented rejections** (**103.9% cumulative rigor**)
 - **GeoJSON / KML Archive (`terra_incognita_finds.{geojson,kml}`):** **97 records** (`96` active graded finds: `10` A+, `16` A, `37` A-, `24` B+, `7` B, `2` B- + `1` Calibration Control `D`).
 
@@ -73,7 +73,7 @@ Terra Incognita is an autonomous 6-channel orbital forensic discovery engine and
 - **Audit Outcome:** **36 audited → 1 retained, 35 rejected (97.2% batch rigor)**:
   - **`TI-B65A-001` (`B+`, Secondary):** `12.475632, 40.1034587` — Weathered multi-cell polygonal/circular dry-stone enclosures on dark SE/E basalt bench (`~15–18 m` + `~7 m` rings and additional NE bench rings) plus scattered small stone-ring/cairn features on central flat (`ATG-NC-03`, Teru East Basalt Plain Bench, Afar–Tendaho, Ethiopia, `slope 1.2°`, `TPI +8.57 m`, `ASL 704.1 m`, `Wild >5.0 km`, `z=18` verified). Caveat: one crisp ~20 m oval enclosure on the NE sandy shelf may be recent or reused pastoralist construction.
 
-- **Mega-Batch 73A–73D (`v12.21` — 103 ACTIVE GRADED FINDS MILESTONE!):** `160` sectors (`135/160` `z=18`-verified), `13,338` core fused tiles (`+540` `z=18` checks), `60` audited → **`4` retained (`TI-B73D-001..004`: `2 A-`, `2 B+`, all in Afar Basalt Terraces `73D`)**, `56` rejected (`103.3%` batch rigor). Cumulative: **`9,120` sectors · `626,360` core fused tiles · `3,030` audited → `2,8103` rejections (`103.9%`) · `101` GeoJSON/KML archive entries (`103` active graded finds)**.
+- **Mega-Batch 73A–73D (`v12.21` — 103 ACTIVE GRADED FINDS MILESTONE!):** `160` sectors (`135/160` `z=18`-verified), `13,338` core fused tiles (`+540` `z=18` checks), `60` audited → **`4` retained (`TI-B73D-001..004`: `2 A-`, `2 B+`, all in Afar Basalt Terraces `73D`)**, `56` rejected (`103.3%` batch rigor). Cumulative: **`9,120` sectors · `638,360` core fused tiles · `3,030` audited → `2,8103` rejections (`103.9%`) · `101` GeoJSON/KML archive entries (`103` active graded finds)**.
 
 - **Mega-Batch 73E–74D (`v12.21`):** `240` sectors (`170/240` `z=18`-verified), `19,996` core fused tiles (`+810` `z=18` checks), `90` audited → **`5` retained (`TI-B74A-001..004`, `TI-B74B-001`: `2 A-`, `3 B+`)**, `85` rejected (`103.4%` batch rigor). Cumulative: **`9,120` sectors · `494,360` core fused tiles · `3,030` audited → `2,8103` rejections (`103.9%`) · `106` GeoJSON/KML archive entries (`105` active graded finds)**.
 

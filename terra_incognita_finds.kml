@@ -2009,5 +2009,70 @@ Linear scattering of small stone-walled cellular rings along a shallow basalt wa
     <description>Compact concentric dry-stone ring structure positioned near the southern basalt rim, exhibiting clear dark outer perimeter wall and centered inner ring feature. | Morphology only; no field verification or absolute dating claimed. Slightly lower visual contrast along southern frame edge; separated &gt;0.005 deg from TI-B93C-003. | Region: NW Saudi Arabia / Harrat Khaybar North–Al-Ula Basalt Approach | Scale: ~20 m ring diameter | CV: 62.5</description>
     <Point><coordinates>38.61929,26.41675,0</coordinates></Point>
   </Placemark>
+  <Placemark>
+    <name>TI-B94A-001 — Leja North Margin Cellular Compound &amp; Radial Walls (A)</name>
+    <description>Two crisp multi-room cellular dry-stone basalt compounds (SW ridge and NE outcrop) associated with long radiating dry-stone enclosure and boundary walls across roadless arid basalt terrain. | Morphology only; no field verification or absolute dating claimed. Zero modern roofs, paved roads, or military U-berm revetments visible in the 4×4 z=17 mosaic. SW compound (~6–8 cells) and NE outcrop compound (~8+ cells) show sharp dry-stone wall shadows. | Region: SW Syria / Leja (Trachonitis) Northern–Eastern Margin | Scale: ~1025 m × 1025 m mosaic (4×4 z=17 tiles, 1024×1024 px) | CV: 59.94</description>
+    <Point><coordinates>36.524048,33.199626,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>TI-B94A-002 — Basalt Spine Quad-Cluster Honeycomb Compounds (A-)</name>
+    <description>Four sharp, organically clustered cellular dry-stone compounds perched directly along a dark basalt spine, accompanied by a compact circular dry-stone ring on the eastern flat. | Morphology only; no field verification or absolute dating claimed. Note for human review: a separate curved earthen bank with segmented bays occupies the NW corner (possible modern revetment/berm adjacent to the basalt spine). Central spine compounds are distinctly irregular dry-stone cellular walls. | Region: SW Syria / Leja (Trachonitis) Northern–Eastern Margin | Scale: ~1025 m × 1025 m mosaic (4×4 z=17 tiles, 1024×1024 px) | CV: 54.88</description>
+    <Point><coordinates>36.532288,33.181238,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>TI-B94A-003 — East Leja Margin Paired Basalt Cellular Enclosures (A-)</name>
+    <description>Paired high-contrast multi-cell dry-stone enclosures crowning a dark basalt outcrop in the NE quadrant, with a fainter curvilinear stone enclosure along the eastern frame edge on roadless lava terrain. | Morphology only; no field verification or absolute dating claimed. Crisp irregular dark basalt walling with clear interior compartmentalization; no modern structures, paved roads, or vehicle revetments visible. | Region: SW Syria / Leja (Trachonitis) Northern–Eastern Margin | Scale: ~1025 m × 1025 m mosaic (4×4 z=17 tiles, 1024×1024 px) | CV: 60.53</description>
+    <Point><coordinates>36.763,33.14905,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>TI-B94A-004 — East Margin Wadi-Rim Cellular Cluster &amp; NW Rings (B+)</name>
+    <description>Compact 5-cell basalt dry-stone honeycomb compound paired with an adjacent 2–3-cell enclosure above the SW wadi channel, plus isolated small circular stone rings near the NW corner. | Morphology only; no field verification or absolute dating claimed. Unpaved vehicle tracks cross the central plain, but the SW wadi-rim cellular compounds remain intact and sharply defined. | Region: SW Syria / Leja (Trachonitis) Northern–Eastern Margin | Scale: ~1025 m × 1025 m mosaic (4×4 z=17 tiles, 1024×1024 px) | CV: 54.42</description>
+    <Point><coordinates>36.691589,33.197328,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>TI-B94C-001 — Safawi East Spoked Wheel &amp; Cellular Complex (A+)</name>
+    <description>High-contrast z=17 mosaic containing a textbook spoked/partitioned circular dry-stone wheel in the upper-right quadrant, an adjacent multi-celled oval enclosure to its west, a paired figure-8 stone enclosure in the upper-left corner, and smaller ring features along the southern wadi margin. | Morphology only; no field verification or absolute dating claimed. Multiple crisp dark-basalt curvilinear dry-stone enclosures visible without major modern road intrusion; unverified orbital morphology pending human/field review. | Region: NE Jordan / Harrat al-Sham Safawi–Al-Rishah East Margin | Scale: ~60–75 m main wheel; ~70 m oval compound | CV: 39.2</description>
+    <Point><coordinates>37.578735,32.451838,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>TI-B94C-002 — Harrat al-Sham Dual Honeycomb Enclosure Complex (A+)</name>
+    <description>Pair of crisp, tightly packed honeycomb cellular dry-stone enclosures separated across undisturbed basalt terrain: a large multi-chambered compound on the lower-left (with an adjacent edge cluster) and a sharply defined polygonal cellular ring complex on the right. | Morphology only; no field verification or absolute dating claimed. Clean dark-basalt wall geometry contrasting against pale silt infill with zero modern road cutting; unverified orbital morphology pending human/field review. | Region: NE Jordan / Harrat al-Sham Safawi–Al-Rishah East Margin | Scale: ~90–100 m west complex; ~55 m east complex | CV: 37.3</description>
+    <Point><coordinates>37.433167,32.507446,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>TI-B94C-003 — Al-Rishah Margin Basalt Ring &amp; Enclosure Cluster (A)</name>
+    <description>Dense cluster of crisp dark-ringed dry-stone circular enclosures, paired rings, and multi-chambered basalt corrals arrayed across the lower-center-right slope beside a pale silt margin, plus a fainter ring cluster on the upper-left basalt rise. | Morphology only; no field verification or absolute dating claimed. Minor unpaved desert tracks pass near the margin and a small modern-looking U-shaped earth berm/track appears at lower-right; primary dry-stone rings warrant human/field review. | Region: NE Jordan / Harrat al-Sham Safawi–Al-Rishah East Margin | Scale: ~15–45 m individual rings; ~120 m main cluster span | CV: 100.5</description>
+    <Point><coordinates>37.886353,32.671749,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>TI-B94C-004 — Qa' Margin Beehive Compound &amp; Isolated Stone Ring (A)</name>
+    <description>High-contrast basalt margin bordering a bright silt pan (qa') containing two distinct dry-stone anomalies: a compact multi-celled beehive-style enclosure compound on the upper-left basalt ridge and an isolated, sharply defined circular stone ring overlooking the pan on the lower-left. | Morphology only; no field verification or absolute dating claimed. Strong albedo contrast between dark basalt walls and pale silt infill; unverified orbital morphology pending human/field review. | Region: NE Jordan / Harrat al-Sham Safawi–Al-Rishah East Margin | Scale: ~55 m compound; ~20–25 m isolated ring | CV: 40.34</description>
+    <Point><coordinates>37.894592,32.291776,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>TI-B94C-005 — Wadi-Bank Multi-Cell Dry-Stone Compound (A)</name>
+    <description>Compact, sharply articulated cluster of roughly 15–20 contiguous rounded dry-stone cells situated immediately north of a sinuous pale wadi channel in the upper-left quadrant of the sector. | Morphology only; no field verification or absolute dating claimed. Faint unpaved linear desert tracks cross the wider sector south of the wadi; enclosure itself sits intact on basalt terrain pending human/field review. | Region: NE Jordan / Harrat al-Sham Safawi–Al-Rishah East Margin | Scale: ~75–85 m overall compound span | CV: 43.7</description>
+    <Point><coordinates>37.606201,32.581535,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>TI-B94C-006 — Braided-Wadi Multi-Chambered Stone Enclosure (A)</name>
+    <description>Well-defined oval cluster of thick dark-basalt sub-chambers and internal ring partitions positioned on the western bank terrace overlooking a braided wadi channel east of center. | Morphology only; no field verification or absolute dating claimed. Minor faint linear tracks cross the far eastern edge of the wadi; dry-stone wall morphology is distinct pending human/field review. | Region: NE Jordan / Harrat al-Sham Safawi–Al-Rishah East Margin | Scale: ~65–75 m overall compound span | CV: 38.3</description>
+    <Point><coordinates>37.548523,32.398516,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>TI-B94C-007 — Paired Wadi-Terrace Ring Enclosure Clusters (A-)</name>
+    <description>Two crisp paired groupings of small rounded dry-stone enclosures and rings flanking the southern terrace of a wide meandering pale wadi (lower-left and lower-right quadrants) with no paved road intrusion. | Morphology only; no field verification or absolute dating claimed. Smaller scale than A/A+ compounds but clean dark-wall geometry against pale terrace sediment; unverified orbital morphology pending human/field review. | Region: NE Jordan / Harrat al-Sham Safawi–Al-Rishah East Margin | Scale: ~15–35 m individual rings; ~50–65 m clusters | CV: 36.6</description>
+    <Point><coordinates>37.468872,32.713355,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>TI-B94C-008 — Upper-Wadi Honeycomb Enclosure &amp; Paired Rings (B+)</name>
+    <description>Crisp honeycomb-like cellular dry-stone compound perched on the left bank of the curved northern wadi, accompanied by paired circular stone rings on the lower-left flank and smaller disturbed clusters along the northern wadi rim. | Morphology only; no field verification or absolute dating claimed. Note: a straight double dirt track crosses the far eastern margin of the sector; retained for the distinct dry-stone cluster on the west margin pending human/field review. | Region: NE Jordan / Harrat al-Sham Safawi–Al-Rishah East Margin | Scale: ~45–55 m upper-left compound; ~15–20 m rings | CV: 46.5</description>
+    <Point><coordinates>37.408447,32.3846,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>TI-B94C-009 — Isolated Figure-8 Dry-Stone Enclosure &amp; Flanking Rings (B+)</name>
+    <description>Clean isolated figure-8 / double-lobed dry-stone enclosure positioned on smooth basalt terrain west of the main north-south wadi, paired with two smaller faint enclosures across the channel to the east. | Morphology only; no field verification or absolute dating claimed. Modest scale and simpler planform than larger cellular complexes; unverified orbital morphology pending human/field review. | Region: NE Jordan / Harrat al-Sham Safawi–Al-Rishah East Margin | Scale: ~25–30 m double-ring length | CV: 35.9</description>
+    <Point><coordinates>37.496338,32.745703,0</coordinates></Point>
+  </Placemark>
 </Document>
 </kml>

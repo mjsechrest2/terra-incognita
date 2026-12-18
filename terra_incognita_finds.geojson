@@ -10055,6 +10055,383 @@
         "batch": "B93C",
         "gradeRank": 4
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.524048,
+          33.199626
+        ]
+      },
+      "properties": {
+        "id": "TI-B94A-001",
+        "batch": "B94A",
+        "grade": "A",
+        "gradeRank": 2,
+        "category": "Cellular Honeycomb Compound / Radial Wall Network",
+        "name": "Leja North Margin Cellular Compound & Radial Walls",
+        "region": "SW Syria / Leja (Trachonitis) Northern\u2013Eastern Margin",
+        "lat": 33.199626,
+        "lon": 36.524048,
+        "status": "Z=17 VERIFIED FIND",
+        "zoom": 17,
+        "cvScore": 59.94,
+        "scale": "~1025 m \u00d7 1025 m mosaic (4\u00d74 z=17 tiles, 1024\u00d71024 px)",
+        "summary": "Two crisp multi-room cellular dry-stone basalt compounds (SW ridge and NE outcrop) associated with long radiating dry-stone enclosure and boundary walls across roadless arid basalt terrain.",
+        "notes": "Morphology only; no field verification or absolute dating claimed. Zero modern roofs, paved roads, or military U-berm revetments visible in the 4\u00d74 z=17 mosaic. SW compound (~6\u20138 cells) and NE outcrop compound (~8+ cells) show sharp dry-stone wall shadows.",
+        "img": "img/finds/TI-B94A-001.jpg",
+        "source": "ArcGIS World_Imagery z=17"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.532288,
+          33.181238
+        ]
+      },
+      "properties": {
+        "id": "TI-B94A-002",
+        "batch": "B94A",
+        "grade": "A-",
+        "gradeRank": 3,
+        "category": "Cellular Honeycomb Compound / Stone Ring",
+        "name": "Basalt Spine Quad-Cluster Honeycomb Compounds",
+        "region": "SW Syria / Leja (Trachonitis) Northern\u2013Eastern Margin",
+        "lat": 33.181238,
+        "lon": 36.532288,
+        "status": "Z=17 VERIFIED FIND",
+        "zoom": 17,
+        "cvScore": 54.88,
+        "scale": "~1025 m \u00d7 1025 m mosaic (4\u00d74 z=17 tiles, 1024\u00d71024 px)",
+        "summary": "Four sharp, organically clustered cellular dry-stone compounds perched directly along a dark basalt spine, accompanied by a compact circular dry-stone ring on the eastern flat.",
+        "notes": "Morphology only; no field verification or absolute dating claimed. Note for human review: a separate curved earthen bank with segmented bays occupies the NW corner (possible modern revetment/berm adjacent to the basalt spine). Central spine compounds are distinctly irregular dry-stone cellular walls.",
+        "img": "img/finds/TI-B94A-002.jpg",
+        "source": "ArcGIS World_Imagery z=17"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.763,
+          33.14905
+        ]
+      },
+      "properties": {
+        "id": "TI-B94A-003",
+        "batch": "B94A",
+        "grade": "A-",
+        "gradeRank": 3,
+        "category": "Cellular Honeycomb Compound / Curvilinear Enclosure",
+        "name": "East Leja Margin Paired Basalt Cellular Enclosures",
+        "region": "SW Syria / Leja (Trachonitis) Northern\u2013Eastern Margin",
+        "lat": 33.14905,
+        "lon": 36.763,
+        "status": "Z=17 VERIFIED FIND",
+        "zoom": 17,
+        "cvScore": 60.53,
+        "scale": "~1025 m \u00d7 1025 m mosaic (4\u00d74 z=17 tiles, 1024\u00d71024 px)",
+        "summary": "Paired high-contrast multi-cell dry-stone enclosures crowning a dark basalt outcrop in the NE quadrant, with a fainter curvilinear stone enclosure along the eastern frame edge on roadless lava terrain.",
+        "notes": "Morphology only; no field verification or absolute dating claimed. Crisp irregular dark basalt walling with clear interior compartmentalization; no modern structures, paved roads, or vehicle revetments visible.",
+        "img": "img/finds/TI-B94A-003.jpg",
+        "source": "ArcGIS World_Imagery z=17"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.691589,
+          33.197328
+        ]
+      },
+      "properties": {
+        "id": "TI-B94A-004",
+        "batch": "B94A",
+        "grade": "B+",
+        "gradeRank": 4,
+        "category": "Cellular Honeycomb Compound / Stone Rings",
+        "name": "East Margin Wadi-Rim Cellular Cluster & NW Rings",
+        "region": "SW Syria / Leja (Trachonitis) Northern\u2013Eastern Margin",
+        "lat": 33.197328,
+        "lon": 36.691589,
+        "status": "Z=17 VERIFIED FIND",
+        "zoom": 17,
+        "cvScore": 54.42,
+        "scale": "~1025 m \u00d7 1025 m mosaic (4\u00d74 z=17 tiles, 1024\u00d71024 px)",
+        "summary": "Compact 5-cell basalt dry-stone honeycomb compound paired with an adjacent 2\u20133-cell enclosure above the SW wadi channel, plus isolated small circular stone rings near the NW corner.",
+        "notes": "Morphology only; no field verification or absolute dating claimed. Unpaved vehicle tracks cross the central plain, but the SW wadi-rim cellular compounds remain intact and sharply defined.",
+        "img": "img/finds/TI-B94A-004.jpg",
+        "source": "ArcGIS World_Imagery z=17"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.578735,
+          32.451838
+        ]
+      },
+      "properties": {
+        "id": "TI-B94C-001",
+        "batch": "B94C",
+        "grade": "A+",
+        "gradeRank": 1,
+        "category": "Spoked Wheel & Cellular Enclosure",
+        "name": "Safawi East Spoked Wheel & Cellular Complex",
+        "region": "NE Jordan / Harrat al-Sham Safawi\u2013Al-Rishah East Margin",
+        "lat": 32.451838,
+        "lon": 37.578735,
+        "status": "Z=17 VERIFIED FIND",
+        "zoom": 17,
+        "cvScore": 39.2,
+        "scale": "~60\u201375 m main wheel; ~70 m oval compound",
+        "summary": "High-contrast z=17 mosaic containing a textbook spoked/partitioned circular dry-stone wheel in the upper-right quadrant, an adjacent multi-celled oval enclosure to its west, a paired figure-8 stone enclosure in the upper-left corner, and smaller ring features along the southern wadi margin.",
+        "notes": "Morphology only; no field verification or absolute dating claimed. Multiple crisp dark-basalt curvilinear dry-stone enclosures visible without major modern road intrusion; unverified orbital morphology pending human/field review.",
+        "img": "img/finds/TI-B94C-001.jpg",
+        "source": "ArcGIS World_Imagery z=17"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.433167,
+          32.507446
+        ]
+      },
+      "properties": {
+        "id": "TI-B94C-002",
+        "batch": "B94C",
+        "grade": "A+",
+        "gradeRank": 1,
+        "category": "Cellular Enclosure Complex",
+        "name": "Harrat al-Sham Dual Honeycomb Enclosure Complex",
+        "region": "NE Jordan / Harrat al-Sham Safawi\u2013Al-Rishah East Margin",
+        "lat": 32.507446,
+        "lon": 37.433167,
+        "status": "Z=17 VERIFIED FIND",
+        "zoom": 17,
+        "cvScore": 37.3,
+        "scale": "~90\u2013100 m west complex; ~55 m east complex",
+        "summary": "Pair of crisp, tightly packed honeycomb cellular dry-stone enclosures separated across undisturbed basalt terrain: a large multi-chambered compound on the lower-left (with an adjacent edge cluster) and a sharply defined polygonal cellular ring complex on the right.",
+        "notes": "Morphology only; no field verification or absolute dating claimed. Clean dark-basalt wall geometry contrasting against pale silt infill with zero modern road cutting; unverified orbital morphology pending human/field review.",
+        "img": "img/finds/TI-B94C-002.jpg",
+        "source": "ArcGIS World_Imagery z=17"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.886353,
+          32.671749
+        ]
+      },
+      "properties": {
+        "id": "TI-B94C-003",
+        "batch": "B94C",
+        "grade": "A",
+        "gradeRank": 2,
+        "category": "Circular Ring & Enclosure Cluster",
+        "name": "Al-Rishah Margin Basalt Ring & Enclosure Cluster",
+        "region": "NE Jordan / Harrat al-Sham Safawi\u2013Al-Rishah East Margin",
+        "lat": 32.671749,
+        "lon": 37.886353,
+        "status": "Z=17 VERIFIED FIND",
+        "zoom": 17,
+        "cvScore": 100.5,
+        "scale": "~15\u201345 m individual rings; ~120 m main cluster span",
+        "summary": "Dense cluster of crisp dark-ringed dry-stone circular enclosures, paired rings, and multi-chambered basalt corrals arrayed across the lower-center-right slope beside a pale silt margin, plus a fainter ring cluster on the upper-left basalt rise.",
+        "notes": "Morphology only; no field verification or absolute dating claimed. Minor unpaved desert tracks pass near the margin and a small modern-looking U-shaped earth berm/track appears at lower-right; primary dry-stone rings warrant human/field review.",
+        "img": "img/finds/TI-B94C-003.jpg",
+        "source": "ArcGIS World_Imagery z=17"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.894592,
+          32.291776
+        ]
+      },
+      "properties": {
+        "id": "TI-B94C-004",
+        "batch": "B94C",
+        "grade": "A",
+        "gradeRank": 2,
+        "category": "Cellular Enclosure & Circular Ring",
+        "name": "Qa' Margin Beehive Compound & Isolated Stone Ring",
+        "region": "NE Jordan / Harrat al-Sham Safawi\u2013Al-Rishah East Margin",
+        "lat": 32.291776,
+        "lon": 37.894592,
+        "status": "Z=17 VERIFIED FIND",
+        "zoom": 17,
+        "cvScore": 40.34,
+        "scale": "~55 m compound; ~20\u201325 m isolated ring",
+        "summary": "High-contrast basalt margin bordering a bright silt pan (qa') containing two distinct dry-stone anomalies: a compact multi-celled beehive-style enclosure compound on the upper-left basalt ridge and an isolated, sharply defined circular stone ring overlooking the pan on the lower-left.",
+        "notes": "Morphology only; no field verification or absolute dating claimed. Strong albedo contrast between dark basalt walls and pale silt infill; unverified orbital morphology pending human/field review.",
+        "img": "img/finds/TI-B94C-004.jpg",
+        "source": "ArcGIS World_Imagery z=17"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.606201,
+          32.581535
+        ]
+      },
+      "properties": {
+        "id": "TI-B94C-005",
+        "batch": "B94C",
+        "grade": "A",
+        "gradeRank": 2,
+        "category": "Cellular Enclosure Complex",
+        "name": "Wadi-Bank Multi-Cell Dry-Stone Compound",
+        "region": "NE Jordan / Harrat al-Sham Safawi\u2013Al-Rishah East Margin",
+        "lat": 32.581535,
+        "lon": 37.606201,
+        "status": "Z=17 VERIFIED FIND",
+        "zoom": 17,
+        "cvScore": 43.7,
+        "scale": "~75\u201385 m overall compound span",
+        "summary": "Compact, sharply articulated cluster of roughly 15\u201320 contiguous rounded dry-stone cells situated immediately north of a sinuous pale wadi channel in the upper-left quadrant of the sector.",
+        "notes": "Morphology only; no field verification or absolute dating claimed. Faint unpaved linear desert tracks cross the wider sector south of the wadi; enclosure itself sits intact on basalt terrain pending human/field review.",
+        "img": "img/finds/TI-B94C-005.jpg",
+        "source": "ArcGIS World_Imagery z=17"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.548523,
+          32.398516
+        ]
+      },
+      "properties": {
+        "id": "TI-B94C-006",
+        "batch": "B94C",
+        "grade": "A",
+        "gradeRank": 2,
+        "category": "Cellular Enclosure Complex",
+        "name": "Braided-Wadi Multi-Chambered Stone Enclosure",
+        "region": "NE Jordan / Harrat al-Sham Safawi\u2013Al-Rishah East Margin",
+        "lat": 32.398516,
+        "lon": 37.548523,
+        "status": "Z=17 VERIFIED FIND",
+        "zoom": 17,
+        "cvScore": 38.3,
+        "scale": "~65\u201375 m overall compound span",
+        "summary": "Well-defined oval cluster of thick dark-basalt sub-chambers and internal ring partitions positioned on the western bank terrace overlooking a braided wadi channel east of center.",
+        "notes": "Morphology only; no field verification or absolute dating claimed. Minor faint linear tracks cross the far eastern edge of the wadi; dry-stone wall morphology is distinct pending human/field review.",
+        "img": "img/finds/TI-B94C-006.jpg",
+        "source": "ArcGIS World_Imagery z=17"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.468872,
+          32.713355
+        ]
+      },
+      "properties": {
+        "id": "TI-B94C-007",
+        "batch": "B94C",
+        "grade": "A-",
+        "gradeRank": 3,
+        "category": "Ring Enclosure Cluster",
+        "name": "Paired Wadi-Terrace Ring Enclosure Clusters",
+        "region": "NE Jordan / Harrat al-Sham Safawi\u2013Al-Rishah East Margin",
+        "lat": 32.713355,
+        "lon": 37.468872,
+        "status": "Z=17 VERIFIED FIND",
+        "zoom": 17,
+        "cvScore": 36.6,
+        "scale": "~15\u201335 m individual rings; ~50\u201365 m clusters",
+        "summary": "Two crisp paired groupings of small rounded dry-stone enclosures and rings flanking the southern terrace of a wide meandering pale wadi (lower-left and lower-right quadrants) with no paved road intrusion.",
+        "notes": "Morphology only; no field verification or absolute dating claimed. Smaller scale than A/A+ compounds but clean dark-wall geometry against pale terrace sediment; unverified orbital morphology pending human/field review.",
+        "img": "img/finds/TI-B94C-007.jpg",
+        "source": "ArcGIS World_Imagery z=17"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.408447,
+          32.3846
+        ]
+      },
+      "properties": {
+        "id": "TI-B94C-008",
+        "batch": "B94C",
+        "grade": "B+",
+        "gradeRank": 4,
+        "category": "Cellular Enclosure & Paired Rings",
+        "name": "Upper-Wadi Honeycomb Enclosure & Paired Rings",
+        "region": "NE Jordan / Harrat al-Sham Safawi\u2013Al-Rishah East Margin",
+        "lat": 32.3846,
+        "lon": 37.408447,
+        "status": "Z=17 VERIFIED FIND",
+        "zoom": 17,
+        "cvScore": 46.5,
+        "scale": "~45\u201355 m upper-left compound; ~15\u201320 m rings",
+        "summary": "Crisp honeycomb-like cellular dry-stone compound perched on the left bank of the curved northern wadi, accompanied by paired circular stone rings on the lower-left flank and smaller disturbed clusters along the northern wadi rim.",
+        "notes": "Morphology only; no field verification or absolute dating claimed. Note: a straight double dirt track crosses the far eastern margin of the sector; retained for the distinct dry-stone cluster on the west margin pending human/field review.",
+        "img": "img/finds/TI-B94C-008.jpg",
+        "source": "ArcGIS World_Imagery z=17"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.496338,
+          32.745703
+        ]
+      },
+      "properties": {
+        "id": "TI-B94C-009",
+        "batch": "B94C",
+        "grade": "B+",
+        "gradeRank": 4,
+        "category": "Figure-8 / Double-Ring Enclosure",
+        "name": "Isolated Figure-8 Dry-Stone Enclosure & Flanking Rings",
+        "region": "NE Jordan / Harrat al-Sham Safawi\u2013Al-Rishah East Margin",
+        "lat": 32.745703,
+        "lon": 37.496338,
+        "status": "Z=17 VERIFIED FIND",
+        "zoom": 17,
+        "cvScore": 35.9,
+        "scale": "~25\u201330 m double-ring length",
+        "summary": "Clean isolated figure-8 / double-lobed dry-stone enclosure positioned on smooth basalt terrain west of the main north-south wadi, paired with two smaller faint enclosures across the channel to the east.",
+        "notes": "Morphology only; no field verification or absolute dating claimed. Modest scale and simpler planform than larger cellular complexes; unverified orbital morphology pending human/field review.",
+        "img": "img/finds/TI-B94C-009.jpg",
+        "source": "ArcGIS World_Imagery z=17"
+      }
     }
   ]
 }
