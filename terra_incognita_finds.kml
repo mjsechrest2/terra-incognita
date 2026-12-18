@@ -2309,5 +2309,65 @@ Linear scattering of small stone-walled cellular rings along a shallow basalt wa
     <description>Limestone escarpment plain featuring a crisp isolated circular dark-floored karst pit (~30–35 m diameter) in the lower-center zone and a smaller circular pit (~15 m) to the upper-right, near sparse wadi shrubs and a pale ridge track. Unverified orbital morphology pending human/field review. | Morphology only; no field verification or absolute dating claimed. Unverified orbital morphology pending human/field review. | Region: Oman / Dhofar–Nejd Gravel &amp; Limestone Escarpment | Scale: ~30–35 m main pit; ~15 m secondary pit | CV: 55.675</description>
     <Point><coordinates>54.280701,17.732991,0</coordinates></Point>
   </Placemark>
+  <Placemark>
+    <name>TI-B96K-001 — Danakil Margin Ring Enclosure &amp; Tail-Walled Compound Cluster (B+)</name>
+    <description>Eastern basalt-to-silt escarpment margin containing a distinct lower-right cluster of circular dry-stone ring enclosures (~14 m main dark-basalt ring, clustered smaller rings north along the silt edge, and an upslope ~20–25 m polygonal-circular enclosure) plus two teardrop/circular walled enclosures with tail extensions on the upper-right basalt bench. Unverified orbital morphology pending human/field review. | Highest-confidence cultural-morphology candidate in Batch 96K; closely resembles arid dry-stone pastoral/prehistoric enclosures. Morphology only; no field verification or absolute dating claimed. Unverified orbital morphology pending human/field review. | Region: N Ethiopia–Eritrea / Danakil Western Escarpment Margin | Scale: ~14 m thick-walled main ring; ~20–25 m upper enclosure; multi-ring cluster | CV: 75.746</description>
+    <Point><coordinates>40.476379,13.124955,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>TI-B96K-002 — West Escarpment Silt-Tongue Thick-Walled Ring (B)</name>
+    <description>Pale silt tongue cutting between dark basalt lobes featuring a crisp isolated thick-walled circular dark-stone ring enclosure (~12–14 m diameter) with a pale flat interior floor near south-center, paired with a smaller dark ring/cairn to the SW. Unverified orbital morphology pending human/field review. | Small wispy cloud patch covers a section of basalt north-center without obscuring the ring feature. Morphology only; no field verification or absolute dating claimed. Unverified orbital morphology pending human/field review. | Region: N Ethiopia–Eritrea / Danakil Western Escarpment Margin | Scale: ~12–14 m outer diameter main ring; smaller secondary ring/cairn SW | CV: 68.961</description>
+    <Point><coordinates>40.168762,13.119605,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>TI-B96K-003 — Danakil Basin Elongated Rimmed Basalt Tumulus (B-)</name>
+    <description>Prominent elongated oval rimmed feature (~350–400 m long by ~100 m wide) flanking a pale silt basin in the lower-right quadrant, displaying a sharp continuous basaltic perimeter and densely pocketed cellular interior. Unverified orbital morphology pending human/field review. | Likely natural volcanic lava tumulus / pressure ridge rather than monumental architecture, retained as a morphological anomaly pending human/field review for possible rim/interior surface reuse. No field verification or dating claimed. | Region: N Ethiopia–Eritrea / Danakil Western Escarpment Margin | Scale: ~350–400 m × ~100 m rimmed oval feature | CV: 67.931</description>
+    <Point><coordinates>40.646667,13.298757,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>TI-B96K-004 — Oxidized Scoria Ridge Isolated Dark Pit (B-)</name>
+    <description>Dark basalt terrain featuring a crisp isolated circular dark-floored pit (~55–65 m diameter) surrounded by a reddish-brown oxidized scoria apron in the lower-center zone, aligned N–S with two smaller oxidized vents/depressions immediately north. Unverified orbital morphology pending human/field review. | Consistent with volcanic hornito/vent morphology; retained for geological/orbital catalog comparison. Morphology only; no field verification or absolute dating claimed. | Region: N Ethiopia–Eritrea / Danakil Western Escarpment Margin | Scale: ~55–65 m main dark pit; two smaller aligned vents N | CV: 59.142</description>
+    <Point><coordinates>40.569763,13.001882,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>TI-B96L-001 — Isolated Basalt Knoll Cellular Enclosure Cluster (A)</name>
+    <description> | Unverified orbital morphology pending human/field review. Dense cluster of 25+ circular and ovoid dry-stone walled enclosures with pale cleared silt interiors perched atop an isolated dark basalt knoll surrounded by braided tracks. | Region: Djibouti–N Ethiopia / Lake Abbe–Afar Basalt Margin | Scale: ~300m × 220m knoll; 25+ cells ~8–24m Ø | CV: 145.664</description>
+    <Point><coordinates>41.569755,11.659959,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>TI-B96L-002 — NW Basalt Flat Dispersed Stone Ring Array (B)</name>
+    <description> | Unverified orbital morphology pending human/field review. Dispersed group of 12+ circular dry-stone walled rings/enclosures with dark basalt rims and cleared pale interiors on a basalt flat bordered by footpaths. | Region: Djibouti–N Ethiopia / Lake Abbe–Afar Basalt Margin | Scale: 12+ rings ~8–18m Ø across ~420m span | CV: 98.158</description>
+    <Point><coordinates>41.651101,11.357466,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>TI-B96L-003 — Wadi-Flank Basalt Ridge Dry-Stone Ring Group (B)</name>
+    <description> | Unverified orbital morphology pending human/field review. Scattered circular and sub-circular dry-stone walled rings/tumuli with dark rims and pale interiors distributed along dark basalt ridges flanking a dendritic dry wadi. | Region: Djibouti–N Ethiopia / Lake Abbe–Afar Basalt Margin | Scale: 8+ rings ~8–16m Ø along ~450m ridge margin | CV: 126.5</description>
+    <Point><coordinates>41.613185,11.218627,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>TI-B96N-001 — Eastern Desert Ridge-Cut Trench Complex (A-)</name>
+    <description>Three primary ochre-tan rectilinear excavation complexes across dark metamorphic/volcanic hill ridges (a radial/parallel trench fan in the upper-left, central linear cuts, and a stepped ~180 m pit/terrace zone in the lower-center) alongside ~10+ smaller rectangular cut-and-spoil workings. Consistent with hard-rock mineral trenching (potentially modern artisanal or reopened historic quartz-vein workings); unverified orbital morphology pending human/field review. | Morphology only; no field verification or absolute dating claimed. Unverified orbital morphology pending human/field review. | Region: E Egypt / Eastern Desert Red Sea Hills Margin | Scale: ~40–180 m excavation loci; ~1.1 km N–S corridor | CV: 84.209</description>
+    <Point><coordinates>34.343262,24.771772,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>TI-B96N-002 — Red Sea Margin Southern Apron Pad Cluster (B+)</name>
+    <description>Cluster of ~6–8 pale rectilinear graded pads, foundation outlines, or ruined dry-stone enclosures along the southern alluvial apron at the base of dark hills (partially cropped at the lower margin), with smaller rectangular cuts/pads tucked against flanking gullies to the west and northeast. Could represent abandoned desert mining camp footings or historic station remains; unverified orbital morphology pending human/field review. | Morphology only; no field verification or absolute dating claimed. Unverified orbital morphology pending human/field review. | Region: E Egypt / Eastern Desert Red Sea Hills Margin | Scale: ~15–40 m rectilinear pads; ~350 m southern apron zone | CV: 85.794</description>
+    <Point><coordinates>34.335022,24.931276,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>TI-B96N-003 — North Corridor Pediment Trench &amp; Pit Scatter (B+)</name>
+    <description>Located ~1.9 km north of TI-B96N-001, the southeastern pediment exhibits interconnected pale-rimmed linear trenches and ~15–25 isolated small rectangular cut-and-spoil test pits (~10–30 m) distributed around dark hill flanks and wadi margins. Unverified orbital morphology pending human/field review; age indeterminate (may include modern artisanal prospecting). | Morphology only; no field verification or absolute dating claimed. Unverified orbital morphology pending human/field review. | Region: E Egypt / Eastern Desert Red Sea Hills Margin | Scale: ~10–30 m test pits; ~500 m SE working network | CV: 83.94</description>
+    <Point><coordinates>34.343262,24.789228,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>TI-B96O-001 — Wadi-Bank Twin Enclosure Complex (Rectilinear Plot &amp; Sub-Circular Ring) (B)</name>
+    <description> | Unverified orbital morphology pending human/field review. Optical z=17 mosaic (1.10 m/px) over a pale sandy wadi bend shows two distinct anthropogenic-looking enclosures flanking opposite banks ~185 m apart: (1) a sharp rectilinear walled/fenced enclosure with dark interior subdivisions on the west bank (~35 x 57 m), and (2) a sub-circular dark-rimmed ring enclosure (~37 m diameter) with shrubs along its southern rim on the east bank. Could represent pastoralist/Tuareg seasonal garden plots or livestock zeriba corrals rather than prehistoric stone monuments; field or multi-temporal high-res review required. | Region: S Algeria / Tassili–Hoggar Basalt Plateau Margin | Scale: ~1040 m × 1040 m mosaic | CV: 0.0</description>
+    <Point><coordinates>6.344604,23.433009,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>TI-B96P-001 — East Acacus Margin Rectilinear Footing &amp; Ring Cluster (B-)</name>
+    <description> | Unverified orbital morphology pending human/field review. Compact rectilinear stone-like footing (~10×6 m) adjacent to minor circular cairn/ring-like features in open red sand between dark sandstone inselbergs, near desert vehicle tracks on the eastern Acacus margin. Could represent a small pastoral enclosure/shelter, ruined camp footing, or natural caprock block scatter. | Region: SW Libya–Niger / Messak–Acacus Plateau Margin | Scale: ~10–15 m footprint within 1.1 km² sector | CV: 19.2</description>
+    <Point><coordinates>10.659485,24.819146,0</coordinates></Point>
+  </Placemark>
 </Document>
 </kml>

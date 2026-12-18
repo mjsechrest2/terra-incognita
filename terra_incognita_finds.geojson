@@ -11795,6 +11795,354 @@
         "img": "kept/TI-B96J-005.jpg",
         "source": "ArcGIS World_Imagery z=17"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          40.476379,
+          13.124955
+        ]
+      },
+      "properties": {
+        "id": "TI-B96K-001",
+        "batch": "B96K",
+        "grade": "B+",
+        "gradeRank": 4,
+        "category": "Dry-Stone Ring Enclosure Cluster / Tail-Walled Compounds",
+        "name": "Danakil Margin Ring Enclosure & Tail-Walled Compound Cluster",
+        "region": "N Ethiopia\u2013Eritrea / Danakil Western Escarpment Margin",
+        "lat": 13.124955,
+        "lon": 40.476379,
+        "status": "UNVERIFIED ORBITAL MORPHOLOGY",
+        "zoom": 17,
+        "cvScore": 75.746,
+        "scale": "~14 m thick-walled main ring; ~20\u201325 m upper enclosure; multi-ring cluster",
+        "summary": "Eastern basalt-to-silt escarpment margin containing a distinct lower-right cluster of circular dry-stone ring enclosures (~14 m main dark-basalt ring, clustered smaller rings north along the silt edge, and an upslope ~20\u201325 m polygonal-circular enclosure) plus two teardrop/circular walled enclosures with tail extensions on the upper-right basalt bench. Unverified orbital morphology pending human/field review.",
+        "notes": "Highest-confidence cultural-morphology candidate in Batch 96K; closely resembles arid dry-stone pastoral/prehistoric enclosures. Morphology only; no field verification or absolute dating claimed. Unverified orbital morphology pending human/field review.",
+        "img": "kept/TI-B96K-001.jpg",
+        "source": "ArcGIS World_Imagery z=17"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          40.168762,
+          13.119605
+        ]
+      },
+      "properties": {
+        "id": "TI-B96K-002",
+        "batch": "B96K",
+        "grade": "B",
+        "gradeRank": 5,
+        "category": "Isolated Thick-Walled Dry-Stone Ring Enclosure",
+        "name": "West Escarpment Silt-Tongue Thick-Walled Ring",
+        "region": "N Ethiopia\u2013Eritrea / Danakil Western Escarpment Margin",
+        "lat": 13.119605,
+        "lon": 40.168762,
+        "status": "UNVERIFIED ORBITAL MORPHOLOGY",
+        "zoom": 17,
+        "cvScore": 68.961,
+        "scale": "~12\u201314 m outer diameter main ring; smaller secondary ring/cairn SW",
+        "summary": "Pale silt tongue cutting between dark basalt lobes featuring a crisp isolated thick-walled circular dark-stone ring enclosure (~12\u201314 m diameter) with a pale flat interior floor near south-center, paired with a smaller dark ring/cairn to the SW. Unverified orbital morphology pending human/field review.",
+        "notes": "Small wispy cloud patch covers a section of basalt north-center without obscuring the ring feature. Morphology only; no field verification or absolute dating claimed. Unverified orbital morphology pending human/field review.",
+        "img": "kept/TI-B96K-002.jpg",
+        "source": "ArcGIS World_Imagery z=17"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          40.646667,
+          13.298757
+        ]
+      },
+      "properties": {
+        "id": "TI-B96K-003",
+        "batch": "B96K",
+        "grade": "B-",
+        "gradeRank": 6,
+        "category": "Elongated Rimmed Basalt Tumulus / Cellular Basin Margin",
+        "name": "Danakil Basin Elongated Rimmed Basalt Tumulus",
+        "region": "N Ethiopia\u2013Eritrea / Danakil Western Escarpment Margin",
+        "lat": 13.298757,
+        "lon": 40.646667,
+        "status": "UNVERIFIED ORBITAL MORPHOLOGY",
+        "zoom": 17,
+        "cvScore": 67.931,
+        "scale": "~350\u2013400 m \u00d7 ~100 m rimmed oval feature",
+        "summary": "Prominent elongated oval rimmed feature (~350\u2013400 m long by ~100 m wide) flanking a pale silt basin in the lower-right quadrant, displaying a sharp continuous basaltic perimeter and densely pocketed cellular interior. Unverified orbital morphology pending human/field review.",
+        "notes": "Likely natural volcanic lava tumulus / pressure ridge rather than monumental architecture, retained as a morphological anomaly pending human/field review for possible rim/interior surface reuse. No field verification or dating claimed.",
+        "img": "kept/TI-B96K-003.jpg",
+        "source": "ArcGIS World_Imagery z=17"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          40.569763,
+          13.001882
+        ]
+      },
+      "properties": {
+        "id": "TI-B96K-004",
+        "batch": "B96K",
+        "grade": "B-",
+        "gradeRank": 6,
+        "category": "Isolated Oxidized Scoria Vent / Rimmed Dark Pit",
+        "name": "Oxidized Scoria Ridge Isolated Dark Pit",
+        "region": "N Ethiopia\u2013Eritrea / Danakil Western Escarpment Margin",
+        "lat": 13.001882,
+        "lon": 40.569763,
+        "status": "UNVERIFIED ORBITAL MORPHOLOGY",
+        "zoom": 17,
+        "cvScore": 59.142,
+        "scale": "~55\u201365 m main dark pit; two smaller aligned vents N",
+        "summary": "Dark basalt terrain featuring a crisp isolated circular dark-floored pit (~55\u201365 m diameter) surrounded by a reddish-brown oxidized scoria apron in the lower-center zone, aligned N\u2013S with two smaller oxidized vents/depressions immediately north. Unverified orbital morphology pending human/field review.",
+        "notes": "Consistent with volcanic hornito/vent morphology; retained for geological/orbital catalog comparison. Morphology only; no field verification or absolute dating claimed.",
+        "img": "kept/TI-B96K-004.jpg",
+        "source": "ArcGIS World_Imagery z=17"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          41.569755,
+          11.659959
+        ]
+      },
+      "properties": {
+        "id": "TI-B96L-001",
+        "batch": "B96L",
+        "grade": "A",
+        "gradeRank": 2,
+        "category": "Compound Cluster",
+        "name": "Isolated Basalt Knoll Cellular Enclosure Cluster",
+        "region": "Djibouti\u2013N Ethiopia / Lake Abbe\u2013Afar Basalt Margin",
+        "lat": 11.659959,
+        "lon": 41.569755,
+        "status": "Unverified Orbital Morphology (Pending Human/Field Review)",
+        "zoom": 17,
+        "cvScore": 145.664,
+        "scale": "~300m \u00d7 220m knoll; 25+ cells ~8\u201324m \u00d8",
+        "summary": "",
+        "notes": "Unverified orbital morphology pending human/field review. Dense cluster of 25+ circular and ovoid dry-stone walled enclosures with pale cleared silt interiors perched atop an isolated dark basalt knoll surrounded by braided tracks.",
+        "img": "img/finds/TI-B96L-001.jpg",
+        "source": "ArcGIS World_Imagery z=17"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          41.651101,
+          11.357466
+        ]
+      },
+      "properties": {
+        "id": "TI-B96L-002",
+        "batch": "B96L",
+        "grade": "B",
+        "gradeRank": 5,
+        "category": "Ring Cluster",
+        "name": "NW Basalt Flat Dispersed Stone Ring Array",
+        "region": "Djibouti\u2013N Ethiopia / Lake Abbe\u2013Afar Basalt Margin",
+        "lat": 11.357466,
+        "lon": 41.651101,
+        "status": "Unverified Orbital Morphology (Pending Human/Field Review)",
+        "zoom": 17,
+        "cvScore": 98.158,
+        "scale": "12+ rings ~8\u201318m \u00d8 across ~420m span",
+        "summary": "",
+        "notes": "Unverified orbital morphology pending human/field review. Dispersed group of 12+ circular dry-stone walled rings/enclosures with dark basalt rims and cleared pale interiors on a basalt flat bordered by footpaths.",
+        "img": "img/finds/TI-B96L-002.jpg",
+        "source": "ArcGIS World_Imagery z=17"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          41.613185,
+          11.218627
+        ]
+      },
+      "properties": {
+        "id": "TI-B96L-003",
+        "batch": "B96L",
+        "grade": "B",
+        "gradeRank": 5,
+        "category": "Ring Cluster",
+        "name": "Wadi-Flank Basalt Ridge Dry-Stone Ring Group",
+        "region": "Djibouti\u2013N Ethiopia / Lake Abbe\u2013Afar Basalt Margin",
+        "lat": 11.218627,
+        "lon": 41.613185,
+        "status": "Unverified Orbital Morphology (Pending Human/Field Review)",
+        "zoom": 17,
+        "cvScore": 126.5,
+        "scale": "8+ rings ~8\u201316m \u00d8 along ~450m ridge margin",
+        "summary": "",
+        "notes": "Unverified orbital morphology pending human/field review. Scattered circular and sub-circular dry-stone walled rings/tumuli with dark rims and pale interiors distributed along dark basalt ridges flanking a dendritic dry wadi.",
+        "img": "img/finds/TI-B96L-003.jpg",
+        "source": "ArcGIS World_Imagery z=17"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.343262,
+          24.771772
+        ]
+      },
+      "properties": {
+        "id": "TI-B96N-001",
+        "batch": "B96N",
+        "grade": "A-",
+        "gradeRank": 3,
+        "category": "Multi-Locus Trench & Mine Working Complex",
+        "name": "Eastern Desert Ridge-Cut Trench Complex",
+        "region": "E Egypt / Eastern Desert Red Sea Hills Margin",
+        "lat": 24.771772,
+        "lon": 34.343262,
+        "status": "UNVERIFIED ORBITAL MORPHOLOGY",
+        "zoom": 17,
+        "cvScore": 84.209,
+        "scale": "~40\u2013180 m excavation loci; ~1.1 km N\u2013S corridor",
+        "summary": "Three primary ochre-tan rectilinear excavation complexes across dark metamorphic/volcanic hill ridges (a radial/parallel trench fan in the upper-left, central linear cuts, and a stepped ~180 m pit/terrace zone in the lower-center) alongside ~10+ smaller rectangular cut-and-spoil workings. Consistent with hard-rock mineral trenching (potentially modern artisanal or reopened historic quartz-vein workings); unverified orbital morphology pending human/field review.",
+        "notes": "Morphology only; no field verification or absolute dating claimed. Unverified orbital morphology pending human/field review.",
+        "img": "kept/TI-B96N-001.jpg",
+        "source": "ArcGIS World_Imagery z=17"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.335022,
+          24.931276
+        ]
+      },
+      "properties": {
+        "id": "TI-B96N-002",
+        "batch": "B96N",
+        "grade": "B+",
+        "gradeRank": 4,
+        "category": "Rectilinear Compound Footings & Apron Enclosures",
+        "name": "Red Sea Margin Southern Apron Pad Cluster",
+        "region": "E Egypt / Eastern Desert Red Sea Hills Margin",
+        "lat": 24.931276,
+        "lon": 34.335022,
+        "status": "UNVERIFIED ORBITAL MORPHOLOGY",
+        "zoom": 17,
+        "cvScore": 85.794,
+        "scale": "~15\u201340 m rectilinear pads; ~350 m southern apron zone",
+        "summary": "Cluster of ~6\u20138 pale rectilinear graded pads, foundation outlines, or ruined dry-stone enclosures along the southern alluvial apron at the base of dark hills (partially cropped at the lower margin), with smaller rectangular cuts/pads tucked against flanking gullies to the west and northeast. Could represent abandoned desert mining camp footings or historic station remains; unverified orbital morphology pending human/field review.",
+        "notes": "Morphology only; no field verification or absolute dating claimed. Unverified orbital morphology pending human/field review.",
+        "img": "kept/TI-B96N-002.jpg",
+        "source": "ArcGIS World_Imagery z=17"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.343262,
+          24.789228
+        ]
+      },
+      "properties": {
+        "id": "TI-B96N-003",
+        "batch": "B96N",
+        "grade": "B+",
+        "gradeRank": 4,
+        "category": "Linear Vein-Cut Trenches & Test-Pit Network",
+        "name": "North Corridor Pediment Trench & Pit Scatter",
+        "region": "E Egypt / Eastern Desert Red Sea Hills Margin",
+        "lat": 24.789228,
+        "lon": 34.343262,
+        "status": "UNVERIFIED ORBITAL MORPHOLOGY",
+        "zoom": 17,
+        "cvScore": 83.94,
+        "scale": "~10\u201330 m test pits; ~500 m SE working network",
+        "summary": "Located ~1.9 km north of TI-B96N-001, the southeastern pediment exhibits interconnected pale-rimmed linear trenches and ~15\u201325 isolated small rectangular cut-and-spoil test pits (~10\u201330 m) distributed around dark hill flanks and wadi margins. Unverified orbital morphology pending human/field review; age indeterminate (may include modern artisanal prospecting).",
+        "notes": "Morphology only; no field verification or absolute dating claimed. Unverified orbital morphology pending human/field review.",
+        "img": "kept/TI-B96N-003.jpg",
+        "source": "ArcGIS World_Imagery z=17"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.344604,
+          23.433009
+        ]
+      },
+      "properties": {
+        "id": "TI-B96O-001",
+        "batch": "B96O",
+        "grade": "B",
+        "gradeRank": 5,
+        "category": "Orbital Morphology (Unverified)",
+        "name": "Wadi-Bank Twin Enclosure Complex (Rectilinear Plot & Sub-Circular Ring)",
+        "region": "S Algeria / Tassili\u2013Hoggar Basalt Plateau Margin",
+        "lat": 23.433009,
+        "lon": 6.344604,
+        "status": "UNVERIFIED ORBITAL MORPHOLOGY",
+        "zoom": 17,
+        "cvScore": 0.0,
+        "scale": "~1040 m \u00d7 1040 m mosaic",
+        "summary": "",
+        "notes": "Unverified orbital morphology pending human/field review. Optical z=17 mosaic (1.10 m/px) over a pale sandy wadi bend shows two distinct anthropogenic-looking enclosures flanking opposite banks ~185 m apart: (1) a sharp rectilinear walled/fenced enclosure with dark interior subdivisions on the west bank (~35 x 57 m), and (2) a sub-circular dark-rimmed ring enclosure (~37 m diameter) with shrubs along its southern rim on the east bank. Could represent pastoralist/Tuareg seasonal garden plots or livestock zeriba corrals rather than prehistoric stone monuments; field or multi-temporal high-res review required.",
+        "img": "img/finds/TI-B96O-001.jpg",
+        "source": "ArcGIS World_Imagery z=17"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.659485,
+          24.819146
+        ]
+      },
+      "properties": {
+        "id": "TI-B96P-001",
+        "batch": "B96P",
+        "grade": "B-",
+        "gradeRank": 6,
+        "category": "Dry-Stone Enclosure / Cairn Cluster (Inselberg Corridor)",
+        "name": "East Acacus Margin Rectilinear Footing & Ring Cluster",
+        "region": "SW Libya\u2013Niger / Messak\u2013Acacus Plateau Margin",
+        "lat": 24.819146,
+        "lon": 10.659485,
+        "status": "UNVERIFIED ORBITAL MORPHOLOGY",
+        "zoom": 17,
+        "cvScore": 19.2,
+        "scale": "~10\u201315 m footprint within 1.1 km\u00b2 sector",
+        "summary": "",
+        "notes": "Unverified orbital morphology pending human/field review. Compact rectilinear stone-like footing (~10\u00d76 m) adjacent to minor circular cairn/ring-like features in open red sand between dark sandstone inselbergs, near desert vehicle tracks on the eastern Acacus margin. Could represent a small pastoral enclosure/shelter, ruined camp footing, or natural caprock block scatter.",
+        "img": "img/finds/TI-B96P-001.jpg",
+        "source": "ArcGIS World_Imagery z=17"
+      }
     }
   ]
 }
