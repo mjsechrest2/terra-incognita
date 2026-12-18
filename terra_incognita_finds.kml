@@ -2074,5 +2074,95 @@ Linear scattering of small stone-walled cellular rings along a shallow basalt wa
     <description>Clean isolated figure-8 / double-lobed dry-stone enclosure positioned on smooth basalt terrain west of the main north-south wadi, paired with two smaller faint enclosures across the channel to the east. | Morphology only; no field verification or absolute dating claimed. Modest scale and simpler planform than larger cellular complexes; unverified orbital morphology pending human/field review. | Region: NE Jordan / Harrat al-Sham Safawi–Al-Rishah East Margin | Scale: ~25–30 m double-ring length | CV: 35.9</description>
     <Point><coordinates>37.496338,32.745703,0</coordinates></Point>
   </Placemark>
+  <Placemark>
+    <name>TI-B95A-001 — Al-Rishah South Scalloped Petal-Ring &amp; Basalt Spur Enclosure Complex (A-)</name>
+    <description>Multi-component dry-stone complex pairing a crisp ~28 m D-shaped enclosure and adjacent twin-cell/tailed stone rings on a dark basalt headland with an extensive scalloped/petal-lobed perimeter ring field studded with junction cairns across the adjoining silt margin. | Morphology only; no field verification or absolute dating claimed. Unverified orbital morphology pending human/field review. Distinct from modern tracks along west edge. | Region: NE Jordan / Harrat al-Sham Al-Rishah North–Border Margin | Scale: ~28 m spur ring; ~220 m NE multi-lobed ring/cairn field | CV: -14.62</description>
+    <Point><coordinates>37.828674,32.761872,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>TI-B95A-002 — Harrat al-Sham NW Outcrop Cellular Stone Enclosure Cluster (B+)</name>
+    <description>Compact cluster of 3–4 contiguous oval/D-shaped dry-stone enclosures with cleared interiors and a detached ~14 m circular stone ring/cairn perched on a dark basalt outcrop in the NW quadrant. | Morphology only; no field verification or absolute dating claimed. Unverified orbital morphology pending human/field review. No modern rectilinear roofs or vehicles observed inside the walls; minor vehicle tracks pass to the SE. | Region: NE Jordan / Harrat al-Sham Al-Rishah North–Border Margin | Scale: ~90–120 m total cluster (individual cells ~18–25 m) | CV: 11.26</description>
+    <Point><coordinates>37.52655,33.091542,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>TI-B95B-001 — Harrat al-Sham Spoked Wheel &amp; Twin Honeycomb Cluster (A+)</name>
+    <description>Razor-sharp multi-spoked circular dry-stone wheel paired with two adjacent honeycomb cellular enclosures and a compact satellite ring on dark basalt. | Morphology only; no field verification or absolute dating claimed. Clean dark-basalt walls enclosing pale silt interiors in upper-left quadrant with no modern road disturbance. | Region: NE Jordan / Harrat al-Sham Azraq–Safawi South | Scale: ~55–70 m primary wheel; ~180 m cluster | CV: 64.31</description>
+    <Point><coordinates>37.30957,32.022049,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>TI-B95B-002 — Harrat al-Sham Converging Wall Kite &amp; Silt-Margin Honeycomb (A+)</name>
+    <description>Broad network of converging dry-stone guiding walls spanning the dark basalt plateau with junction enclosures, plus a crisp honeycomb enclosure on the lower-left silt pan margin. | Morphology only; no field verification or absolute dating claimed. Long curvilinear basalt walls intersect across upper half of mosaic; well-defined multi-cell structure sits along the SW silt boundary. | Region: NE Jordan / Harrat al-Sham Azraq–Safawi South | Scale: ~600–800 m wall span; ~75–90 m pan honeycomb | CV: 64.4</description>
+    <Point><coordinates>37.367249,32.040677,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>TI-B95B-003 — Safawi South Basalt-Margin Twin Honeycomb Complex (A)</name>
+    <description>Three distinct dry-stone clusters including a dense honeycomb cellular enclosure on the southern ridge margin, a second cellular cluster on the far-left edge, and isolated upland stone rings. | Morphology only; no field verification or absolute dating claimed. Crisp polygonal cell divisions contrast strongly against pale silt; distant dirt track passes well north of the structures. | Region: NE Jordan / Harrat al-Sham Azraq–Safawi South | Scale: ~80–95 m lower-center; ~65 m west edge | CV: 73.91</description>
+    <Point><coordinates>37.328796,31.91953,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>TI-B95B-004 — NE Jordan Silt-Pan Rim Honeycomb Enclosures (A)</name>
+    <description>Multiple crisp dark-basalt honeycomb cellular enclosures flanking pale desert silt pans, with a sharp multi-cell unit SW of the central rim and a matching complex on the western pan margin. | Morphology only; no field verification or absolute dating claimed. Unmistakable multi-room polygonal dry-stone wall geometry; smaller satellite rings visible along the northern pan margin. | Region: NE Jordan / Harrat al-Sham Azraq–Safawi South | Scale: ~60–75 m primary clusters | CV: 67.86</description>
+    <Point><coordinates>37.814941,32.219772,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>TI-B95B-005 — Azraq–Safawi Triple Honeycomb Enclosure Group (A)</name>
+    <description>Three separate honeycomb cellular dry-stone complexes anchored on dark basalt rises: a large northern enclosure, a smaller adjacent west cluster, and a crisp southern multi-cell complex. | Morphology only; no field verification or absolute dating claimed. A narrow unpaved vehicle track crosses diagonally north of the central plain and clearly postdates the cellular masonry. | Region: NE Jordan / Harrat al-Sham Azraq–Safawi South | Scale: ~85–100 m north; ~80–95 m south | CV: 62.35</description>
+    <Point><coordinates>37.312317,31.935848,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>TI-B95B-006 — Harrat al-Sham Central Massif Cellular Cluster (A-)</name>
+    <description>Prominent multi-cell honeycomb dry-stone enclosure centered on a dark basalt rise, paired with a smaller western cellular cluster and faint linear basalt walls crossing the slope. | Morphology only; no field verification or absolute dating claimed. Distinct cellular partitions visible across central dark outcrop; natural wadi drainage lies well south of the main walls. | Region: NE Jordan / Harrat al-Sham Azraq–Safawi South | Scale: ~80 m primary cluster; ~55 m west edge | CV: 64.48</description>
+    <Point><coordinates>37.348022,32.191884,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>TI-B95B-007 — Safawi East Upland Spoked Cellular Wheel (A-)</name>
+    <description>Compact, crisp multi-cell spoked circular enclosure complex set atop the NW dark basalt rise, with clear contrasting dry-stone wall arcs enclosing pale silt cells. | Morphology only; no field verification or absolute dating claimed. Well-isolated upland anomaly; minor distant dirt track traces the far SW and NE slopes without intersecting the complex. | Region: NE Jordan / Harrat al-Sham Azraq–Safawi South | Scale: ~105–120 m complex diameter | CV: 73.03</description>
+    <Point><coordinates>37.779236,31.905541,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>TI-B95B-008 — NE Jordan Pan-Edge Cellular Ring Cluster (B+)</name>
+    <description>Cluster of compact circular and polygonal dry-stone enclosures bordering the NE corner of a broad pale silt pan, with a smaller secondary ring group immediately south of the pan. | Morphology only; no field verification or absolute dating claimed. Moderate contrast relative to A-tier complexes; retained for clear clustered circular dry-stone wall geometry pending higher-res review. | Region: NE Jordan / Harrat al-Sham Azraq–Safawi South | Scale: ~90–120 m NE cluster span | CV: 83.01</description>
+    <Point><coordinates>37.345276,32.024378,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>TI-B95C-001 — Safa East Converging Kite &amp; Honeycomb Complex (A+)</name>
+    <description>Pair of long converging dry-stone guiding walls sweeping into a polygonal walled enclosure in the NE quadrant, paired with a dense ~110 m honeycomb cellular enclosure cluster on the south-central basalt lobe. | Morphology only; no field verification or absolute dating claimed. Unverified orbital morphology pending human/field review. Secondary faint wall traces visible along adjacent silt margins. | Region: S Syria / Jabal al-Druze East–Safa Volcanic Field Approach | Scale: ~550 m kite arms; ~110 m cellular cluster | CV: 7.51</description>
+    <Point><coordinates>37.380981,33.17664,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>TI-B95C-002 — Jabal al-Druze East Triple Honeycomb Enclosures (A+)</name>
+    <description>Three distinct, crisp multi-chambered dry-stone honeycomb clusters framing a central pale silt pan: a dense ~120 m cluster center-left, a ~85 m cluster on the upper-right margin, and a ~60 m cellular cluster center-right. | Morphology only; no field verification or absolute dating claimed. Unverified orbital morphology pending human/field review. No modern roads or pipelines intersect the clusters. | Region: S Syria / Jabal al-Druze East–Safa Volcanic Field Approach | Scale: ~60–120 m per cluster (three clusters) | CV: -5.04</description>
+    <Point><coordinates>37.282104,33.158248,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>TI-B95C-003 — Safa West Basalt-Edge Cellular &amp; Ring Settlement (A)</name>
+    <description>NE basalt lobe hosts a crisp aggregation of ~25–30 small circular dry-stone ring features surrounding a pale clearing, flanked by honeycomb cellular enclosures and faint linear walls extending SE. | Morphology only; no field verification or absolute dating claimed. Unverified orbital morphology pending human/field review. Additional cellular wall clusters sit along the south-central basalt–silt margin. | Region: S Syria / Jabal al-Druze East–Safa Volcanic Field Approach | Scale: ~220 m primary cluster; 8–30 m individual cells | CV: -2.79</description>
+    <Point><coordinates>37.018433,33.066226,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>TI-B95C-004 — Safa Approach Dual Compound &amp; Cellular Cluster (A)</name>
+    <description>Two crisp dry-stone cellular and sub-rectangular compound enclosures along the upper-right silt pan margin, paired with a tight, isolated ~75 m honeycomb cluster in the south-central sector. | Morphology only; no field verification or absolute dating claimed. Unverified orbital morphology pending human/field review. A faint unpaved track traverses the middle ground without cutting the main clusters. | Region: S Syria / Jabal al-Druze East–Safa Volcanic Field Approach | Scale: ~75–130 m per cluster | CV: 0.41</description>
+    <Point><coordinates>37.073364,33.103046,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>TI-B95C-005 — Eastern Pediment Dispersed Stone Ring Field (A-)</name>
+    <description>At least ten crisp, isolated circular, oval, and paired dry-stone enclosures scattered across open pediment, including a multi-cell oval upper-center, a circular ring mid-left, and paired rings lower-left. | Morphology only; no field verification or absolute dating claimed. Unverified orbital morphology pending human/field review. Shallow natural drainage threads between the structures. | Region: S Syria / Jabal al-Druze East–Safa Volcanic Field Approach | Scale: ~20–55 m individual rings across ~1 km | CV: 15.81</description>
+    <Point><coordinates>37.369995,33.112249,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>TI-B95C-006 — North Safa Margin Paired Honeycomb Lobes (B+)</name>
+    <description>Two crisp multi-cell dry-stone honeycomb enclosures perched on dark basalt lobes—one mid-right overlooking a pale silt bay and a second along the bottom-center lobe margin—plus minor cairn/ring walls. | Morphology only; no field verification or absolute dating claimed. Unverified orbital morphology pending human/field review. | Region: S Syria / Jabal al-Druze East–Safa Volcanic Field Approach | Scale: ~70–85 m per cluster | CV: 12.3</description>
+    <Point><coordinates>37.380981,33.250173,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>TI-B95C-007 — West Safa Approach Segmented Ring Enclosure (B+)</name>
+    <description>Prominent ~60 m circular-to-oval dry-stone ring enclosure on the mid-left slope with crisp perimeter walls and internal segmentation, plus a minor cellular cluster at the extreme upper-left margin. | Morphology only; no field verification or absolute dating claimed. Unverified orbital morphology pending human/field review. Unpaved tracks cross the lower plain south of the structure. | Region: S Syria / Jabal al-Druze East–Safa Volcanic Field Approach | Scale: ~60 m primary ring diameter | CV: -4.3</description>
+    <Point><coordinates>36.952515,33.075432,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>TI-B95C-008 — East Safa Silt-Edge Ring &amp; Cell Cluster (B)</name>
+    <description>Upper-right basalt margin adjacent to a central pale silt pan contains ~15 clustered small circular and cellular dry-stone enclosures, with scattered minor rings extending southward. | Morphology only; no field verification or absolute dating claimed. Unverified orbital morphology pending human/field review. | Region: S Syria / Jabal al-Druze East–Safa Volcanic Field Approach | Scale: ~10–28 m individual cells; ~120 m spread | CV: -4.77</description>
+    <Point><coordinates>37.380981,33.04781,0</coordinates></Point>
+  </Placemark>
 </Document>
 </kml>
