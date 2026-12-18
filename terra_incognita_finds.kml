@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <kml xmlns="http://www.opengis.net/kml/2.2">
   <Document>
-    <name>Terra Incognita v12.29 — 330 Active Graded Finds + 1 Control (331 Total)</name>
+    <name>Terra Incognita v12.30 — 345 Active Graded Finds + 1 Control (346 Total)</name>
     <Placemark>
       <name>[A+] TI-B14A-001 — Burqu NW Qa&#x27;a Shoreline Multi-Cellular Basalt Jellyfish &amp; Enclosure Complex</name>
       <description><![CDATA[<b>Category:</b> Prehistoric Archaeology<br/><b>Region:</b> Black Desert (Harrat al-Sham), Jordan<br/><b>Scale:</b> ~350 m complex (twin ~45–60 m jellyfish rings) · 660 m ASL · 2.6° · &gt;10 km wild · S2<br/><b>Notes:</b> v7.2 S2-guided Basalt-Ring hit verified at z=17 and z=18 (0.50 m/px) &amp; ESA Sentinel-2 persistent: Dense ~350 m shoreline complex along a dark basalt promontory overlooking a pale qa&#x27;a mudflat with twin textbook petal-ringed (&#x27;jellyfish&#x27;) cellular enclosures (~45–60 m), crescentic rooms, and rectilinear compounds. Zero web/APAAME/EAMENA hits.]]></description>
@@ -1789,6 +1789,96 @@ Cropped cleanly north of the modern road near the southern sector boundary. Sing
     <description>Grade: B+ | Region: E Jordan–NW Saudi / Al-Azraq East–Wadi Sirhan–Harrat al-Harrah North | ~290 m ridge-and-fan locus (~40 m tri-lobed upper ring)
 Clean remote basalt terrain with zero modern structures. Morphology only; no field verification or absolute dating claimed.</description>
     <Point><coordinates>37.790587,31.974335,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>[A] TI-B91A-001 — Wadi Sirhan Margin Multi-Ring &amp; Lobed Basalt Enclosure Cluster</name>
+    <description>Grade: A | Region: E Jordan–NW Saudi / Wadi Sirhan–Al-Hazim Basalt Margin | ~490 m × 490 m
+Morphology only; no field verification or absolute dating claimed. High visual contrast between weathered basalt masonry rings and pale regolith substrate. Adjacent unpaved desert tracks cross the saddle margin but do not appear to form modern walled farm compounds.</description>
+    <Point><coordinates>37.718778,31.218215,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>[A-] TI-B91A-002 — Al-Hazim Basalt Slope Cellular Honeycomb Compound</name>
+    <description>Grade: A- | Region: E Jordan–NW Saudi / Wadi Sirhan–Al-Hazim Basalt Margin | ~326 m × 326 m
+Morphology only; no field verification or absolute dating claimed. Distinct curvilinear stone walls clearly differ from the modern rectilinear livestock pen located ~420 m to the northeast (excluded from crop).</description>
+    <Point><coordinates>37.521723,31.407953,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>[B+] TI-B91A-003 — Basalt Margin Paired Tailed Ring-Cairn Alignments</name>
+    <description>Grade: B+ | Region: E Jordan–NW Saudi / Wadi Sirhan–Al-Hazim Basalt Margin | ~449 m × 449 m
+Morphology only; no field verification or absolute dating claimed. Secondary confidence due to moderate background basalt clutter and smaller overall footprint relative to major Harrah compounds.</description>
+    <Point><coordinates>37.780341,31.271664,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>[A+] TI-B91B-001 — Twin Volcanic-Cone Saddle Cellular Honeycomb &amp; Rectangular Compound Complex</name>
+    <description>Grade: A+ | Region: NW Saudi Arabia / Harrat al-Harrah West–Turaif Approach | ~1040 m × 1040 m (z=17, 4×4 tiles)
+Minimal disturbance; only faint dirt tracks approach the NE terrace margin. Morphology only; no field verification or absolute dating claimed.</description>
+    <Point><coordinates>38.144531,31.837899,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>[A] TI-B91B-002 — Wadi-Bend Twin-Bank Cellular Honeycomb Basalt Compound Cluster</name>
+    <description>Grade: A | Region: NW Saudi Arabia / Harrat al-Harrah West–Turaif Approach | ~1040 m × 1040 m (z=17, 4×4 tiles)
+Undisturbed wild basalt margin with only a faint track across the far SE corner. Morphology only; no field verification or absolute dating claimed.</description>
+    <Point><coordinates>38.097839,31.735175,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>[A-] TI-B91B-003 — Basalt-Mound Flank Conjoined Ring Chain &amp; Cellular Enclosure Cluster</name>
+    <description>Grade: A- | Region: NW Saudi Arabia / Harrat al-Harrah West–Turaif Approach | ~1040 m × 1040 m (z=17, 4×4 tiles)
+Faint NW–SE vehicle tracks run between the two main clusters and a straight N–S berm/track passes east of the mound without crossing the ring-chain walls. Morphology only; no field verification or absolute dating claimed.</description>
+    <Point><coordinates>38.103333,31.599592,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>[A+] TI-B91C-001 — Twin Central Basalt Honeycomb Compound Complex</name>
+    <description>Grade: A+ | Region: SW Syria–NE Jordan / Al-Safa North–Qaa al-Burqu Approach | ~1040 m x 1040 m sector (twin ~90-140 m compounds)
+High-contrast dry-stone cellular walls visible against lighter basalt interior fill; unpaved desert tracks pass adjacent to the complex. Morphology only; no field verification or absolute dating claimed.</description>
+    <Point><coordinates>37.565002,33.063924,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>[A+] TI-B91C-002 — Volcanic Ridge Summit Honeycomb &amp; Satellite Cluster</name>
+    <description>Grade: A+ | Region: SW Syria–NE Jordan / Al-Safa North–Qaa al-Burqu Approach | ~1040 m x 1040 m sector (primary ~140-180 m cluster)
+Sharp dark-on-dark basalt wall geometry distinct from surrounding radial drainage gullies. Morphology only; no field verification or absolute dating claimed.</description>
+    <Point><coordinates>37.878113,32.764181,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>[A] TI-B91C-003 — Escarpment Rim Tri-Cluster Cellular &amp; Ring Complex</name>
+    <description>Grade: A | Region: SW Syria–NE Jordan / Al-Safa North–Qaa al-Burqu Approach | ~1040 m x 1040 m sector (three ~60-110 m clusters)
+Coherent clustered ring and cellular wall morphologies situated on stable basalt lobes above wadi channels. Morphology only; no field verification or absolute dating claimed.</description>
+    <Point><coordinates>37.663879,33.112249,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>[A] TI-B91C-004 — North-South Ridge Cellular Enclosure Alignment</name>
+    <description>Grade: A | Region: SW Syria–NE Jordan / Al-Safa North–Qaa al-Burqu Approach | ~1040 m x 1040 m sector (~50-95 m compounds)
+An unpaved desert track curves beside the north-center enclosure; structural walls appear weathered and dry-stone. Morphology only; no field verification or absolute dating claimed.</description>
+    <Point><coordinates>37.603455,33.033996,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>[A-] TI-B91C-005 — Western Knoll Cairn-Ring Cluster &amp; Twin-Cell Enclosure</name>
+    <description>Grade: A- | Region: SW Syria–NE Jordan / Al-Safa North–Qaa al-Burqu Approach | ~1040 m x 1040 m sector (~110 m summit cluster; ~35 m twin cell)
+Additional small ring features occur along the northern qa'a margin. Morphology only; no field verification or absolute dating claimed.</description>
+    <Point><coordinates>37.845154,32.690243,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>[A-] TI-B91C-006 — Southern Terrace Multi-Cellular Honeycomb Compound</name>
+    <description>Grade: A- | Region: SW Syria–NE Jordan / Al-Safa North–Qaa al-Burqu Approach | ~1040 m x 1040 m sector (~95-120 m primary compound)
+Well-separated from natural dendritic drainage channels sweeping from the east. Morphology only; no field verification or absolute dating claimed.</description>
+    <Point><coordinates>37.76825,33.066226,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>[B+] TI-B91C-007 — Northwest Slope &amp; Qa'a Rim Stone Ring Clusters</name>
+    <description>Grade: B+ | Region: SW Syria–NE Jordan / Al-Safa North–Qaa al-Burqu Approach | ~1040 m x 1040 m sector (~45-70 m clusters)
+Isolated natural silt ripples occupy the bottom-left pan and are excluded from structural counts. Morphology only; no field verification or absolute dating claimed.</description>
+    <Point><coordinates>37.556763,33.128351,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>[B+] TI-B91C-008 — Qa'a Eastern Shoreline Cellular Enclosure</name>
+    <description>Grade: B+ | Region: SW Syria–NE Jordan / Al-Safa North–Qaa al-Burqu Approach | ~1040 m x 1040 m sector (~60-85 m shoreline cluster)
+Shoreline setting parallels regional Harra pan-margin compound morphology. Morphology only; no field verification or absolute dating claimed.</description>
+    <Point><coordinates>37.628174,33.015573,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>[B] TI-B91C-009 — Dispersed Triad of Basalt-Lobe Ring Enclosures</name>
+    <description>Grade: B | Region: SW Syria–NE Jordan / Al-Safa North–Qaa al-Burqu Approach | ~1040 m x 1040 m sector (~30-60 m clusters)
+Sparse peripheral distribution; lower density than A-grade honeycomb complexes. Morphology only; no field verification or absolute dating claimed.</description>
+    <Point><coordinates>37.836914,32.734151,0</coordinates></Point>
   </Placemark>
 </Document>
 </kml>
