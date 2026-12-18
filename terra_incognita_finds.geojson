@@ -1,6 +1,6 @@
 {
   "type": "FeatureCollection",
-  "name": "Terra Incognita v12.30 — 345 Active Graded Finds + 1 Control (346 Total)",
+  "name": "Terra Incognita v12.31 — 354 Active Graded Finds + 1 Control (355 Total)",
   "features": [
     {
       "type": "Feature",
@@ -9366,6 +9366,258 @@
         "summary": "Three separated small groups of dark-rimmed stone rings: a crisp cluster on the lower-west basalt lobe, an isolated sub-rectangular enclosure at east-center, and a tight ring pair/trio in the southeast corner.",
         "notes": "Sparse peripheral distribution; lower density than A-grade honeycomb complexes. Morphology only; no field verification or absolute dating claimed.",
         "img": "img/finds/TI-B91C-009.jpg",
+        "source": "ArcGIS World_Imagery z=17"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.139802,
+          31.121035
+        ]
+      },
+      "properties": {
+        "id": "TI-B92A-001",
+        "batch": "B92A",
+        "grade": "A+",
+        "gradeRank": 1,
+        "category": "Prehistoric Archaeology",
+        "name": "Wadi-Shoulder Cellular Honeycomb Compound",
+        "region": "NW Saudi Arabia / Harrat al-Harrah Central–Jabal Umm Wu'al Approach",
+        "lat": 31.121035,
+        "lon": 39.139802,
+        "status": "Z=17 VERIFIED FIND",
+        "zoom": 17,
+        "scale": "~1040 m x 1040 m (z=17, 4x4 mosaic)",
+        "summary": "Crisp cellular honeycomb dry-stone compound perched on a basalt wadi shoulder.",
+        "notes": "Tight multi-cell dry-stone honeycomb enclosure along a desert drainage shoulder with clear pale silt cell interiors and dark basalt walls. Morphology only; no field verification or absolute dating claimed.",
+        "img": "img/finds/TI-B92A-001.jpg",
+        "source": "ArcGIS World_Imagery z=17"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.813195,
+          31.079806
+        ]
+      },
+      "properties": {
+        "id": "TI-B92A-002",
+        "batch": "B92A",
+        "grade": "A",
+        "gradeRank": 2,
+        "category": "Prehistoric Archaeology",
+        "name": "Qa'a-Margin Bi-Lobed Enclosure & Tailed Ring",
+        "region": "NW Saudi Arabia / Harrat al-Harrah Central–Jabal Umm Wu'al Approach",
+        "lat": 31.079806,
+        "lon": 38.813195,
+        "status": "Z=17 VERIFIED FIND",
+        "zoom": 17,
+        "scale": "~1040 m x 1040 m (z=17, 4x4 mosaic)",
+        "summary": "Bi-lobed stone enclosure and tailed ring overlooking a pale qa'a margin.",
+        "notes": "Clear bi-lobed enclosure with adjacent tailed circular stone ring along the transition from dark basalt apron to pale silt floor. Morphology only; no field verification or absolute dating claimed.",
+        "img": "img/finds/TI-B92A-002.jpg",
+        "source": "ArcGIS World_Imagery z=17"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.157333,
+          31.069477
+        ]
+      },
+      "properties": {
+        "id": "TI-B92A-003",
+        "batch": "B92A",
+        "grade": "A-",
+        "gradeRank": 3,
+        "category": "Prehistoric Archaeology",
+        "name": "Basalt-Shelf Polygonal Ring & Linear Cairn Chain",
+        "region": "NW Saudi Arabia / Harrat al-Harrah Central–Jabal Umm Wu'al Approach",
+        "lat": 31.069477,
+        "lon": 39.157333,
+        "status": "Z=17 VERIFIED FIND",
+        "zoom": 17,
+        "scale": "~1040 m x 1040 m (z=17, 4x4 mosaic)",
+        "summary": "Polygonal dry-stone ring paired with a linear cairn alignment on a basalt shelf.",
+        "notes": "Observed orbital morphology of a crisp polygonal ring and aligned stone features along an elevated basalt shelf. Morphology only; no field verification or absolute dating claimed.",
+        "img": "img/finds/TI-B92A-003.jpg",
+        "source": "ArcGIS World_Imagery z=17"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.057083,
+          31.077178
+        ]
+      },
+      "properties": {
+        "id": "TI-B92A-004",
+        "batch": "B92A",
+        "grade": "B+",
+        "gradeRank": 4,
+        "category": "Prehistoric Archaeology",
+        "name": "Spur-Flank Circular Enclosure & Rubble Arc",
+        "region": "NW Saudi Arabia / Harrat al-Harrah Central–Jabal Umm Wu'al Approach",
+        "lat": 31.077178,
+        "lon": 39.057083,
+        "status": "Z=17 VERIFIED FIND",
+        "zoom": 17,
+        "scale": "~1040 m x 1040 m (z=17, 4x4 mosaic)",
+        "summary": "Circular dry-stone enclosure and adjoining rubble arc on a basalt spur flank.",
+        "notes": "Modest circular stone enclosure with arcuate wall extension on a rocky basalt slope. Morphology only; no field verification or absolute dating claimed.",
+        "img": "img/finds/TI-B92A-004.jpg",
+        "source": "ArcGIS World_Imagery z=17"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.50983,
+          32.63706
+        ]
+      },
+      "properties": {
+        "id": "TI-B92B-001",
+        "batch": "B92B",
+        "grade": "B",
+        "gradeRank": 5,
+        "category": "Prehistoric Archaeology",
+        "name": "Qa'a Khanna Margin Paired Ring Enclosures",
+        "region": "NE Jordan–Iraq Border / Al-Ruwayshid East–Qa'a Khanna Basalt Margin",
+        "lat": 32.63706,
+        "lon": 38.50983,
+        "status": "Z=17 VERIFIED FIND",
+        "zoom": 17,
+        "scale": "~1040 m x 1040 m (z=17, 4x4 mosaic)",
+        "summary": "Paired circular stone enclosures along the margin of Qa'a Khanna.",
+        "notes": "Two modest circular dry-stone rings positioned on the basalt edge above a pale silt playa margin. Morphology only; no field verification or absolute dating claimed.",
+        "img": "img/finds/TI-B92B-001.jpg",
+        "source": "ArcGIS World_Imagery z=17"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.21344,
+          32.648626
+        ]
+      },
+      "properties": {
+        "id": "TI-B92C-001",
+        "batch": "B92C",
+        "grade": "A+",
+        "gradeRank": 1,
+        "category": "Prehistoric Archaeology",
+        "name": "Harrah Tri-Node Honeycomb Compound Complex",
+        "region": "SW Syria / Jabal al-Druze South–Bosra–Jordan Border Apron",
+        "lat": 32.648626,
+        "lon": 37.21344,
+        "status": "Z=17 VERIFIED FIND",
+        "zoom": 17,
+        "scale": "~1040 m x 1040 m (z=17, 4x4 mosaic)",
+        "summary": "Three distinct radial cellular honeycomb compound nodes across a single volcanic plateau.",
+        "notes": "Exceptionally crisp tri-node cluster of multi-cell basalt honeycomb enclosures linked across a dark volcanic lobe above pale silt washes. Morphology only; no field verification or absolute dating claimed.",
+        "img": "img/finds/TI-B92C-001.jpg",
+        "source": "ArcGIS World_Imagery z=17"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.185974,
+          32.778038
+        ]
+      },
+      "properties": {
+        "id": "TI-B92C-002",
+        "batch": "B92C",
+        "grade": "A",
+        "gradeRank": 2,
+        "category": "Prehistoric Archaeology",
+        "name": "Eastern Apron Ringed Enclosure & Pendant Cairn Arc",
+        "region": "SW Syria / Jabal al-Druze South–Bosra–Jordan Border Apron",
+        "lat": 32.778038,
+        "lon": 37.185974,
+        "status": "Z=17 VERIFIED FIND",
+        "zoom": 17,
+        "scale": "~1040 m x 1040 m (z=17, 4x4 mosaic)",
+        "summary": "Sharp ringed dry-stone enclosure with pendant cairn arc and circular corral.",
+        "notes": "High-contrast ringed enclosure flanked by a curved arc of smaller stone cells and a clean circular enclosure on the eastern lava apron. Morphology only; no field verification or absolute dating claimed.",
+        "img": "img/finds/TI-B92C-002.jpg",
+        "source": "ArcGIS World_Imagery z=17"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.240906,
+          32.676373
+        ]
+      },
+      "properties": {
+        "id": "TI-B92C-003",
+        "batch": "B92C",
+        "grade": "A-",
+        "gradeRank": 3,
+        "category": "Prehistoric Archaeology",
+        "name": "Jabal Apron Twin Cellular Clusters & Hairpin Enclosure",
+        "region": "SW Syria / Jabal al-Druze South–Bosra–Jordan Border Apron",
+        "lat": 32.676373,
+        "lon": 37.240906,
+        "status": "Z=17 VERIFIED FIND",
+        "zoom": 17,
+        "scale": "~1040 m x 1040 m (z=17, 4x4 mosaic)",
+        "summary": "Twin cellular basalt clusters paired with a hairpin-shaped enclosure.",
+        "notes": "Two compact cellular stone-walled clusters adjacent to an elongated hairpin enclosure on the southern Jabal al-Druze basalt apron. Morphology only; no field verification or absolute dating claimed.",
+        "img": "img/finds/TI-B92C-003.jpg",
+        "source": "ArcGIS World_Imagery z=17"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.947021,
+          32.743392
+        ]
+      },
+      "properties": {
+        "id": "TI-B92C-004",
+        "batch": "B92C",
+        "grade": "B+",
+        "gradeRank": 4,
+        "category": "Prehistoric Archaeology",
+        "name": "Wadi Margin Dispersed Cellular Enclosure Chain",
+        "region": "SW Syria / Jabal al-Druze South–Bosra–Jordan Border Apron",
+        "lat": 32.743392,
+        "lon": 36.947021,
+        "status": "Z=17 VERIFIED FIND",
+        "zoom": 17,
+        "scale": "~1040 m x 1040 m (z=17, 4x4 mosaic)",
+        "summary": "Dispersed chain of cellular dry-stone enclosures tracking a desert wadi margin.",
+        "notes": "Linear scattering of small stone-walled cellular rings along a shallow basalt wadi margin. Morphology only; no field verification or absolute dating claimed.",
+        "img": "img/finds/TI-B92C-004.jpg",
         "source": "ArcGIS World_Imagery z=17"
       }
     }

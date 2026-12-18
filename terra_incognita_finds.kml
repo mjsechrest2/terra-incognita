@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <kml xmlns="http://www.opengis.net/kml/2.2">
   <Document>
-    <name>Terra Incognita v12.30 — 345 Active Graded Finds + 1 Control (346 Total)</name>
+    <name>Terra Incognita v12.31 — 354 Active Graded Finds + 1 Control (355 Total)</name>
     <Placemark>
       <name>[A+] TI-B14A-001 — Burqu NW Qa&#x27;a Shoreline Multi-Cellular Basalt Jellyfish &amp; Enclosure Complex</name>
       <description><![CDATA[<b>Category:</b> Prehistoric Archaeology<br/><b>Region:</b> Black Desert (Harrat al-Sham), Jordan<br/><b>Scale:</b> ~350 m complex (twin ~45–60 m jellyfish rings) · 660 m ASL · 2.6° · &gt;10 km wild · S2<br/><b>Notes:</b> v7.2 S2-guided Basalt-Ring hit verified at z=17 and z=18 (0.50 m/px) &amp; ESA Sentinel-2 persistent: Dense ~350 m shoreline complex along a dark basalt promontory overlooking a pale qa&#x27;a mudflat with twin textbook petal-ringed (&#x27;jellyfish&#x27;) cellular enclosures (~45–60 m), crescentic rooms, and rectilinear compounds. Zero web/APAAME/EAMENA hits.]]></description>
@@ -1879,6 +1879,60 @@ Shoreline setting parallels regional Harra pan-margin compound morphology. Morph
     <description>Grade: B | Region: SW Syria–NE Jordan / Al-Safa North–Qaa al-Burqu Approach | ~1040 m x 1040 m sector (~30-60 m clusters)
 Sparse peripheral distribution; lower density than A-grade honeycomb complexes. Morphology only; no field verification or absolute dating claimed.</description>
     <Point><coordinates>37.836914,32.734151,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>[A+] TI-B92A-001 — Wadi-Shoulder Cellular Honeycomb Compound</name>
+    <description>Grade: A+ | Region: NW Saudi Arabia / Harrat al-Harrah Central–Jabal Umm Wu'al Approach | ~1040 m x 1040 m (z=17, 4x4 mosaic)
+Tight multi-cell dry-stone honeycomb enclosure along a desert drainage shoulder with clear pale silt cell interiors and dark basalt walls. Morphology only; no field verification or absolute dating claimed.</description>
+    <Point><coordinates>39.139802,31.121035,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>[A] TI-B92A-002 — Qa'a-Margin Bi-Lobed Enclosure &amp; Tailed Ring</name>
+    <description>Grade: A | Region: NW Saudi Arabia / Harrat al-Harrah Central–Jabal Umm Wu'al Approach | ~1040 m x 1040 m (z=17, 4x4 mosaic)
+Clear bi-lobed enclosure with adjacent tailed circular stone ring along the transition from dark basalt apron to pale silt floor. Morphology only; no field verification or absolute dating claimed.</description>
+    <Point><coordinates>38.813195,31.079806,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>[A-] TI-B92A-003 — Basalt-Shelf Polygonal Ring &amp; Linear Cairn Chain</name>
+    <description>Grade: A- | Region: NW Saudi Arabia / Harrat al-Harrah Central–Jabal Umm Wu'al Approach | ~1040 m x 1040 m (z=17, 4x4 mosaic)
+Observed orbital morphology of a crisp polygonal ring and aligned stone features along an elevated basalt shelf. Morphology only; no field verification or absolute dating claimed.</description>
+    <Point><coordinates>39.157333,31.069477,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>[B+] TI-B92A-004 — Spur-Flank Circular Enclosure &amp; Rubble Arc</name>
+    <description>Grade: B+ | Region: NW Saudi Arabia / Harrat al-Harrah Central–Jabal Umm Wu'al Approach | ~1040 m x 1040 m (z=17, 4x4 mosaic)
+Modest circular stone enclosure with arcuate wall extension on a rocky basalt slope. Morphology only; no field verification or absolute dating claimed.</description>
+    <Point><coordinates>39.057083,31.077178,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>[B] TI-B92B-001 — Qa'a Khanna Margin Paired Ring Enclosures</name>
+    <description>Grade: B | Region: NE Jordan–Iraq Border / Al-Ruwayshid East–Qa'a Khanna Basalt Margin | ~1040 m x 1040 m (z=17, 4x4 mosaic)
+Two modest circular dry-stone rings positioned on the basalt edge above a pale silt playa margin. Morphology only; no field verification or absolute dating claimed.</description>
+    <Point><coordinates>38.50983,32.63706,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>[A+] TI-B92C-001 — Harrah Tri-Node Honeycomb Compound Complex</name>
+    <description>Grade: A+ | Region: SW Syria / Jabal al-Druze South–Bosra–Jordan Border Apron | ~1040 m x 1040 m (z=17, 4x4 mosaic)
+Exceptionally crisp tri-node cluster of multi-cell basalt honeycomb enclosures linked across a dark volcanic lobe above pale silt washes. Morphology only; no field verification or absolute dating claimed.</description>
+    <Point><coordinates>37.21344,32.648626,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>[A] TI-B92C-002 — Eastern Apron Ringed Enclosure &amp; Pendant Cairn Arc</name>
+    <description>Grade: A | Region: SW Syria / Jabal al-Druze South–Bosra–Jordan Border Apron | ~1040 m x 1040 m (z=17, 4x4 mosaic)
+High-contrast ringed enclosure flanked by a curved arc of smaller stone cells and a clean circular enclosure on the eastern lava apron. Morphology only; no field verification or absolute dating claimed.</description>
+    <Point><coordinates>37.185974,32.778038,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>[A-] TI-B92C-003 — Jabal Apron Twin Cellular Clusters &amp; Hairpin Enclosure</name>
+    <description>Grade: A- | Region: SW Syria / Jabal al-Druze South–Bosra–Jordan Border Apron | ~1040 m x 1040 m (z=17, 4x4 mosaic)
+Two compact cellular stone-walled clusters adjacent to an elongated hairpin enclosure on the southern Jabal al-Druze basalt apron. Morphology only; no field verification or absolute dating claimed.</description>
+    <Point><coordinates>37.240906,32.676373,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>[B+] TI-B92C-004 — Wadi Margin Dispersed Cellular Enclosure Chain</name>
+    <description>Grade: B+ | Region: SW Syria / Jabal al-Druze South–Bosra–Jordan Border Apron | ~1040 m x 1040 m (z=17, 4x4 mosaic)
+Linear scattering of small stone-walled cellular rings along a shallow basalt wadi margin. Morphology only; no field verification or absolute dating claimed.</description>
+    <Point><coordinates>36.947021,32.743392,0</coordinates></Point>
   </Placemark>
 </Document>
 </kml>
