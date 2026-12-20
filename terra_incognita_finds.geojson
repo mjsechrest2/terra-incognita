@@ -1,7 +1,7 @@
 {
   "type": "FeatureCollection",
-  "name": "Terra Incognita v12.39 — 527 Active Graded Finds + 1 Control (528 Total)",
-  "version": "v12.39",
+  "name": "Terra Incognita v12.40 — 551 Active Graded Finds + 1 Control (552 Total)",
+  "version": "v12.40",
   "features": [
     {
       "type": "Feature",
@@ -15313,6 +15313,702 @@
         "summary": "Unverified orbital morphology pending human and field review: high-contrast pale blue-grey finely lineated/laminated strata protruding through reddish-brown alluvial/basaltic mantle along the southern Chalbi–Marsabit margin.",
         "notes": "No anthropogenic geometry or modern tracks detected on the exposure itself. Natural geological origin (dissected lacustrine/evaporite beds, wind-fluted sediments, or altered volcanic tuff/strata) is strongly favored; retained at B- strictly as a notable Geological / Structural orbital anomaly pending human/field review. Mosaic shows 4x4 Esri World Imagery z=17 tiles (zero tile failures). Unverified orbital morphology pending human/field review.",
         "img": "img/finds/TI-B99H-001.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.889099,
+          32.877281
+        ]
+      },
+      "properties": {
+        "id": "TI-B100A-001",
+        "batch": "B100A",
+        "grade": "A-",
+        "gradeRank": 3,
+        "category": "Stone Enclosures & Rings",
+        "morphology": "Quad-ring circular/sub-circular stone enclosure complex",
+        "name": "NE Jordan Quad-Ring Alluvial Flat Complex (Unverified)",
+        "region": "NE Jordan / Harrat al-Shaam–Qasr Burqu North Border",
+        "status": "Unverified Orbital Morphology",
+        "lat": 32.877281,
+        "lng": 37.889099,
+        "zoom": 17,
+        "cvScore": 56.01,
+        "scale": "~45–90 m per enclosure (~1.0 km mosaic)",
+        "summary": "Unverified orbital morphology showing four discrete circular and sub-circular drystone enclosures (approx. 45–90 m across) distributed across a pale alluvial flat bordered by basalt sheet, including a high-contrast darkened ring with interior mounds/cairns. Pending human and field review.",
+        "notes": "Center-right enclosure shows dark perimeter (stone wall/vegetation shadow) enclosing light sediment and two small internal mounds. Two pale-walled rings lie to the west and a larger ~80–90 m enclosure sits near the south edge. A modern linear N–S earthen berm/trench and faint diagonal vehicle tracks traverse the sector but are distinct from the enclosures. Min clearance from existing finds is recorded in all_sectors.json. (Clearance from nearest existing find: 0.11363°.) Unverified orbital morphology pending human/field review.",
+        "img": "img/finds/TI-B100A-001.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.836914,
+          32.676373
+        ]
+      },
+      "properties": {
+        "id": "TI-B100A-002",
+        "batch": "B100A",
+        "grade": "A-",
+        "gradeRank": 3,
+        "category": "Stone Enclosures & Rings",
+        "morphology": "Multi-lobed circular wheel/ring stone enclosure",
+        "name": "Harrat al-Shaam Multi-Lobed Wheel Enclosure (Unverified)",
+        "region": "NE Jordan / Harrat al-Shaam–Qasr Burqu North Border",
+        "status": "Unverified Orbital Morphology",
+        "lat": 32.676373,
+        "lng": 37.836914,
+        "zoom": 17,
+        "cvScore": 53.56,
+        "scale": "~60 m outer cluster (~25–30 m inner ring)",
+        "summary": "Unverified orbital morphology showing a classic lobed circular stone structure in the southeast quadrant consisting of a crisp ~25–30 m central ring ringed by roughly 10–12 radial stone cairns/compartments, plus a smaller clustered stone feature north of a pale mudpan. Pending human and field review.",
+        "notes": "Clean, undisturbed dark basalt harra terrain with minimal modern track intrusion. Morphology matches well-documented regional 'wheel' / cairn-ring clusters across NE Jordan, though age, function, and exact stonework remain unverified pending human/field review. (Clearance from nearest existing find: 0.01613°.) Unverified orbital morphology pending human/field review.",
+        "img": "img/finds/TI-B100A-002.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.889099,
+          32.692555
+        ]
+      },
+      "properties": {
+        "id": "TI-B100A-003",
+        "batch": "B100A",
+        "grade": "B+",
+        "gradeRank": 4,
+        "category": "Stone Enclosures & Rings",
+        "morphology": "Multi-cell circular drystone enclosure clusters",
+        "name": "Playa-Margin Basalt Ring & Multi-Cell Complex (Unverified)",
+        "region": "NE Jordan / Harrat al-Shaam–Qasr Burqu North Border",
+        "status": "Unverified Orbital Morphology",
+        "lat": 32.692555,
+        "lng": 37.889099,
+        "zoom": 17,
+        "cvScore": 60.49,
+        "scale": "~30–70 m per cluster (~1.0 km mosaic)",
+        "summary": "Unverified orbital morphology showing three distinct clusters of circular and abutting multi-cell drystone enclosures perched along the southern and western rims of a dark basalt plateau overlooking a pale playa/mudpan. Pending human and field review.",
+        "notes": "Undisturbed terrain with virtually no modern roads or pipelines. Clusters appear in the lower-left terrace, lower-center edge, and far mid-left basalt rim. Classified as unverified orbital morphology pending human and field verification. (Clearance from nearest existing find: 0.02099°.)",
+        "img": "img/finds/TI-B100A-003.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.575989,
+          32.909568
+        ]
+      },
+      "properties": {
+        "id": "TI-B100A-004",
+        "batch": "B100A",
+        "grade": "B+",
+        "gradeRank": 4,
+        "category": "Stone Enclosures & Rings",
+        "morphology": "Clustered drystone enclosures & isolated rings on wadi rim",
+        "name": "Braided Wadi Rim Enclosure Cluster (Unverified)",
+        "region": "NE Jordan / Harrat al-Shaam–Qasr Burqu North Border",
+        "status": "Unverified Orbital Morphology",
+        "lat": 32.909568,
+        "lng": 37.575989,
+        "zoom": 17,
+        "cvScore": 59.29,
+        "scale": "~25–80 m per cluster (~1.0 km mosaic)",
+        "summary": "Unverified orbital morphology showing dense clusters of abutting sub-circular drystone enclosures and isolated stone rings overlooking braided pale wadi channels in basalt terrain. Pending human and field review.",
+        "notes": "Prominent clusters occur along the northern plateau rim (upper-center-right), mid-center terrace, and mid-right wadi margin. A dark rectangular shelter/tent and vehicle tracks adjacent to the central and upper-left clusters suggest possible modern pastoral reuse of older stone footing; graded conservatively at B+. (Clearance from nearest existing find: 0.01889°.) Unverified orbital morphology pending human/field review.",
+        "img": "img/finds/TI-B100A-004.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.784729,
+          32.625497
+        ]
+      },
+      "properties": {
+        "id": "TI-B100A-005",
+        "batch": "B100A",
+        "grade": "B",
+        "gradeRank": 5,
+        "category": "Stone Enclosures & Rings",
+        "morphology": "Subdivided circular/lobed stone enclosure clusters",
+        "name": "Wadi-Bend Subdivided Stone Ring Cluster (Unverified)",
+        "region": "NE Jordan / Harrat al-Shaam–Qasr Burqu North Border",
+        "status": "Unverified Orbital Morphology",
+        "lat": 32.625497,
+        "lng": 37.784729,
+        "zoom": 17,
+        "cvScore": 57.15,
+        "scale": "~30–50 m per cluster (~1.0 km mosaic)",
+        "summary": "Unverified orbital morphology showing multi-cell, partitioned circular stone enclosures flanking a winding wadi cut through dark basalt pavement, including a crisp ~40–50 m subdivided cluster on the southeast terrace. Pending human and field review.",
+        "notes": "Additional smaller circular/cellular clusters sit on the upper-left basalt surface and central north wadi bank. Minimal modern disturbance. Pending human and field verification. (Clearance from nearest existing find: 0.06023°.) Unverified orbital morphology pending human/field review.",
+        "img": "img/finds/TI-B100A-005.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.680359,
+          32.625497
+        ]
+      },
+      "properties": {
+        "id": "TI-B100A-006",
+        "batch": "B100A",
+        "grade": "B",
+        "gradeRank": 5,
+        "category": "Stone Enclosures & Rings",
+        "morphology": "Partitioned circular wheel & multi-cell terrace enclosures",
+        "name": "Partitioned Wheel & Wadi Terrace Enclosures (Unverified)",
+        "region": "NE Jordan / Harrat al-Shaam–Qasr Burqu North Border",
+        "status": "Unverified Orbital Morphology",
+        "lat": 32.625497,
+        "lng": 37.680359,
+        "zoom": 17,
+        "cvScore": 54.27,
+        "scale": "~30–50 m per cluster (~1.0 km mosaic)",
+        "summary": "Unverified orbital morphology showing a crisp ~45–50 m partitioned circular stone ring ('wheel') with 4–5 radial compartments plus adjacent multi-cell stone enclosure clusters overlooking a sweeping wadi bend. Pending human and field review.",
+        "notes": "Features sit cleanly on basalt terraces northeast and inside the wadi curve. A straight diagonal modern pipeline/access track cuts SW–NE across the sector near the upper-right enclosures, lowering the grade conservatively to B. Pending human and field review. (Clearance from nearest existing find: 0.01847°.) Unverified orbital morphology pending human/field review.",
+        "img": "img/finds/TI-B100A-006.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.474365,
+          31.896214
+        ]
+      },
+      "properties": {
+        "id": "TI-B100C-001",
+        "batch": "B100C",
+        "grade": "A-",
+        "gradeRank": 3,
+        "category": "Stone Enclosures & Rings",
+        "morphology": "Agglutinated multi-cell basalt stone enclosure cluster (compound rings)",
+        "name": "Harrat al-Harrah Agglutinated Basalt Enclosure Cluster (S209)",
+        "region": "N Saudi Arabia / Harrat al-Harrah–Al-Qurayyat East",
+        "status": "Unverified Orbital Morphology",
+        "lat": 31.896214,
+        "lng": 37.474365,
+        "zoom": 17,
+        "cvScore": 65.38,
+        "scale": "~1.04 km mosaic; main SW cluster spans ~250 m × 330 m (individual cells ~15–40 m diameter)",
+        "summary": "Unverified orbital morphology pending human/field review: Dense multi-cell cluster of 15–20+ interconnected sub-circular and polygonal dry-stone basalt enclosure rings with pale silt-filled interiors along the SW basalt slope, plus smaller satellite rings to the NW and N edge.",
+        "notes": "Primary cluster centered near (31.892862, 37.470374) in SW quadrant of 1024×1024 z=17 mosaic (~1.01 m/px). Nearest existing GeoJSON find: TI-B3-001 at 0.0485°. No modern village, highway, or quarry activity visible in the mosaic. Classic harra dry-stone morphology; unverified pending human/field inspection. Unverified orbital morphology pending human/field review.",
+        "img": "img/finds/TI-B100C-001.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.251892,
+          31.896214
+        ]
+      },
+      "properties": {
+        "id": "TI-B100C-002",
+        "batch": "B100C",
+        "grade": "B+",
+        "gradeRank": 4,
+        "category": "Stone Enclosures & Rings",
+        "morphology": "Cellular wheel/flower-like basalt stone enclosure complexes",
+        "name": "Harrat al-Harrah Twin Cellular Stone Enclosure Sector (S205)",
+        "region": "N Saudi Arabia / Harrat al-Harrah–Al-Qurayyat East",
+        "status": "Unverified Orbital Morphology",
+        "lat": 31.896214,
+        "lng": 37.251892,
+        "zoom": 17,
+        "cvScore": 63.14,
+        "scale": "~1.04 km mosaic; SE complex ~90 m across (cells ~12–25 m), N cluster ~60–80 m",
+        "summary": "Unverified orbital morphology pending human/field review: Two crisp multi-cell basalt stone enclosure clusters flanking a wadi margin—a prominent cellular/rosette cluster on the SE basalt plateau and a pair of sub-circular cloverleaf enclosures along the N-central wadi rim, with fainter rings near the S-central edge.",
+        "notes": "SE rosette cluster centered near (31.89268, 37.255518); N-central enclosures near (31.899694, 37.251012). Nearest existing GeoJSON find: TI-B95B-005 at 0.0723°. Note: a thin dirt vehicle track runs N–S down the center and a narrow linear track/line crosses the SE ridge; the cellular stone rings themselves are distinct, weathered, and unverified pending human/field review. Unverified orbital morphology pending human/field review.",
+        "img": "img/finds/TI-B100C-002.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.586975,
+          31.966144
+        ]
+      },
+      "properties": {
+        "id": "TI-B100C-003",
+        "batch": "B100C",
+        "grade": "B-",
+        "gradeRank": 6,
+        "category": "Stone Enclosures & Rings",
+        "morphology": "Linear chain of small circular basalt rings and crescent margin enclosures",
+        "name": "Qa' Margin Basalt Ring Chain & Crescent Enclosures (S236)",
+        "region": "N Saudi Arabia / Harrat al-Harrah–Al-Qurayyat East",
+        "status": "Unverified Orbital Morphology",
+        "lat": 31.966144,
+        "lng": 37.586975,
+        "zoom": 17,
+        "cvScore": 67.47,
+        "scale": "~1.04 km mosaic; SE ring chain spans ~210 m (rings ~10–25 m diameter)",
+        "summary": "Unverified orbital morphology pending human/field review: Chain of ~8–10 small circular basalt stone rings along the SE basalt rim bordering a pale mudflat/qa', plus two larger curved/crescent walled enclosures tucked along the eastern playa edge.",
+        "notes": "Ring chain centered near (31.964524, 37.587866). Nearest existing GeoJSON find: TI-B85B-005 at 0.0339°. Explicitly DISCOUNTED modern feature: the large square stepped earthen berm/retention basin in the NW corner of the playa and the paved road/tracks along the northern margin are modern civil earthworks and are NOT part of this candidate. Retained solely for the weathered basalt ring chain and crescent margin enclosures on the eastern/SE rim pending human/field review. Unverified orbital morphology pending human/field review.",
+        "img": "img/finds/TI-B100C-003.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.419434,
+          32.849596
+        ]
+      },
+      "properties": {
+        "id": "TI-B100D-001",
+        "batch": "B100D",
+        "grade": "A-",
+        "gradeRank": 3,
+        "category": "Stone Enclosures & Rings",
+        "morphology": "Multi-celled agglutinated circular and wheel-like stone enclosure complexes",
+        "name": "East Jabal al-Druze Multi-Cell Basalt Enclosures",
+        "region": "S Syria / Jabal al-Druze East–As-Safa Basalt Edge",
+        "status": "Unverified Orbital Morphology",
+        "lat": 32.849596,
+        "lng": 37.419434,
+        "zoom": 17,
+        "cvScore": 56.6,
+        "scale": "~80–90 m cluster spans (multiple cells ~8–25 m)",
+        "summary": "Unverified orbital morphology showing at least three distinct stone enclosure clusters on dark basalt terrain: a crisp multi-chambered oval compound (~80 m) in the upper-left, a dense interlocking cellular complex (~90 m) in the lower-right, and a smaller wheel-like ring on the mid-right margin.",
+        "notes": "Pending human/field review. Appears consistent with basalt harra enclosure complexes seen regionally, though construction date and function are unverified from orbital imagery alone. No modern roads or roofed buildings visible inside the clusters. Unverified orbital morphology pending human/field review.",
+        "img": "img/finds/TI-B100D-001.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.10083,
+          33.02939
+        ]
+      },
+      "properties": {
+        "id": "TI-B100D-002",
+        "batch": "B100D",
+        "grade": "A-",
+        "gradeRank": 3,
+        "category": "Stone Enclosures & Rings",
+        "morphology": "Isolated thick-walled oval ring and agglutinated multi-celled compound",
+        "name": "South As-Safa Ring & Cellular Compound Pair",
+        "region": "S Syria / Jabal al-Druze East–As-Safa Basalt Edge",
+        "status": "Unverified Orbital Morphology",
+        "lat": 33.02939,
+        "lng": 37.10083,
+        "zoom": 17,
+        "cvScore": 73.0,
+        "scale": "~40 m isolated ring; ~100 m cellular complex",
+        "summary": "Unverified orbital morphology comprising a sharp, isolated oval stone enclosure (~40 m diameter with pale silt infill) in the upper-left basalt sheet and a dense agglutinated cluster of ~12–15 adjoining circular/sub-circular cells (~100 m across) at bottom-center.",
+        "notes": "Pending human/field review. Unpaved desert vehicle tracks traverse the broader sector. Morphology strongly distinguishes stone-walled ring/cell geometry from surrounding basalt outcrops and pale wadi/playa sediments. Unverified orbital morphology pending human/field review.",
+        "img": "img/finds/TI-B100D-002.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.10083,
+          33.270843
+        ]
+      },
+      "properties": {
+        "id": "TI-B100D-003",
+        "batch": "B100D",
+        "grade": "B+",
+        "gradeRank": 4,
+        "category": "Geological / Structural",
+        "morphology": "Crescentic breached volcanic scoria cone / dark basalt crater rim",
+        "name": "As-Safa Breached Crescentic Basalt Cone",
+        "region": "S Syria / Jabal al-Druze East–As-Safa Basalt Edge",
+        "status": "Unverified Orbital Morphology",
+        "lat": 33.270843,
+        "lng": 37.10083,
+        "zoom": 17,
+        "cvScore": 59.9,
+        "scale": "~350 m crater rim span",
+        "summary": "Unverified orbital morphology highlighting a prominent crescentic dark volcanic cone/breached crater rim (~350 m across) rising sharply above the surrounding undulating basalt lava field.",
+        "notes": "Pending human/field review. Primarily volcanic/geological morphology; small pale sub-circular features along the eastern rim margin and frame edge are unverified and may be minor enclosures or natural silt pockets. Unverified orbital morphology pending human/field review.",
+        "img": "img/finds/TI-B100D-003.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.180481,
+          32.72953
+        ]
+      },
+      "properties": {
+        "id": "TI-B100D-004",
+        "batch": "B100D",
+        "grade": "B-",
+        "gradeRank": 6,
+        "category": "Stone Enclosures & Rings",
+        "morphology": "Isolated circular enclosure ring and small basalt-knoll ring cluster",
+        "name": "SE Jabal al-Druze Wadi-Margin Ring & Knoll Cluster",
+        "region": "S Syria / Jabal al-Druze East–As-Safa Basalt Edge",
+        "status": "Unverified Orbital Morphology",
+        "lat": 32.72953,
+        "lng": 37.180481,
+        "zoom": 17,
+        "cvScore": 99.0,
+        "scale": "~28 m isolated ring; ~10–15 m knoll cells",
+        "summary": "Unverified orbital morphology featuring a sharp circular stone enclosure ring (~28 m diameter) near the southern basalt margin and a small cluster of sub-circular rings on an upper-left basalt knoll flanking an incised wadi floodplain.",
+        "notes": "Pending human/field review. Borderline B- due to small feature scale relative to the broad alluvial floodplain and proximity of the southern ring to the sector edge. Secondary natural wadi dendritic noise occupies the central basin. Unverified orbital morphology pending human/field review.",
+        "img": "img/finds/TI-B100D-004.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          40.117897,
+          25.347701
+        ]
+      },
+      "properties": {
+        "id": "TI-B100E-001",
+        "batch": "B100E",
+        "grade": "B+",
+        "gradeRank": 4,
+        "category": "Geological / Structural",
+        "morphology": "Cluster of concentric terraced basalt ring/trough structures with pale silt cores",
+        "name": "Terraced Concentric Basalt Rings — Harrat Khaybar Central–South",
+        "region": "NW Saudi Arabia / Harrat Khaybar Central–South",
+        "status": "Unverified Orbital Morphology",
+        "lat": 25.347701,
+        "lng": 40.117897,
+        "zoom": 17,
+        "cvScore": 81.77,
+        "scale": "~150 × 100 m central oval rim; ~240 m NE crescentic trough; ~280 m SW mound (mosaic ~1.1 km)",
+        "summary": "Unverified orbital morphology pending human/field review: three adjacent terraced concentric basaltic ring and trough structures sitting on dark Harrat Khaybar lava flows, featuring multi-stepped benches enclosing flat pale silt-filled interiors.",
+        "notes": "Most visually distinct morphological cluster in B100E top-30 audit (z=17, ~1.08 m/px). Likely volcanic lava-inflation tumuli, spatter ramparts, or perched lava-pond remnants; minor desert vehicle tracks cross the surrounding flow. Human/field and DEM verification recommended before ruling out secondary cultural reuse of the rims. Unverified orbital morphology pending human/field review.",
+        "img": "img/finds/TI-B100E-001.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          40.352966,
+          25.636845
+        ]
+      },
+      "properties": {
+        "id": "TI-B100E-002",
+        "batch": "B100E",
+        "grade": "B",
+        "gradeRank": 5,
+        "category": "Geological / Structural",
+        "morphology": "Concentric circular crater/vent-like basaltic mound with bright central fill",
+        "name": "Concentric Basaltic Ring Mound — East Harrat Khaybar",
+        "region": "NW Saudi Arabia / Harrat Khaybar Central–South",
+        "status": "Unverified Orbital Morphology",
+        "lat": 25.636845,
+        "lng": 40.352966,
+        "zoom": 17,
+        "cvScore": 84.94,
+        "scale": "~80 m outer concentric ring (~35 m bright central pit/fill); adjacent pans ~45–55 m (mosaic ~1.1 km)",
+        "summary": "Unverified orbital morphology pending human/field review: crisp concentric multi-ringed circular mound embedded in dark basalt in the SE quadrant of sector S154, flanked immediately east by two rounded pale silt pans and to the south by fractured cellular basalt.",
+        "notes": "Sharp circular symmetry distinguishes this feature from surrounding irregular flow margins (z=17, ~1.08 m/px). Consistent with a small volcanic vent/hornito or spatter ring, though a modified stone-ring/enclosure overlay cannot be excluded solely from z=17 optical imagery. Secondary partial pale ring appears on the far eastern frame margin. Unverified orbital morphology pending human/field review.",
+        "img": "img/finds/TI-B100E-002.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.646246,
+          25.871156
+        ]
+      },
+      "properties": {
+        "id": "TI-B100E-003",
+        "batch": "B100E",
+        "grade": "B-",
+        "gradeRank": 6,
+        "category": "Geological / Structural",
+        "morphology": "Cleft oval basaltic tumulus / pressure ridge with linear medial fissure",
+        "name": "Axial-Cleft Oval Tumulus — West Harrat Khaybar",
+        "region": "NW Saudi Arabia / Harrat Khaybar Central–South",
+        "status": "Unverified Orbital Morphology",
+        "lat": 25.871156,
+        "lng": 39.646246,
+        "zoom": 17,
+        "cvScore": 88.37,
+        "scale": "~140 × 110 m oval dome with ~120 m NW–SE axial cleft (mosaic ~1.1 km)",
+        "summary": "Unverified orbital morphology pending human/field review: sharply bounded oval basaltic dome rising above the flow margin beside pale alluvial silt, split longitudinally by a straight NW–SE inflation cleft; a smaller parallel cleft ridge appears in the SW corner of the mosaic.",
+        "notes": "Clean, low-clutter structural morphology characteristic of basaltic lava-inflation tumuli with medial axial fissures (z=17, ~1.07 m/px). Retained at B- as a representative volcanic structural target; no anthropogenic stone walls or modern buildings observed at z=17. Unverified orbital morphology pending human/field review.",
+        "img": "img/finds/TI-B100E-003.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          40.041829,
+          23.804525
+        ]
+      },
+      "properties": {
+        "id": "TI-B100F-001",
+        "batch": "B100F",
+        "grade": "A-",
+        "gradeRank": 3,
+        "category": "Stone Enclosures & Rings",
+        "morphology": "Cruciform-divided circular stone wheel enclosure (~40×43 m diameter) with SW linear tail alignment (~41 m) and adjacent stone ring cluster",
+        "name": "Harrat Rahat North Cruciform Stone Wheel & SW Tail",
+        "region": "Central-W Saudi Arabia / Harrat Rahat North–Medina SE",
+        "status": "Unverified Orbital Morphology",
+        "lat": 23.804525,
+        "lng": 40.041829,
+        "zoom": 17,
+        "cvScore": 65.66,
+        "scale": "~40×43 m ring; ~41 m SW linear tail (~1.09 m/px)",
+        "summary": "Unverified orbital morphology candidate in undisturbed dark basalt lava plain (~11 km from nearest cataloged find TI-B80C-001): crisp dark circular stone wall divided internally by cruciform cross-walls into four quadrants (pale sand infill in east quadrant) with a straight dark SW linear tail/alignment and a smaller oval stone ring ~25 m south. Separate cluster of ~5–8 m rounded stone rings/cairns visible ~600 m ESE in the same mosaic.",
+        "notes": "Pending human/field review. Strictly framed as unverified orbital morphology from Esri World Imagery z=17 tiles (4x4 mosaic S065, centered at 23.807962, 40.045166; feature sits in SW quadrant at 23.804525, 40.041829). Nearest cataloged find in existing_finds.geojson is TI-B80C-001 (0.0999° / ~11 km away). Zero paved roads, villages, or modern agriculture present in sector. Cruciform interior and linear SW tail are strongly consistent with engineered dry-stone wheel/pendant morphology, pending human/field verification to confirm antiquity and rule out modern pastoral reuse.",
+        "img": "img/finds/TI-B100F-001.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          53.717651,
+          17.287709
+        ]
+      },
+      "properties": {
+        "id": "TI-B100I-001",
+        "batch": "B100I",
+        "grade": "B+",
+        "gradeRank": 4,
+        "category": "Karst Pits & Caves",
+        "morphology": "Clustered circular concentric karstic depressions / suffosion dolines on flat carbonate plateau",
+        "name": "Dhofar West Clustered Doline Plateau",
+        "region": "SW Oman–E Yemen / Dhofar West–Hauf Plateau",
+        "status": "Unverified Orbital Morphology",
+        "lat": 17.287709,
+        "lng": 53.717651,
+        "zoom": 17,
+        "cvScore": 68.74,
+        "scale": "~10–55 m individual depression diameters across ~1.17 km × 1.17 km frame",
+        "summary": "Unverified orbital morphology showing a dense cluster of 25+ circular-to-concentric depressions nested across elevated limestone plateau benches incised by steep wadi canyons.",
+        "notes": "Pending human/field review. Natural-vs-anthropogenic caveat: morphology is strongly consistent with natural karstic carbonate dissolution/suffosion dolines in horizontal limestone strata; orbital imagery alone cannot confirm whether any individual depression was modified or repurposed by humans (e.g., water harvesting or shelter). No modern roads or structures visible in frame. Unverified orbital morphology pending human/field review.",
+        "img": "img/finds/TI-B100I-001.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          53.717651,
+          17.358503
+        ]
+      },
+      "properties": {
+        "id": "TI-B100I-002",
+        "batch": "B100I",
+        "grade": "B",
+        "gradeRank": 5,
+        "category": "Karst Pits & Caves",
+        "morphology": "Discrete multi-ring circular-to-elliptical rimmed depressions / dolines on limestone plateau remnants",
+        "name": "Dhofar West Multi-Ring Karst Depression Group",
+        "region": "SW Oman–E Yemen / Dhofar West–Hauf Plateau",
+        "status": "Unverified Orbital Morphology",
+        "lat": 17.358503,
+        "lng": 53.717651,
+        "zoom": 17,
+        "cvScore": 70.43,
+        "scale": "~40–105 m individual depression diameters across ~1.17 km × 1.17 km frame",
+        "summary": "Unverified orbital morphology showing 5–6 sharp circular-to-elliptical rimmed depressions with concentric outer benches and darker central basins across isolated carbonate plateau surfaces.",
+        "notes": "Pending human/field review. Natural-vs-anthropogenic caveat: morphology strongly favors natural carbonate karstic collapse or dissolution features rather than constructed enclosures; field/LiDAR verification required to rule out anthropogenic rim alteration or ancient cistern use. Free of modern roads or buildings. Unverified orbital morphology pending human/field review.",
+        "img": "img/finds/TI-B100I-002.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          52.934875,
+          17.069913
+        ]
+      },
+      "properties": {
+        "id": "TI-B100I-003",
+        "batch": "B100I",
+        "grade": "B-",
+        "gradeRank": 6,
+        "category": "Karst Pits & Caves",
+        "morphology": "Tight triad of dark-centered circular depressions with adjacent concentric ring feature on NW plateau spur",
+        "name": "Hauf Plateau Northern Circular Pit Triad",
+        "region": "SW Oman–E Yemen / Dhofar West–Hauf Plateau",
+        "status": "Unverified Orbital Morphology",
+        "lat": 17.069913,
+        "lng": 52.934875,
+        "zoom": 17,
+        "cvScore": 68.94,
+        "scale": "~40–75 m individual depression diameters across ~1.17 km × 1.17 km frame",
+        "summary": "Unverified orbital morphology displaying three closely grouped dark-centered circular depressions and one crisp concentric ring feature on the northwest plateau spur.",
+        "notes": "Pending human/field review. Natural-vs-anthropogenic caveat: features may be natural karstic sinkholes/dolines, historic stone-rimmed water catchments, or modified surface depressions. Note proximity to modern features: small structures/compounds and unpaved tracks lie ~450 m east on the far right margin, and a paved road clips the far SE corner (~600 m SE). Unverified orbital morphology pending human/field review.",
+        "img": "img/finds/TI-B100I-003.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.476684,
+          21.135515
+        ]
+      },
+      "properties": {
+        "id": "TI-B100J-001",
+        "batch": "B100J",
+        "grade": "A-",
+        "gradeRank": 3,
+        "category": "Stone Enclosures & Rings",
+        "morphology": "Walled ovoid terrace compound with internal polygonal stone ring and adjacent partitioned structure",
+        "name": "Wadi-Edge Walled Enclosure & Inner Ring (Unverified)",
+        "region": "N Chad / Tibesti West–Zouar Basalt Escarpment",
+        "status": "Unverified Orbital Morphology",
+        "lat": 21.135515,
+        "lng": 17.476684,
+        "zoom": 17,
+        "cvScore": 85.78,
+        "scale": "Outer compound ~360 m × 430 m; inner polygonal ring ~40 m; exterior rectilinear structure ~20 m × 30 m",
+        "summary": "Unverified orbital morphology on a flat terrace bordering a vegetated wadi in the western Tibesti foothills. A continuous raised perimeter wall (~360 m × 430 m) encloses a crisp, dark, hexagonal/sub-circular dry-stone ring (~40 m diameter) with distinct wall shadow relief; a small multi-room rectilinear stone foundation sits immediately outside the western wall along the wadi edge.",
+        "notes": "Strictly unverified orbital morphology pending human/field review. Faint footpath/track approaches along the northern terrace margin; imagery alone cannot distinguish whether this represents an older prehistoric/historic stone enclosure complex or a well-built traditional pastoral/terraced agricultural compound (e.g., Teda). Recommend multi-date high-resolution imagery and ground survey.",
+        "img": "img/finds/TI-B100J-001.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.224146,
+          20.777542
+        ]
+      },
+      "properties": {
+        "id": "TI-B100J-002",
+        "batch": "B100J",
+        "grade": "B",
+        "gradeRank": 5,
+        "category": "Geological / Structural",
+        "morphology": "Parallel E–W wind-carved stratified bedrock ridges (yardangs)",
+        "name": "Tibesti Parallel Yardang Ridge Array (Unverified)",
+        "region": "N Chad / Tibesti West–Zouar Basalt Escarpment",
+        "status": "Unverified Orbital Morphology",
+        "lat": 20.777542,
+        "lng": 16.224146,
+        "zoom": 17,
+        "cvScore": 85.96,
+        "scale": "Individual ridges ~150–650 m long × ~35–70 m wide across a ~1.1 km field",
+        "summary": "Unverified orbital morphology showing a sharply aligned series of parallel E–W elongated dark bedrock ridges separated by ochre sand corridors, with exposed cross-bedded/concentric stratification along individual ridge crests.",
+        "notes": "Strictly unverified orbital morphology pending human/field review. Natural aeolian/tectonic structural landform (yardang/fluted bedrock) rather than anthropogenic construction; retained for geological/structural reference.",
+        "img": "img/finds/TI-B100J-002.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.486316,
+          21.272599
+        ]
+      },
+      "properties": {
+        "id": "TI-B100J-003",
+        "batch": "B100J",
+        "grade": "B-",
+        "gradeRank": 6,
+        "category": "Geological / Structural",
+        "morphology": "Breached circular volcanic crater rim / scoria cone edifice",
+        "name": "Breached Basalt Crater Rim & Alluvial Basin (Unverified)",
+        "region": "N Chad / Tibesti West–Zouar Basalt Escarpment",
+        "status": "Unverified Orbital Morphology",
+        "lat": 21.272599,
+        "lng": 16.486316,
+        "zoom": 17,
+        "cvScore": 91.01,
+        "scale": "Crater ring ~150–180 m diameter on a ~600 m dark volcanic flank",
+        "summary": "Unverified orbital morphology of a breached horseshoe/circular volcanic crater rim at the southern margin of a dark basaltic flank, flanked to the north by concentric erosional drainage arcs.",
+        "notes": "Strictly unverified orbital morphology pending human/field review. Natural volcanic edifice typical of the Tibesti volcanic province; no clear anthropogenic walling or habitation geometry observed.",
+        "img": "img/finds/TI-B100J-003.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.279037,
+          20.497064
+        ]
+      },
+      "properties": {
+        "id": "TI-B100J-004",
+        "batch": "B100J",
+        "grade": "B-",
+        "gradeRank": 6,
+        "category": "Geological / Structural",
+        "morphology": "Radial basaltic volcanic cone / vent with summit depression",
+        "name": "Radial Basalt Vent & Scoria Apron (Unverified)",
+        "region": "N Chad / Tibesti West–Zouar Basalt Escarpment",
+        "status": "Unverified Orbital Morphology",
+        "lat": 20.497064,
+        "lng": 17.279037,
+        "zoom": 17,
+        "cvScore": 90.64,
+        "scale": "Summit depression ~70 m across; dark radial apron ~500–700 m diameter",
+        "summary": "Unverified orbital morphology of a prominent dark basaltic volcanic vent/cone featuring radiating lava/scoria gullies and a small rocky summit depression set within a lighter ochre plateau.",
+        "notes": "Strictly unverified orbital morphology pending human/field review. Natural volcanic landform; no anthropogenic features identified.",
+        "img": "img/finds/TI-B100J-004.jpg"
       }
     }
   ]
