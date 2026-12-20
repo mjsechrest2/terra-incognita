@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <kml xmlns="http://www.opengis.net/kml/2.2">
   <Document>
-    <name>Terra Incognita v12.38 — 509 Active Graded Finds + 1 Control (510 Total)</name>
+    <name>Terra Incognita v12.39 — 494 Active Graded Finds + 1 Control (495 Total)</name>
     <Placemark>
       <name>TI-B14A-001 (A+) — Burqu NW Qa'a Shoreline Multi-Cellular Basalt Jellyfish &amp; Enclosure Complex</name>
       <description>A+ · Stone Enclosures &amp; Rings · Black Desert (Harrat al-Sham), Jordan · Prehistoric Archaeology in Black Desert (Harrat al-Sham), Jordan (unverified orbital morphology pending review). · v7.2 S2-guided Basalt-Ring hit verified at z=17 and z=18 (0.50 m/px) &amp; ESA Sentinel-2 persistent: Dense ~350 m shoreline complex along a dark basalt promontory overlooking a pale qa'a mudflat with twin textbook petal-ringed ('jellyfish') cellular enclosures (~45–60 m), crescentic rooms, and rectilinear compounds. Zero web/APAAME/EAMENA hits.</description>
@@ -2388,169 +2388,94 @@
       <Point><coordinates>20.857544,18.477004,0</coordinates></Point>
     </Placemark>
     <Placemark>
-      <name>TI-B98A-001 (A+) — Burqu East Star-Shaped Desert Kite</name>
-      <description>A+ · Desert Kites &amp; Tails · NE Jordan / Harrat al-Shaam–Ruwaished–Burqu East · Star-shaped desert kite enclosure (~140–160 m) with ~10 perimeter hide-cells and 5–6 long straight guiding arms extending east across dark basalt and qa mudflat. · High-confidence orbital kite morphology on undisturbed basalt/qa margin. Unverified orbital morphology pending human/field review.</description>
-      <Point><coordinates>37.949524,32.280167,0</coordinates></Point>
+      <name>TI-B99A-001 (A-) — Harrat al-Shaam Mound-Flank Enclosure Complex</name>
+      <description>A- · Stone Enclosures &amp; Rings · NE Jordan / Harrat al-Shaam–Ruwaished–Azraq East · Unverified orbital morphology showing a dense, multi-celled cluster of cleared pale-floored circular and polygonal stone enclosures ringing the southern and eastern flanks of a dark basalt mound, pending human and field review. · No modern buildings or active road grids overlap the enclosure complex. Faint desert tracks cross the northern playa margin only. Strictly unverified orbital morphology pending human/field review.</description>
+      <Point><coordinates>37.61993,31.92186,0</coordinates></Point>
     </Placemark>
     <Placemark>
-      <name>TI-B98A-002 (A) — Harrat al-Shaam Converging-Tail Kite Complex</name>
-      <description>A · Desert Kites &amp; Tails · NE Jordan / Harrat al-Shaam–Ruwaished–Burqu East · Expansive converging-wall desert kite (~1 km guiding arms) into western funnel, SW meander walls, and SE cellular basalt enclosure clusters. · Multi-component kite and enclosure association. Unverified orbital morphology pending human/field review.</description>
-      <Point><coordinates>37.836914,32.094209,0</coordinates></Point>
+      <name>TI-B99A-002 (A-) — North Harrat Wadi-Flank Ring &amp; Honeycomb Cluster</name>
+      <description>A- · Stone Enclosures &amp; Rings · NE Jordan / Harrat al-Shaam–Ruwaished–Azraq East · Unverified orbital morphology exhibiting a sharp standalone elliptical stone ring in the southwest quadrant, a compact multi-cell honeycomb clearing in the east quadrant, and contiguous stone-cell chains along both wadi banks, pending human and field review. · Minimal modern disturbance; natural basalt terrain with seasonal wadi channel. Strictly unverified orbital morphology pending human/field review.</description>
+      <Point><coordinates>37.83142,31.98711,0</coordinates></Point>
     </Placemark>
     <Placemark>
-      <name>TI-B98A-003 (A) — NE Jordan Spoked Basalt Wheel &amp; Wadi Rings</name>
-      <description>A · Stone Enclosures &amp; Rings · NE Jordan / Harrat al-Shaam–Ruwaished–Burqu East · Textbook radial spoked basalt wheel (~30–40 m) centered on basalt rise plus 3–4 circular terrace rings along curved NW wadi. · Clear radial geometry on basalt outcrop. Unverified orbital morphology pending human/field review.</description>
-      <Point><coordinates>37.669373,32.560704,0</coordinates></Point>
+      <name>TI-B99A-003 (B+) — Harrat Ridge Enclosure Cluster &amp; Lobed Basin</name>
+      <description>B+ · Stone Enclosures &amp; Rings · NE Jordan / Harrat al-Shaam–Ruwaished–Azraq East · Unverified orbital morphology displaying a clear cluster of contiguous circular and polygonal basalt stone enclosures on the southwest ridge plus two smaller northeast clusters, pending human and field review. · Mid-left basin contains two prominent curved, pale-rimmed lobed depressions that may represent natural or modified silt/berm formations and merit separate review. Strictly unverified orbital morphology pending human/field review.</description>
+      <Point><coordinates>37.67212,31.92186,0</coordinates></Point>
     </Placemark>
     <Placemark>
-      <name>TI-B98A-004 (A-) — Ruwaished West Honeycomb Basalt Hillfort Cluster</name>
-      <description>A- · Stone Enclosures &amp; Rings · NE Jordan / Harrat al-Shaam–Ruwaished–Burqu East · Dense honeycomb multi-cellular basalt agglomerate (~250 x 150 m) on SE outcrop plus secondary NW rise cluster. · Multi-cell basalt stone enclosure complex. Unverified orbital morphology pending human/field review.</description>
-      <Point><coordinates>37.836914,32.514394,0</coordinates></Point>
+      <name>TI-B99A-004 (B+) — East Wadi Terrace Triple Enclosure Cluster</name>
+      <description>B+ · Stone Enclosures &amp; Rings · NE Jordan / Harrat al-Shaam–Ruwaished–Azraq East · Unverified orbital morphology showing three distinct, tightly packed multi-cell stone enclosure clusters lining the lower-right wadi terrace south of a white playa, accompanied by a smaller isolated ring to the east, pending human and field review. · Distinct from natural wadi scrub and radial basalt drainage visible on the western bank. Strictly unverified orbital morphology pending human/field review.</description>
+      <Point><coordinates>37.93579,31.98711,0</coordinates></Point>
     </Placemark>
     <Placemark>
-      <name>TI-B98A-005 (A-) — Harra Wadi-Bench Ring &amp; Wheel Complex</name>
-      <description>A- · Stone Enclosures &amp; Rings · NE Jordan / Harrat al-Shaam–Ruwaished–Burqu East · Wadi-bench complex with standalone oval/circular stone rings, central petal/wheel cluster, and contiguous cellular enclosures. · Distinct circular and petal-like stone walls on wadi terrace. Unverified orbital morphology pending human/field review.</description>
-      <Point><coordinates>37.781982,32.280167,0</coordinates></Point>
+      <name>TI-B99A-005 (B+) — Crescent Qa'a Margin Linear Enclosure Chain</name>
+      <description>B+ · Stone Enclosures &amp; Rings · NE Jordan / Harrat al-Shaam–Ruwaished–Azraq East · Unverified orbital morphology featuring a continuous linear chain of multi-cell cleared basalt enclosures bordering a crescentic playa, with additional clusters inside the southern basin and on the mid-left ridge, pending human and field review. · A straight modern track/pad is present in the far northeast corner but is spatially separate from all enclosure clusters. Strictly unverified orbital morphology pending human/field review.</description>
+      <Point><coordinates>37.77924,31.98711,0</coordinates></Point>
     </Placemark>
     <Placemark>
-      <name>TI-B98A-006 (A-) — Burqu South Twin Cellular Enclosure Clusters</name>
-      <description>A- · Stone Enclosures &amp; Rings · NE Jordan / Harrat al-Shaam–Ruwaished–Burqu East · Twin prominent multi-cellular basalt enclosure clusters (south-central &amp; SE) on undisturbed harra. · Well-preserved paired enclosure groups. Unverified orbital morphology pending human/field review.</description>
-      <Point><coordinates>37.611694,32.606989,0</coordinates></Point>
+      <name>TI-B99A-006 (B) — Northeast Basalt Cell Cluster &amp; Cairn Ring</name>
+      <description>B · Stone Enclosures &amp; Rings · NE Jordan / Harrat al-Shaam–Ruwaished–Azraq East · Unverified orbital morphology showing a compact cluster of 10–15 cleared stone enclosure cells and an adjacent loose ring of small stone features on dark basalt in the western half of the sector, pending human and field review. · Upper-right quadrant contains natural radial basalt drainage feeding a small bright playa. Faint desert tracks traverse the frame. Strictly unverified orbital morphology pending human/field review.</description>
+      <Point><coordinates>37.88361,31.98711,0</coordinates></Point>
     </Placemark>
     <Placemark>
-      <name>TI-B98A-007 (B+) — Burqu Margin Basalt Walled Compound Cluster</name>
-      <description>B+ · Desert Structures &amp; Ruins · NE Jordan / Harrat al-Shaam–Ruwaished–Burqu East · Walled rectilinear &amp; sub-circular compound cluster (~180 x 120 m) beside 3 basalt rises bordering alluvial qa; possible multi-period/pastoral reuse. · Ground check required to distinguish ancient construction from later pastoral reuse. Unverified orbital morphology pending human/field review.</description>
-      <Point><coordinates>37.836914,32.655563,0</coordinates></Point>
+      <name>TI-B99A-007 (B) — Wadi-Bend Compact Multi-Cell Enclosure</name>
+      <description>B · Stone Enclosures &amp; Rings · NE Jordan / Harrat al-Shaam–Ruwaished–Azraq East · Unverified orbital morphology presenting a crisp, compact multi-cell stone enclosure cluster beside a curving wadi in the lower-center quadrant, accompanied by two smaller enclosure clusters across the channel, pending human and field review. · An unrelated straight modern road/berm traverses the far northern edge (~15% of frame), clearly separated from the enclosure features. Strictly unverified orbital morphology pending human/field review.</description>
+      <Point><coordinates>37.51282,31.98711,0</coordinates></Point>
     </Placemark>
     <Placemark>
-      <name>TI-B98A-008 (B+) — NW Wadi-Margin Multi-Cell Enclosure Group</name>
-      <description>B+ · Stone Enclosures &amp; Rings · NE Jordan / Harrat al-Shaam–Ruwaished–Burqu East · Three dense multi-cellular basalt enclosure clusters flanking broad NW wadi channel plus SW ring cluster. · Clear dry-stone enclosure contrast along wadi margin. Unverified orbital morphology pending human/field review.</description>
-      <Point><coordinates>37.669373,32.606989,0</coordinates></Point>
+      <name>TI-B99B-001 (A-) — Harrat al-Harrah West Ridge Enclosure Cluster</name>
+      <description>A- · Stone Enclosures &amp; Rings · N Saudi Arabia / Harrat al-Harrah–Turaif Basalt Plateau · Unverified orbital morphology showing a dense cluster of 15+ dark-walled circular, oval, and conjoined multi-cell stone rings with pale cleared interiors along dark basalt ridges in the SW quadrant of the mosaic. Pending human/field review. · Located in SW quadrant of sector S080 (~31.0859, 38.7433). Individual ring diameters roughly 15–35 m at ~1.02 m/px (z=17). Distinct from adjacent natural silt playas and wadi channels; no modern buildings or paved access roads in the immediate frame. Unverified orbital morphology pending human/field review.</description>
+      <Point><coordinates>38.743286,31.08587,0</coordinates></Point>
     </Placemark>
     <Placemark>
-      <name>TI-B98A-009 (B+) — Harrat al-Shaam Wadi-Bank Cluster &amp; Meander Wall</name>
-      <description>B+ · Stone Enclosures &amp; Rings · NE Jordan / Harrat al-Shaam–Ruwaished–Burqu East · Sub-circular basalt enclosure cluster on southern wadi bank with &gt;400 m sinuous central wall/meander (minor track only in far SE corner). · Strong sinuous wall and enclosure cluster contrast. Unverified orbital morphology pending human/field review.</description>
-      <Point><coordinates>37.781982,32.187236,0</coordinates></Point>
+      <name>TI-B99B-002 (B+) — Turaif Basalt Margin Cellular Ring Group</name>
+      <description>B+ · Stone Enclosures &amp; Rings · N Saudi Arabia / Harrat al-Harrah–Turaif Basalt Plateau · Unverified orbital morphology featuring a compact group of ~10 adjoining circular and sub-circular dark-walled stone rings/cells with light silt interiors in the NE quadrant, bordering a field of concentric basaltic mounds and bright playas. Pending human/field review. · Located in NE corner of sector S071 (~31.0082, 39.5563). Ground resolution ~1.02 m/px (z=17). The central/western sector consists of natural concentric basaltic volcanic/erosional mounds surrounding flat playas, while the NE edge displays sharp cellular ring walls suggestive of pastoral corrals or prehistoric stone enclosures. Unverified orbital morphology pending human/field review.</description>
+      <Point><coordinates>39.556274,31.008217,0</coordinates></Point>
     </Placemark>
     <Placemark>
-      <name>TI-B98A-010 (B+) — Eastern Harra Edge Enclosure Series</name>
-      <description>B+ · Stone Enclosures &amp; Rings · NE Jordan / Harrat al-Shaam–Ruwaished–Burqu East · Multiple crisp cellular basalt clusters lining NE, mid-east, and SE harra margins plus isolated NW circular feature. · Clustered cellular stone walls along basalt edge. Unverified orbital morphology pending human/field review.</description>
-      <Point><coordinates>38.06488,32.421703,0</coordinates></Point>
+      <name>TI-B99B-003 (B+) — Central Harrah Dual-Cluster Ring Complex</name>
+      <description>B+ · Stone Enclosures &amp; Rings · N Saudi Arabia / Harrat al-Harrah–Turaif Basalt Plateau · Unverified orbital morphology containing two separate clusters of dark-walled stone rings on basalt spurs in the SE and SW quadrants, including a conjoined double-cell ring enclosure with bright inner circles. Pending human/field review. · Located in sector S095 (~31.0859, 39.5041). SE quadrant shows scattered small circular/oval rings (~12–25 m) near a vegetated silt pocket; SW quadrant displays a figure-8/double-cell stone perimeter enclosure. Faint desert tracks cross nearby, so pastoral reuse cannot be excluded without field verification. Unverified orbital morphology pending human/field review.</description>
+      <Point><coordinates>39.504089,31.08587,0</coordinates></Point>
     </Placemark>
     <Placemark>
-      <name>TI-B98A-011 (B+) — Qa-Overlook Triple Basalt Enclosure Clusters</name>
-      <description>B+ · Stone Enclosures &amp; Rings · NE Jordan / Harrat al-Shaam–Ruwaished–Burqu East · Three discrete honeycomb basalt enclosure clusters overlooking bright qa mudflat. · Prominent cellular contrast overlooking mudflat basin. Unverified orbital morphology pending human/field review.</description>
-      <Point><coordinates>37.836914,32.280167,0</coordinates></Point>
+      <name>TI-B99B-004 (B) — East Playa Margin Stone Ring Scatter</name>
+      <description>B · Stone Enclosures &amp; Rings · N Saudi Arabia / Harrat al-Harrah–Turaif Basalt Plateau · Unverified orbital morphology showing multiple crisp circular and oval dark-walled stone rings with pale cleared interiors distributed along dark basalt rises flanking bright silt playas in the east-central quadrant. Pending human/field review. · Located in sector S088 (~31.0859, 39.1498). Ground resolution ~1.02 m/px (z=17). Faint linear desert tracks traverse the sector from SW to NE; stone ring features remain morphologically distinct from modern track scars and natural caliche patches. Unverified orbital morphology pending human/field review.</description>
+      <Point><coordinates>39.14978,31.08587,0</coordinates></Point>
     </Placemark>
     <Placemark>
-      <name>TI-B98A-012 (B) — Qa Shoreline Dispersed Basalt Rings</name>
-      <description>B · Stone Enclosures &amp; Rings · NE Jordan / Harrat al-Shaam–Ruwaished–Burqu East · Dispersed series of 5–6 small circular/sub-circular basalt rings and compact cluster along northern qa shoreline. · Lower-density ring distribution along shoreline margin. Unverified orbital morphology pending human/field review.</description>
-      <Point><coordinates>37.894592,32.280167,0</coordinates></Point>
+      <name>TI-B99C-001 (B+) — Harrat al-Harrah South Multi-Cluster Basalt Enclosure Complex</name>
+      <description>B+ · Stone Enclosures &amp; Rings · N Saudi Arabia / Al-Jawf–Harrat al-Harrah South · Unverified orbital morphology showing at least four distinct clusters of circular, D-shaped, and lobate dark dry-stone walled rings perched on basalt outcrops along the northern margin of a vegetated depression (~28.5 km from nearest cataloged find). Pending human and field review. · Located in sector S244 (rank 23/30, cvScore 69.23, ring_cnt=138). Full-resolution z=17 crop confirms: (1) NW basalt rise with double-lobed figure-8 enclosure plus smaller D-shaped ring directly north; (2) mid-west circular/oval enclosure abutting basalt boulder scatter; (3) north-central tight compound of 3–4 adjoining circular rings; (4) NE outcrop with multi-ring stone wall cluster. Zero modern buildings or pivots present; unpaved desert tracks traverse the central green depression. Strictly unverified orbital morphology pending human/field verification; could represent historic/ancient pastoral corrals or recent Bedouin stone pens.</description>
+      <Point><coordinates>39.07288,30.68989,0</coordinates></Point>
     </Placemark>
     <Placemark>
-      <name>TI-B98A-013 (B-) — Central Harra Track-Adjacent Ring Clusters</name>
-      <description>B- · Stone Enclosures &amp; Rings · NE Jordan / Harrat al-Shaam–Ruwaished–Burqu East · Three basalt enclosure/ring clusters (NW wheel-ring, center-east, east-central); downgraded to B- due to modern dirt tracks bisecting center. · Ground check required to assess modern track disturbance and pastoral reuse. Unverified orbital morphology pending human/field review.</description>
-      <Point><coordinates>37.781982,32.375322,0</coordinates></Point>
+      <name>TI-B99D-001 (A-) — Harrat Ithnayn Rim Ring Chain</name>
+      <description>A- · Stone Enclosures &amp; Rings · NW Saudi Arabia / Harrat Khaybar North–Harrat Ithnayn · Unverified orbital morphology candidate showing a chain of at least 6-7 discrete circular/sub-circular dark basalt dry-stone rings with pale interiors perched along the rim of a crescent silt playa, plus a multi-cell stone enclosure on the eastern edge. Pending human/field review. · No modern white roofs, paved roads, or irrigated groves observed within the sector. Nearest existing Terra Incognita find is TI-B82C-005 (~22.35 km away). Source: Esri World Imagery z=17 mosaic (sector S009, rank #30). Unverified orbital morphology pending human/field review.</description>
+      <Point><coordinates>39.880564,26.025936,0</coordinates></Point>
     </Placemark>
     <Placemark>
-      <name>TI-B98C-001 (A-) — Al-Ula Rim Orthogonal-Jointed Sandstone Blockfield</name>
-      <description>A- · Geological / Structural · NW Saudi Arabia / Harrat al-Uwayrid–Al-Ula Sandstone Rim · Orthogonal-jointed sandstone blockfield and grid-fractured inselberg complex across ~1.09 km frame with rectangular blocks ~40–220 m. · Natural tectonic jointing / differential sandstone erosion morphology. Unverified orbital morphology pending human/field review.</description>
-      <Point><coordinates>37.83142,26.96125,0</coordinates></Point>
+      <name>TI-B99D-002 (B+) — Harrat Ithnayn East Slope Enclosures</name>
+      <description>B+ · Stone Enclosures &amp; Rings · NW Saudi Arabia / Harrat Khaybar North–Harrat Ithnayn · Unverified orbital morphology candidate featuring a tight cluster of 8+ sharply defined polygonal and sub-rounded stone-walled enclosures with internal subdivisions draped across a pale silt slope adjacent to dark basalt. Pending human/field review. · Caveat: a dirt track, small modern rectangular shed/white roof, and sparse trees lie near the southern margin of the sector, so historic or modern pastoral reuse of stone enclosures cannot be ruled out from orbital imagery alone. Nearest existing find is TI-B85C-001 (~39.97 km away). Source: Esri World Imagery z=17 mosaic (sector S145, rank #25). Unverified orbital morphology pending human/field review.</description>
+      <Point><coordinates>40.480027,26.43997,0</coordinates></Point>
     </Placemark>
     <Placemark>
-      <name>TI-B98C-002 (B+) — Uwayrid Margin Cross-Fractured Sandstone Pavement</name>
-      <description>B+ · Geological / Structural · NW Saudi Arabia / Harrat al-Uwayrid–Al-Ula Sandstone Rim · Cross-fractured sandstone pavement displaying lattice-jointed bedrock grid with ~15–40 m polygonal/orthogonal cells. · Consistent with natural bedrock fracturing; no confirmed anthropogenic walling. Unverified orbital morphology pending human/field review.</description>
-      <Point><coordinates>38.3725,27.43763,0</coordinates></Point>
+      <name>TI-B99D-003 (B) — Harrat Khaybar North Teardrop Enclosure</name>
+      <description>B · Stone Enclosures &amp; Rings · NW Saudi Arabia / Harrat Khaybar North–Harrat Ithnayn · Unverified orbital morphology candidate showing a distinct D-shaped/teardrop dry-stone walled enclosure surrounding a pale silt pocket atop basalt terrain, with an adjoining wall arc and faint ~15 m interior circular feature. Pending human/field review. · Caveat: an unpaved vehicle track and a small enclosed palm grove sit ~150 m to the east; historic/modern pastoral or agricultural construction or reuse should be checked during human/field verification. Nearest existing find is TI-B82C-008 (~26.04 km away). Source: Esri World Imagery z=17 mosaic (sector S094, rank #17). Unverified orbital morphology pending human/field review.</description>
+      <Point><coordinates>40.421759,26.276725,0</coordinates></Point>
     </Placemark>
     <Placemark>
-      <name>TI-B98C-003 (B) — Al-Ula Rim Concentric Terraced Caprock Butte Pair</name>
-      <description>B · Geological / Structural · NW Saudi Arabia / Harrat al-Uwayrid–Al-Ula Sandstone Rim · Pair of concentric terraced caprock buttes (~110–180 m diameter) in NE quadrant exhibiting natural bullseye sedimentary strata. · Natural erosional stratification rather than stone enclosures. Unverified orbital morphology pending human/field review.</description>
-      <Point><coordinates>37.69684,27.23265,0</coordinates></Point>
+      <name>TI-B99E-001 (B) — Harrat Kishb East Oxidized Pan Cluster</name>
+      <description>B · Geological / Structural · W Saudi Arabia / Harrat Kishb–Harrat Rahat East · Unverified orbital morphology showing a tight cluster of sharply bounded pale cream elliptical-to-circular basins (qaa/sabkha-like depressions) encircled by prominent reddish-brown oxidized rims across dark fractured bedrock, pending human and field review. · Strong natural evaporite/volcanic/solution-pan morphology; minor vehicle track crosses bottom-left corner. Requires geological/human review to confirm lithology and rule out small-scale surface disturbance or mineral excavation. Unverified orbital morphology pending human/field review.</description>
+      <Point><coordinates>41.70685,22.93057,0</coordinates></Point>
     </Placemark>
     <Placemark>
-      <name>TI-B98C-004 (B-) — NW Uwayrid Aligned Outlier Mesas</name>
-      <description>B- · Geological / Structural · NW Saudi Arabia / Harrat al-Uwayrid–Al-Ula Sandstone Rim · Aligned N–S elongated dark outlier mesas (largest ~350–400 m long); faint cropped circular cluster at far W edge remains unverified. · Single-epoch Esri z=17 interpretation without stereo DEM. Unverified orbital morphology pending human/field review.</description>
-      <Point><coordinates>37.29034,27.70793,0</coordinates></Point>
+      <name>TI-B99E-002 (B-) — Kishb East Sand-Flat Ringed Outlier</name>
+      <description>B- · Geological / Structural · W Saudi Arabia / Harrat Kishb–Harrat Rahat East · Unverified orbital morphology displaying a single isolated dark annular mound with a pale central depression and outer talus apron resting inside a flat pale sand pocket between dark basalt plateau lobes, pending human and field review. · High probability of natural weathered basalt kipuka/spatter ring or deflated volcanic outlier; however, a prehistoric stone-ringed cairn/enclosure cannot be completely excluded at z=17 (~1.1 m/px) without higher-resolution imagery or ground verification. Unverified orbital morphology pending human/field review.</description>
+      <Point><coordinates>41.43084,22.80942,0</coordinates></Point>
     </Placemark>
     <Placemark>
-      <name>TI-B98D-001 (A-) — Harrat Rahat South Converging-Wall Kite Complex</name>
-      <description>A- · Desert Kites &amp; Tails · Central-W Saudi Arabia / Harrat Rahat South–Taif Margin · V-shaped converging dark basalt dry-stone guide walls meeting at a clustered circular-cell apex near a pale silt pan; detached ~55 m ring and second cell cluster WSW. · Nearest cataloged find TI-B81A-003 (0.024°). Unverified orbital morphology pending human/field review.</description>
-      <Point><coordinates>40.441124,22.194409,0</coordinates></Point>
-    </Placemark>
-    <Placemark>
-      <name>TI-B98D-002 (B+) — Harrat Rahat Twin Converging Basalt Walls</name>
-      <description>B+ · Desert Kites &amp; Tails · Central-W Saudi Arabia / Harrat Rahat South–Taif Margin · Twin converging dark basalt walls narrowing eastward toward a small stone-cell cluster with spaced cairn/cell nodes along the northern arm. · Nearest cataloged find TI-B81A-003 (0.140°). Unverified orbital morphology pending human/field review.</description>
-      <Point><coordinates>40.518029,22.338882,0</coordinates></Point>
-    </Placemark>
-    <Placemark>
-      <name>TI-B98D-003 (B) — Rahat Basalt Margin Honeycomb Cell Group</name>
-      <description>B · Stone Enclosures &amp; Rings · Central-W Saudi Arabia / Harrat Rahat South–Taif Margin · Contiguous honeycomb-like group of 5–7 sub-circular dark stone-walled cells on a basalt flow margin above pale silt pans; diagonal linear wall in NE quadrant. · Field check required to rule out natural basalt exfoliation. Unverified orbital morphology pending human/field review.</description>
-      <Point><coordinates>40.512503,22.198581,0</coordinates></Point>
-    </Placemark>
-    <Placemark>
-      <name>TI-B98D-004 (B-) — Rahat South Linear Wall &amp; Terminal Cell</name>
-      <description>B- · Desert Kites &amp; Tails · Central-W Saudi Arabia / Harrat Rahat South–Taif Margin · Single crisp linear dark basalt wall terminating at a small circular stone cell near a pale silt pan, with an isolated ovoid ring near sector center. · Borderline single-arm kite geometry. Unverified orbital morphology pending human/field review.</description>
-      <Point><coordinates>40.588989,22.126355,0</coordinates></Point>
-    </Placemark>
-    <Placemark>
-      <name>TI-B98E-001 (B) — Asir–Najran Concentric Terraced Caprock Outliers</name>
-      <description>B · Geological / Structural · SW Saudi Arabia / Asir–Najran–Harrat al-Buqum · Concentric terraced caprock outliers with scalloped radial talus aprons emerging through orange aeolian sand, plus subtle arcuate low ridge on eastern gravel plain. · Likely natural differential-erosion strata outliers rather than anthropogenic features. Unverified orbital morphology pending human/field review.</description>
-      <Point><coordinates>44.3216,18.3728,0</coordinates></Point>
-    </Placemark>
-    <Placemark>
-      <name>TI-B98G-001 (A-) — Dhofar Margin Clustered Karst Doline Field</name>
-      <description>A- · Karst Pits &amp; Caves · E Oman / Dhofar–Mahra–Jabal Samhan North Margin · Cluster of ~15–20 circular/sub-circular dark-bottomed depressions (35–95 m) with pale raised collars and concentric collapse rings on eastern plateau half. · Natural-vs-anthropogenic caveat: consistent with Dhofar karst dissolution/collapse dolines mimicking excavated pits from orbit. Unverified orbital morphology pending human/field review.</description>
-      <Point><coordinates>53.99231,17.620464,0</coordinates></Point>
-    </Placemark>
-    <Placemark>
-      <name>TI-B98G-002 (B+) — Jabal Samhan Stepped Carbonate Collapse Depressions</name>
-      <description>B+ · Karst Pits &amp; Caves · E Oman / Dhofar–Mahra–Jabal Samhan North Margin · Nested concentric circular/oval stepped depressions (40–160 m) plus smaller sharp circular pits (15–30 m) incised into light carbonate caprock. · Natural-vs-anthropogenic caveat: likely differential carbonate dissolution/karst dolines exposing darker lower strata. Unverified orbital morphology pending human/field review.</description>
-      <Point><coordinates>54.40979,17.717294,0</coordinates></Point>
-    </Placemark>
-    <Placemark>
-      <name>TI-B98G-003 (B) — Jabal Samhan Concentric Banded Scarp Rings</name>
-      <description>B · Geological / Structural · E Oman / Dhofar–Mahra–Jabal Samhan North Margin · Tightly nested concentric/lobate banded limestone–dolomite contour benches and twin circular layered ring features (~120 m) along plateau-to-plain scarp. · Natural layered carbonate benching morphology. Unverified orbital morphology pending human/field review.</description>
-      <Point><coordinates>54.725647,17.717294,0</coordinates></Point>
-    </Placemark>
-    <Placemark>
-      <name>TI-B98H-001 (B) — Danakil Oval Spring &amp; Evaporite Crust Mound</name>
-      <description>B · Geological / Structural · Djibouti–Eritrea / Danakil–Ali Sabieh Rift Margin · Oval vegetated spring/playa mound (~300 x 450 m) with internal standing pools, concentric pale evaporite/salt crust rings, and braided feeder channels. · No confirmed architecture at z=17; faint tracks on adjacent mudflat. Unverified orbital morphology pending human/field review.</description>
-      <Point><coordinates>42.297363,11.980218,0</coordinates></Point>
-    </Placemark>
-    <Placemark>
-      <name>TI-B98H-002 (B-) — Ali Sabieh Semicircular Volcanic Rim Arc</name>
-      <description>B- · Geological / Structural · Djibouti–Eritrea / Danakil–Ali Sabieh Rift Margin · Semicircular breached dark volcanic/carbonate ridge arc (~350 m) enclosing high-albedo evaporite/caliche basin above hummocky terrain. · Likely natural volcanic/differential-weathering rim; no confirmed walling. Unverified orbital morphology pending human/field review.</description>
-      <Point><coordinates>42.17926,11.305014,0</coordinates></Point>
-    </Placemark>
-    <Placemark>
-      <name>TI-B98H-003 (B-) — Danakil Margin Radial Volcanic Dome Cluster</name>
-      <description>B- · Geological / Structural · Djibouti–Eritrea / Danakil–Ali Sabieh Rift Margin · Cluster of 5+ radial-fluted volcanic domes/vents (~120–240 m diameter each) with concentric pale alteration/evaporite halos across dissected rift-margin plateau. · Likely natural volcanic cones/plugs/tuff domes. Unverified orbital morphology pending human/field review.</description>
-      <Point><coordinates>42.338562,11.305014,0</coordinates></Point>
-    </Placemark>
-    <Placemark>
-      <name>TI-B98I-001 (B+) — Richat-Outer Conjugate Fracture Pavement</name>
-      <description>B+ · Geological / Structural · N Mauritania / Adrar–Richat–Ouadane Escarpment · Dense intersecting NW–SE / NE–SW rectilinear fracture grid etched into bedrock pavement with pale sand infill (~600 m x 800 m). · Natural bedrock fracture pattern on Richat outer flank. Unverified orbital morphology pending human/field review.</description>
-      <Point><coordinates>-11.2857,21.1332,0</coordinates></Point>
-    </Placemark>
-    <Placemark>
-      <name>TI-B98I-002 (B) — Richat Eastern Ring Cuesta Band</name>
-      <description>B · Geological / Structural · N Mauritania / Adrar–Richat–Ouadane Escarpment · Curving high-albedo evaporite/carbonate ring stratum with streamlined outlier islands (~180–320 m band width). · Natural ring-structure sedimentary band. Unverified orbital morphology pending human/field review.</description>
-      <Point><coordinates>-11.2363,21.0691,0</coordinates></Point>
-    </Placemark>
-    <Placemark>
-      <name>TI-B98I-003 (B) — Adrar Stepped Triple-Bench Escarpment</name>
-      <description>B · Geological / Structural · N Mauritania / Adrar–Richat–Ouadane Escarpment · Continuous NNE–SSW triple-tiered shadow-defined cuesta escarpment rim dividing dark plateau and sandy pediment. · Natural cuesta benching morphology. Unverified orbital morphology pending human/field review.</description>
-      <Point><coordinates>-11.9806,21.1332,0</coordinates></Point>
-    </Placemark>
-    <Placemark>
-      <name>TI-B98I-004 (B-) — West Adrar Linear Dike &amp; Crescent Headland</name>
-      <description>B- · Geological / Structural · N Mauritania / Adrar–Richat–Ouadane Escarpment · Straight ~1.1 km NNW–SSE positive-relief ridge/dike (~20–35 m wide) terminating at a curved bedrock headland nose. · Natural igneous dike or differential-resistance ridge. Unverified orbital morphology pending human/field review.</description>
-      <Point><coordinates>-11.9037,21.005,0</coordinates></Point>
-    </Placemark>
-    <Placemark>
-      <name>TI-B98J-001 (B-) — Tassili n'Ajjer Orthogonal Jointed Sandstone Grid</name>
-      <description>B- · Geological / Structural · W Libya–S Algeria / Tassili n'Ajjer–Ghat Margin · Orthogonal bedrock joint grid and tessellated sandstone pavement (~1.1 x 1.1 km; grid cells ~30–110 m across) showing sharp ~90° intersecting joint sets. · Consistent with natural tectonic fracturing/differential erosion typical of Tassili n'Ajjer sandstone pavements. Unverified orbital morphology pending human/field review.</description>
-      <Point><coordinates>9.83,24.627,0</coordinates></Point>
+      <name>TI-B99H-001 (B-) — South Chalbi Margin Stratified Outcrop</name>
+      <description>B- · Geological / Structural · NW Kenya–S Ethiopia / Lake Turkana East–Chalbi Basalt Margin · Unverified orbital morphology pending human and field review: high-contrast pale blue-grey finely lineated/laminated strata protruding through reddish-brown alluvial/basaltic mantle along the southern Chalbi–Marsabit margin. · No anthropogenic geometry or modern tracks detected on the exposure itself. Natural geological origin (dissected lacustrine/evaporite beds, wind-fluted sediments, or altered volcanic tuff/strata) is strongly favored; retained at B- strictly as a notable Geological / Structural orbital anomaly pending human/field review. Mosaic shows 4x4 Esri World Imagery z=17 tiles (zero tile failures). Unverified orbital morphology pending human/field review.</description>
+      <Point><coordinates>37.55951,2.7373,0</coordinates></Point>
     </Placemark>
   </Document>
 </kml>
