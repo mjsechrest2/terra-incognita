@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <kml xmlns="http://www.opengis.net/kml/2.2">
   <Document>
-    <name>Terra Incognita v12.42 — 603 Active Graded Finds + 1 Control (604 Total)</name>
+    <name>Terra Incognita v12.43 — 636 Active Graded Finds + 1 Control (637 Total)</name>
     <Placemark>
       <name>TI-B14A-001 (A+) — Burqu NW Qa&#x27;a Shoreline Multi-Cellular Basalt Jellyfish &amp; Enclosure Complex</name>
       <description>Burqu NW Qa&#x27;a Shoreline Multi-Cellular Basalt Jellyfish &amp; Enclosure Complex | Black Desert (Harrat al-Sham), Jordan | Grade A+ | Stone Enclosures &amp; Rings | Prehistoric Archaeology in Black Desert (Harrat al-Sham), Jordan (unverified orbital morphology pending review).</description>
@@ -4228,6 +4228,237 @@
       <description>North Adrar Breached Escarpment Saddle | N Mauritania / Adrar–Richat–Ouadane Sandstone &amp; Ruin Margin | Grade B- | Geological / Structural | Unverified orbital morphology pending human/field review. Crisp east-west linear sandstone escarpment face sharply breached by a narrow north-south canyon throat feeding a diverging braided alluvial fan and sparse acacia drainage network.</description>
       <Point>
         <coordinates>-11.03302,21.50674,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>TI-B103A-001 (B+) — Al-Jafr Western Ringed Outlier</name>
+      <description>Al-Jafr Western Ringed Outlier | SE Jordan / Al-Jafr–Jabal Tubeiq Basalt &amp; Sandstone Margin | Grade B+ | Geological / Structural | Unverified orbital morphology pending human/field review. Isolated concentric circular structure on the mid-eastern margin of the mosaic featuring a crisp dark outer ring wall, pale annular moat, and dark sub-circular core surrounded by radial erosion gullies on pale limestone/chalk bedrock.</description>
+      <Point>
+        <coordinates>36.89484,30.68753,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>TI-B103A-002 (B) — Tubeiq Margin Concentric Strata Escarpment</name>
+      <description>Tubeiq Margin Concentric Strata Escarpment | SE Jordan / Al-Jafr–Jabal Tubeiq Basalt &amp; Sandstone Margin | Grade B | Geological / Structural | Unverified orbital morphology pending human/field review. High-contrast terraced limestone-chert-sandstone caprock escarpment displaying a crisp nested bullseye outcrop in the west-central sector ringed by 4-5 concentric alternating dark and pale bedding contours.</description>
+      <Point>
+        <coordinates>37.14752,30.51258,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>TI-B103A-003 (B-) — Al-Jafr Sabkha-Ringed Basalt Butte</name>
+      <description>Al-Jafr Sabkha-Ringed Basalt Butte | SE Jordan / Al-Jafr–Jabal Tubeiq Basalt &amp; Sandstone Margin | Grade B- | Geological / Structural | Unverified orbital morphology pending human/field review. Distinct dark elliptical caprock butte encircled by radial alluvial gullies and an arcuate pale playa/sabkha drainage channel along its southern margin, accompanied by a smaller circular ringed mound (~90 m) at the eastern mosaic edge.</description>
+      <Point>
+        <coordinates>37.24365,30.4321,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>TI-B103B-001 (A-) — Mafraq East Wheel &amp; Basalt Enclosure Complex</name>
+      <description>Mafraq East Wheel &amp; Basalt Enclosure Complex | N Jordan–SW Syria / Mafraq East–Harrat al-Shaam West Margin | Grade A- | Stone Enclosures &amp; Rings | Unverified orbital morphology pending human/field review. High-contrast circular multi-cell spoked stone wheel (~75 m diameter) in the lower-right basalt margin, paired with a dense cluster of sub-circular and rectangular dry-stone enclosures (~220 m across) bordering a pale silt wadi floor.</description>
+      <Point>
+        <coordinates>37.24091,32.22442,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>TI-B103B-002 (A-) — Harrat Dendritic-Island Stone Enclosure Complex</name>
+      <description>Harrat Dendritic-Island Stone Enclosure Complex | N Jordan–SW Syria / Mafraq East–Harrat al-Shaam West Margin | Grade A- | Stone Enclosures &amp; Rings | Unverified orbital morphology pending human/field review. Dark basalt plateau island bordered by dendritic pale silt channels hosts two crisp agglutinated multi-cell stone enclosure clusters and a southern rim chain of interlocking rings. Additional stone ring clusters and paired linear wall alignments appear along the northern edge.</description>
+      <Point>
+        <coordinates>37.25464,32.35212,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>TI-B103B-003 (A-) — Harrat West Ridge Honeycomb Enclosure</name>
+      <description>Harrat West Ridge Honeycomb Enclosure | N Jordan–SW Syria / Mafraq East–Harrat al-Shaam West Margin | Grade A- | Stone Enclosures &amp; Rings | Unverified orbital morphology pending human/field review. Prominent multi-cell agglutinated stone enclosure complex centered on a basalt ridge (~110 m across), with crisp dark dry-stone walls subdividing pale silt-filled circular and polygonal cells. Adjacent southern annex cluster and scattered small satellite rings lie to the east.</description>
+      <Point>
+        <coordinates>37.30957,32.22442,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>TI-B103B-004 (A-) — Harrat Playa-Island Ring Clusters</name>
+      <description>Harrat Playa-Island Ring Clusters | N Jordan–SW Syria / Mafraq East–Harrat al-Shaam West Margin | Grade A- | Stone Enclosures &amp; Rings | Unverified orbital morphology pending human/field review. Isolated dark basalt island surrounded by pale dendritic mudpan channels contains three crisp clusters of interlocking circular stone enclosures along its northern, western, and eastern margins.</description>
+      <Point>
+        <coordinates>37.25464,32.37532,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>TI-B103B-005 (B+) — Harrat Margin Cellular Corral Cluster</name>
+      <description>Harrat Margin Cellular Corral Cluster | N Jordan–SW Syria / Mafraq East–Harrat al-Shaam West Margin | Grade B+ | Stone Enclosures &amp; Rings | Unverified orbital morphology pending human/field review. Crisp group of interlocking polygonal and circular dry-stone enclosures in the lower-right sector margin bordering pale sandy silt, accompanied by smaller detached stone rings immediately southwest.</description>
+      <Point>
+        <coordinates>37.26837,32.2941,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>TI-B103B-006 (B+) — SW Syria Border-Margin Basalt Island Rings</name>
+      <description>SW Syria Border-Margin Basalt Island Rings | N Jordan–SW Syria / Mafraq East–Harrat al-Shaam West Margin | Grade B+ | Stone Enclosures &amp; Rings | Unverified orbital morphology pending human/field review. Pair of dark basalt islands rising from braided pale mudpan/wadi deposits displays clustered circular stone enclosures along the northern rim of the southwestern island, scattered crisp rings on the central island, and two additional clusters on the northern basalt edge.</description>
+      <Point>
+        <coordinates>37.21344,32.59542,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>TI-B103B-007 (B+) — Mafraq Southeast Basalt Ridge Enclosures</name>
+      <description>Mafraq Southeast Basalt Ridge Enclosures | N Jordan–SW Syria / Mafraq East–Harrat al-Shaam West Margin | Grade B+ | Stone Enclosures &amp; Rings | Unverified orbital morphology pending human/field review. Three distinct dry-stone enclosure zones arranged across a dark basalt ridge: a compact honeycomb cluster in the lower center, an oval walled ring with attached cells dead center, and a dense multi-cell cluster on the upper-center-right slope.</description>
+      <Point>
+        <coordinates>37.3233,32.18956,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>TI-B103B-008 (B-) — N Jordan Basalt Plateau Polygonal Ring</name>
+      <description>N Jordan Basalt Plateau Polygonal Ring | N Jordan–SW Syria / Mafraq East–Harrat al-Shaam West Margin | Grade B- | Stone Enclosures &amp; Rings | Unverified orbital morphology pending human/field review. Crisp sub-circular to polygonal dry-stone walled enclosure (~60 m across) situated on dark basalt along the lower-left edge of a pale silt pan, with smaller faint ringed cells along the western border.</description>
+      <Point>
+        <coordinates>37.22717,32.5607,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>TI-B103B-009 (B-) — Harrat Escarpment Oval Stone Enclosure</name>
+      <description>Harrat Escarpment Oval Stone Enclosure | N Jordan–SW Syria / Mafraq East–Harrat al-Shaam West Margin | Grade B- | Stone Enclosures &amp; Rings | Unverified orbital morphology pending human/field review. Distinct oval multi-chambered stone enclosure positioned on the dark basalt slope just west of a broad pale playa basin, with a couple of smaller adjacent circular rings immediately north.</description>
+      <Point>
+        <coordinates>37.26837,32.31731,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>TI-B103C-001 (A-) — Harrat al-Uwayrid Crest Bull&#x27;s-Eye Ringed Cairn</name>
+      <description>Harrat al-Uwayrid Crest Bull&#x27;s-Eye Ringed Cairn | NW Saudi Arabia / Harrat al-Uwayrid–Al-Ula West Basalt Plateau | Grade A- | Stone Enclosures &amp; Rings | Unverified orbital morphology pending human/field review. Crisp, symmetrical dark stone ring enclosing a bright cleared interior and central dark cairn perched atop a remote basaltic plateau crest, flanked by a bright annular apron and a small western outlier stone feature. Zero modern roads, buildings, or vegetation within the 1.1 km mosaic.</description>
+      <Point>
+        <coordinates>37.45883,27.17065,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>TI-B103C-002 (B+) — Uwayrid West Chevron-Folded Strata &amp; Concentric Caprock Outlier Trio</name>
+      <description>Uwayrid West Chevron-Folded Strata &amp; Concentric Caprock Outlier Trio | NW Saudi Arabia / Harrat al-Uwayrid–Al-Ula West Basalt Plateau | Grade B+ | Geological / Structural | Unverified orbital morphology pending human/field review. Dramatic exposure of tightly folded, banded sedimentary-volcaniclastic strata framing an isolated multi-tiered concentric oval caprock dome and two smaller companion pale outliers at the southern edge of the mosaic. No modern disturbance visible.</description>
+      <Point>
+        <coordinates>37.29346,26.99137,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>TI-B103D-001 (B-) — Harrat Khaybar South Terraced Basalt Lobe &amp; Qa&#x27; Basin (B103D-001)</name>
+      <description>Harrat Khaybar South Terraced Basalt Lobe &amp; Qa&#x27; Basin (B103D-001) | W Saudi Arabia / Harrat Khaybar South–Harrat al-Qalib Margin | Grade B- | Geological / Structural | Unverified orbital morphology pending human/field review. Distinct elongated dark basaltic flow lobe exhibiting nested concentric cooling/levee terraces and small bright interior qa&#x27; sand pockets, bordered by a pale playa basin.</description>
+      <Point>
+        <coordinates>39.91608,25.25215,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>TI-B103D-002 (B) — Harrat Khaybar South Felsic-Margin Lobe &amp; Concentric Flow Rims (B103D-002)</name>
+      <description>Harrat Khaybar South Felsic-Margin Lobe &amp; Concentric Flow Rims (B103D-002) | W Saudi Arabia / Harrat Khaybar South–Harrat al-Qalib Margin | Grade B | Geological / Structural | Unverified orbital morphology pending human/field review. High-contrast contact featuring a smooth, elevated pale-greenish lobate volcanic flow/dome front at top-center alongside sharply layered curvilinear concentric lava-flow rims infilled by pale qa&#x27; sand on the eastern margin.</description>
+      <Point>
+        <coordinates>40.07263,25.22979,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>TI-B103D-003 (B-) — Harrat al-Qalib Margin Basement-Basalt Onlap Contact (B103D-003)</name>
+      <description>Harrat al-Qalib Margin Basement-Basalt Onlap Contact (B103D-003) | W Saudi Arabia / Harrat Khaybar South–Harrat al-Qalib Margin | Grade B- | Geological / Structural | Unverified orbital morphology pending human/field review. Crisp geological onlap contact where NW–SE trending foliated greenish-gray basement rock ridges are embayed by dark Harrat Khaybar basalt flows, with minor curved flow-margin terraces in the SE quadrant.</description>
+      <Point>
+        <coordinates>40.11658,25.18009,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>TI-B103E-001 (B) — Harrat Rahat East Margin Multi-Ring &amp; Cellular Enclosure Cluster</name>
+      <description>Harrat Rahat East Margin Multi-Ring &amp; Cellular Enclosure Cluster | W Saudi Arabia / Harrat Rahat South–Al-Kamil Basalt Field | Grade B | Stone Enclosures &amp; Rings | Unverified orbital morphology pending human/field review. Distinct cluster of at least five weathered dry-stone structures on the southwest sandy-gravel knoll inside sector S158: an isolated oval ring enclosure on the west flank, two multi-cellular lobed stone ring groups near the crest, a crisp circular ring-cairn with pale fill to the northwest, and a small sub-rectangular dry-stone enclosure upslope. No fresh vehicle tracks cross this knoll, though an active/modern pastoral camp sits ~450 m northeast along the adjacent wadi.</description>
+      <Point>
+        <coordinates>40.5354,22.47029,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>TI-B103F-001 (B) — Dhamar–Al-Mawsah Folded Strata Amphitheater</name>
+      <description>Dhamar–Al-Mawsah Folded Strata Amphitheater | SW Yemen / Dhamar–Harrat al-Mawsah Basalt &amp; Terrace Margin | Grade B | Geological / Structural | Unverified orbital morphology pending human/field review. Tightly stacked, curvilinear banded bedrock strata forming multiple crisp fold noses across the central and northern mosaic, cut along the lower third by a sharp E–W-trending shadowed fault/escarpment face.</description>
+      <Point>
+        <coordinates>45.05219,15.08804,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>TI-B103F-002 (B-) — Al-Mawsah Margin Chevron Dipping Outcrop</name>
+      <description>Al-Mawsah Margin Chevron Dipping Outcrop | SW Yemen / Dhamar–Harrat al-Mawsah Basalt &amp; Terrace Margin | Grade B- | Geological / Structural | Unverified orbital morphology pending human/field review. Angular, V-shaped (chevron) dipping bedrock strata and parallel foliated lineaments exposed across a sharp E–W fractured ridge, most prominent in the lower-central and southeastern quadrants.</description>
+      <Point>
+        <coordinates>44.99176,15.12251,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>TI-B103G-001 (A-) — Dhofar Sinuous Banded Carbonate Ledges</name>
+      <description>Dhofar Sinuous Banded Carbonate Ledges | S Oman / Dhofar–Qarat al-Kibrit Escarpment &amp; Karst Margin | Grade A- | Geological / Structural | Unverified orbital morphology pending human/field review. Razor-sharp banded sedimentary ledges forming contorted S-fold and horseshoe-bend terraces north of a bright white gravel wadi floor, with small rimmed ovoid erosion pockets along the lower bench.</description>
+      <Point>
+        <coordinates>54.8822,17.5262,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>TI-B103G-002 (B+) — Dhofar Stepped Carbonate Amphitheater Strata</name>
+      <description>Dhofar Stepped Carbonate Amphitheater Strata | S Oman / Dhofar–Qarat al-Kibrit Escarpment &amp; Karst Margin | Grade B+ | Geological / Structural | Unverified orbital morphology pending human/field review. Prominent layered, concentric carbonate bedding planes exposed across curved amphitheater benches bordering a bright winding gravel wadi channel.</description>
+      <Point>
+        <coordinates>54.87946,17.47643,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>TI-B103G-003 (B+) — Dhofar Entrenched S-Curve Canyon Meander</name>
+      <description>Dhofar Entrenched S-Curve Canyon Meander | S Oman / Dhofar–Qarat al-Kibrit Escarpment &amp; Karst Margin | Grade B+ | Geological / Structural | Unverified orbital morphology pending human/field review. High-relief entrenched S-curve canyon cutting through finely bedded dark carbonate strata with sharp cast shadows highlighting stepped cliff faces.</description>
+      <Point>
+        <coordinates>54.93988,17.48429,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>TI-B103G-004 (B) — Dhofar Hairpin Incised Escarpment Bend</name>
+      <description>Dhofar Hairpin Incised Escarpment Bend | S Oman / Dhofar–Qarat al-Kibrit Escarpment &amp; Karst Margin | Grade B | Geological / Structural | Unverified orbital morphology pending human/field review. Abrupt entrenched hairpin bend carving across alternating pale and dark carbonate benches with strong cliff-edge shadow relief.</description>
+      <Point>
+        <coordinates>55.01129,17.48167,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>TI-B103G-005 (B-) — Dhofar Arcuate Banded Mesa Terraces</name>
+      <description>Dhofar Arcuate Banded Mesa Terraces | S Oman / Dhofar–Qarat al-Kibrit Escarpment &amp; Karst Margin | Grade B- | Geological / Structural | Unverified orbital morphology pending human/field review. Curved, stepped dark carbonate terrace nose overlooking a bright wadi channel, flanked by two smooth crescentic side-basins on the eastern margin.</description>
+      <Point>
+        <coordinates>54.65424,17.47381,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>TI-B103G-006 (B-) — Dhofar Undercut Semicircular Scarp Alcove</name>
+      <description>Dhofar Undercut Semicircular Scarp Alcove | S Oman / Dhofar–Qarat al-Kibrit Escarpment &amp; Karst Margin | Grade B- | Geological / Structural | Unverified orbital morphology pending human/field review. Sharp semicircular cliff alcove displaying finely stratified limestone ledges dropping into a bright flat wadi/basin floor with a pronounced dark basal shadow band.</description>
+      <Point>
+        <coordinates>54.82452,17.57596,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>TI-B103H-001 (A-) — Haruj al-Aswad West Isolated Basaltic Cone &amp; Summit Playa</name>
+      <description>Haruj al-Aswad West Isolated Basaltic Cone &amp; Summit Playa | Central-S Libya / Haruj al-Aswad West Basalt Plateau | Grade A- | Geological / Structural | Unverified orbital morphology pending human/field review. Isolated steep-rimmed circular/oval volcanic cone crater (~435 m diameter) rising from the dark Haruj al-Aswad west basalt plain, with incised radial drainage gullies, crisp east-facing rim shadow, a bright pale silt/playa summit basin, a southern breach/lobe, a small ~40 m SE satellite pan, and a weathered red-brown secondary cinder vent ~550 m WNW.</description>
+      <Point>
+        <coordinates>17.07961,27.13607,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>TI-B103I-001 (A-) — Termit North Dark Ring Outlier</name>
+      <description>Termit North Dark Ring Outlier | NE Niger / Termit Massif-Tenere West Sandstone Margin | Grade A- | Geological / Structural | Unverified orbital morphology pending human/field review. Isolated, razor-sharp sub-circular dark low-albedo structure with concentric internal banding and a sand-draped northern apron set in pale sandy terrain along the northern Termit Massif margin.</description>
+      <Point>
+        <coordinates>11.35437,16.71249,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>TI-B103I-002 (B+) — Termit Margin Concentric Layered Dome</name>
+      <description>Termit Margin Concentric Layered Dome | NE Niger / Termit Massif-Tenere West Sandstone Margin | Grade B+ | Geological / Structural | Unverified orbital morphology pending human/field review. Crisp concentric bluish-grey layered dome/ring exposure nested within a NW-SE cluster of dark-varnished sandstone outliers bounded on the west by a straight ~1 km linear fracture.</description>
+      <Point>
+        <coordinates>11.40656,16.53616,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>TI-B103I-003 (B-) — Termit Central Oval Dark Outlier</name>
+      <description>Termit Central Oval Dark Outlier | NE Niger / Termit Massif-Tenere West Sandstone Margin | Grade B- | Geological / Structural | Unverified orbital morphology pending human/field review. Smooth-rimmed oval dark low-albedo caprock mesa or plug situated adjacent to a prominent NW-SE incised sandstone wadi/fault lineament and bright evaporite/clay flats.</description>
+      <Point>
+        <coordinates>11.34064,16.28851,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>TI-B103J-001 (B+) — Tassili n&#x27;Ajjer Concentric Sandstone Domes &amp; Nested Contour Basin</name>
+      <description>Tassili n&#x27;Ajjer Concentric Sandstone Domes &amp; Nested Contour Basin | SE Algeria / Tassili n&#x27;Ajjer–Djanet North Sandstone Plateau | Grade B+ | Geological / Structural | Unverified orbital morphology pending human/field review. Two crisp nested concentric bedding rings exposed along a sandstone canyon rim (upper-left and upper-right), flanked by sinuous contour scarps and an elongated pale sand-filled depression in the lower center.</description>
+      <Point>
+        <coordinates>9.22852,25.30679,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>TI-B103J-002 (B+) — Tassili n&#x27;Ajjer Deep Gorge Perennial Rock-Pool Guelta Pair</name>
+      <description>Tassili n&#x27;Ajjer Deep Gorge Perennial Rock-Pool Guelta Pair | SE Algeria / Tassili n&#x27;Ajjer–Djanet North Sandstone Plateau | Grade B+ | Geological / Structural | Unverified orbital morphology pending human/field review. Deeply incised NE-SW sandstone gorge casting a sharp cliff shadow over two vivid green rock pools (gueltas) perched on a pale canyon floor, surrounded by stepped contour terraces and fractured plateau bedrock.</description>
+      <Point>
+        <coordinates>9.18182,25.39862,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>TI-B103J-003 (B) — Tassili n&#x27;Ajjer Orthogonal Fracture-Corridor Sandstone Pavement</name>
+      <description>Tassili n&#x27;Ajjer Orthogonal Fracture-Corridor Sandstone Pavement | SE Algeria / Tassili n&#x27;Ajjer–Djanet North Sandstone Plateau | Grade B | Geological / Structural | Unverified orbital morphology pending human/field review. High-relief conjugate orthogonal sandstone joint network incised by straight, orange sand-filled corridors intersecting at near-right angles, sharply bounded against a smooth pale alluvial fan in the northeast.</description>
+      <Point>
+        <coordinates>9.56635,24.73685,0</coordinates>
       </Point>
     </Placemark>
   </Document>

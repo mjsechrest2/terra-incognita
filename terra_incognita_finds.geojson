@@ -1,7 +1,7 @@
 {
   "type": "FeatureCollection",
-  "name": "Terra Incognita v12.42 — 603 Active Graded Finds + 1 Control (604 Total)",
-  "version": "v12.42",
+  "name": "Terra Incognita v12.43 — 636 Active Graded Finds + 1 Control (637 Total)",
+  "version": "v12.43",
   "features": [
     {
       "type": "Feature",
@@ -17517,6 +17517,963 @@
         "summary": "Unverified orbital morphology pending human/field review. Crisp east-west linear sandstone escarpment face sharply breached by a narrow north-south canyon throat feeding a diverging braided alluvial fan and sparse acacia drainage network.",
         "notes": "ArcGIS World_Imagery z=17 mosaic (4x4 tiles, ~1.11 m/px). Sector S186, min clearance 0.451 deg from nearest baseline find. Borderline B- geological structural breach; zero modern clutter.",
         "img": "img/finds/TI-B102I-006.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.89484,
+          30.68753
+        ]
+      },
+      "properties": {
+        "id": "TI-B103A-001",
+        "batch": "B103",
+        "grade": "B+",
+        "gradeRank": 4,
+        "category": "Geological / Structural",
+        "morphology": "Concentric circular ringed outlier / dark-cored mound",
+        "name": "Al-Jafr Western Ringed Outlier",
+        "region": "SE Jordan / Al-Jafr–Jabal Tubeiq Basalt & Sandstone Margin",
+        "status": "Unverified Orbital Candidate",
+        "lat": 30.68753,
+        "lng": 36.89484,
+        "zoom": 17,
+        "cvScore": 86.09,
+        "scale": "~140 m outer ring diameter (~65 m dark core)",
+        "summary": "Unverified orbital morphology pending human/field review. Isolated concentric circular structure on the mid-eastern margin of the mosaic featuring a crisp dark outer ring wall, pale annular moat, and dark sub-circular core surrounded by radial erosion gullies on pale limestone/chalk bedrock.",
+        "notes": "Strong annular symmetry with 0.459 deg clearance from nearest baseline find. Likely a breached small dome, concentric basalt/chert-capped outlier, or resistant bedrock ring, though ground inspection would be needed to confirm lithology and exclude any historic stone cairn capping.",
+        "img": "img/finds/TI-B103A-001.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.14752,
+          30.51258
+        ]
+      },
+      "properties": {
+        "id": "TI-B103A-002",
+        "batch": "B103",
+        "grade": "B",
+        "gradeRank": 5,
+        "category": "Geological / Structural",
+        "morphology": "Nested concentric banded strata / terraced escarpment",
+        "name": "Tubeiq Margin Concentric Strata Escarpment",
+        "region": "SE Jordan / Al-Jafr–Jabal Tubeiq Basalt & Sandstone Margin",
+        "status": "Unverified Orbital Candidate",
+        "lat": 30.51258,
+        "lng": 37.14752,
+        "zoom": 17,
+        "cvScore": 86.54,
+        "scale": "~180 m x 100 m inner bullseye within ~1.05 km terraced ridge complex",
+        "summary": "Unverified orbital morphology pending human/field review. High-contrast terraced limestone-chert-sandstone caprock escarpment displaying a crisp nested bullseye outcrop in the west-central sector ringed by 4-5 concentric alternating dark and pale bedding contours.",
+        "notes": "Zero modern infrastructure or agricultural disturbance; 0.160 deg clearance from nearest baseline find. Textbook differential erosion of gently folded or flat-lying multi-layered strata.",
+        "img": "img/finds/TI-B103A-002.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.24365,
+          30.4321
+        ]
+      },
+      "properties": {
+        "id": "TI-B103A-003",
+        "batch": "B103",
+        "grade": "B-",
+        "gradeRank": 6,
+        "category": "Geological / Structural",
+        "morphology": "Elliptical dark-capped butte with annular playa moat",
+        "name": "Al-Jafr Sabkha-Ringed Basalt Butte",
+        "region": "SE Jordan / Al-Jafr–Jabal Tubeiq Basalt & Sandstone Margin",
+        "status": "Unverified Orbital Candidate",
+        "lat": 30.4321,
+        "lng": 37.24365,
+        "zoom": 17,
+        "cvScore": 86.91,
+        "scale": "~220 m x 110 m dark cap (~90 m secondary ring on eastern margin)",
+        "summary": "Unverified orbital morphology pending human/field review. Distinct dark elliptical caprock butte encircled by radial alluvial gullies and an arcuate pale playa/sabkha drainage channel along its southern margin, accompanied by a smaller circular ringed mound (~90 m) at the eastern mosaic edge.",
+        "notes": "Faint unimproved desert tracks cross the southern margin without obscuring the core structure; 0.077 deg clearance from nearest baseline find. Interpreted as a natural erosional outlier pending field verification.",
+        "img": "img/finds/TI-B103A-003.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.24091,
+          32.22442
+        ]
+      },
+      "properties": {
+        "id": "TI-B103B-001",
+        "batch": "B103B",
+        "grade": "A-",
+        "gradeRank": 3,
+        "category": "Stone Enclosures & Rings",
+        "morphology": "Wheel-type spoked ring + dense agglutinated ruin/enclosure field",
+        "name": "Mafraq East Wheel & Basalt Enclosure Complex",
+        "region": "N Jordan–SW Syria / Mafraq East–Harrat al-Shaam West Margin",
+        "status": "Unverified Orbital Candidate",
+        "lat": 32.22442,
+        "lng": 37.24091,
+        "zoom": 17,
+        "cvScore": 75.04,
+        "scale": "~75 m wheel; ~220 m cluster (1.0 km mosaic)",
+        "summary": "Unverified orbital morphology pending human/field review. High-contrast circular multi-cell spoked stone wheel (~75 m diameter) in the lower-right basalt margin, paired with a dense cluster of sub-circular and rectangular dry-stone enclosures (~220 m across) bordering a pale silt wadi floor.",
+        "notes": "No modern buildings or active grading visible over the core enclosures; minor desert tracks cross the northern wadi apron. Candidate #07 from 250-sector sweep.",
+        "img": "img/finds/TI-B103B-001.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.25464,
+          32.35212
+        ]
+      },
+      "properties": {
+        "id": "TI-B103B-002",
+        "batch": "B103B",
+        "grade": "A-",
+        "gradeRank": 3,
+        "category": "Stone Enclosures & Rings",
+        "morphology": "Twin agglutinated cellular stone ring clusters + parallel linear wall lines",
+        "name": "Harrat Dendritic-Island Stone Enclosure Complex",
+        "region": "N Jordan–SW Syria / Mafraq East–Harrat al-Shaam West Margin",
+        "status": "Unverified Orbital Candidate",
+        "lat": 32.35212,
+        "lng": 37.25464,
+        "zoom": 17,
+        "cvScore": 71.36,
+        "scale": "~80–110 m clusters (1.0 km mosaic)",
+        "summary": "Unverified orbital morphology pending human/field review. Dark basalt plateau island bordered by dendritic pale silt channels hosts two crisp agglutinated multi-cell stone enclosure clusters and a southern rim chain of interlocking rings. Additional stone ring clusters and paired linear wall alignments appear along the northern edge.",
+        "notes": "Exceptional natural-vs-built contrast on flat basalt plateau; northern paired linear features warrant higher-res check as possible kite tail/guide walls. Candidate #15 from 250-sector sweep.",
+        "img": "img/finds/TI-B103B-002.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.30957,
+          32.22442
+        ]
+      },
+      "properties": {
+        "id": "TI-B103B-003",
+        "batch": "B103B",
+        "grade": "A-",
+        "gradeRank": 3,
+        "category": "Stone Enclosures & Rings",
+        "morphology": "Agglutinated honeycomb/multi-cell stone enclosure complex + satellite rings",
+        "name": "Harrat West Ridge Honeycomb Enclosure",
+        "region": "N Jordan–SW Syria / Mafraq East–Harrat al-Shaam West Margin",
+        "status": "Unverified Orbital Candidate",
+        "lat": 32.22442,
+        "lng": 37.30957,
+        "zoom": 17,
+        "cvScore": 69.05,
+        "scale": "~110 m primary complex (1.0 km mosaic)",
+        "summary": "Unverified orbital morphology pending human/field review. Prominent multi-cell agglutinated stone enclosure complex centered on a basalt ridge (~110 m across), with crisp dark dry-stone walls subdividing pale silt-filled circular and polygonal cells. Adjacent southern annex cluster and scattered small satellite rings lie to the east.",
+        "notes": "Single sinuous desert dirt track passes ~200 m south of the core complex without disturbing the stone walls. Candidate #22 from 250-sector sweep.",
+        "img": "img/finds/TI-B103B-003.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.25464,
+          32.37532
+        ]
+      },
+      "properties": {
+        "id": "TI-B103B-004",
+        "batch": "B103B",
+        "grade": "A-",
+        "gradeRank": 3,
+        "category": "Stone Enclosures & Rings",
+        "morphology": "Basalt-island clustered circular stone enclosures",
+        "name": "Harrat Playa-Island Ring Clusters",
+        "region": "N Jordan–SW Syria / Mafraq East–Harrat al-Shaam West Margin",
+        "status": "Unverified Orbital Candidate",
+        "lat": 32.37532,
+        "lng": 37.25464,
+        "zoom": 17,
+        "cvScore": 67.66,
+        "scale": "~55–85 m clusters (1.0 km mosaic)",
+        "summary": "Unverified orbital morphology pending human/field review. Isolated dark basalt island surrounded by pale dendritic mudpan channels contains three crisp clusters of interlocking circular stone enclosures along its northern, western, and eastern margins.",
+        "notes": "Minor faint straight tracks cross the mudpan network north of the island; the basalt-island stone clusters themselves appear undisturbed. Candidate #27 from 250-sector sweep.",
+        "img": "img/finds/TI-B103B-004.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.26837,
+          32.2941
+        ]
+      },
+      "properties": {
+        "id": "TI-B103B-005",
+        "batch": "B103B",
+        "grade": "B+",
+        "gradeRank": 4,
+        "category": "Stone Enclosures & Rings",
+        "morphology": "Agglutinated multi-cell stone enclosure cluster + detached rings",
+        "name": "Harrat Margin Cellular Corral Cluster",
+        "region": "N Jordan–SW Syria / Mafraq East–Harrat al-Shaam West Margin",
+        "status": "Unverified Orbital Candidate",
+        "lat": 32.2941,
+        "lng": 37.26837,
+        "zoom": 17,
+        "cvScore": 76.84,
+        "scale": "~130 m cluster extent (1.0 km mosaic)",
+        "summary": "Unverified orbital morphology pending human/field review. Crisp group of interlocking polygonal and circular dry-stone enclosures in the lower-right sector margin bordering pale sandy silt, accompanied by smaller detached stone rings immediately southwest.",
+        "notes": "Undisturbed desert setting; main dirt track curves past well to the northwest. Candidate #06 from 250-sector sweep.",
+        "img": "img/finds/TI-B103B-005.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.21344,
+          32.59542
+        ]
+      },
+      "properties": {
+        "id": "TI-B103B-006",
+        "batch": "B103B",
+        "grade": "B+",
+        "gradeRank": 4,
+        "category": "Stone Enclosures & Rings",
+        "morphology": "Basalt-island circular enclosure groups & scattered stone rings",
+        "name": "SW Syria Border-Margin Basalt Island Rings",
+        "region": "N Jordan–SW Syria / Mafraq East–Harrat al-Shaam West Margin",
+        "status": "Unverified Orbital Candidate",
+        "lat": 32.59542,
+        "lng": 37.21344,
+        "zoom": 17,
+        "cvScore": 70.38,
+        "scale": "~30–70 m groups (1.0 km mosaic)",
+        "summary": "Unverified orbital morphology pending human/field review. Pair of dark basalt islands rising from braided pale mudpan/wadi deposits displays clustered circular stone enclosures along the northern rim of the southwestern island, scattered crisp rings on the central island, and two additional clusters on the northern basalt edge.",
+        "notes": "Clear contrast against pale alluvial flats; no modern structures visible in mosaic. Candidate #17 from 250-sector sweep.",
+        "img": "img/finds/TI-B103B-006.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.3233,
+          32.18956
+        ]
+      },
+      "properties": {
+        "id": "TI-B103B-007",
+        "batch": "B103B",
+        "grade": "B+",
+        "gradeRank": 4,
+        "category": "Stone Enclosures & Rings",
+        "morphology": "Dispersed multi-cell stone enclosure clusters & oval ring",
+        "name": "Mafraq Southeast Basalt Ridge Enclosures",
+        "region": "N Jordan–SW Syria / Mafraq East–Harrat al-Shaam West Margin",
+        "status": "Unverified Orbital Candidate",
+        "lat": 32.18956,
+        "lng": 37.3233,
+        "zoom": 17,
+        "cvScore": 67.1,
+        "scale": "~55–90 m clusters (1.0 km mosaic)",
+        "summary": "Unverified orbital morphology pending human/field review. Three distinct dry-stone enclosure zones arranged across a dark basalt ridge: a compact honeycomb cluster in the lower center, an oval walled ring with attached cells dead center, and a dense multi-cell cluster on the upper-center-right slope.",
+        "notes": "Desert vehicle tracks converge on the pale flat to the west, leaving the core basalt ridge enclosures clear. Candidate #28 from 250-sector sweep.",
+        "img": "img/finds/TI-B103B-007.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.22717,
+          32.5607
+        ]
+      },
+      "properties": {
+        "id": "TI-B103B-008",
+        "batch": "B103B",
+        "grade": "B-",
+        "gradeRank": 6,
+        "category": "Stone Enclosures & Rings",
+        "morphology": "Sub-circular/polygonal walled stone enclosure",
+        "name": "N Jordan Basalt Plateau Polygonal Ring",
+        "region": "N Jordan–SW Syria / Mafraq East–Harrat al-Shaam West Margin",
+        "status": "Unverified Orbital Candidate",
+        "lat": 32.5607,
+        "lng": 37.22717,
+        "zoom": 17,
+        "cvScore": 79.29,
+        "scale": "~60 m diameter (1.0 km mosaic)",
+        "summary": "Unverified orbital morphology pending human/field review. Crisp sub-circular to polygonal dry-stone walled enclosure (~60 m across) situated on dark basalt along the lower-left edge of a pale silt pan, with smaller faint ringed cells along the western border.",
+        "notes": "Downgraded to B- due to prominent parallel modern vehicle/pipeline tracks crossing the upper half of the mosaic, though the lower-left enclosure itself is distinct. Candidate #03 from 250-sector sweep.",
+        "img": "img/finds/TI-B103B-008.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.26837,
+          32.31731
+        ]
+      },
+      "properties": {
+        "id": "TI-B103B-009",
+        "batch": "B103B",
+        "grade": "B-",
+        "gradeRank": 6,
+        "category": "Stone Enclosures & Rings",
+        "morphology": "Oval multi-chambered stone enclosure on basalt slope",
+        "name": "Harrat Escarpment Oval Stone Enclosure",
+        "region": "N Jordan–SW Syria / Mafraq East–Harrat al-Shaam West Margin",
+        "status": "Unverified Orbital Candidate",
+        "lat": 32.31731,
+        "lng": 37.26837,
+        "zoom": 17,
+        "cvScore": 67.67,
+        "scale": "~65 m length (1.0 km mosaic)",
+        "summary": "Unverified orbital morphology pending human/field review. Distinct oval multi-chambered stone enclosure positioned on the dark basalt slope just west of a broad pale playa basin, with a couple of smaller adjacent circular rings immediately north.",
+        "notes": "Downgraded to B- because a long straight graded track runs NNW–SSE directly adjacent to the eastern flank of the enclosure. Candidate #26 from 250-sector sweep.",
+        "img": "img/finds/TI-B103B-009.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.45883,
+          27.17065
+        ]
+      },
+      "properties": {
+        "id": "TI-B103C-001",
+        "batch": "B103C",
+        "grade": "A-",
+        "gradeRank": 3,
+        "category": "Stone Enclosures & Rings",
+        "morphology": "Double-Concentric Bull's-Eye Ringed Cairn on Basalt Mesa Crest",
+        "name": "Harrat al-Uwayrid Crest Bull's-Eye Ringed Cairn",
+        "region": "NW Saudi Arabia / Harrat al-Uwayrid–Al-Ula West Basalt Plateau",
+        "status": "Unverified Orbital Candidate",
+        "lat": 27.17065,
+        "lng": 37.45883,
+        "zoom": 17,
+        "cvScore": 45.56,
+        "scale": "~20 m outer ring diameter (~38 m cleared annular apron, ~5 m central cairn)",
+        "summary": "Unverified orbital morphology pending human/field review. Crisp, symmetrical dark stone ring enclosing a bright cleared interior and central dark cairn perched atop a remote basaltic plateau crest, flanked by a bright annular apron and a small western outlier stone feature. Zero modern roads, buildings, or vegetation within the 1.1 km mosaic.",
+        "notes": "S053 rank #23/30; clearance 0.24595° from nearest baseline find (TI-B98C-003). Consistent with prehistoric Arabian ringed cairn / bull's-eye tomb morphology documented across Harrat al-Uwayrid.",
+        "img": "img/finds/TI-B103C-001.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.29346,
+          26.99137
+        ]
+      },
+      "properties": {
+        "id": "TI-B103C-002",
+        "batch": "B103C",
+        "grade": "B+",
+        "gradeRank": 4,
+        "category": "Geological / Structural",
+        "morphology": "Folded Layered Strata & Isolated Tiered Concentric Caprock Dome Trio",
+        "name": "Uwayrid West Chevron-Folded Strata & Concentric Caprock Outlier Trio",
+        "region": "NW Saudi Arabia / Harrat al-Uwayrid–Al-Ula West Basalt Plateau",
+        "status": "Unverified Orbital Candidate",
+        "lat": 26.99137,
+        "lng": 37.29346,
+        "zoom": 17,
+        "cvScore": 47.12,
+        "scale": "~125 m x 90 m primary tiered oval dome; ~40-55 m companion outliers",
+        "summary": "Unverified orbital morphology pending human/field review. Dramatic exposure of tightly folded, banded sedimentary-volcaniclastic strata framing an isolated multi-tiered concentric oval caprock dome and two smaller companion pale outliers at the southern edge of the mosaic. No modern disturbance visible.",
+        "notes": "S060 rank #13/30; clearance 0.3876° from nearest baseline find (TI-B1-001). Purely structural/erosional geological landform with high visual clarity and crisp bedding relief.",
+        "img": "img/finds/TI-B103C-002.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.91608,
+          25.25215
+        ]
+      },
+      "properties": {
+        "id": "TI-B103D-001",
+        "batch": "B103D",
+        "grade": "B-",
+        "gradeRank": 6,
+        "category": "Geological / Structural",
+        "morphology": "Terraced concentric basaltic flow lobe / leveed lava-pond remnant",
+        "name": "Harrat Khaybar South Terraced Basalt Lobe & Qa' Basin (B103D-001)",
+        "region": "W Saudi Arabia / Harrat Khaybar South–Harrat al-Qalib Margin",
+        "status": "Unverified Orbital Candidate",
+        "lat": 25.25215,
+        "lng": 39.91608,
+        "zoom": 17,
+        "cvScore": 91.88,
+        "scale": "~270 m x 485 m primary terraced lobe within 1,106 m x 1,106 m mosaic (1.08 m/px)",
+        "summary": "Unverified orbital morphology pending human/field review. Distinct elongated dark basaltic flow lobe exhibiting nested concentric cooling/levee terraces and small bright interior qa' sand pockets, bordered by a pale playa basin.",
+        "notes": "Baseline clearance 0.15456° from nearest existing find. Modern 4x4 vehicle tire tracks radiate across the pale sand flat NE of the lobe; tracks were excluded from archaeological interpretation. Natural volcanic levee/flow morphology is the primary interpretation.",
+        "img": "img/finds/TI-B103D-001.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          40.07263,
+          25.22979
+        ]
+      },
+      "properties": {
+        "id": "TI-B103D-002",
+        "batch": "B103D",
+        "grade": "B",
+        "gradeRank": 5,
+        "category": "Geological / Structural",
+        "morphology": "Differentiated lobate volcanic dome front & nested terraced lava-flow rims",
+        "name": "Harrat Khaybar South Felsic-Margin Lobe & Concentric Flow Rims (B103D-002)",
+        "region": "W Saudi Arabia / Harrat Khaybar South–Harrat al-Qalib Margin",
+        "status": "Unverified Orbital Candidate",
+        "lat": 25.22979,
+        "lng": 40.07263,
+        "zoom": 17,
+        "cvScore": 88.69,
+        "scale": "~380 m x 325 m pale-greenish lobate dome; nested terraced rims spanning ~250–400 m (1.08 m/px)",
+        "summary": "Unverified orbital morphology pending human/field review. High-contrast contact featuring a smooth, elevated pale-greenish lobate volcanic flow/dome front at top-center alongside sharply layered curvilinear concentric lava-flow rims infilled by pale qa' sand on the eastern margin.",
+        "notes": "Baseline clearance 0.10514° from nearest existing find. Zero obvious modern road or urban clutter. Consistent with bimodal/terraced volcanic emplacement on the Harrat Khaybar South margin; field/spectral check required to confirm rock composition (felsic/trachytic vs. altered basaltic).",
+        "img": "img/finds/TI-B103D-002.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          40.11658,
+          25.18009
+        ]
+      },
+      "properties": {
+        "id": "TI-B103D-003",
+        "batch": "B103D",
+        "grade": "B-",
+        "gradeRank": 6,
+        "category": "Geological / Structural",
+        "morphology": "Foliated basement outcrop ridges sharply embayed by Quaternary basalt flow",
+        "name": "Harrat al-Qalib Margin Basement-Basalt Onlap Contact (B103D-003)",
+        "region": "W Saudi Arabia / Harrat Khaybar South–Harrat al-Qalib Margin",
+        "status": "Unverified Orbital Candidate",
+        "lat": 25.18009,
+        "lng": 40.11658,
+        "zoom": 17,
+        "cvScore": 90.2,
+        "scale": "~1,107 m x 1,107 m mosaic spanning ~500 m+ ridge exposure (1.08 m/px)",
+        "summary": "Unverified orbital morphology pending human/field review. Crisp geological onlap contact where NW–SE trending foliated greenish-gray basement rock ridges are embayed by dark Harrat Khaybar basalt flows, with minor curved flow-margin terraces in the SE quadrant.",
+        "notes": "Baseline clearance 0.09994° from nearest existing find. Natural tectonic/erosional Arabian Shield basement protruding through basalt; no anthropogenic structures identified.",
+        "img": "img/finds/TI-B103D-003.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          40.5354,
+          22.47029
+        ]
+      },
+      "properties": {
+        "id": "TI-B103E-001",
+        "batch": "B103E",
+        "grade": "B",
+        "gradeRank": 5,
+        "category": "Stone Enclosures & Rings",
+        "morphology": "Cluster of weathered sub-circular/oval dry-stone rings, multi-cellular lobed stone enclosures, and a sub-rectangular stone cell on a pale sandy knoll overlooking a wadi",
+        "name": "Harrat Rahat East Margin Multi-Ring & Cellular Enclosure Cluster",
+        "region": "W Saudi Arabia / Harrat Rahat South–Al-Kamil Basalt Field",
+        "status": "Unverified Orbital Candidate",
+        "lat": 22.47029,
+        "lng": 40.5354,
+        "zoom": 17,
+        "cvScore": 70.12,
+        "scale": "~240 m × 275 m cluster (individual rings ~12–25 m diameter)",
+        "summary": "Unverified orbital morphology pending human/field review. Distinct cluster of at least five weathered dry-stone structures on the southwest sandy-gravel knoll inside sector S158: an isolated oval ring enclosure on the west flank, two multi-cellular lobed stone ring groups near the crest, a crisp circular ring-cairn with pale fill to the northwest, and a small sub-rectangular dry-stone enclosure upslope. No fresh vehicle tracks cross this knoll, though an active/modern pastoral camp sits ~450 m northeast along the adjacent wadi.",
+        "notes": "Selected from z=17 ArcGIS World_Imagery 4x4 mosaic (sector S158, cvScore=70.12). Nearest baseline find is TI-B98D-002 (0.13255° / ~14.71 km away, > 0.005° clearance enforced). Note: modern Bedouin camp with bright white tents/vehicles lies ~450 m NE in the same mosaic and is excluded from the feature description.",
+        "img": "img/finds/TI-B103E-001.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          45.05219,
+          15.08804
+        ]
+      },
+      "properties": {
+        "id": "TI-B103F-001",
+        "batch": "B103F",
+        "grade": "B",
+        "gradeRank": 5,
+        "category": "Geological / Structural",
+        "morphology": "Concentric folded banded strata & E-W fault scarp",
+        "name": "Dhamar–Al-Mawsah Folded Strata Amphitheater",
+        "region": "SW Yemen / Dhamar–Harrat al-Mawsah Basalt & Terrace Margin",
+        "status": "Unverified Orbital Candidate",
+        "lat": 15.08804,
+        "lng": 45.05219,
+        "zoom": 17,
+        "cvScore": 70.67,
+        "scale": "~1.18 km × 1.18 km (4×4 z=17 mosaic; banded fold noses ~150–400 m across)",
+        "summary": "Unverified orbital morphology pending human/field review. Tightly stacked, curvilinear banded bedrock strata forming multiple crisp fold noses across the central and northern mosaic, cut along the lower third by a sharp E–W-trending shadowed fault/escarpment face.",
+        "notes": "Natural structural geology (folded metamorphic/sedimentary or layered volcanic bedrock); no anthropogenic structures identified. Selected from 250 frontier sectors / 4,000 z=17 ArcGIS World_Imagery tiles; >0.1° clearance from all 604 baseline finds.",
+        "img": "img/finds/TI-B103F-001.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.99176,
+          15.12251
+        ]
+      },
+      "properties": {
+        "id": "TI-B103F-002",
+        "batch": "B103F",
+        "grade": "B-",
+        "gradeRank": 6,
+        "category": "Geological / Structural",
+        "morphology": "Chevron-folded dipping strata & fractured ridge",
+        "name": "Al-Mawsah Margin Chevron Dipping Outcrop",
+        "region": "SW Yemen / Dhamar–Harrat al-Mawsah Basalt & Terrace Margin",
+        "status": "Unverified Orbital Candidate",
+        "lat": 15.12251,
+        "lng": 44.99176,
+        "zoom": 17,
+        "cvScore": 71.44,
+        "scale": "~1.18 km × 1.18 km (4×4 z=17 mosaic; fold limbs ~200–500 m across)",
+        "summary": "Unverified orbital morphology pending human/field review. Angular, V-shaped (chevron) dipping bedrock strata and parallel foliated lineaments exposed across a sharp E–W fractured ridge, most prominent in the lower-central and southeastern quadrants.",
+        "notes": "Natural structural geology; no anthropogenic enclosures or ruins observed. Selected from 250 frontier sectors / 4,000 z=17 ArcGIS World_Imagery tiles; >0.1° clearance from all 604 baseline finds.",
+        "img": "img/finds/TI-B103F-002.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          54.8822,
+          17.5262
+        ]
+      },
+      "properties": {
+        "id": "TI-B103G-001",
+        "batch": "B103G",
+        "grade": "A-",
+        "gradeRank": 3,
+        "category": "Geological / Structural",
+        "morphology": "Tightly sinuous differential-erosion carbonate ledges & horseshoe-bend strata",
+        "name": "Dhofar Sinuous Banded Carbonate Ledges",
+        "region": "S Oman / Dhofar–Qarat al-Kibrit Escarpment & Karst Margin",
+        "status": "Unverified Orbital Candidate",
+        "lat": 17.5262,
+        "lng": 54.8822,
+        "zoom": 17,
+        "cvScore": 97.86,
+        "scale": "~1.1 km frame; ledges span ~600-900 m",
+        "summary": "Unverified orbital morphology pending human/field review. Razor-sharp banded sedimentary ledges forming contorted S-fold and horseshoe-bend terraces north of a bright white gravel wadi floor, with small rimmed ovoid erosion pockets along the lower bench.",
+        "notes": "Inspected at full 1024x1024 z=17 mosaic resolution. Natural structural/erosional bedrock expression along the Dhofar escarpment margin; zero modern infrastructure or cloud cover. Baseline clearance: 0.2176 deg.",
+        "img": "img/finds/TI-B103G-001.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          54.87946,
+          17.47643
+        ]
+      },
+      "properties": {
+        "id": "TI-B103G-002",
+        "batch": "B103G",
+        "grade": "B+",
+        "gradeRank": 4,
+        "category": "Geological / Structural",
+        "morphology": "Stepped concentric carbonate amphitheater benches flanking incised wadi",
+        "name": "Dhofar Stepped Carbonate Amphitheater Strata",
+        "region": "S Oman / Dhofar–Qarat al-Kibrit Escarpment & Karst Margin",
+        "status": "Unverified Orbital Candidate",
+        "lat": 17.47643,
+        "lng": 54.87946,
+        "zoom": 17,
+        "cvScore": 99.9,
+        "scale": "~1.1 km frame; main amphitheater lobe ~400-500 m",
+        "summary": "Unverified orbital morphology pending human/field review. Prominent layered, concentric carbonate bedding planes exposed across curved amphitheater benches bordering a bright winding gravel wadi channel.",
+        "notes": "Inspected at full 1024x1024 z=17 mosaic resolution. Clean natural sedimentary exposure; well separated (~5.5 km S) from TI-B103G-001 and well clear of TI-B98G-003. Baseline clearance: 0.1738 deg.",
+        "img": "img/finds/TI-B103G-002.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          54.93988,
+          17.48429
+        ]
+      },
+      "properties": {
+        "id": "TI-B103G-003",
+        "batch": "B103G",
+        "grade": "B+",
+        "gradeRank": 4,
+        "category": "Geological / Structural",
+        "morphology": "Deeply entrenched S-curve gooseneck canyon meander in stratified rock",
+        "name": "Dhofar Entrenched S-Curve Canyon Meander",
+        "region": "S Oman / Dhofar–Qarat al-Kibrit Escarpment & Karst Margin",
+        "status": "Unverified Orbital Candidate",
+        "lat": 17.48429,
+        "lng": 54.93988,
+        "zoom": 17,
+        "cvScore": 98.63,
+        "scale": "~1.1 km frame; meander belt ~500-700 m",
+        "summary": "Unverified orbital morphology pending human/field review. High-relief entrenched S-curve canyon cutting through finely bedded dark carbonate strata with sharp cast shadows highlighting stepped cliff faces.",
+        "notes": "Inspected at full 1024x1024 z=17 mosaic resolution. Crisp natural fluvial-structural incision; zero cloud cover or modern disturbance. Baseline clearance: 0.2198 deg.",
+        "img": "img/finds/TI-B103G-003.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          55.01129,
+          17.48167
+        ]
+      },
+      "properties": {
+        "id": "TI-B103G-004",
+        "batch": "B103G",
+        "grade": "B",
+        "gradeRank": 5,
+        "category": "Geological / Structural",
+        "morphology": "Tight hairpin incised canyon bend across layered limestone benches",
+        "name": "Dhofar Hairpin Incised Escarpment Bend",
+        "region": "S Oman / Dhofar–Qarat al-Kibrit Escarpment & Karst Margin",
+        "status": "Unverified Orbital Candidate",
+        "lat": 17.48167,
+        "lng": 55.01129,
+        "zoom": 17,
+        "cvScore": 99.9,
+        "scale": "~1.1 km frame; hairpin bend ~350-450 m",
+        "summary": "Unverified orbital morphology pending human/field review. Abrupt entrenched hairpin bend carving across alternating pale and dark carbonate benches with strong cliff-edge shadow relief.",
+        "notes": "Inspected at full 1024x1024 z=17 mosaic resolution. Natural escarpment canyon morphology; distinct and ~7.6 km east of TI-B103G-003. Baseline clearance: 0.2750 deg.",
+        "img": "img/finds/TI-B103G-004.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          54.65424,
+          17.47381
+        ]
+      },
+      "properties": {
+        "id": "TI-B103G-005",
+        "batch": "B103G",
+        "grade": "B-",
+        "gradeRank": 6,
+        "category": "Geological / Structural",
+        "morphology": "Arcuate stepped carbonate mesa terrace with paired side alcoves",
+        "name": "Dhofar Arcuate Banded Mesa Terraces",
+        "region": "S Oman / Dhofar–Qarat al-Kibrit Escarpment & Karst Margin",
+        "status": "Unverified Orbital Candidate",
+        "lat": 17.47381,
+        "lng": 54.65424,
+        "zoom": 17,
+        "cvScore": 98.02,
+        "scale": "~1.1 km frame; central arcuate terrace ~450-550 m",
+        "summary": "Unverified orbital morphology pending human/field review. Curved, stepped dark carbonate terrace nose overlooking a bright wadi channel, flanked by two smooth crescentic side-basins on the eastern margin.",
+        "notes": "Inspected at full 1024x1024 z=17 mosaic resolution. Natural bedrock/erosional landform; westernmost kept find in B103G (~24 km west of TI-B103G-002). Baseline clearance: 0.1867 deg.",
+        "img": "img/finds/TI-B103G-005.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          54.82452,
+          17.57596
+        ]
+      },
+      "properties": {
+        "id": "TI-B103G-006",
+        "batch": "B103G",
+        "grade": "B-",
+        "gradeRank": 6,
+        "category": "Geological / Structural",
+        "morphology": "Undercut semicircular carbonate scarp alcove against pale basin floor",
+        "name": "Dhofar Undercut Semicircular Scarp Alcove",
+        "region": "S Oman / Dhofar–Qarat al-Kibrit Escarpment & Karst Margin",
+        "status": "Unverified Orbital Candidate",
+        "lat": 17.57596,
+        "lng": 54.82452,
+        "zoom": 17,
+        "cvScore": 99.9,
+        "scale": "~1.1 km frame; alcove rim arc ~500-650 m",
+        "summary": "Unverified orbital morphology pending human/field review. Sharp semicircular cliff alcove displaying finely stratified limestone ledges dropping into a bright flat wadi/basin floor with a pronounced dark basal shadow band.",
+        "notes": "Inspected at full 1024x1024 z=17 mosaic resolution. Natural undercut escarpment cliff; distinct morphology from entrenched canyon bends. Baseline clearance: 0.1725 deg.",
+        "img": "img/finds/TI-B103G-006.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.07961,
+          27.13607
+        ]
+      },
+      "properties": {
+        "id": "TI-B103H-001",
+        "batch": "B103H",
+        "grade": "A-",
+        "gradeRank": 3,
+        "category": "Geological / Structural",
+        "morphology": "Volcanic Cone Crater with Summit Playa Infill",
+        "name": "Haruj al-Aswad West Isolated Basaltic Cone & Summit Playa",
+        "region": "Central-S Libya / Haruj al-Aswad West Basalt Plateau",
+        "status": "Unverified Orbital Candidate",
+        "lat": 27.13607,
+        "lng": 17.07961,
+        "zoom": 17,
+        "cvScore": 44.64,
+        "scale": "~440 m edifice diameter; ~100x110 m summit playa; 1.09 km mosaic",
+        "summary": "Unverified orbital morphology pending human/field review. Isolated steep-rimmed circular/oval volcanic cone crater (~435 m diameter) rising from the dark Haruj al-Aswad west basalt plain, with incised radial drainage gullies, crisp east-facing rim shadow, a bright pale silt/playa summit basin, a southern breach/lobe, a small ~40 m SE satellite pan, and a weathered red-brown secondary cinder vent ~550 m WNW.",
+        "notes": "Located >0.40 deg from nearest baseline find (TI-B59C-001). Natural volcanic/geomorphic origin; no anthropogenic stone rings, walls, or ruins resolved at z=17.",
+        "img": "img/finds/TI-B103H-001.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.35437,
+          16.71249
+        ]
+      },
+      "properties": {
+        "id": "TI-B103I-001",
+        "batch": "B103",
+        "grade": "A-",
+        "gradeRank": 3,
+        "category": "Geological / Structural",
+        "morphology": "Sub-circular dark ferruginous/volcanic ring-butte or craterform outlier with concentric interior benching",
+        "name": "Termit North Dark Ring Outlier",
+        "region": "NE Niger / Termit Massif-Tenere West Sandstone Margin",
+        "status": "Unverified Orbital Candidate",
+        "lat": 16.71249,
+        "lng": 11.35437,
+        "zoom": 17,
+        "cvScore": 58.98,
+        "scale": "~440m x 430m (mosaic ~1.17km)",
+        "summary": "Unverified orbital morphology pending human/field review. Isolated, razor-sharp sub-circular dark low-albedo structure with concentric internal banding and a sand-draped northern apron set in pale sandy terrain along the northern Termit Massif margin.",
+        "notes": "High-contrast standalone orbital target (~360px across at z=17). Relief direction (steep ferruginous/basaltic conical outlier vs. collapsed craterform/maar depression) should be verified via high-resolution DEM and field geology.",
+        "img": "img/finds/TI-B103I-001.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.40656,
+          16.53616
+        ]
+      },
+      "properties": {
+        "id": "TI-B103I-002",
+        "batch": "B103",
+        "grade": "B+",
+        "gradeRank": 4,
+        "category": "Geological / Structural",
+        "morphology": "Concentric layered dome/ring outcrop and aligned dark sandstone buttes along linear fracture",
+        "name": "Termit Margin Concentric Layered Dome",
+        "region": "NE Niger / Termit Massif-Tenere West Sandstone Margin",
+        "status": "Unverified Orbital Candidate",
+        "lat": 16.53616,
+        "lng": 11.40656,
+        "zoom": 17,
+        "cvScore": 57.85,
+        "scale": "~135m dome core; ~1.0km fracture lineament (mosaic ~1.17km)",
+        "summary": "Unverified orbital morphology pending human/field review. Crisp concentric bluish-grey layered dome/ring exposure nested within a NW-SE cluster of dark-varnished sandstone outliers bounded on the west by a straight ~1 km linear fracture.",
+        "notes": "Distinct concentric bedding rings visible in upper-left center of the outlier cluster; adjacent smaller oval ring (~45m) and elongated dark caprock remnants suggest tilted/eroded sedimentary strata along a structural lineament.",
+        "img": "img/finds/TI-B103I-002.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.34064,
+          16.28851
+        ]
+      },
+      "properties": {
+        "id": "TI-B103I-003",
+        "batch": "B103",
+        "grade": "B-",
+        "gradeRank": 6,
+        "category": "Geological / Structural",
+        "morphology": "Isolated oval dark-varnished caprock mesa/plug within incised sandstone channel",
+        "name": "Termit Central Oval Dark Outlier",
+        "region": "NE Niger / Termit Massif-Tenere West Sandstone Margin",
+        "status": "Unverified Orbital Candidate",
+        "lat": 16.28851,
+        "lng": 11.34064,
+        "zoom": 17,
+        "cvScore": 74.82,
+        "scale": "~145m x 95m (mosaic ~1.17km)",
+        "summary": "Unverified orbital morphology pending human/field review. Smooth-rimmed oval dark low-albedo caprock mesa or plug situated adjacent to a prominent NW-SE incised sandstone wadi/fault lineament and bright evaporite/clay flats.",
+        "notes": "Crisp isolated oval outlier (center-left of mosaic) contrasting sharply against ochre sandstone and aeolian sand sheets; secondary smaller dark circular remnants lie to the northwest.",
+        "img": "img/finds/TI-B103I-003.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.22852,
+          25.30679
+        ]
+      },
+      "properties": {
+        "id": "TI-B103J-001",
+        "batch": "B103J",
+        "grade": "B+",
+        "gradeRank": 4,
+        "category": "Geological / Structural",
+        "morphology": "Concentric Bedding Rings & Nested Structural Escarpments",
+        "name": "Tassili n'Ajjer Concentric Sandstone Domes & Nested Contour Basin",
+        "region": "SE Algeria / Tassili n'Ajjer–Djanet North Sandstone Plateau",
+        "status": "Unverified Orbital Candidate",
+        "lat": 25.30679,
+        "lng": 9.22852,
+        "zoom": 17,
+        "cvScore": 92.87,
+        "scale": "~1.1 km x 1.1 km sector; concentric rings ~55-90 m diameter",
+        "summary": "Unverified orbital morphology pending human/field review. Two crisp nested concentric bedding rings exposed along a sandstone canyon rim (upper-left and upper-right), flanked by sinuous contour scarps and an elongated pale sand-filled depression in the lower center.",
+        "notes": "Zero modern disturbance observed at z=17. Likely differential erosion of gently domed/folded Paleozoic sandstone strata rather than anthropogenic enclosures; concentric ring symmetry and sharp rim relief make it a standout structural target.",
+        "img": "img/finds/TI-B103J-001.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.18182,
+          25.39862
+        ]
+      },
+      "properties": {
+        "id": "TI-B103J-002",
+        "batch": "B103J",
+        "grade": "B+",
+        "gradeRank": 4,
+        "category": "Geological / Structural",
+        "morphology": "Incised Sandstone Canyon with Dual Emerald Guelta Basins",
+        "name": "Tassili n'Ajjer Deep Gorge Perennial Rock-Pool Guelta Pair",
+        "region": "SE Algeria / Tassili n'Ajjer–Djanet North Sandstone Plateau",
+        "status": "Unverified Orbital Candidate",
+        "lat": 25.39862,
+        "lng": 9.18182,
+        "zoom": 17,
+        "cvScore": 95.35,
+        "scale": "~1.1 km x 1.1 km sector; upper pool ~85 m wide, lower pool ~55 m wide",
+        "summary": "Unverified orbital morphology pending human/field review. Deeply incised NE-SW sandstone gorge casting a sharp cliff shadow over two vivid green rock pools (gueltas) perched on a pale canyon floor, surrounded by stepped contour terraces and fractured plateau bedrock.",
+        "notes": "No roads or modern structures visible. High-contrast hydrological/structural expression in the hyper-arid sandstone plateau; exact water persistence and depth require multi-date imagery or field verification.",
+        "img": "img/finds/TI-B103J-002.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.56635,
+          24.73685
+        ]
+      },
+      "properties": {
+        "id": "TI-B103J-003",
+        "batch": "B103J",
+        "grade": "B",
+        "gradeRank": 5,
+        "category": "Geological / Structural",
+        "morphology": "Cross-Cut Conjugate Fracture Grid & Sand-Filled Joint Corridors",
+        "name": "Tassili n'Ajjer Orthogonal Fracture-Corridor Sandstone Pavement",
+        "region": "SE Algeria / Tassili n'Ajjer–Djanet North Sandstone Plateau",
+        "status": "Unverified Orbital Candidate",
+        "lat": 24.73685,
+        "lng": 9.56635,
+        "zoom": 17,
+        "cvScore": 99.9,
+        "scale": "~1.1 km x 1.1 km sector; primary corridors spaced ~70-140 m",
+        "summary": "Unverified orbital morphology pending human/field review. High-relief conjugate orthogonal sandstone joint network incised by straight, orange sand-filled corridors intersecting at near-right angles, sharply bounded against a smooth pale alluvial fan in the northeast.",
+        "notes": "Strong natural structural geometry and crisp shadow relief. Clearly separated from baseline find TI-B98J-001 (24.627, 9.83) by ~0.286° (~30 km NW).",
+        "img": "img/finds/TI-B103J-003.jpg"
       }
     }
   ]
