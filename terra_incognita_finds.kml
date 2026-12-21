@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <kml xmlns="http://www.opengis.net/kml/2.2">
   <Document>
-    <name>Terra Incognita v12.43 — 636 Active Graded Finds + 1 Control (637 Total)</name>
+    <name>Terra Incognita v12.44 — 648 Active Graded Finds + 1 Control (649 Total)</name>
     <Placemark>
       <name>TI-B14A-001 (A+) — Burqu NW Qa&#x27;a Shoreline Multi-Cellular Basalt Jellyfish &amp; Enclosure Complex</name>
       <description>Burqu NW Qa&#x27;a Shoreline Multi-Cellular Basalt Jellyfish &amp; Enclosure Complex | Black Desert (Harrat al-Sham), Jordan | Grade A+ | Stone Enclosures &amp; Rings | Prehistoric Archaeology in Black Desert (Harrat al-Sham), Jordan (unverified orbital morphology pending review).</description>
@@ -4459,6 +4459,90 @@
       <description>Tassili n&#x27;Ajjer Orthogonal Fracture-Corridor Sandstone Pavement | SE Algeria / Tassili n&#x27;Ajjer–Djanet North Sandstone Plateau | Grade B | Geological / Structural | Unverified orbital morphology pending human/field review. High-relief conjugate orthogonal sandstone joint network incised by straight, orange sand-filled corridors intersecting at near-right angles, sharply bounded against a smooth pale alluvial fan in the northeast.</description>
       <Point>
         <coordinates>9.56635,24.73685,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>TI-B104A-001 (A) — Harrat al-Shaam Spoked Wheel &amp; Cellular Enclosure Complex</name>
+      <description>Harrat al-Shaam Spoked Wheel &amp; Cellular Enclosure Complex | SW Syria / Harrat al-Shaam North–As-Safa South Basalt Field | Grade A | Stone Enclosures &amp; Rings | Unverified orbital morphology pending human/field review. Dense circular cluster of interlocking dark basalt dry-stone enclosures (~120-140 m across) on an elevated plateau, paired with an exceptionally crisp isolated spoked wheel/segmented ring enclosure (~40-45 m diameter, 5-6 interior cells) ~250 m to the west-southwest.</description>
+      <Point>
+        <coordinates>37.55127,33.02709,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>TI-B104A-002 (A-) — As-Safa Rim Honeycomb Basalt Enclosure Complex</name>
+      <description>As-Safa Rim Honeycomb Basalt Enclosure Complex | SW Syria / Harrat al-Shaam North–As-Safa South Basalt Field | Grade A- | Stone Enclosures &amp; Rings | Unverified orbital morphology pending human/field review. Pronounced agglomerated honeycomb complex of tightly packed circular and sub-circular basalt stone-walled enclosures situated on the SW basalt ridge overlooking an elongated pale silt playa, with minor outlying ring cells along the northern ridge edge.</description>
+      <Point>
+        <coordinates>37.62817,32.91649,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>TI-B104A-003 (A-) — SW Syria Basalt Ridge Multi-Locus Enclosure Arc</name>
+      <description>SW Syria Basalt Ridge Multi-Locus Enclosure Arc | SW Syria / Harrat al-Shaam North–As-Safa South Basalt Field | Grade A- | Stone Enclosures &amp; Rings | Unverified orbital morphology pending human/field review. Five or more discrete, sharp-walled agglomerated cellular basalt enclosure clusters arrayed symmetrically along the north, northwest, and south rims surrounding a central silt pocket on the basalt plateau.</description>
+      <Point>
+        <coordinates>37.61719,32.94415,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>TI-B104A-004 (B+) — Harrat al-Shaam North Segmented Basalt Wheel</name>
+      <description>Harrat al-Shaam North Segmented Basalt Wheel | SW Syria / Harrat al-Shaam North–As-Safa South Basalt Field | Grade B+ | Stone Enclosures &amp; Rings | Unverified orbital morphology pending human/field review. Isolated segmented circular stone wheel/enclosure (~45-55 m across) in the SE quadrant of the basalt outcrop, featuring 5-6 internal petal-like stone compartments encircled by discrete dark basalt cairn dots.</description>
+      <Point>
+        <coordinates>37.54028,33.04551,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>TI-B104A-005 (B+) — As-Safa Plateau Lobe Clustered Basalt Enclosures</name>
+      <description>As-Safa Plateau Lobe Clustered Basalt Enclosures | SW Syria / Harrat al-Shaam North–As-Safa South Basalt Field | Grade B+ | Stone Enclosures &amp; Rings | Unverified orbital morphology pending human/field review. Multiple crisp clusters of small circular and sub-circular basalt stone enclosures positioned on the flat crest of a curved dark basalt terrace lobe overlooking pale desert flats.</description>
+      <Point>
+        <coordinates>37.56226,33.04551,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>TI-B104A-006 (B) — Harrat al-Shaam Western Margin Ring &amp; Cell Field</name>
+      <description>Harrat al-Shaam Western Margin Ring &amp; Cell Field | SW Syria / Harrat al-Shaam North–As-Safa South Basalt Field | Grade B | Stone Enclosures &amp; Rings | Unverified orbital morphology pending human/field review. Dense scatter of dark basalt circular ring features and interlocking dry-stone enclosure cells lining the western and southwestern basalt-to-silt margins.</description>
+      <Point>
+        <coordinates>37.44141,32.99024,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>TI-B104A-007 (B) — As-Safa North-Central Rim Enclosure Cluster</name>
+      <description>As-Safa North-Central Rim Enclosure Cluster | SW Syria / Harrat al-Shaam North–As-Safa South Basalt Field | Grade B | Stone Enclosures &amp; Rings | Unverified orbital morphology pending human/field review. Distinct cluster of rounded dry-stone basalt enclosure cells perched along the mid-west rim above a bright silt playa, accompanied by a smaller secondary cellular cluster to the east-southeast.</description>
+      <Point>
+        <coordinates>37.56226,32.99024,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>TI-B104B-001 (B) — Harrat Khaybar Crescent-Moated Basalt Mound &amp; Red Scoria Contact</name>
+      <description>Harrat Khaybar Crescent-Moated Basalt Mound &amp; Red Scoria Contact | NW Saudi Arabia / Harrat Khaybar Central–Abyad Volcanic Rim | Grade B | Geological / Structural | Unverified orbital morphology pending human/field review. Distinct ~110 m dark basaltic mound encircled by a crisp pale crescent sand/silt deflation moat in the right-lower quadrant, adjacent to a bright pale silt qa&#x27;a basin with basalt islets (left) and an oxidized red-ochre scoria cone flank (top center).</description>
+      <Point>
+        <coordinates>39.8584,25.96792,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>TI-B104B-002 (B+) — Harrat Khaybar Isolated Stepped Mesa &amp; Eastern Scarp Ridge</name>
+      <description>Harrat Khaybar Isolated Stepped Mesa &amp; Eastern Scarp Ridge | NW Saudi Arabia / Harrat Khaybar Central–Abyad Volcanic Rim | Grade B+ | Geological / Structural | Unverified orbital morphology pending human/field review. Prominent isolated triangular rocky outcrop with stepped rim escarpments, crisp eastern vertical shadow cliffs, and a narrow sand-filled canyon separating it from the adjacent ridge to the east. Scattered desert shrubs line the sandy floor.</description>
+      <Point>
+        <coordinates>40.23743,25.68609,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>TI-B104B-003 (B+) — Harrat Abyad Rim Young Basalt Flow Tongue &amp; Playa Contact</name>
+      <description>Harrat Abyad Rim Young Basalt Flow Tongue &amp; Playa Contact | NW Saudi Arabia / Harrat Khaybar Central–Abyad Volcanic Rim | Grade B+ | Geological / Structural | Unverified orbital morphology pending human/field review. Sharp diagonal NE–SW contact where a dark, rough, younger basaltic lava flow tongue with parallel levees and scattered oxidized brown spatter patches cuts across an older weathered basalt flow plateau and meets a smooth gray-pale silt playa (qa&#x27;a) margin on the west.</description>
+      <Point>
+        <coordinates>40.10559,25.99755,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>TI-B104B-004 (B-) — Harrat Khaybar Scoria Cone Western Flank &amp; Alluvial Apron</name>
+      <description>Harrat Khaybar Scoria Cone Western Flank &amp; Alluvial Apron | NW Saudi Arabia / Harrat Khaybar Central–Abyad Volcanic Rim | Grade B- | Geological / Structural | Unverified orbital morphology pending human/field review. Western flank of a circular volcanic scoria/cinder cone (southeast quadrant) displaying dense radial erosion rills and gullies meeting an irregular dark basalt flow field (west half) across a narrow pale alluvial wash apron.</description>
+      <Point>
+        <coordinates>39.97375,25.89382,0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>TI-B104B-005 (B-) — Harrat Khaybar Basalt Flow Dam &amp; Ephemeral Silt Channel</name>
+      <description>Harrat Khaybar Basalt Flow Dam &amp; Ephemeral Silt Channel | NW Saudi Arabia / Harrat Khaybar Central–Abyad Volcanic Rim | Grade B- | Geological / Structural | Unverified orbital morphology pending human/field review. Crisp lobate margin of a younger dark basalt flow along the eastern edge damming a pale calcareous/silt ephemeral channel and mudflat floor with minor olive-brown standing/damp silt against older fractured basalt to the west.</description>
+      <Point>
+        <coordinates>40.13855,26.04198,0</coordinates>
       </Point>
     </Placemark>
   </Document>
