@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <kml xmlns="http://www.opengis.net/kml/2.2">
   <Document>
-    <name>Terra Incognita v12.45 — 682 Active Graded Finds + 1 Control (683 Total)</name>
+    <name>Terra Incognita v12.46 — 723 Active Graded Finds + 1 Control (724 Total)</name>
     <Placemark>
       <name>TI-B14A-001 — Burqu NW Qa'a Shoreline Multi-Cellular Basalt Jellyfish &amp; Enclosure Complex</name>
       <description>[TI-B14A-001 | B14A | Grade A+] Stone Enclosures &amp; Rings — Black Desert (Harrat al-Sham), Jordan
@@ -4099,6 +4099,252 @@ Unverified orbital morphology pending human/field review. A sharply bounded elli
       <description>[TI-B105J-003 | B105 | Grade B-] Stone Enclosures &amp; Rings — S Peru / Pampa Galeras–Lomas–Nazca East Foothill Margin
 Unverified orbital morphology pending human/field review. A crisp ~22 m circular stone ring sits on the upper-center ridge crest paired down-slope with a compact ~15 m x 12 m rectangular stone enclosure; a faint small square enclosure appears near the southern margin.</description>
       <Point><coordinates>-74.83887,-14.42404,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>TI-B106A-001 — Ruwayshid East Central Circular Basalt Ring</name>
+      <description>[TI-B106A-001 | B106 | Grade B+] Stone Enclosures &amp; Rings — NE Jordan–W Iraq / Ruwayshid East–Wadi Hauran Basalt Margin
+Unverified orbital morphology pending human/field review. Distinct ~65 m circular dark-rimmed stone enclosure situated on a flat basalt–calcrete lag plain between pale limestone outcrops, free of modern paved roads or settlements.</description>
+      <Point><coordinates>38.52905,32.65556,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>TI-B106A-002 — Wadi Hauran Margin High-Contrast Qa'a Basin Rim</name>
+      <description>[TI-B106A-002 | B106 | Grade B] Geological / Structural — NE Jordan–W Iraq / Ruwayshid East–Wadi Hauran Basalt Margin
+Unverified orbital morphology pending human/field review. High-contrast sunken playa/qa'a basin rim incised into pale limestone–calcrete plateau with dark shrub-lined scarps and nested curvilinear ledges.</description>
+      <Point><coordinates>39.06738,32.72722,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>TI-B106A-003 — Wadi Hauran West Terraced Plateau Scarps</name>
+      <description>[TI-B106A-003 | B106 | Grade B-] Geological / Structural — NE Jordan–W Iraq / Ruwayshid East–Wadi Hauran Basalt Margin
+Unverified orbital morphology pending human/field review. Series of sharp sub-parallel east–west terraced limestone/calcrete escarpments accented by dark shrub-lined ledges across an arid plateau.</description>
+      <Point><coordinates>39.06738,32.65556,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>TI-B106B-001 — Wadi-Terrace Enclosure Cluster (S060)</name>
+      <description>[TI-B106B-001 | B106 | Grade A] Stone Enclosures &amp; Rings — NW Saudi Arabia / Harrat al-Uwayrid–Harrat al-Raha Volcanic Field
+Unverified orbital morphology pending human/field review. Clustered circular/double-ring desert stone enclosures and adjacent dark elliptical caprock mound along dry wadi terrace identified at 27.6689, 36.9855 in NW Saudi Arabia / Harrat al-Uwayrid–Harrat al-Raha Volcanic Field (scale ~15-40 m individual rings across ~1 km sector).</description>
+      <Point><coordinates>36.98547,27.66893,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>TI-B106B-002 — Oval Caprock Plateau Ring (S005)</name>
+      <description>[TI-B106B-002 | B106 | Grade A-] Geological / Structural — NW Saudi Arabia / Harrat al-Uwayrid–Harrat al-Raha Volcanic Field
+Unverified orbital morphology pending human/field review. Polygonal-oval dark-rimmed caprock mesa / plateau ring with flat speckled interior and steep radial scarps identified at 27.8731, 36.5021 in NW Saudi Arabia / Harrat al-Uwayrid–Harrat al-Raha Volcanic Field (scale ~280 m x 250 m).</description>
+      <Point><coordinates>36.50207,27.87307,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>TI-B106B-003 — Horseshoe Escarpment Amphitheater (S092)</name>
+      <description>[TI-B106B-003 | B106 | Grade B+] Geological / Structural — NW Saudi Arabia / Harrat al-Uwayrid–Harrat al-Raha Volcanic Field
+Unverified orbital morphology pending human/field review. Semi-circular horseshoe volcanic/escarpment amphitheater rim opening southeast to dry drainage identified at 27.5326, 36.9855 in NW Saudi Arabia / Harrat al-Uwayrid–Harrat al-Raha Volcanic Field (scale ~300 m rim diameter).</description>
+      <Point><coordinates>36.98547,27.53263,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>TI-B106B-004 — Breached Anticlinal Dome Ring (S138)</name>
+      <description>[TI-B106B-004 | B106 | Grade B+] Geological / Structural — NW Saudi Arabia / Harrat al-Uwayrid–Harrat al-Raha Volcanic Field
+Unverified orbital morphology pending human/field review. Breached elliptical anticlinal/dome ring within folded N-S layered sandstone/volcaniclastic strata identified at 27.3279, 36.8427 in NW Saudi Arabia / Harrat al-Uwayrid–Harrat al-Raha Volcanic Field (scale ~250 m x 100 m).</description>
+      <Point><coordinates>36.84265,27.32785,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>TI-B106B-005 — Curved Basalt Escarpment Bend (S093)</name>
+      <description>[TI-B106B-005 | B106 | Grade B] Geological / Structural — NW Saudi Arabia / Harrat al-Uwayrid–Harrat al-Raha Volcanic Field
+Unverified orbital morphology pending human/field review. Sharp curved basaltic/sandstone escarpment wall and amphitheatrical cliff bend along incised wadi identified at 27.5326, 37.0514 in NW Saudi Arabia / Harrat al-Uwayrid–Harrat al-Raha Volcanic Field (scale ~700 m arc length).</description>
+      <Point><coordinates>37.05139,27.53263,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>TI-B106B-006 — Concentric Tiered Strata Bench (S006)</name>
+      <description>[TI-B106B-006 | B106 | Grade B-] Geological / Structural — NW Saudi Arabia / Harrat al-Uwayrid–Harrat al-Raha Volcanic Field
+Unverified orbital morphology pending human/field review. Concentric tiered strata bands and arcuate terraced ridge benches identified at 27.8731, 36.5790 in NW Saudi Arabia / Harrat al-Uwayrid–Harrat al-Raha Volcanic Field (scale ~200-450 m arcs).</description>
+      <Point><coordinates>36.57898,27.87307,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>TI-B106C-001 — Harrat Buqum Multi-Tail Pendant Tomb Cluster</name>
+      <description>[TI-B106C-001 | B106 | Grade A+] Desert Kites &amp; Tails — C Saudi Arabia / Harrat Nawasif–Buqum South Basalt Plateau
+Unverified orbital morphology pending human/field review. Four crisp dry-stone pendant/tailed tombs and linear wall alignments cluster around dark basalt shelves beside a bright circular sandy pan (central ~110 m SSW tail, mid-right ~90 m NW-SE tail, ~150 m wall flanking the circular pan, and SE ~100 m NW-SE pendant tomb). No modern settlements or paved roads.</description>
+      <Point><coordinates>41.83594,21.27914,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>TI-B106C-002 — Nawasif Basalt Escarpment Tailed Tomb Triad</name>
+      <description>[TI-B106C-002 | B106 | Grade A] Desert Kites &amp; Tails — C Saudi Arabia / Harrat Nawasif–Buqum South Basalt Plateau
+Unverified orbital morphology pending human/field review. Three sharp dry-stone pendant/tailed tombs on the western dark basalt slope—each showing a circular cairn/ring head and dead-straight linear tail (NW-SE, NE-SW, and N-S)—plus a fourth linear wall on the eastern ridge descending toward the vegetated wadi and small rim rings.</description>
+      <Point><coordinates>41.64917,21.07425,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>TI-B106C-003 — Harrat Buqum Tailed Oval Enclosure &amp; Ring Complex</name>
+      <description>[TI-B106C-003 | B106 | Grade A] Stone Enclosures &amp; Rings — C Saudi Arabia / Harrat Nawasif–Buqum South Basalt Plateau
+Unverified orbital morphology pending human/field review. Prehistoric dry-stone enclosure complex comprising a crisp ~40 m oval ring enclosure with a &gt;200 m linear eastern wall/tail (SE quadrant), a U-shaped/teardrop stone enclosure on a dark basalt promontory (NE quadrant), and a ~25 m concentric double-ring cairn/tomb (mid-left).</description>
+      <Point><coordinates>41.97327,21.41216,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>TI-B106C-004 — Nawasif Linear Stone Tail &amp; Ring</name>
+      <description>[TI-B106C-004 | B106 | Grade A-] Desert Kites &amp; Tails — C Saudi Arabia / Harrat Nawasif–Buqum South Basalt Plateau
+Unverified orbital morphology pending human/field review. Razor-sharp ~170 m ENE-WSW dry-stone wall/tail with a hooked western cairn terminus on the north basalt shelf, paired with a second ~160 m NE-SW linear stone alignment on the east lobe and a clean ~18 m circular stone ring inside the central boulder field.</description>
+      <Point><coordinates>41.57776,21.02298,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>TI-B106C-005 — Harrat Buqum Promontory Pendant Tomb</name>
+      <description>[TI-B106C-005 | B106 | Grade B+] Desert Kites &amp; Tails — C Saudi Arabia / Harrat Nawasif–Buqum South Basalt Plateau
+Unverified orbital morphology pending human/field review. Isolated ~150 m ENE-WSW pendant/tailed dry-stone tomb perched on a dark basalt promontory overlooking a bright sandy clay pan, with a visible circular stone head at its ENE tip.</description>
+      <Point><coordinates>41.92383,21.37124,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>TI-B106C-006 — Northeast Harrat Nawasif-Buqum Lava Lobe Field</name>
+      <description>[TI-B106C-006 | B106 | Grade B] Geological / Structural — C Saudi Arabia / Harrat Nawasif–Buqum South Basalt Plateau
+Unverified orbital morphology pending human/field review. Unmodified dark basaltic lava field showing intricate sinuous cooling ridges, collapsed flow margins, and bright aeolian sand-filled pockets.</description>
+      <Point><coordinates>42.1875,21.57061,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>TI-B106C-007 — North Nawasif-Buqum NW-SE Fissure Lineament</name>
+      <description>[TI-B106C-007 | B106 | Grade B] Geological / Structural — C Saudi Arabia / Harrat Nawasif–Buqum South Basalt Plateau
+Unverified orbital morphology pending human/field review. Prominent straight NW-SE tectonic/volcanic fissure lineament slicing across weathered basalt terrain with pale sand infill and fresh dark flow textures at the SE margin.</description>
+      <Point><coordinates>42.11884,21.56039,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>TI-B106D-001 — Southern Dhofar Dendritic Karst Plateau</name>
+      <description>[TI-B106D-001 | B106 | Grade B-] Geological / Structural — S Oman / Dhofar–Rub al-Khali Southern Gravel &amp; Karst Margin
+Unverified orbital morphology pending human/field review. Crisp dendritic wadi incision across a dark weathered limestone plateau displaying clustered pale caliche/solution mottles on interfluve surfaces with no paved roads or buildings observed in frame.</description>
+      <Point><coordinates>53.28644,17.83499,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>TI-B106E-001 — East Air Concentric Ring Basin</name>
+      <description>[TI-B106E-001 | B106 | Grade B+] Geological / Structural — N Niger / Tenere–Air Massif East Basalt &amp; Prehistoric Margin
+Unverified orbital morphology pending human/field review. Prominent multi-tiered concentric oval/ring structure (~400 m outer diameter) carved into the dark eastern Air basalt margin, enclosing an inner ~180 m terraced core overlooking a sandy scrub plain to the southeast.</description>
+      <Point><coordinates>9.27795,18.38059,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>TI-B106E-002 — Tenere Margin Crescentic Basalt Ring</name>
+      <description>[TI-B106E-002 | B106 | Grade B] Geological / Structural — N Niger / Tenere–Air Massif East Basalt &amp; Prehistoric Margin
+Unverified orbital morphology pending human/field review. Large dark basalt crescentic/horseshoe ring-complex (~750 m x 550 m) opening eastward onto a bright flat sand pocket, with an inner sub-circular rocky bastion (~220 m across) inside the breached rim.</description>
+      <Point><coordinates>9.27795,18.245,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>TI-B106E-003 — East Air Linear Dyke Lineament</name>
+      <description>[TI-B106E-003 | B106 | Grade B-] Geological / Structural — N Niger / Tenere–Air Massif East Basalt &amp; Prehistoric Margin
+Unverified orbital morphology pending human/field review. Crisp, continuous N-S linear ridge/dyke lineament (~1.15 km visible across the z=17 frame) cutting directly across steep topographic relief along the western flank of an incised winding wadi.</description>
+      <Point><coordinates>9.27795,18.58898,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>TI-B106F-001 — Emi Koussi NW Nested Ring Bands</name>
+      <description>[TI-B106F-001 | B106 | Grade A-] Geological / Structural — N Chad / Tibesti–Emi Koussi Volcanic Ring &amp; Caldera Margin
+Unverified orbital morphology pending human/field review. Prominent multi-ringed concentric elliptical and ovoid banded domes/depressions across the northwestern Emi Koussi caldera flank.</description>
+      <Point><coordinates>18.25378,19.82614,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>TI-B106F-002 — Tibesti Arcuate Rim Basin S065</name>
+      <description>[TI-B106F-002 | B106 | Grade B+] Geological / Structural — N Chad / Tibesti–Emi Koussi Volcanic Ring &amp; Caldera Margin
+Unverified orbital morphology pending human/field review. Crescentic cliff-rimmed basin wrapping a dark volcanic floor with shadow-accented western scarp and incised northern outlet gorge.</description>
+      <Point><coordinates>18.25378,20.10752,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>TI-B106F-003 — Emi Koussi NE Ochre Ring Basins</name>
+      <description>[TI-B106F-003 | B106 | Grade B+] Geological / Structural — N Chad / Tibesti–Emi Koussi Volcanic Ring &amp; Caldera Margin
+Unverified orbital morphology pending human/field review. Clustered sub-circular dark basaltic depressions framed by bright reddish-ochre tuff/ignimbrite ridges on the immediate northeast caldera margin.</description>
+      <Point><coordinates>18.86627,19.82614,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>TI-B106F-004 — Emi Koussi NE Arcuate Scarp S025</name>
+      <description>[TI-B106F-004 | B106 | Grade B] Geological / Structural — N Chad / Tibesti–Emi Koussi Volcanic Ring &amp; Caldera Margin
+Unverified orbital morphology pending human/field review. Sweeping curved escarpment rim cutting diagonally across red-ochre and dark basaltic volcanic strata.</description>
+      <Point><coordinates>18.86627,19.89589,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>TI-B106F-005 — Tibesti Jointed Dome Massif S119</name>
+      <description>[TI-B106F-005 | B106 | Grade B] Geological / Structural — N Chad / Tibesti–Emi Koussi Volcanic Ring &amp; Caldera Margin
+Unverified orbital morphology pending human/field review. Prominent dome-like rock massif exhibiting crisp orthogonal jointing and stepped concentric fracture ledges.</description>
+      <Point><coordinates>18.71246,20.3163,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>TI-B106F-006 — Tibesti Orthogonal Fracture Grid S151</name>
+      <description>[TI-B106F-006 | B106 | Grade B] Geological / Structural — N Chad / Tibesti–Emi Koussi Volcanic Ring &amp; Caldera Margin
+Unverified orbital morphology pending human/field review. Crisp rectilinear network of parallel east-west linear corridors intersecting north-south structural fractures across eroded plateau bedrock.</description>
+      <Point><coordinates>18.71246,20.45532,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>TI-B106F-007 — Tibesti Linear Dike Lineament S135</name>
+      <description>[TI-B106F-007 | B106 | Grade B-] Geological / Structural — N Chad / Tibesti–Emi Koussi Volcanic Ring &amp; Caldera Margin
+Unverified orbital morphology pending human/field review. Straight pale linear ridge/lineament slicing north-south across east-west dissected volcanic/sandstone strata.</description>
+      <Point><coordinates>18.71246,20.38583,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>TI-B106F-008 — Tibesti Fault Trench Plateau S165</name>
+      <description>[TI-B106F-008 | B106 | Grade B-] Geological / Structural — N Chad / Tibesti–Emi Koussi Volcanic Ring &amp; Caldera Margin
+Unverified orbital morphology pending human/field review. Orthogonal joint-block plateau bisected by a continuous north-south linear fault trench and truncated by a pale incised wadi channel.</description>
+      <Point><coordinates>18.5614,20.52736,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>TI-B106G-001 — North Adrar Concentric Strata Amphitheater</name>
+      <description>[TI-B106G-001 | B106 | Grade A-] Geological / Structural — W Mauritania / Adrar Plateau–Richat East Sandstone Escarpment
+Unverified orbital morphology pending human/field review. Distinct nested, arcuate sedimentary bedding bands wrap around curved cuesta noses carved into the northern Adrar sandstone plateau, dissected by a diagonal incised wadi gorge.</description>
+      <Point><coordinates>-11.25,21.49907,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>TI-B106G-002 — East Adrar Scalloped Cuesta Escarpment</name>
+      <description>[TI-B106G-002 | B106 | Grade B+] Geological / Structural — W Mauritania / Adrar Plateau–Richat East Sandstone Escarpment
+Unverified orbital morphology pending human/field review. Razor-sharp scalloped sandstone escarpment separates elevated dark plateau caprock on the south from deeply indented amphitheater re-entrants and fluted talus aprons to the north.</description>
+      <Point><coordinates>-10.62653,21.57316,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>TI-B106G-003 — Adrar Gooseneck Bedrock Wadi Canyon</name>
+      <description>[TI-B106G-003 | B106 | Grade B+] Geological / Structural — W Mauritania / Adrar Plateau–Richat East Sandstone Escarpment
+Unverified orbital morphology pending human/field review. Deeply entrenched gooseneck meander cut into dark sandstone plateau caprock, exhibiting sharp rim cliffs, a rocky inner-bend point terrace, and sparse wadi scrub on a pale sandy floor.</description>
+      <Point><coordinates>-11.26648,21.42495,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>TI-B106G-004 — Richat-East Linear Fracture Gorge</name>
+      <description>[TI-B106G-004 | B106 | Grade B] Geological / Structural — W Mauritania / Adrar Plateau–Richat East Sandstone Escarpment
+Unverified orbital morphology pending human/field review. Sharp NNE–SSW linear bedrock fracture gorge bisects dark sandstone highland and feeds into a braided sandy wadi fan system across the southern flank, alongside a minor pale annular pocket on the upper bench.</description>
+      <Point><coordinates>-11.4093,21.27658,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>TI-B106G-005 — Richat-East Split Sandstone Butte Pair</name>
+      <description>[TI-B106G-005 | B106 | Grade B-] Geological / Structural — W Mauritania / Adrar Plateau–Richat East Sandstone Escarpment
+Unverified orbital morphology pending human/field review. Dark weathered sandstone inselberg pair divided by an E–W wind-scoured sand gap and a narrow N–S structural joint cleft, flanked by radiating sand-draped alluvial rills.</description>
+      <Point><coordinates>-11.33789,21.12806,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>TI-B106H-001 — Altai Foreland Slope-Shoulder Ring Enclosure</name>
+      <description>[TI-B106H-001 | B106 | Grade B+] Stone Enclosures &amp; Rings — NW Mongolia / Altai Foreland–Uvs Nuur Stone Circle &amp; Khirigsuur Belt
+Unverified orbital morphology pending human/field review. Crisp, isolated circular-to-oval dark-rimmed stone enclosure (~18–20 m across) situated on a remote Altai foreland slope shoulder in NW Mongolia (NE quadrant of S164 mosaic), clear of modern roads and settlements.</description>
+      <Point><coordinates>91.60206,49.38174,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>TI-B106I-001 — Gibson Margin Calcrete Pocket Cluster</name>
+      <description>[TI-B106I-001 | B106 | Grade B] Karst Pits &amp; Caves — W Australia / Gibson–Little Sandy Desert Laterite &amp; Karst Margin
+Unverified orbital morphology pending human/field review. Distinct cluster of pale-rimmed calcrete/evaporite hardpan pockets and dark vegetated ovoid depressions along a red lateritic sand margin. Natural-vs-anthropogenic caveat: morphology is strongly consistent with natural calcrete dissolution hollows, claypans, or epikarst/gilgai depressions rather than human-excavated pits or enclosures.</description>
+      <Point><coordinates>124.49158,-24.78923,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>TI-B106I-002 — Gibson Laterite Tiger-Bush Banding</name>
+      <description>[TI-B106I-002 | B106 | Grade B-] Geological / Structural — W Australia / Gibson–Little Sandy Desert Laterite &amp; Karst Margin
+Unverified orbital morphology pending human/field review. Well-defined sub-parallel wavy arcs of dense dark scrub ('tiger bush' / banded mulga grove-intergrove pattern) tracking shallow laterite hardpan micro-topography across a gentle arid slope.</description>
+      <Point><coordinates>124.68658,-24.78923,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>TI-B106J-001 — Puna Pinnacle Ridge &amp; Arcuate Ignimbrite Dome</name>
+      <description>[TI-B106J-001 | B106 | Grade A-] Geological / Structural — N Chile–SW Bolivia / Atacama East–Salar de Tara–Puna Volcanic Margin
+Unverified orbital morphology pending human/field review. Serrated volcanic pinnacle ridge with arcuate salt-rimmed ignimbrite plateau dome at -22.6723, -67.3050 (~450 m pinnacle ridge; ~950 m arcuate scarp rim).</description>
+      <Point><coordinates>-67.30499,-22.67231,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>TI-B106J-002 — Arcuate Serrated Dike Crest &amp; Rim-Enclosed Terrace</name>
+      <description>[TI-B106J-002 | B106 | Grade A-] Geological / Structural — N Chile–SW Bolivia / Atacama East–Salar de Tara–Puna Volcanic Margin
+Unverified orbital morphology pending human/field review. Arcuate serrated volcanic dike crest cradling rim-enclosed oval terrace basin at -23.2741, -67.7554 (~1.1 km curved crest; ~380 m oval terrace basin).</description>
+      <Point><coordinates>-67.75543,-23.27415,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>TI-B106J-003 — Parallel Tilted Ignimbrite Cuesta Ridges</name>
+      <description>[TI-B106J-003 | B106 | Grade B+] Geological / Structural — N Chile–SW Bolivia / Atacama East–Salar de Tara–Puna Volcanic Margin
+Unverified orbital morphology pending human/field review. Parallel NW-SE tilted strata cuesta ridges truncated by sinuous N-S canyon at -22.9989, -66.6266 (~1.1 km ridge field; 5-6 parallel ribs spaced ~120-180 m).</description>
+      <Point><coordinates>-66.62659,-22.99885,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>TI-B106J-004 — Linear Salar-Margin Yardang Rib Array</name>
+      <description>[TI-B106J-004 | B106 | Grade B+] Geological / Structural — N Chile–SW Bolivia / Atacama East–Salar de Tara–Puna Volcanic Margin
+Unverified orbital morphology pending human/field review. Sub-parallel linear wind-carved yardang ribs on polygonal mudflat/salar margin at -23.3801, -67.3819 (~80-450 m linear ribs across ~1.0 km span).</description>
+      <Point><coordinates>-67.3819,-23.38008,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>TI-B106J-005 — Volcanic Flow Scarp &amp; Pyroclastic Lobe Contact</name>
+      <description>[TI-B106J-005 | B106 | Grade B] Geological / Structural — N Chile–SW Bolivia / Atacama East–Salar de Tara–Puna Volcanic Margin
+Unverified orbital morphology pending human/field review. Sharp N-S dark lava/fault scarp contact against reddish pyroclastic lobes at -23.4154, -67.6346 (~1.1 km scarp margin; ~500 m pyroclastic lobe).</description>
+      <Point><coordinates>-67.63458,-23.41537,0</coordinates></Point>
     </Placemark>
   </Document>
 </kml>
