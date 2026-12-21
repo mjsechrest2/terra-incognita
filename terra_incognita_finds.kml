@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <kml xmlns="http://www.opengis.net/kml/2.2">
   <Document>
-    <name>Terra Incognita v12.46 — 723 Active Graded Finds + 1 Control (724 Total)</name>
+    <name>Terra Incognita v12.47 — 763 Active Graded Finds + 1 Control (764 Total)</name>
     <Placemark>
       <name>TI-B14A-001 — Burqu NW Qa'a Shoreline Multi-Cellular Basalt Jellyfish &amp; Enclosure Complex</name>
       <description>[TI-B14A-001 | B14A | Grade A+] Stone Enclosures &amp; Rings — Black Desert (Harrat al-Sham), Jordan
@@ -4345,6 +4345,246 @@ Unverified orbital morphology pending human/field review. Sub-parallel linear wi
       <description>[TI-B106J-005 | B106 | Grade B] Geological / Structural — N Chile–SW Bolivia / Atacama East–Salar de Tara–Puna Volcanic Margin
 Unverified orbital morphology pending human/field review. Sharp N-S dark lava/fault scarp contact against reddish pyroclastic lobes at -23.4154, -67.6346 (~1.1 km scarp margin; ~500 m pyroclastic lobe).</description>
       <Point><coordinates>-67.63458,-23.41537,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>TI-B107A-001 — Rutbah Plateau Concentric Outlier Pair</name>
+      <description>[TI-B107A-001 | B107 | Grade B] Geological / Structural — W Iraq / Wadi Hauran–Rutbah Basalt &amp; Desert Kite Frontier
+Unverified orbital morphology pending human/field review. Distinct concentric terraced conical outlier (~180 m diameter) sits in the upper-left quadrant (~33.2261, 40.2311) adjacent to a broader concentric oval dome (~320 m) on the western Iraqi plateau.</description>
+      <Point><coordinates>40.23468,33.2249,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>TI-B107A-002 — Wadi Hauran Rim Bilobate Enclosure</name>
+      <description>[TI-B107A-002 | B107 | Grade B-] Stone Enclosures &amp; Rings — W Iraq / Wadi Hauran–Rutbah Basalt &amp; Desert Kite Frontier
+Unverified orbital morphology pending human/field review. Bilobate figure-eight ring of discrete dark rock/vegetation clusters crowns a flat mesa spur overlooking a steep wadi escarpment (~33.4340, 40.2342).</description>
+      <Point><coordinates>40.23468,33.43144,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>TI-B107B-001 — Harrat Nawasif Twin Terraced Basalt Mounds</name>
+      <description>[TI-B107B-001 | B107 | Grade B+] Geological / Structural — C Saudi Arabia / Harrat Nawasif–Buqum North Pendant-Tomb Corridor
+Unverified orbital morphology pending human/field review. Stepped dark basalt flow terraces enclosing two sharply rimmed, pale-capped oval lava mounds (hornitos/kipukas) inside a sediment-filled basin.</description>
+      <Point><coordinates>42.0694,21.7595,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>TI-B107B-002 — Buqum North Breached Scoria Cone</name>
+      <description>[TI-B107B-002 | B107 | Grade B] Geological / Structural — C Saudi Arabia / Harrat Nawasif–Buqum North Pendant-Tomb Corridor
+Unverified orbital morphology pending human/field review. Prominent breached dark basaltic scoria cone on the western margin displaying deeply incised radial erosion gullies and a smaller satellite cone immediately north.</description>
+      <Point><coordinates>42.28363,21.61658,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>TI-B107B-003 — Wadi-Flank Concentric Ring Vent Pair</name>
+      <description>[TI-B107B-003 | B107 | Grade B] Geological / Structural — C Saudi Arabia / Harrat Nawasif–Buqum North Pendant-Tomb Corridor
+Unverified orbital morphology pending human/field review. Pair of pale-collared concentric ring domes flanking a braided desert wadi, with a crisp bright calcrete/ash halo surrounding a dark central depression on the eastern vent.</description>
+      <Point><coordinates>41.49811,21.68806,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>TI-B107B-004 — East-Margin Basalt Outlier &amp; Playa Cluster</name>
+      <description>[TI-B107B-004 | B107 | Grade B-] Geological / Structural — C Saudi Arabia / Harrat Nawasif–Buqum North Pendant-Tomb Corridor
+Unverified orbital morphology pending human/field review. Basalt-margin playa complex containing a tight cluster of 4–5 dark-capped oval basaltic outliers ringed by bright pale silt channels beside an isolated oval playa pan.</description>
+      <Point><coordinates>42.0694,21.61658,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>TI-B107C-001 — Wadi-Edge Ruined Stone Compound Cluster</name>
+      <description>[TI-B107C-001 | B107 | Grade B+] Desert Structures &amp; Ruins — SW Saudi Arabia / Harrat al-Birk–Harrat al-Buqum South Basalt
+Unverified orbital morphology pending human/field review. Tight cluster of contiguous roofless dark-stone rooms, rectangular courtyards, and low walls positioned along the southern margin of a dry dendritic wadi.</description>
+      <Point><coordinates>41.68213,20.3472,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>TI-B107C-002 — Banded Lattice Ridge &amp; Joint Network</name>
+      <description>[TI-B107C-002 | B107 | Grade B] Geological / Structural — SW Saudi Arabia / Harrat al-Birk–Harrat al-Buqum South Basalt
+Unverified orbital morphology pending human/field review. Prominent parallel east–west dark resistant bedrock ridges intersected by dense NW–SE and N–S cross-fractures forming a striking natural grid-like fabric.</description>
+      <Point><coordinates>41.97052,20.49135,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>TI-B107C-003 — Conjugate Fracture &amp; Dike Swarm</name>
+      <description>[TI-B107C-003 | B107 | Grade B] Geological / Structural — SW Saudi Arabia / Harrat al-Birk–Harrat al-Buqum South Basalt
+Unverified orbital morphology pending human/field review. Sharp conjugate NE–SW and NW–SE dark linear fractures and probable dikes cutting across steep metamorphic/volcanic ridges flanking a sinuous rocky wadi.</description>
+      <Point><coordinates>42.40173,19.62707,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>TI-B107C-004 — Twin Radially Dissected Volcanic Hills</name>
+      <description>[TI-B107C-004 | B107 | Grade B-] Geological / Structural — SW Saudi Arabia / Harrat al-Birk–Harrat al-Buqum South Basalt
+Unverified orbital morphology pending human/field review. Pair of dark conical/domal volcanic or intrusive hills displaying well-developed radial erosional gullies separated by a braided sandy wadi wash.</description>
+      <Point><coordinates>42.47315,20.20292,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>TI-B107C-005 — Parallel Dike Ridge &amp; Entrenched Wadi</name>
+      <description>[TI-B107C-005 | B107 | Grade B-] Geological / Structural — SW Saudi Arabia / Harrat al-Birk–Harrat al-Buqum South Basalt
+Unverified orbital morphology pending human/field review. Series of closely spaced, parallel NW–SE dark fracture/dike lineaments cleanly transected by a deeply entrenched meandering sandy desert wadi.</description>
+      <Point><coordinates>42.40173,19.55461,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>TI-B107D-001 — Jebel Akhdar West Concentric Carbonate Dome &amp; Fissure Plateau</name>
+      <description>[TI-B107D-001 | B107 | Grade B+] Geological / Structural — NE Oman / Wahiba–Jebel Akhdar West Foothill &amp; Karst Margin
+Unverified orbital morphology pending human/field review. Concentric Ring Dome / Nested Bedding Terraces at 23.07720, 57.09320 in NE Oman (B+).</description>
+      <Point><coordinates>57.0932,23.0772,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>TI-B107D-002 — East Foothill Symmetrical Hogback Canyon &amp; Dipping Ribs</name>
+      <description>[TI-B107D-002 | B107 | Grade B] Geological / Structural — NE Oman / Wahiba–Jebel Akhdar West Foothill &amp; Karst Margin
+Unverified orbital morphology pending human/field review. Incised Strike-Parallel Gorge &amp; Dipping Cuesta Ribs at 22.37548, 57.26349 in NE Oman (B).</description>
+      <Point><coordinates>57.26349,22.37548,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>TI-B107D-003 — Central Foothill Breached Amphitheater &amp; Rim Hollow</name>
+      <description>[TI-B107D-003 | B107 | Grade B-] Geological / Structural — NE Oman / Wahiba–Jebel Akhdar West Foothill &amp; Karst Margin
+Unverified orbital morphology pending human/field review. Curvilinear Fold Amphitheater &amp; Pale-Rimmed Circular Basin at 22.73819, 56.93665 in NE Oman (B-).</description>
+      <Point><coordinates>56.93665,22.73819,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>TI-B107D-004 — West-Central Banded Carbonate Monocline &amp; Transverse Cleft</name>
+      <description>[TI-B107D-004 | B107 | Grade B-] Geological / Structural — NE Oman / Wahiba–Jebel Akhdar West Foothill &amp; Karst Margin
+Unverified orbital morphology pending human/field review. Banded Monocline Ridge &amp; Cross-Cutting Wadi Cleft at 22.79897, 56.96411 in NE Oman (B-).</description>
+      <Point><coordinates>56.96411,22.79897,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>TI-B107E-001 — Wadi Hammamat S Concentric Dark Ring-Dome Structure</name>
+      <description>[TI-B107E-001 | B107 | Grade B] Geological / Structural — E Egypt / Eastern Desert–Wadi Hammamat Prehistoric Escarpment
+Unverified orbital morphology pending human/field review. Distinct dark concentric oval ring-dome with central circular depression surrounded by eroded Nubian/basement outcrops in the southwestern Wadi Hammamat escarpment.</description>
+      <Point><coordinates>33.45062,25.77516,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>TI-B107E-002 — Eastern Desert Layered Dark Dome &amp; Conical Outlier</name>
+      <description>[TI-B107E-002 | B107 | Grade B-] Geological / Structural — E Egypt / Eastern Desert–Wadi Hammamat Prehistoric Escarpment
+Unverified orbital morphology pending human/field review. Broad stratified dark bedrock dome flanked by a sharply symmetrical conical outlier emerging from orange aeolian sand sheets.</description>
+      <Point><coordinates>33.53851,25.66628,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>TI-B107F-001 — Tassili Oua-n-Ahaggar Orthogonal Lattice</name>
+      <description>[TI-B107F-001 | B107 | Grade B+] Geological / Structural — SE Algeria–NW Niger / Hoggar South–Tassili Oua-n-Ahaggar
+Unverified orbital morphology pending human/field review. Prominent orthogonal grid of sand-filled conjugate fractures and resistant ridges crossing dark basement rock.</description>
+      <Point><coordinates>6.8335,22.17469,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>TI-B107F-002 — Hoggar South Radial Conical Dome</name>
+      <description>[TI-B107F-002 | B107 | Grade B] Geological / Structural — SE Algeria–NW Niger / Hoggar South–Tassili Oua-n-Ahaggar
+Unverified orbital morphology pending human/field review. Dark sub-circular conical massif with crisp radial erosional gullies and a secondary SW cone (~150 m).</description>
+      <Point><coordinates>5.8667,22.76352,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>TI-B107F-003 — Hoggar South Linear Scarp &amp; Ring Core</name>
+      <description>[TI-B107F-003 | B107 | Grade B] Geological / Structural — SE Algeria–NW Niger / Hoggar South–Tassili Oua-n-Ahaggar
+Unverified orbital morphology pending human/field review. Dead-straight N-S dark fault or dike scarp bordering a sub-circular sand-rimmed fractured plateau block.</description>
+      <Point><coordinates>6.88293,22.76352,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>TI-B107F-004 — Tassili Oua-n-Ahaggar Shadowed Butte Cluster</name>
+      <description>[TI-B107F-004 | B107 | Grade B-] Geological / Structural — SE Algeria–NW Niger / Hoggar South–Tassili Oua-n-Ahaggar
+Unverified orbital morphology pending human/field review. Cluster of three dark steep-sided residual outcrops and an elongated northern scarp casting sharp shadows across foliated bedrock.</description>
+      <Point><coordinates>6.73737,22.05764,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>TI-B107G-001 — Draa Playa Streamlined Pedestal Swarm</name>
+      <description>[TI-B107G-001 | B107 | Grade B+] Geological / Structural — S Morocco / Anti-Atlas–Draa Pre-Sahara Tumuli &amp; Escarpment
+Unverified orbital morphology pending human/field review. Distinct swarm of sharply bordered pale teardrop and elongated tail-pedestal mounds uniformly oriented SW-NE across a flat olive-brown playa/basin floor.</description>
+      <Point><coordinates>-6.55334,29.81205,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>TI-B107G-002 — Anti-Atlas Hamada Relict Wall Grid</name>
+      <description>[TI-B107G-002 | B107 | Grade B] Desert Structures &amp; Ruins — S Morocco / Anti-Atlas–Draa Pre-Sahara Tumuli &amp; Escarpment
+Unverified orbital morphology pending human/field review. Extensive low-relief rectilinear and sub-rectangular earthen/stone wall outlines and compartmentalized enclosures spanning a dark hamada slope adjacent to braided dry wadis.</description>
+      <Point><coordinates>-6.89667,30.05245,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>TI-B107G-003 — Pre-Sahara Escarpment Spur Tumuli Cluster</name>
+      <description>[TI-B107G-003 | B107 | Grade B] Stone Enclosures &amp; Rings — S Morocco / Anti-Atlas–Draa Pre-Sahara Tumuli &amp; Escarpment
+Unverified orbital morphology pending human/field review. Multiple circular stone ring-tumuli (bazina-type) including a concentric ring enclosure on the wadi terrace floor and pitted circular cairns on adjacent rocky ridge spurs.</description>
+      <Point><coordinates>-6.20728,29.20971,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>TI-B107H-001 — Betpak-Dala Salt-Basin Grid Complex</name>
+      <description>[TI-B107H-001 | B107 | Grade B+] Desert Structures &amp; Ruins — SE Kazakhstan / Betpak-Dala–Chu-Ili Desert Plateau
+Unverified orbital morphology pending human/field review. Three discrete rectilinear/parallel grid-like earthwork or furrow clusters (NW parallel ribs, central-south double-row pit grid, and eastern cellular grid) frame an irregular pale salt-crust depression in SE Kazakhstan.</description>
+      <Point><coordinates>68.508,44.91619,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>TI-B107H-002 — Chu-Ili Ochre Evaporite Basin</name>
+      <description>[TI-B107H-002 | B107 | Grade B+] Geological / Structural — SE Kazakhstan / Betpak-Dala–Chu-Ili Desert Plateau
+Unverified orbital morphology pending human/field review. High-contrast iron-oxide ochre and blue-grey clay/solonchak depression ringed by concentric evaporite terrace margins, including a discrete ~110 m pale oval ringed pan on the western flank.</description>
+      <Point><coordinates>69.39514,44.85782,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>TI-B107H-003 — Betpak-Dala Ringed Depression Field</name>
+      <description>[TI-B107H-003 | B107 | Grade B] Karst Pits &amp; Caves — SE Kazakhstan / Betpak-Dala–Chu-Ili Desert Plateau
+Unverified orbital morphology pending human/field review. Natural-vs-anthropogenic caveat: this clustered field of 25–45 m dark-centered, pale-rimmed rounded hollows is very likely natural steppe suffosion, karstic subsidence, or micro-depression terrain trapping darker shrub vegetation rather than excavated anthropogenic pits or wells.</description>
+      <Point><coordinates>69.10675,45.58713,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>TI-B107H-004 — Betpak-Dala Redbed Seepage Escarpment</name>
+      <description>[TI-B107H-004 | B107 | Grade B] Geological / Structural — SE Kazakhstan / Betpak-Dala–Chu-Ili Desert Plateau
+Unverified orbital morphology pending human/field review. Prominent iron-oxide redbed clay escarpment dissected by dendritic gullies with bright white mineral/gypsum seepage zones lining the drainage floors.</description>
+      <Point><coordinates>69.62036,45.74644,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>TI-B107H-005 — Chu-Ili Paleochannel Salt Loop</name>
+      <description>[TI-B107H-005 | B107 | Grade B-] Geological / Structural — SE Kazakhstan / Betpak-Dala–Chu-Ili Desert Plateau
+Unverified orbital morphology pending human/field review. Interlocking lobate clay/takyr pans and braided dark drainage traces featuring a sharp meandering bright-white salt-crust channel segment along the eastern margin.</description>
+      <Point><coordinates>69.07379,44.80717,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>TI-B107I-001 — Great Sandy Margin Ring-Basin Cluster</name>
+      <description>[TI-B107I-001 | B107 | Grade B+] Karst Pits &amp; Caves — NW Australia / Great Sandy Desert–Tanami Karst &amp; Laterite Margin
+Unverified orbital morphology pending human/field review. Cluster of crisp circular and sub-circular claypan/solution depressions with vegetated perimeter rings and smooth pale floors adjacent to a crescentic red-laterite lunette arc; likely natural karst/calcrete-margin solution depressions rather than anthropogenic earthworks. Natural-vs-anthropogenic caveat: circular/rimmed karst depressions, eyes (ojos), and solution pans may be purely natural dissolution/spring-collapse features rather than modified or cultural structures.</description>
+      <Point><coordinates>127.33154,-19.79772,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>TI-B107I-002 — Tanami Margin Amphitheater Escarpment</name>
+      <description>[TI-B107I-002 | B107 | Grade B+] Geological / Structural — NW Australia / Great Sandy Desert–Tanami Karst &amp; Laterite Margin
+Unverified orbital morphology pending human/field review. Deeply incised sandstone/laterite breakaway mesa margin forming sharp horseshoe amphitheater alcoves draining into a dense, dark-vegetated dendritic gully.</description>
+      <Point><coordinates>127.94128,-20.28281,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>TI-B107I-003 — Pale-Pan Solution Field</name>
+      <description>[TI-B107I-003 | B107 | Grade B] Karst Pits &amp; Caves — NW Australia / Great Sandy Desert–Tanami Karst &amp; Laterite Margin
+Unverified orbital morphology pending human/field review. Dense cluster of sharp circular and elliptical pale/evaporite-floored depressions and vegetated-rim basins embedded in a red laterite/sand plain; likely natural karst-margin claypans or solution sinks rather than anthropogenic features. Natural-vs-anthropogenic caveat: circular/rimmed karst depressions, eyes (ojos), and solution pans may be purely natural dissolution/spring-collapse features rather than modified or cultural structures.</description>
+      <Point><coordinates>127.33154,-19.9372,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>TI-B107I-004 — Twin Margin Sink &amp; Oval Pan</name>
+      <description>[TI-B107I-004 | B107 | Grade B] Karst Pits &amp; Caves — NW Australia / Great Sandy Desert–Tanami Karst &amp; Laterite Margin
+Unverified orbital morphology pending human/field review. Contrasting pair of isolated closed depressions: a dark, sub-circular moist/vegetated sink in the upper-right quadrant and a crisp oval pale claypan near frame center; likely natural dissolution/ephemeral water pans rather than anthropogenic pits.</description>
+      <Point><coordinates>127.40845,-19.9372,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>TI-B107I-005 — Laterite Margin Incised Channel</name>
+      <description>[TI-B107I-005 | B107 | Grade B-] Geological / Structural — NW Australia / Great Sandy Desert–Tanami Karst &amp; Laterite Margin
+Unverified orbital morphology pending human/field review. Clean meandering creek/paleochannel incised into red laterite/sandstone terrain with sharp vegetated banks and short flanking tributary gullies.</description>
+      <Point><coordinates>127.86438,-20.28281,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>TI-B107J-001 — Antofalla Western Margin Ojos Cluster</name>
+      <description>[TI-B107J-001 | B107 | Grade A-] Karst Pits &amp; Caves — NW Argentina / Puna de Atacama–Salar de Antofalla Volcanic Rim
+Unverified orbital morphology pending human/field review. Cluster of ~7 sharply circular dark-green to dark-blue negative depressions (ojos de salar / spring-fed collapse pits) along the western margin of Salar de Antofalla, plus one isolated oval pool on the eastern margin. Natural-vs-anthropogenic caveat: circular/rimmed karst depressions, eyes (ojos), and solution pans may be purely natural dissolution/spring-collapse features rather than modified or cultural structures.</description>
+      <Point><coordinates>-67.67029,-25.61676,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>TI-B107J-002 — Eastern Puna Hairpin Fold &amp; Vega</name>
+      <description>[TI-B107J-002 | B107 | Grade B+] Geological / Structural — NW Argentina / Puna de Atacama–Salar de Antofalla Volcanic Rim
+Unverified orbital morphology pending human/field review. Tightly curved hairpin hogback ridge ringed by a dark meandering stream and green high-Andean vega wetland looping cleanly around the nose of a breached structural fold.</description>
+      <Point><coordinates>-66.90125,-25.68609,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>TI-B107J-003 — Southern Antofalla Lobate Lava Front</name>
+      <description>[TI-B107J-003 | B107 | Grade B+] Geological / Structural — NW Argentina / Puna de Atacama–Salar de Antofalla Volcanic Rim
+Unverified orbital morphology pending human/field review. High-contrast contact between a rugged dark lobate lava/ignimbrite flow field exhibiting curved pressure ridges and a smooth pale volcanic ash highland to the west.</description>
+      <Point><coordinates>-67.74719,-25.97286,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>TI-B107J-004 — South Puna Radial Ash-Apron Canyon</name>
+      <description>[TI-B107J-004 | B107 | Grade B] Geological / Structural — NW Argentina / Puna de Atacama–Salar de Antofalla Volcanic Rim
+Unverified orbital morphology pending human/field review. Deeply incised zigzag badland canyon with scalloped rim walls radiating westward from the dark breached flank of a volcanic dome across a pale ash-mantled plain with parallel rill networks.</description>
+      <Point><coordinates>-67.59338,-26.18009,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>TI-B107J-005 — NE Puna Playa Concentric Mound</name>
+      <description>[TI-B107J-005 | B107 | Grade B-] Geological / Structural — NW Argentina / Puna de Atacama–Salar de Antofalla Volcanic Rim
+Unverified orbital morphology pending human/field review. Isolated oval dark bedrock/mudstone mound surrounded by concentric pale evaporite bands and braided dry channels, with cellular desiccation textures along the eastern basin margin.</description>
+      <Point><coordinates>-66.90125,-25.32913,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>TI-B107J-006 — NW Salar Amber Brine Lagoon Complex</name>
+      <description>[TI-B107J-006 | B107 | Grade B-] Geological / Structural — NW Argentina / Puna de Atacama–Salar de Antofalla Volcanic Rim
+Unverified orbital morphology pending human/field review. Evaporitic salar-margin basin featuring a sharply zoned amber-ochre brine pool adjacent to a sub-circular grey-white salt-rimmed pool and lobed wetland vegetation.</description>
+      <Point><coordinates>-67.97791,-25.32913,0</coordinates></Point>
     </Placemark>
   </Document>
 </kml>
