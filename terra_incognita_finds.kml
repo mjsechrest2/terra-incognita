@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <kml xmlns="http://www.opengis.net/kml/2.2">
 <Document>
-  <name>Terra Incognita v12.50 — 905 Active Graded Finds + 1 Control (D)</name>
-  <description>Unverified orbital morphology registry (906 entries = 905 active graded finds + 1 calibration control).</description>
+  <name>Terra Incognita v12.51 — 960 Active Graded Finds + 1 Control (D)</name>
+  <description>Unverified orbital morphology registry (961 entries = 960 active graded finds + 1 calibration control).</description>
   <Placemark>
     <name>TI-B14A-001 [A+] Burqu NW Qa'a Shoreline Multi-Cellular Basalt Jellyfish &amp; Enclosure Complex</name>
     <description>Category: Stone Enclosures &amp; Rings
@@ -11780,6 +11780,721 @@ Unverified orbital morphology pending human/field review. Dispersed field of rou
 
 Notes: Natural erosional outliers/evaporite domes with crisp halo contrast and no visible modern tracks, buildings, or imagery seams.</description>
     <Point><coordinates>-67.55081,-24.71066,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>TI-B111A-001 [B+] Scalloped Evaporite–Karst Margin &amp; Pitted Rim Complex</name>
+    <description>Category: Geological / Structural
+Region: S Turkey (Karaman–Konya Basalt &amp; Karst Margin)
+CV Score: 204.99
+Scale: ~750–900 m basin margin (rim hollows ~12–45 m) · z=17 · Karaman–Konya margin
+Status: UNVERIFIED — Orbital Morphology
+
+Unverified orbital morphology pending human/field review. Broad recessed evaporite–karst basin bounded by bright scalloped calcareous rims and dense clusters of rounded dark dissolution or vegetation-filled hollows across the surrounding bench.
+
+Notes: Likely natural evaporite-crust deflation and karstic/salt-flat dissolution margin. Very clean 1 km² frame with no visible modern roads, farm plots, buildings, or imagery seams.</description>
+    <Point><coordinates>33.75824,37.49883,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>TI-B111A-002 [B] Dendritic Calcareous Terrace Scarp &amp; Layered Margin</name>
+    <description>Category: Geological / Structural
+Region: S Turkey (Karaman–Konya Basalt &amp; Karst Margin)
+CV Score: 173.73
+Scale: ~800–950 m scarp &amp; floor complex · z=17 · Karaman–Konya margin
+Status: UNVERIFIED — Orbital Morphology
+
+Unverified orbital morphology pending human/field review. Clean bright scalloped evaporite–calcareous terrace scarp with dendritic seepage/rill aprons descending into a darker flat basin floor and curved layered bedrock or shoreline bands in the SE quadrant.
+
+Notes: Natural geomorphological contact between pale evaporite/carbonate crust and darker basin sediments. No modern structures, cultivated fields, or paved roads visible; minimal faint steppe trace.</description>
+    <Point><coordinates>33.80219,37.55329,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>TI-B111A-003 [B] Isolated Scalloped Evaporite Pan with Concentric Rings</name>
+    <description>Category: Geological / Structural
+Region: S Turkey (Karaman–Konya Basalt &amp; Karst Margin)
+CV Score: 128.62
+Scale: ~620–680 m pan (SW inner bar ~100–160 m) · z=17 · Karaman–Konya margin
+Status: UNVERIFIED — Orbital Morphology
+
+Unverified orbital morphology pending human/field review. Isolated irregular-lobed dry evaporite/playa pan displaying concentric pale shoreline/crust rings, dendritic seepage lobes along the northern rim, and a bright elliptical inner bar in the SW lobe.
+
+Notes: Natural seasonal playa/salina pan morphology with high rim-to-floor tonal contrast. Only faint dirt tracks clip the outer corners (edge of a linear track/pivot rim in far NW corner); pan interior is undisturbed.</description>
+    <Point><coordinates>33.74176,37.57288,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>TI-B111A-004 [B-] Clustered Steppe Dissolution Hollows &amp; Mottled Pits</name>
+    <description>Category: Geological / Structural
+Region: S Turkey (Karaman–Konya Basalt &amp; Karst Margin)
+CV Score: 207.18
+Scale: ~650–800 m field (individual hollows ~20–95 m) · z=17 · Karaman–Konya margin
+Status: UNVERIFIED — Orbital Morphology
+
+Unverified orbital morphology pending human/field review. Dispersed cluster of rounded dark hollows and shallow depressions (several with faint paler halos) distributed across flat pale calcareous–evaporite steppe.
+
+Notes: Likely natural shallow soil/salt-crust dissolution hollows or damp shrub-filled depressions rather than anthropogenic enclosures. One straight drainage ditch/track crosses only the far SE corner.</description>
+    <Point><coordinates>33.60718,37.57941,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>TI-B111B-001 [A-] Al-Jawf West Margin Twin Breached Concentric Dome Structures</name>
+    <description>Category: Geological / Structural
+Region: N Yemen–S Saudi (Al-Jawf–Rub' al-Khali West Margin)
+CV Score: 96.63
+Scale: ~520 m &amp; ~340 m domes (~1.17 km mosaic)
+Status: UNVERIFIED — Orbital Morphology
+
+Unverified orbital morphology pending human/field review. Twin prominent concentric breached-dome geological structures with layered dipping cuesta rims along the western Al-Jawf–Rub' al-Khali margin.
+
+Notes: Visual audit of 1024×1024 z=17 mosaic (CAND-26, cvScore 96.63) confirms two well-defined sub-circular structural domes (~520 m NW and ~340 m E) exhibiting concentric eroded bedding ridges and radial/sub-parallel ephemeral wadi drainage. No modern roads, irrigated fields, or urban structures detected. Likely natural fold/dome bedrock geology; warrants geological map correlation.</description>
+    <Point><coordinates>44.63196,16.30432,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>TI-B111B-002 [B] Al-Jawf Margin Alluvial Apron Linear Wall &amp; Terrace Complex</name>
+    <description>Category: Desert Structures &amp; Ruins
+Region: N Yemen–S Saudi (Al-Jawf–Rub' al-Khali West Margin)
+CV Score: 98.06
+Scale: ~40–180 m wall segments (~1.17 km mosaic)
+Status: UNVERIFIED — Orbital Morphology
+
+Unverified orbital morphology pending human/field review. Network of low curvilinear dark dry-stone walls and possible check-dam/terrace segments spanning an alluvial apron between rocky outcrops.
+
+Notes: Visual audit of 1024×1024 z=17 mosaic (CAND-18, cvScore 98.06) reveals thin dark curvilinear wall-like alignments crossing pale sandy aprons on the eastern half of the sector between low rocky hills, alongside two dark-capped mesas flanking the southern wadi mouth. No active green irrigation visible; could represent ancient runoff-harvesting walls, pastoral boundaries, or natural rock dikes—requires higher-resolution imagery and field verification.</description>
+    <Point><coordinates>44.90936,16.57302,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>TI-B111B-003 [B-] North Wadi Bank Multi-Lobed Dry-Stone Enclosure</name>
+    <description>Category: Stone Enclosures &amp; Rings
+Region: N Yemen–S Saudi (Al-Jawf–Rub' al-Khali West Margin)
+CV Score: 99.89
+Scale: ~65–95 m compound (~1.17 km mosaic)
+Status: UNVERIFIED — Orbital Morphology
+
+Unverified orbital morphology pending human/field review. Multi-lobed dark-walled stone enclosure tucked against the north cliff margin of a broad sandy wadi, with faint linear wall traces on the opposing slope.
+
+Notes: Visual audit of 1024×1024 z=17 mosaic (CAND-03, cvScore 99.89) shows a distinct clustered curvilinear enclosure (~65–95 m across) against the north bank cliff below steep fractured dark bedrock, with scattered acacia/scrub trees along the perimeter and faint wall lines across the southwest ridge. Caveat: could be a sub-recent or modern pastoral animal corral rather than an ancient prehistoric enclosure; flagged for multi-date/field review.</description>
+    <Point><coordinates>44.78577,16.55723,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>TI-B111C-001 [A-] Ustyurt Concentric Outlier Dome</name>
+    <description>Category: Geological / Structural
+Region: W Kazakhstan (Mangystau–Ustyurt Plateau Escarpment)
+CV Score: 104.08
+Scale: ~110 m ring diameter within ~880 m mosaic
+Status: UNVERIFIED — Orbital Morphology
+
+Unverified orbital morphology pending human/field review. Distinct concentric circular dome/ring outlier (~110 m across) perched on the upper north-west slope above sinuous, multiply terraced limestone escarpment cliffs.
+
+Notes: No modern roads or structures visible inside the mosaic; concentric zoning likely reflects differential erosion of sub-horizontal Sarmatian limestone/marl caprock, though subtle ring-like surface structure merits field check.</description>
+    <Point><coordinates>53.70117,43.85632,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>TI-B111C-002 [A-] Mangystau Horseshoe Chink Promontory</name>
+    <description>Category: Geological / Structural
+Region: W Kazakhstan (Mangystau–Ustyurt Plateau Escarpment)
+CV Score: 113.47
+Scale: ~620 m promontory span within ~880 m mosaic
+Status: UNVERIFIED — Orbital Morphology
+
+Unverified orbital morphology pending human/field review. Sharp horseshoe-shaped limestone escarpment promontory bounded by stratified cliff benches, fluted talus aprons, and a pronounced dark overhang shadow on the western flank.
+
+Notes: Natural chink escarpment morphology with high structural relief; dark shadow recess on the west scarp may indicate shallow overhang or alcove rather than a true cave passage.</description>
+    <Point><coordinates>53.57758,43.93746,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>TI-B111C-003 [B+] Ustyurt Linear Fault-Scarp Wall</name>
+    <description>Category: Geological / Structural
+Region: W Kazakhstan (Mangystau–Ustyurt Plateau Escarpment)
+CV Score: 93.81
+Scale: ~1,150 m scarp trace across mosaic diagonal
+Status: UNVERIFIED — Orbital Morphology
+
+Unverified orbital morphology pending human/field review. Razor-straight NW–SE escarpment cliff wall bisecting the plateau margin with sharp dark caprock shadow and fluted white chalk/limestone talus apron.
+
+Notes: Single faint unpaved steppe track lies southwest of the rim; strong linearity is consistent with joint- or fault-controlled retreat of plateau caprock.</description>
+    <Point><coordinates>53.67371,43.6778,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>TI-B111C-004 [B+] North Plateau Circular Karst Pit</name>
+    <description>Category: Karst Pits &amp; Caves
+Region: W Kazakhstan (Mangystau–Ustyurt Plateau Escarpment)
+CV Score: 97.03
+Scale: ~45 m primary pit diameter; ~15–25 m satellites
+Status: UNVERIFIED — Orbital Morphology
+
+Unverified orbital morphology pending human/field review. Crisp, high-contrast dark circular depression (~45 m diameter) in pale limestone plateau surface, accompanied by smaller dark pits to the northeast and southeast.
+
+Notes: Natural-vs-anthropogenic caveat: Dark circular signature on the Ustyurt carbonate plateau is most likely a natural karst collapse sinkhole/doline or vegetated swallow-hole pan, though historic cisterns, collapsed wells, or shallow quarry pits cannot be excluded from orbital imagery alone.</description>
+    <Point><coordinates>53.05573,44.57286,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>TI-B111C-005 [B+] East Escarpment Doline Pit Field</name>
+    <description>Category: Karst Pits &amp; Caves
+Region: W Kazakhstan (Mangystau–Ustyurt Plateau Escarpment)
+CV Score: 95.25
+Scale: ~10–55 m individual depressions across ~600 m cluster
+Status: UNVERIFIED — Orbital Morphology
+
+Unverified orbital morphology pending human/field review. Dense cluster of discrete dark circular and sub-circular depressions (10–55 m diameter) distributed across the eastern and central limestone plateau surface.
+
+Notes: Natural-vs-anthropogenic caveat: Clustered dark depressions on flat carbonate bedrock strongly favor natural karst dissolution/doline subsidence or shrub-filled micro-depressions, rather than human-excavated features; field verification is required to rule out historic extraction pits or collapsed subterranean cavities.</description>
+    <Point><coordinates>53.88794,43.84641,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>TI-B111C-006 [B] South Rim Fluted Chalk Buttresses</name>
+    <description>Category: Geological / Structural
+Region: W Kazakhstan (Mangystau–Ustyurt Plateau Escarpment)
+CV Score: 95.13
+Scale: ~880 m rim span; ~30 m oval rim on west bench
+Status: UNVERIFIED — Orbital Morphology
+
+Unverified orbital morphology pending human/field review. Jagged chalk/limestone escarpment rim featuring deeply shadowed vertical gully buttresses and a faint reddish oval feature perched on the western cliff edge.
+
+Notes: Unpaved steppe track crosses north of the rim. Escarpment morphology is clearly geological; the small oval discoloration near the west promontory is low-resolution and could be iron-stained outcrop or natural pan.</description>
+    <Point><coordinates>53.54187,43.94339,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>TI-B111C-007 [B] Mangystau Fault-Incised Wadi Canyon</name>
+    <description>Category: Geological / Structural
+Region: W Kazakhstan (Mangystau–Ustyurt Plateau Escarpment)
+CV Score: 105.94
+Scale: ~880 m canyon network within ~880 m mosaic
+Status: UNVERIFIED — Orbital Morphology
+
+Unverified orbital morphology pending human/field review. Dramatic bifurcated plateau escarpment incised by a notably straight NW–SE drainage channel bisecting stratified limestone promontories.
+
+Notes: Minimal faint track far to the east edge; straight central channel likely follows a bedrock fracture/joint zone.</description>
+    <Point><coordinates>52.81403,44.13491,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>TI-B111C-008 [B-] Curved Limestone Cuesta Terraces</name>
+    <description>Category: Geological / Structural
+Region: W Kazakhstan (Mangystau–Ustyurt Plateau Escarpment)
+CV Score: 94.88
+Scale: ~750 m curved ridge span within ~880 m mosaic
+Status: UNVERIFIED — Orbital Morphology
+
+Unverified orbital morphology pending human/field review. Clean parallel curved ridge escarpments and terraced sedimentary strata cut by narrow curvilinear wadi channels.
+
+Notes: No modern infrastructure visible; structural banding appears natural and driven by differential erosion of dipping sedimentary beds.</description>
+    <Point><coordinates>53.26172,44.24913,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>TI-B111C-009 [B-] SW Marl Concentric Ring Outlier</name>
+    <description>Category: Geological / Structural
+Region: W Kazakhstan (Mangystau–Ustyurt Plateau Escarpment)
+CV Score: 92.16
+Scale: ~65 m ring outlier in SW quadrant of ~880 m mosaic
+Status: UNVERIFIED — Orbital Morphology
+
+Unverified orbital morphology pending human/field review. Dissected marl/limestone slope containing an isolated concentric blue-gray ring mound (~65 m diameter) in the southwest corner and banded pale outcrops.
+
+Notes: Faint unpaved track crosses near the far west edge; concentric SW feature is likely a small eroded outlier mound or diapiric/concretionary exposure, pending field confirmation.</description>
+    <Point><coordinates>52.93213,43.86622,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>TI-B111D-001 [A-] Karabogaz Pale-Limestone Multi-Pit Karst Collapse Field</name>
+    <description>Category: Karst Pits &amp; Caves
+Region: W Turkmenistan (Balkan–Karabogaz Escarpment)
+CV Score: 65.74
+Scale: ~920 m mosaic (individual pits ~25–70 m across) · z=17 · W Turkmenistan escarpment
+Status: UNVERIFIED — Orbital Morphology
+
+Unverified orbital morphology pending human/field review. At least six distinct dark-bottomed, funnel-rimmed collapse cavities incised into a pale greenish-white gypsum-limestone escarpment bench with sharp shadow interiors.
+
+Notes: Natural-vs-anthropogenic caveat: cavities strongly resemble natural gypsum/limestone karst sinkholes or suffosion collapse dolines rather than artificial shafts, though high-contrast dark throats warrant DEM/field verification to confirm depth and rule out historic well/quarry modification. Zero modern roads, buildings, or tile seams visible.</description>
+    <Point><coordinates>54.38507,41.36238,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>TI-B111D-002 [B+] Eroded Bench Crescentic Hollow Cluster &amp; Ringed Pit</name>
+    <description>Category: Karst Pits &amp; Caves
+Region: W Turkmenistan (Balkan–Karabogaz Escarpment)
+CV Score: 85.42
+Scale: ~920 m mosaic (hollows ~15–40 m; NW ringed depression ~95 m) · z=17 · Karabogaz rim
+Status: UNVERIFIED — Orbital Morphology
+
+Unverified orbital morphology pending human/field review. Tight east-edge cluster of dozens of pale-rimmed crescentic/circular hollows alongside an isolated ringed depression containing dark interior pits at the northwest corner of a dissected plateau bench.
+
+Notes: Natural-vs-anthropogenic caveat: geometry is most consistent with natural solution dolines, wind-eroded blowout pockets, or evaporite collapse pits in calcareous marl rather than built structures; the northwest ringed feature deserves closer high-res inspection to rule out a collapsed enclosure or natural rimmed sink. No modern roads or imagery seams.</description>
+    <Point><coordinates>54.26147,40.65356,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>TI-B111D-003 [B] Concentric Limestone Caprock Dome &amp; Banded Escarpment Arch</name>
+    <description>Category: Geological / Structural
+Region: W Turkmenistan (Balkan–Karabogaz Escarpment)
+CV Score: 75.99
+Scale: ~920 m mosaic (central dome ~90 m across; arch &gt;600 m) · z=17 · Karabogaz escarpment
+Status: UNVERIFIED — Orbital Morphology
+
+Unverified orbital morphology pending human/field review. Prominent concentric ringed dome perched directly at the crest of a curved stratified escarpment ridge flanked by high-contrast pale gypsum/marl bands.
+
+Notes: Likely a natural eroded caprock dome, plunging anticline nose, or differential-erosion concretion within Cretaceous–Paleogene escarpment beds. Unusually symmetrical concentric banding makes it a clean structural marker; no modern roads, structures, or seams.</description>
+    <Point><coordinates>54.73389,41.14971,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>TI-B111D-004 [B] Northern Escarpment Pale-Rimmed Doline Pocket Field</name>
+    <description>Category: Karst Pits &amp; Caves
+Region: W Turkmenistan (Balkan–Karabogaz Escarpment)
+CV Score: 75.38
+Scale: ~920 m mosaic (doline cluster ~500 m wide; pits ~15–45 m) · z=17 · N Karabogaz plateau
+Status: UNVERIFIED — Orbital Morphology
+
+Unverified orbital morphology pending human/field review. Concentrated cluster of dark-centered, bright-haloed circular to oval depressions inset within an otherwise dark rocky plateau bench above incised escarpment gullies.
+
+Notes: Natural-vs-anthropogenic caveat: most consistent with natural karst dolines, salt-dissolution depressions, or paleosol moisture-trap pans rather than anthropogenic excavations, though sharp concentric bright rims warrant DEM/field check to distinguish collapse sinks from shallow takyr hollows. Clean optical imagery with no modern roads or seams.</description>
+    <Point><coordinates>54.90967,41.29225,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>TI-B111D-005 [B-] Isolated Escarpment-Rim Circular Pit Depression</name>
+    <description>Category: Karst Pits &amp; Caves
+Region: W Turkmenistan (Balkan–Karabogaz Escarpment)
+CV Score: 70.41
+Scale: ~920 m mosaic (circular depression ~75 m across) · z=17 · E Karabogaz margin
+Status: UNVERIFIED — Orbital Morphology
+
+Unverified orbital morphology pending human/field review. Single isolated near-circular dark-rimmed depression with a smooth tan sediment floor situated on the upper bench beside meandering white-rimmed escarpment wadis.
+
+Notes: Natural-vs-anthropogenic caveat: likely a natural solution doline, collapsed karst pan, or small deflation blowout in flat-lying plateau strata rather than a constructed ring; isolated geometry and intact rim warrant DEM/field check to rule out a degraded enclosure or cistern. No modern roads or seams.</description>
+    <Point><coordinates>54.78333,40.67647,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>TI-B111D-006 [B-] Parallel Eroded Cuesta &amp; Chevron Strata Escarpment</name>
+    <description>Category: Geological / Structural
+Region: W Turkmenistan (Balkan–Karabogaz Escarpment)
+CV Score: 87.58
+Scale: ~920 m mosaic (individual ridge bands ~25–60 m wide) · z=17 · NE Karabogaz plateau
+Status: UNVERIFIED — Orbital Morphology
+
+Unverified orbital morphology pending human/field review. High-contrast parallel and gently curving stratified escarpment ridges displaying sharp differential-erosion bevels and dark shadow slopes across the full mosaic.
+
+Notes: Classic natural geological bedding/cuesta expression in dipping sedimentary strata along the northern Karabogaz–Ustyurt margin. Retained as a structural benchmark; zero modern roads, towns, or tile seams.</description>
+    <Point><coordinates>54.78333,41.38505,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>TI-B111D-007 [B-] Escarpment Plunging Fold Nose &amp; Companion Oval Dome</name>
+    <description>Category: Geological / Structural
+Region: W Turkmenistan (Balkan–Karabogaz Escarpment)
+CV Score: 70.74
+Scale: ~920 m mosaic (SW fold nose ~220 m; SE dome ~180 m) · z=17 · E Karabogaz escarpment
+Status: UNVERIFIED — Orbital Morphology
+
+Unverified orbital morphology pending human/field review. Tight hairpin plunging fold outcrop on the lower-left flank paired with a concentric elliptical layered dome on the lower-right bench beside a diagonal fault-like ridge scarp.
+
+Notes: Natural structural geology (folded sedimentary beds and differential erosion dome) with clear geometry and tonal contrast. Uncontaminated by modern roads, farms, or imagery seams.</description>
+    <Point><coordinates>54.83551,40.95916,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>TI-B111E-001 [A-] Tassili Margin Rim-Pit Cluster</name>
+    <description>Category: Karst Pits &amp; Caves
+Region: E Algeria (Illizi–Tassili East Sandstone Margin)
+CV Score: 84.96
+Scale: ~45–75 m diameter each (cluster span ~480 m)
+Status: UNVERIFIED — Orbital Morphology
+
+Unverified orbital morphology pending human/field review. Four crisp circular rimmed depressions emerge along a pale alluvial sand margin beneath a dark sandstone bench, including three aligned roughly N–S in the NW quadrant and one additional rimmed pit near the top-center scarp.
+
+Notes: Explicit natural-vs-anthropogenic caveat: circular rimmed pits on a sandstone margin may represent natural karst/pseudokarst dissolution or piping collapse dolines, deflated sandstone hollows, or wind-scoured bedrock basins rather than anthropogenic shafts, wells, or cisterns; ground/field inspection and subsurface verification are required. No modern roads or infrastructure visible.</description>
+    <Point><coordinates>9.02802,26.45828,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>TI-B111E-002 [B+] Illizi Plateau Bowl Pit &amp; Outcrop Shafts</name>
+    <description>Category: Karst Pits &amp; Caves
+Region: E Algeria (Illizi–Tassili East Sandstone Margin)
+CV Score: 82.99
+Scale: ~75 m primary bowl (secondary pits ~30–55 m)
+Status: UNVERIFIED — Orbital Morphology
+
+Unverified orbital morphology pending human/field review. A sharp circular rimmed bowl depression (~75 m diameter) sits in the NW sector of a dark varnished sandstone plateau, accompanied by a dark circular pit/plug in the central-east and a smaller rimmed hollow near the southern margin.
+
+Notes: Explicit natural-vs-anthropogenic caveat: the sharp circular depression and adjacent dark pits could be natural sandstone collapse dolines, pseudokarst piping pits, or differential erosion hollows in fractured bedrock rather than human-excavated cavities or ancient quarry/well features; field verification is required.</description>
+    <Point><coordinates>8.5199,26.03704,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>TI-B111E-003 [B] Tassili NE–SW Linear Fault Dike</name>
+    <description>Category: Geological / Structural
+Region: E Algeria (Illizi–Tassili East Sandstone Margin)
+CV Score: 85.47
+Scale: &gt;1,100 m visible strike length; ~15–25 m ridge width
+Status: UNVERIFIED — Orbital Morphology
+
+Unverified orbital morphology pending human/field review. A remarkably straight NE–SW linear ridge/fault trace cuts continuously across the dark fractured sandstone plateau and adjacent talus apron for more than 1.1 km.
+
+Notes: High-contrast structural lineament consistent with a resistant silicified fault zone, igneous dike, or fracture-controlled sandstone rib. Natural geological origin strongly favored; mapped for structural context.</description>
+    <Point><coordinates>8.56659,25.87405,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>TI-B111E-004 [B] East Margin Oval Hollow Complex</name>
+    <description>Category: Geological / Structural
+Region: E Algeria (Illizi–Tassili East Sandstone Margin)
+CV Score: 82.9
+Scale: ~120–260 m basin lengths (cluster span ~900 m)
+Status: UNVERIFIED — Orbital Morphology
+
+Unverified orbital morphology pending human/field review. Multiple elliptical to oval rimmed closed depressions sit along a sand-draped sandstone margin, with the sharpest isolated dark-floored oval basin on the eastern side and a curved rimmed basin near center.
+
+Notes: Likely natural breached sandstone caprock domes, differential wind-scoured basins, or structural perched hollows. Low-relief sand dune ribbons occur near the northern edge without obscuring the primary oval basins.</description>
+    <Point><coordinates>8.75885,26.62536,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>TI-B111E-005 [B] Illizi Joint-Bounded Sandstone Outcrop</name>
+    <description>Category: Geological / Structural
+Region: E Algeria (Illizi–Tassili East Sandstone Margin)
+CV Score: 101.18
+Scale: ~550 m × 480 m outcrop span
+Status: UNVERIFIED — Orbital Morphology
+
+Unverified orbital morphology pending human/field review. A high-relief sandstone massif exhibits prominent orthogonal rectilinear jointing surrounded by sweeping curvilinear recessed benches in dark desert-varnished reg.
+
+Notes: Dramatic natural sandstone weathering and tectonic joint-block geometry representative of the Tassili East margin; retained for morphological catalog completeness.</description>
+    <Point><coordinates>9.21478,26.05925,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>TI-B111E-006 [B-] Western Margin Concentric Ring Hollow</name>
+    <description>Category: Geological / Structural
+Region: E Algeria (Illizi–Tassili East Sandstone Margin)
+CV Score: 89.65
+Scale: ~95 m ring diameter
+Status: UNVERIFIED — Orbital Morphology
+
+Unverified orbital morphology pending human/field review. A distinct concentric circular-to-oval ringed depression stands out along the pale eroded western plateau margin amidst incised dendritic wadis.
+
+Notes: Appears to be a natural weathered concentric sandstone dome/basin or eroded bedding-plane ring, though high circularity warrants low-priority archival tracking alongside known Tassili ring features.</description>
+    <Point><coordinates>9.2395,25.85181,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>TI-B111E-007 [B-] Cuesta Margin Small Annular Ring</name>
+    <description>Category: Stone Enclosures &amp; Rings
+Region: E Algeria (Illizi–Tassili East Sandstone Margin)
+CV Score: 78.64
+Scale: ~20 m outer ring diameter
+Status: UNVERIFIED — Orbital Morphology
+
+Unverified orbital morphology pending human/field review. A crisp small circular/annular ring enclosure (~20 m diameter) lies near the SW corner of the mosaic at the base of stepped dark sandstone cuesta scarps.
+
+Notes: Situated at the far SW mosaic margin; morphology is consistent with Saharan pre-Islamic dry-stone ring/keyhole tumulus enclosures, though low pixel resolution at z=17 precludes confirming wall construction without higher-res imagery or ground truthing.</description>
+    <Point><coordinates>8.20404,26.02964,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>TI-B111F-001 [B+] Air Margin Triple-Ring Terrace Cluster</name>
+    <description>Category: Stone Enclosures &amp; Rings
+Region: NW Niger (Air Mountains–Agadez Granite Margin)
+CV Score: 82.45
+Scale: ~10–20 m individual rings (~95 m cluster span)
+Status: UNVERIFIED — Orbital Morphology
+
+Unverified orbital morphology pending human/field review. Three distinct circular ring enclosures—two larger rings (~16–20 m) and one crisp smaller circular pit/well-like ring (~10 m)—clustered on a pale sandy terrace overlooking a braided, shrub-lined dry wadi in NW Niger.
+
+Notes: Located in upper-center sandy interfluve above an active ephemeral wadi channel. No modern vehicle tracks or irrigated plots visible. Prehistoric Saharan funerary/pastoral stone rings (tumuli/bazinas) vs. recent dry-stone pastoral corrals cannot be definitively separated at z=17 optical resolution without ground verification.</description>
+    <Point><coordinates>8.46085,18.17847,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>TI-B111F-002 [B+] Agadez Margin Cellular Granite Tor Complex</name>
+    <description>Category: Geological / Structural
+Region: NW Niger (Air Mountains–Agadez Granite Margin)
+CV Score: 80.4
+Scale: ~1,150 m mosaic field (individual domes 40–180 m)
+Status: UNVERIFIED — Orbital Morphology
+
+Unverified orbital morphology pending human/field review. High-contrast complex of dark desert-varnished granite tors and domes separated by orange sand sheets, displaying pronounced polygonal fracture/jointing networks and a crisp pale-centered annular hollow in the southeast lobe.
+
+Notes: Strong natural structural geology characteristic of the Air Mountains–Agadez granite batholith margin. No rectilinear walls, roads, or modern infrastructure observed. Retained as a high-contrast geomorphological anomaly (structural/weathering morphology).</description>
+    <Point><coordinates>8.95523,17.89119,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>TI-B111F-003 [B] Wadi-Margin Rectilinear Compound &amp; Rings</name>
+    <description>Category: Desert Structures &amp; Ruins
+Region: NW Niger (Air Mountains–Agadez Granite Margin)
+CV Score: 82.24
+Scale: ~35–55 m main compound (outlying rings ~12–18 m)
+Status: UNVERIFIED — Orbital Morphology
+
+Unverified orbital morphology pending human/field review. Apparent rectilinear stone-walled ruin compound with an immediately adjacent small circular ring enclosure along a sandy alluvial margin, accompanied by two smaller circular stone rings on the far western edge.
+
+Notes: Partial wall erosion and sand infill are consistent with abandoned desert stone architecture, though seasonal Tuareg pastoral structures or historic caravan enclosures remain plausible alternatives. No irrigated green plots or paved access tracks visible in the 4x4 mosaic.</description>
+    <Point><coordinates>8.21365,18.55644,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>TI-B111F-004 [B-] South-Margin Isolated Dark-Rim Ring</name>
+    <description>Category: Stone Enclosures &amp; Rings
+Region: NW Niger (Air Mountains–Agadez Granite Margin)
+CV Score: 83.76
+Scale: ~12–15 m diameter
+Status: UNVERIFIED — Orbital Morphology
+
+Unverified orbital morphology pending human/field review. Isolated, sharp-edged dark-rimmed circular ring enclosure (~12–15 m across) set on a pale sandy flat southwest of eroded dark bedrock hills and sparse shrub lines.
+
+Notes: Single ring feature without visible adjacent modern tracks or gardens. Consistent with small Saharan circular tumulus, stone-walled hearth/corral, or ring foundation; field check required to confirm anthropogenic origin and age.</description>
+    <Point><coordinates>9.28757,17.9513,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>TI-B111F-005 [B-] East-Margin Pale Plain Stone Ring</name>
+    <description>Category: Stone Enclosures &amp; Rings
+Region: NW Niger (Air Mountains–Agadez Granite Margin)
+CV Score: 90.7
+Scale: ~15–20 m diameter
+Status: UNVERIFIED — Orbital Morphology
+
+Unverified orbital morphology pending human/field review. Isolated pale circular stone ring enclosure (~15–20 m across) situated on an open sandy plain north of a meandering shrub-lined wadi and dark metamorphic escarpment.
+
+Notes: Minimal surrounding clutter; nearby linear wadi margin is natural. Ambiguous between prehistoric stone ring monument and eroded modern livestock enclosure due to small angular scale at z=17.</description>
+    <Point><coordinates>9.24088,18.17847,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>TI-B111G-001 [A] Anti-Atlas Concentric Bullseye Dome &amp; Escarpment S-Fold Complex</name>
+    <description>Category: Geological / Structural
+Region: S Morocco (Anti-Atlas–Draa Valley Escarpment)
+CV Score: 32.1
+Scale: ~1.05 km mosaic (~180 m bullseye dome)
+Status: UNVERIFIED — Orbital Morphology
+
+Unverified orbital morphology pending human/field review. Prominent nested concentric limestone ring dome at upper-left flanking sweeping S-folded sedimentary strata and a dark basal fault scarp along the Anti-Atlas–Draa Valley escarpment.
+
+Notes: B111G visual audit at z=17 (1024x1024 4x4 mosaic): zero modern roads, towns, farms, clouds, water, or tile seams. Sharp concentric bedding closure likely reflects differential erosion of a doubly plunging Paleozoic fold dome.</description>
+    <Point><coordinates>-7.88132,29.82039,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>TI-B111G-002 [A-] Draa Escarpment Breached Oval Anticline &amp; Twin Ring Domes</name>
+    <description>Category: Geological / Structural
+Region: S Morocco (Anti-Atlas–Draa Valley Escarpment)
+CV Score: 26.0
+Scale: ~1.05 km mosaic (~420 m primary dome, ~110 m satellite rings)
+Status: UNVERIFIED — Orbital Morphology
+
+Unverified orbital morphology pending human/field review. Large breached oval concentric anticline dome occupying the west-central plateau with twin smaller concentric ring domes at upper-left and incised bedrock wadis.
+
+Notes: B111G visual audit at z=17 (1024x1024 4x4 mosaic): clean natural bedrock exposure with minor ravine shadows only, zero anthropogenic structures or modern tracks.</description>
+    <Point><coordinates>-7.31003,30.17481,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>TI-B111G-003 [A-] Anti-Atlas Layered Triangular-Ovoid Bullseye Knob &amp; Ring Basin</name>
+    <description>Category: Geological / Structural
+Region: S Morocco (Anti-Atlas–Draa Valley Escarpment)
+CV Score: 21.5
+Scale: ~1.05 km mosaic (~290 m plateau knob, ~85 m oval ring)
+Status: UNVERIFIED — Orbital Morphology
+
+Unverified orbital morphology pending human/field review. Steep terraced triangular-ovoid concentric plateau outlier rising above an entrenched meandering canyon, accompanied by a sharp oval concentric ring depression at upper-right.
+
+Notes: B111G visual audit at z=17 (1024x1024 4x4 mosaic): crisp concentric lithologic banding, minor cliff shadow on NW flank only, zero modern roads, towns, or tile seams.</description>
+    <Point><coordinates>-7.733,30.07741,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>TI-B111G-004 [B+] Multi-Lobed Banded Plunging Anticline Above Wadi Bend</name>
+    <description>Category: Geological / Structural
+Region: S Morocco (Anti-Atlas–Draa Valley Escarpment)
+CV Score: 24.8
+Scale: ~1.05 km mosaic (~650 m fold complex)
+Status: UNVERIFIED — Orbital Morphology
+
+Unverified orbital morphology pending human/field review. Tightly nested multi-lobed chevron and concentric sedimentary fold closures terminating sharply along dark resistant beds above a wide pale gravel wadi.
+
+Notes: B111G visual audit at z=17 (1024x1024 4x4 mosaic): zero modern buildings, roads, or irrigated plots; strong natural tectonic-erosional signature characteristic of the Anti-Atlas escarpment.</description>
+    <Point><coordinates>-7.96921,29.85851,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>TI-B111G-005 [B+] Gooseneck Incised Canyon &amp; Stratified Spur Knob</name>
+    <description>Category: Geological / Structural
+Region: S Morocco (Anti-Atlas–Draa Valley Escarpment)
+CV Score: 23.6
+Scale: ~1.05 km mosaic (~1.0 km meander belt, ~90 m perched knob)
+Status: UNVERIFIED — Orbital Morphology
+
+Unverified orbital morphology pending human/field review. Deeply entrenched gooseneck meander canyon cutting vertically through horizontally banded dark-and-ochre plateau strata, isolating a concentric spur knob and pale perched basin.
+
+Notes: B111G visual audit at z=17 (1024x1024 4x4 mosaic): clean natural gorge walls and stratified benches, zero modern infrastructure, clouds, or tile seams.</description>
+    <Point><coordinates>-7.7742,29.92042,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>TI-B111G-006 [B+] Nested S-Folded Escarpment Strata &amp; Dark Ridge Cap</name>
+    <description>Category: Geological / Structural
+Region: S Morocco (Anti-Atlas–Draa Valley Escarpment)
+CV Score: 21.3
+Scale: ~1.05 km mosaic (~800 m folded ridge belt)
+Status: UNVERIFIED — Orbital Morphology
+
+Unverified orbital morphology pending human/field review. Dramatic sequence of tightly curved S-folded sedimentary hogback ridges carved by parallel gullies adjacent to a dark shale/igneous escarpment flank.
+
+Notes: B111G visual audit at z=17 (1024x1024 4x4 mosaic): one faint unimproved dirt track along far eastern edge well outside the primary fold complex; zero towns, farms, or tile seams.</description>
+    <Point><coordinates>-7.59018,30.06077,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>TI-B111G-007 [B] Anti-Atlas Intersecting Linear Fault &amp; Joint-Dike Network</name>
+    <description>Category: Geological / Structural
+Region: S Morocco (Anti-Atlas–Draa Valley Escarpment)
+CV Score: 32.0
+Scale: ~1.05 km mosaic (~950 m primary fissure traces)
+Status: UNVERIFIED — Orbital Morphology
+
+Unverified orbital morphology pending human/field review. Razor-sharp dark east–west linear fault fissure intersected at near-right angles by multiple straight north–south fracture/dike traces cutting dipping bedrock strata.
+
+Notes: B111G visual audit at z=17 (1024x1024 4x4 mosaic): clean natural structural lineaments rather than modern roads (irregular rock ledges, variable shadow width, crosses steep wadi scarps); zero modern structures.</description>
+    <Point><coordinates>-7.22214,29.97516,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>TI-B111G-008 [B] Ochre-and-Slate Banded Sedimentary Strata with Transverse Fault</name>
+    <description>Category: Geological / Structural
+Region: S Morocco (Anti-Atlas–Draa Valley Escarpment)
+CV Score: 24.1
+Scale: ~1.05 km mosaic (~1.0 km banded sequence)
+Status: UNVERIFIED — Orbital Morphology
+
+Unverified orbital morphology pending human/field review. Parallel high-contrast ochre and slate-green banded sedimentary strata truncated and slightly offset by a sharp winding transverse canyon/fault trace.
+
+Notes: B111G visual audit at z=17 (1024x1024 4x4 mosaic): uniform crisp lighting, zero clouds, roads, towns, or tile seams; distinctive differential erosion of alternating marine-desert beds.</description>
+    <Point><coordinates>-8.16147,29.67493,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>TI-B111G-009 [B] Concentric Oval Outliers Flanking Dark Faulted Ridge</name>
+    <description>Category: Geological / Structural
+Region: S Morocco (Anti-Atlas–Draa Valley Escarpment)
+CV Score: 22.7
+Scale: ~1.05 km mosaic (~140 m main oval ring, ~1.0 km ridge)
+Status: UNVERIFIED — Orbital Morphology
+
+Unverified orbital morphology pending human/field review. Cluster of distinct oval concentric sedimentary outliers and perched ring basins across the northwest slope flanking a steep dark faulted escarpment ridge.
+
+Notes: B111G visual audit at z=17 (1024x1024 4x4 mosaic): faint unimproved footpath along lower-left slope edge; core upper-left ring outliers remain completely undisturbed with zero settlements or farms.</description>
+    <Point><coordinates>-7.46658,30.16769,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>TI-B111G-010 [B-] Clustered Oval Bedding Closures Above Cuesta Gorge</name>
+    <description>Category: Geological / Structural
+Region: S Morocco (Anti-Atlas–Draa Valley Escarpment)
+CV Score: 20.9
+Scale: ~1.05 km mosaic (~360 m clustered closure zone)
+Status: UNVERIFIED — Orbital Morphology
+
+Unverified orbital morphology pending human/field review. Clustered oval concentric bedding closures on an elevated orange plateau directly overlooking a deeply incised dark cuesta valley.
+
+Notes: B111G visual audit at z=17 (1024x1024 4x4 mosaic): clean arid bedrock exposure, zero modern roads, towns, clouds, water, or tile seams; subtle relief compared with A/A- finds.</description>
+    <Point><coordinates>-7.63138,29.93232,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>TI-B111H-001 [B+] Qilian North Margin Y-Branch Pit Chain</name>
+    <description>Category: Karst Pits &amp; Caves
+Region: W China (Gansu–Hexi Corridor–Qilian North Margin)
+CV Score: 72.34
+Scale: ~600–750 m combined chain span (individual pits ~8–22 m diameter)
+Status: UNVERIFIED — Orbital Morphology
+
+Unverified orbital morphology pending human/field review. Two intersecting linear alignments of closely spaced circular, pale-rimmed depressions (~8–22 m across) trace a Y-shaped ridge/channel junction across barren desert foothills, extending &gt;600 m toward the southwest.
+
+Notes: Explicit natural-vs-anthropogenic caveat: Although the tightly spaced linear pit-chain geometry mimics karstic/pseudokarst fracture-controlled subsidence or sinkhole alignments, in the Gansu–Hexi Corridor margin it could equally be anthropogenic—such as historic/modern artisanal placer or vein-mining prospecting pits, trenching spoil craters, or collapsed karez/subterranean channel shafts. A narrow pale track/road crosses the far SE corner of the mosaic (~450 m away). Field verification or higher-resolution imagery is required to determine origin and age.</description>
+    <Point><coordinates>96.747644,40.652131,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>TI-B111H-002 [B-] Northern Hexi Margin Pale Elliptical Outcrop</name>
+    <description>Category: Geological / Structural
+Region: W China (Gansu–Hexi Corridor–Qilian North Margin)
+CV Score: 66.03
+Scale: ~280–340 m major axis
+Status: UNVERIFIED — Orbital Morphology
+
+Unverified orbital morphology pending human/field review. A distinct light-toned elliptical outcrop (~280–340 m across) sits framed by a smooth arcuate southern rim and contrasts sharply against dark slate-grey surrounding bedrock ridges.
+
+Notes: Interpreted as a likely natural differential-erosion structure, lithologic lens, or eroded anticline/basin core along the northern Gansu desert hills, free of modern roads or settlements. Retained at B- strictly as a clean geological/structural tonal anomaly.</description>
+    <Point><coordinates>96.558119,40.917672,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>TI-B111I-001 [B+] MacDonnell–Simpson Terraced Strike Escarpment</name>
+    <description>Category: Geological / Structural
+Region: C Australia (MacDonnell–Simpson West Range Margin)
+CV Score: 117.46
+Scale: ~1.1 km mosaic (~850 m main escarpment crest)
+Status: UNVERIFIED — Orbital Morphology
+
+Unverified orbital morphology pending human/field review. Prominent east–west tilted sedimentary strike ridge displaying sharply terraced buff-over-terracotta bedrock strata, vertical cleft gullies, and deep shadow overhangs across the MacDonnell–Simpson West Range margin.
+
+Notes: Natural-looking stratified sedimentary geology (no modern roads, fences, pads, or tile seams visible). High CV edge/pit contrast driven by cliff shadows and multi-band lithological outcrop relief.</description>
+    <Point><coordinates>134.6814,-23.71998,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>TI-B111I-002 [B+] West Range Margin Rounded Mesa-Dome</name>
+    <description>Category: Geological / Structural
+Region: C Australia (MacDonnell–Simpson West Range Margin)
+CV Score: 104.06
+Scale: ~1.1 km mosaic (~680 × 470 m dome)
+Status: UNVERIFIED — Orbital Morphology
+
+Unverified orbital morphology pending human/field review. Distinct elliptical rocky mesa-dome with a steep shadowed southwest cliff scarp, internal linear fracture joints, and a curving dry sandy drainage channel wrapping its western and northern perimeter.
+
+Notes: Consistent with differential erosion of a resistant bedrock dome/outlier in the eastern MacDonnell margin. No modern tracks, bores, structures, or imagery seam artifacts observed.</description>
+    <Point><coordinates>135.16205,-23.42293,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>TI-B111I-003 [B] Simpson West Twin-Ridge Scarp &amp; Shadow Cleft</name>
+    <description>Category: Geological / Structural
+Region: C Australia (MacDonnell–Simpson West Range Margin)
+CV Score: 114.03
+Scale: ~1.1 km mosaic (~900 m twin ridge span)
+Status: UNVERIFIED — Orbital Morphology
+
+Unverified orbital morphology pending human/field review. Sharply defined parallel double-ridge escarpment featuring steep shadowed cliff faces and a localized dark recessed alcove/overhang along the upper north-facing strike wall.
+
+Notes: Primarily natural strike-ridge bedrock morphology with pronounced solar shadowing producing the dark alcove signature; verify locally for potential rock-shelter overhang vs pure cliff shadow. Zero modern disturbance visible.</description>
+    <Point><coordinates>135.29388,-24.10163,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>TI-B111J-001 [A-] Punta Negra Margin Concentric Lobate Volcanic Dome</name>
+    <description>Category: Geological / Structural
+Region: N Chile (Atacama–Salar de Punta Negra Margin)
+CV Score: 80.75
+Scale: ~380 m diameter dome (~1.1 km mosaic)
+Status: UNVERIFIED — Orbital Morphology
+
+Unverified orbital morphology pending human/field review. Prominent sub-circular concentric/domal volcanic-structural massif with radiating lobate lava spurs and curvilinear outer collars contrasting sharply against pale ash/salar-margin terrain.
+
+Notes: ArcGIS World_Imagery z=17 mosaic visually audited clean (zero clouds, snowpack, tile seams, or modern roads/mining). Strong concentric relief and radial flow lobes in NE quadrant warrant geological/volcanological ground-truth comparison (potential ignimbrite/lava dome or eroded ring dike).</description>
+    <Point><coordinates>-68.302,-24.15427,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>TI-B111J-002 [B+] Atacama Margin Twin Pale Tuff-Cone Mounds</name>
+    <description>Category: Geological / Structural
+Region: N Chile (Atacama–Salar de Punta Negra Margin)
+CV Score: 79.35
+Scale: ~130–160 m diameter twin mounds (~1.1 km mosaic)
+Status: UNVERIFIED — Orbital Morphology
+
+Unverified orbital morphology pending human/field review. Pair of pale sub-circular mounded landforms with central summit depressions emerging from a smooth ignimbrite/sand sheet in the SW quadrant, flanked by sharply eroded linear bedrock outcrops.
+
+Notes: ArcGIS World_Imagery z=17 mosaic visually audited clean (zero clouds, snowpack, tile seams, or modern tracks). Distinct summit craters/depressions appear volcanic or hydrothermal/tuff-cone in origin rather than anthropogenic; retained as a discrete geological morphology anomaly.</description>
+    <Point><coordinates>-68.54919,-23.8783,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>TI-B111J-003 [B] Salar Margin Triangular Rimmed Basin Pocket</name>
+    <description>Category: Geological / Structural
+Region: N Chile (Atacama–Salar de Punta Negra Margin)
+CV Score: 78.95
+Scale: ~200 m triangular pocket (~1.1 km mosaic)
+Status: UNVERIFIED — Orbital Morphology
+
+Unverified orbital morphology pending human/field review. Distinct V-shaped / triangular pale-rimmed pocket perched against a smooth sandy playa basin and steep dark bedrock scarp walls in the west-central mosaic.
+
+Notes: ArcGIS World_Imagery z=17 mosaic visually audited clean (zero clouds, snowpack, tile seams, or modern infrastructure). Sharp angular boundary likely reflects fault-controlled bedrock trapping or residual differential erosion; no rectilinear human architecture detected at z=17.</description>
+    <Point><coordinates>-68.25806,-24.32207,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>TI-B111J-004 [B-] Atacama Margin Polygonal Lineament Block</name>
+    <description>Category: Geological / Structural
+Region: N Chile (Atacama–Salar de Punta Negra Margin)
+CV Score: 79.61
+Scale: ~600 m bounded plateau block (~1.1 km mosaic)
+Status: UNVERIFIED — Orbital Morphology
+
+Unverified orbital morphology pending human/field review. Sharp angular fracture-controlled polygonal ridge block bounded by intersecting linear fault/lineament scarps cutting across dissected arid badland terrain.
+
+Notes: ArcGIS World_Imagery z=17 mosaic visually audited clean (zero clouds, snowpack, tile seams, or roads). High linearity of bounding scarps creates a rhomboid/triangular planform; natural tectonic jointing is the primary hypothesis pending geological map cross-check.</description>
+    <Point><coordinates>-68.65906,-23.82304,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>TI-B111J-005 [B-] Punta Negra Margin Banded Strata &amp; Playa Lobe</name>
+    <description>Category: Geological / Structural
+Region: N Chile (Atacama–Salar de Punta Negra Margin)
+CV Score: 77.86
+Scale: ~240 m pale semicircular lobe (~1.1 km mosaic)
+Status: UNVERIFIED — Orbital Morphology
+
+Unverified orbital morphology pending human/field review. Sharply bounded semicircular bright sand-sheet/playa lobe recessed against rugged dark metamorphic ridges in the center-left, adjacent to folded banded mineral/evaporite strata on the east margin.
+
+Notes: ArcGIS World_Imagery z=17 mosaic visually audited clean (zero clouds, snowpack, tile seams, or modern tracks). Retained for its high tonal/structural contrast and clean semicircular embayment geometry alongside exposed stratigraphy.</description>
+    <Point><coordinates>-68.65356,-24.34459,0</coordinates></Point>
   </Placemark>
 </Document>
 </kml>
