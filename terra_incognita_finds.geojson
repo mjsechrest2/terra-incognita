@@ -1,5 +1,6 @@
 {
   "type": "FeatureCollection",
+  "name": "Terra Incognita v12.49 — 849 Active Graded Finds + 1 Control (D)",
   "features": [
     {
       "type": "Feature",
@@ -23315,6 +23316,1340 @@
         "summary": "Unverified orbital morphology pending human/field review. Sharp diagonal exposure of light pink-and-white dipping volcanic tuff or sedimentary strata forming a continuous series of triangular flatiron facets across dark altiplano slopes.",
         "notes": "Purely geological structural benchmark displaying crisp bedding contrast and rhythmic erosional faceting with no visible modern roads, tracks, or settlements. Separation from TI-B108J-001 is > 0.75° and from nearest baseline find TI-B18C-005 is > 0.79°.",
         "img": "img/finds/TI-B108J-002.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          41.316833,
+          32.073266
+        ]
+      },
+      "properties": {
+        "id": "TI-B109A-001",
+        "batch": "B109",
+        "grade": "B",
+        "gradeRank": 2,
+        "category": "Geological / Structural",
+        "morphology": "Concentric Layered Limestone Dome / Residual Mesa",
+        "name": "Concentric Radially-Incised Limestone Dome (SE S003)",
+        "region": "W Iraq / Anbar–Wadi al-Ubayyidh Limestone & Basalt Margin",
+        "status": "Unverified Orbital Candidate",
+        "lat": 32.073266,
+        "lng": 41.316833,
+        "zoom": 17,
+        "cvScore": 90.56,
+        "scale": "~385 m feature in ~1036 m × 1036 m mosaic",
+        "summary": "Unverified orbital morphology pending human/field review. Prominent concentric layered limestone dome/anticlinal outlier with alternating light-dark strata and radial dendritic erosion rills in the SE quadrant of a 1.0 km z=17 mosaic.",
+        "notes": "SW Anbar limestone plateau margin; SE quadrant displays a sharply stratified oval-to-circular dome (~380 px / ~385 m across) carved by radiating gullies and flanked by dendritic wadis. No modern buildings or paved roads observed; consistent with differential erosion of bedded sedimentary rock.",
+        "img": "img/finds/TI-B109A-001.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          41.421204,
+          32.844981
+        ]
+      },
+      "properties": {
+        "id": "TI-B109A-002",
+        "batch": "B109",
+        "grade": "B",
+        "gradeRank": 2,
+        "category": "Geological / Structural",
+        "morphology": "Isolated Circular Flat-Topped Butte & Terraced Residual Mesas",
+        "name": "Circular Outlier Butte & Terraced Mesas (NE S205)",
+        "region": "W Iraq / Anbar–Wadi al-Ubayyidh Limestone & Basalt Margin",
+        "status": "Unverified Orbital Candidate",
+        "lat": 32.844981,
+        "lng": 41.421204,
+        "zoom": 17,
+        "cvScore": 72.02,
+        "scale": "~125 m feature in ~1027 m × 1027 m mosaic",
+        "summary": "Unverified orbital morphology pending human/field review. Sharply isolated circular flat-topped residual limestone butte (~125 m diameter) in the NE quadrant alongside larger terraced lobate mesas across the mosaic.",
+        "notes": "NW Anbar plateau edge; NE quadrant contains a remarkably circular outlier butte with a pale caprock remnant and stepped perimeter skirt. Darker linear banding on the inter-mesa flats likely reflects shallow runoff, seasonal scrub, or faint dryland grazing/plowing scars rather than masonry structures.",
+        "img": "img/finds/TI-B109A-002.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          41.503601,
+          32.345162
+        ]
+      },
+      "properties": {
+        "id": "TI-B109A-003",
+        "batch": "B109",
+        "grade": "B-",
+        "gradeRank": 1,
+        "category": "Geological / Structural",
+        "morphology": "Concentric Terraced Elliptical Mound / Limestone Outcrop",
+        "name": "Concentric Terraced Elliptical Limestone Mound (E S082)",
+        "region": "W Iraq / Anbar–Wadi al-Ubayyidh Limestone & Basalt Margin",
+        "status": "Unverified Orbital Candidate",
+        "lat": 32.345162,
+        "lng": 41.503601,
+        "zoom": 17,
+        "cvScore": 76.24,
+        "scale": "~343 m feature in ~1033 m × 1033 m mosaic",
+        "summary": "Unverified orbital morphology pending human/field review. Distinct concentric terraced elliptical limestone outcrop/mound framed by incised wadi channels on its east and west flanks.",
+        "notes": "Central-west Anbar limestone margin; eastern half of the mosaic shows concentric outcrop benches around a pale crest. A narrow unimproved desert vehicle track crosses the SW corner well away from the dome itself; morphology is strongly consistent with natural differential bedrock erosion.",
+        "img": "img/finds/TI-B109A-003.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          41.514587,
+          32.066283
+        ]
+      },
+      "properties": {
+        "id": "TI-B109A-004",
+        "batch": "B109",
+        "grade": "B-",
+        "gradeRank": 1,
+        "category": "Karst Pits & Caves",
+        "morphology": "Isolated Dark Circular Depression / Sinkhole Candidate",
+        "name": "Isolated Circular Limestone Pit / Sinkhole Candidate (E S007)",
+        "region": "W Iraq / Anbar–Wadi al-Ubayyidh Limestone & Basalt Margin",
+        "status": "Unverified Orbital Candidate",
+        "lat": 32.066283,
+        "lng": 41.514587,
+        "zoom": 17,
+        "cvScore": 70.98,
+        "scale": "~30 m feature in ~1036 m × 1036 m mosaic",
+        "summary": "Unverified orbital morphology pending human/field review. Small, crisp, isolated dark circular pit or depression (~30 m diameter) along the fractured eastern limestone margin.",
+        "notes": "Natural-vs-anthropogenic caveat: In western Iraq carbonate terrain, small circular dark depressions can be natural karst dissolution sinkholes, collapsed dolines, or shadowed bedrock hollows, as well as anthropogenic wells, cisterns, quarries, or historical/modern excavation pits; field verification is required to determine origin. A narrow E-W desert track passes north of the rocky ridge.",
+        "img": "img/finds/TI-B109A-004.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.392456,
+          29.070574
+        ]
+      },
+      "properties": {
+        "id": "TI-B109B-001",
+        "batch": "B109",
+        "grade": "A-",
+        "gradeRank": 4,
+        "category": "Stone Enclosures & Rings",
+        "morphology": "Twin circular dry-stone enclosures with linear guiding walls",
+        "name": "Midian Wadi Twin Ring & Guiding Wall Complex",
+        "region": "NW Saudi Arabia / Tabuk–Al-Bad'–Midian Escarpment",
+        "status": "Unverified Orbital Candidate",
+        "lat": 29.070574,
+        "lng": 35.392456,
+        "zoom": 17,
+        "cvScore": 84.39,
+        "scale": "~15-25 m rings; ~180 m wall span (1.07 km mosaic)",
+        "summary": "Unverified orbital morphology pending human/field review. Two distinct dark-walled oval-to-circular dry-stone enclosures with pale silt interiors sit on a low rocky saddle in the SW quadrant, accompanied by straight diverging linear stone walls terminating in small cairn-like rings.",
+        "notes": "Located in the SW quadrant of the 4x4 z=17 mosaic along the margins of a braided wadi confluence. Zero paved roads, buildings, or pivot farms visible. Geometry closely resembles prehistoric pastoral/funerary stone rings and short funnel/guiding walls reported elsewhere in NW Arabia, pending field verification.",
+        "img": "img/finds/TI-B109B-001.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.612183,
+          28.483177
+        ]
+      },
+      "properties": {
+        "id": "TI-B109B-002",
+        "batch": "B109",
+        "grade": "B+",
+        "gradeRank": 3,
+        "category": "Geological / Structural",
+        "morphology": "Parallel alternating red-green-buff sedimentary cuesta strata",
+        "name": "Tabuk Layered Escarpment Strata Banding",
+        "region": "NW Saudi Arabia / Tabuk–Al-Bad'–Midian Escarpment",
+        "status": "Unverified Orbital Candidate",
+        "lat": 28.483177,
+        "lng": 35.612183,
+        "zoom": 17,
+        "cvScore": 75.36,
+        "scale": "~1.07 km x 1.07 km exposure",
+        "summary": "Unverified orbital morphology pending human/field review. Clean parallel E-W banded sedimentary cuesta ledges exhibiting sharp alternating terracotta-red, olive-green, and pale buff lithologic horizons across the entire mosaic.",
+        "notes": "Pristine geological exposure with zero modern infrastructure, roads, or vehicle tracks detected. Strong tonal contrast across resistant caprock scarps and softer marl/shale slopes.",
+        "img": "img/finds/TI-B109B-002.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.963745,
+          29.329509
+        ]
+      },
+      "properties": {
+        "id": "TI-B109B-003",
+        "batch": "B109",
+        "grade": "B",
+        "gradeRank": 2,
+        "category": "Geological / Structural",
+        "morphology": "Concentric eroded sedimentary domes and folded mesa caps",
+        "name": "Al-Bad' Concentric Layered Mesa Cluster",
+        "region": "NW Saudi Arabia / Tabuk–Al-Bad'–Midian Escarpment",
+        "status": "Unverified Orbital Candidate",
+        "lat": 29.329509,
+        "lng": 35.963745,
+        "zoom": 17,
+        "cvScore": 77.94,
+        "scale": "~120-350 m mesa lobes (1.07 km mosaic)",
+        "summary": "Unverified orbital morphology pending human/field review. Multiple sinuous-to-concentric layered sedimentary mesa remnants rise from a pale alluvial basin, displaying nested dark-and-buff contour banding.",
+        "notes": "Core mesa structures (north and central 80% of frame) are undisturbed natural geology. Note: a few tiny white speck-like features resembling a minor seasonal desert camp or vehicles appear in the far southern alluvial plain near the bottom margin; excluded from any anthropogenic claim.",
+        "img": "img/finds/TI-B109B-003.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.612183,
+          29.262441
+        ]
+      },
+      "properties": {
+        "id": "TI-B109B-004",
+        "batch": "B109",
+        "grade": "B",
+        "gradeRank": 2,
+        "category": "Geological / Structural",
+        "morphology": "Arcuate horseshoe amphitheater ridge enclosing eroded basin",
+        "name": "Midian Arcuate Rim & Central Basin",
+        "region": "NW Saudi Arabia / Tabuk–Al-Bad'–Midian Escarpment",
+        "status": "Unverified Orbital Candidate",
+        "lat": 29.262441,
+        "lng": 35.612183,
+        "zoom": 17,
+        "cvScore": 85.0,
+        "scale": "~600-800 m curved ridge arc (1.07 km mosaic)",
+        "summary": "Unverified orbital morphology pending human/field review. Prominent curved horseshoe-shaped dark escarpment rim wraps around a lighter interior of dissected sub-parallel ridges and shallow hollows.",
+        "notes": "Pristine high-relief terrain with zero modern roads, structures, or agricultural plots. High shadow contrast accentuates the arcuate rim morphology.",
+        "img": "img/finds/TI-B109B-004.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.172729,
+          29.262441
+        ]
+      },
+      "properties": {
+        "id": "TI-B109B-005",
+        "batch": "B109",
+        "grade": "B-",
+        "gradeRank": 1,
+        "category": "Geological / Structural",
+        "morphology": "Intersecting dark linear dike and fracture swarm",
+        "name": "NW Midian Intersecting Dike Network",
+        "region": "NW Saudi Arabia / Tabuk–Al-Bad'–Midian Escarpment",
+        "status": "Unverified Orbital Candidate",
+        "lat": 29.262441,
+        "lng": 35.172729,
+        "zoom": 17,
+        "cvScore": 86.67,
+        "scale": "~1.07 km x 1.07 km exposure",
+        "summary": "Unverified orbital morphology pending human/field review. Pale granitic-to-sandstone basement ridges incised by a dense network of sub-parallel N-S and NE-SW dark mafic dikes and linear fracture lineaments.",
+        "notes": "Pristine geological exposure with no visible modern infrastructure or camps. Represents natural basement dike intrusion and differential erosion.",
+        "img": "img/finds/TI-B109B-005.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          52.566833,
+          34.418239
+        ]
+      },
+      "properties": {
+        "id": "TI-B109C-001",
+        "batch": "B109",
+        "grade": "A-",
+        "gradeRank": 4,
+        "category": "Geological / Structural",
+        "morphology": "Turquoise-Rimmed Evaporite Basin & Stratified Red-Brown Mesa",
+        "name": "Kashan Escarpment Cyan Evaporite Dome & Mesa",
+        "region": "C Iran / Dasht-e Kavir West–Kashan Salt Dome & Escarpment",
+        "status": "Unverified Orbital Candidate",
+        "lat": 34.418239,
+        "lng": 52.566833,
+        "zoom": 17,
+        "cvScore": 120.25,
+        "scale": "~280 m dome / ~850 m mesa (1.0 km mosaic)",
+        "summary": "Unverified orbital morphology pending human/field review. Distinct oval turquoise-to-cyan evaporite depression (~280 m) flanked by dark scalloped rim beds adjacent to a sharp NW-SE reddish-brown capped mesa (~850 m) with pale striped northern strata.",
+        "notes": "Dasht-e Kavir West / Kashan escarpment margin; natural evaporite/salt-exudation dome and dipping stratified plateau. Zero modern roads, tracks, or settlements visible at z=17.",
+        "img": "img/finds/TI-B109C-001.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          52.292175,
+          34.511083
+        ]
+      },
+      "properties": {
+        "id": "TI-B109C-002",
+        "batch": "B109",
+        "grade": "A-",
+        "gradeRank": 4,
+        "category": "Geological / Structural",
+        "morphology": "Concentric Radial Breached Dome / Salt Diapir",
+        "name": "West Kavir Radial Breached Salt Dome",
+        "region": "C Iran / Dasht-e Kavir West–Kashan Salt Dome & Escarpment",
+        "status": "Unverified Orbital Candidate",
+        "lat": 34.511083,
+        "lng": 52.292175,
+        "zoom": 17,
+        "cvScore": 115.55,
+        "scale": "~480 m diameter dome (1.0 km mosaic)",
+        "summary": "Unverified orbital morphology pending human/field review. Textbook concentric radial breached dome (~480 m diameter) in the SW quadrant exhibiting crisp annular dipping rock ribs and deeply incised radial gullies bordering dark pediment terrain.",
+        "notes": "Likely small evaporite/salt dome or plunging anticline nose on the western Dasht-e Kavir margin. Natural geological structure with zero modern infrastructure or sensor artifacts.",
+        "img": "img/finds/TI-B109C-002.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          52.797546,
+          34.236783
+        ]
+      },
+      "properties": {
+        "id": "TI-B109C-003",
+        "batch": "B109",
+        "grade": "B+",
+        "gradeRank": 3,
+        "category": "Geological / Structural",
+        "morphology": "Scalloped White Evaporite Salt-Pan Rim & Feeder Channels",
+        "name": "Dasht-e Kavir Scalloped Salt-Crust Basin",
+        "region": "C Iran / Dasht-e Kavir West–Kashan Salt Dome & Escarpment",
+        "status": "Unverified Orbital Candidate",
+        "lat": 34.236783,
+        "lng": 52.797546,
+        "zoom": 17,
+        "cvScore": 122.53,
+        "scale": "~550-700 m basin margin (1.0 km mosaic)",
+        "summary": "Unverified orbital morphology pending human/field review. High-contrast scalloped bright-white evaporite crust framing a pale central playa basin bounded by dark moist mudflat margins and sinuous incised feeder channels.",
+        "notes": "Characteristic western Dasht-e Kavir salt-pan/evaporite geomorphology. Completely free of roads, farms, or urban features at z=17.",
+        "img": "img/finds/TI-B109C-003.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          53.305664,
+          33.874976
+        ]
+      },
+      "properties": {
+        "id": "TI-B109C-004",
+        "batch": "B109",
+        "grade": "B",
+        "gradeRank": 2,
+        "category": "Geological / Structural",
+        "morphology": "Nested Curvilinear Hogback / Cuesta Ridges",
+        "name": "East Margin Curvilinear Folded Cuestas",
+        "region": "C Iran / Dasht-e Kavir West–Kashan Salt Dome & Escarpment",
+        "status": "Unverified Orbital Candidate",
+        "lat": 33.874976,
+        "lng": 53.305664,
+        "zoom": 17,
+        "cvScore": 122.13,
+        "scale": "~1.0 km ridge belt (1.0 km mosaic)",
+        "summary": "Unverified orbital morphology pending human/field review. Dramatic nested curvilinear sedimentary hogback and cuesta ridges with dense symmetric dendritic rill networks sweeping diagonally across the full 1 km sector.",
+        "notes": "Folded sedimentary escarpment relief typical of the Dasht-e Kavir periphery. Pure natural structural geomorphology with no visible modern disturbance.",
+        "img": "img/finds/TI-B109C-004.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          52.753601,
+          33.783713
+        ]
+      },
+      "properties": {
+        "id": "TI-B109C-005",
+        "batch": "B109",
+        "grade": "B",
+        "gradeRank": 2,
+        "category": "Geological / Structural",
+        "morphology": "Parallel Pale Evaporite-Sand Wash Ribbons on Dark Pediment",
+        "name": "Central Kavir Banded Alluvial-Aeolian Rib Field",
+        "region": "C Iran / Dasht-e Kavir West–Kashan Salt Dome & Escarpment",
+        "status": "Unverified Orbital Candidate",
+        "lat": 33.783713,
+        "lng": 52.753601,
+        "zoom": 17,
+        "cvScore": 123.01,
+        "scale": "~1.0 km parallel banding (1.0 km mosaic)",
+        "summary": "Unverified orbital morphology pending human/field review. Striking NE-SW parallel braided pale sandy/evaporite ribbons cutting sharply across a dark desert-varnish gravel pediment with faint crescentic bedforms in the SE corner.",
+        "notes": "Natural fluvial-aeolian banding/pediment stripping with high orbital contrast. Zero modern roads, vehicle tracks, or structures visible.",
+        "img": "img/finds/TI-B109C-005.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          53.168335,
+          34.054935
+        ]
+      },
+      "properties": {
+        "id": "TI-B109C-006",
+        "batch": "B109",
+        "grade": "B-",
+        "gradeRank": 1,
+        "category": "Geological / Structural",
+        "morphology": "Braided Evaporite Channels & Isolated Salt Flats",
+        "name": "Kavir Braided Carbonate-Salt Channel Complex",
+        "region": "C Iran / Dasht-e Kavir West–Kashan Salt Dome & Escarpment",
+        "status": "Unverified Orbital Candidate",
+        "lat": 34.054935,
+        "lng": 53.168335,
+        "zoom": 17,
+        "cvScore": 122.15,
+        "scale": "~1.0 km channel network (1.0 km mosaic)",
+        "summary": "Unverified orbital morphology pending human/field review. High-contrast anastomosing pale evaporite/carbonate channels and isolated bright salt flats cutting through dark shale/mudstone and desert-varnish flats.",
+        "notes": "Natural evaporite drainage network along the Dasht-e Kavir West salt-flat transition zone. No anthropogenic structures detected.",
+        "img": "img/finds/TI-B109C-006.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          52.382812,
+          33.783713
+        ]
+      },
+      "properties": {
+        "id": "TI-B109C-007",
+        "batch": "B109",
+        "grade": "B-",
+        "gradeRank": 1,
+        "category": "Geological / Structural",
+        "morphology": "Red-Oxide & Teal Altered Outcrops Dissected by Parallel Wadis",
+        "name": "Kashan Margin Red-Bed & Teal Outcrop Belt",
+        "region": "C Iran / Dasht-e Kavir West–Kashan Salt Dome & Escarpment",
+        "status": "Unverified Orbital Candidate",
+        "lat": 33.783713,
+        "lng": 52.382812,
+        "zoom": 17,
+        "cvScore": 121.76,
+        "scale": "~200-450 m outcrops (1.0 km mosaic)",
+        "summary": "Unverified orbital morphology pending human/field review. Vibrant rust-red and blue-green/teal eroded lithologic outcrops rising through parallel N-S pale braided alluvial washes across the 1 km mosaic.",
+        "notes": "Distinctive natural red-bed, volcanic, or diapiric color anomaly (possibly copper/iron/evaporite alteration). Zero modern mining tracks or settlements visible at z=17.",
+        "img": "img/finds/TI-B109C-007.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          58.601074,
+          30.057208
+        ]
+      },
+      "properties": {
+        "id": "TI-B109D-001",
+        "batch": "B109",
+        "grade": "A-",
+        "gradeRank": 4,
+        "category": "Geological / Structural",
+        "morphology": "Isolated fluted spindle kaluts (yardangs) with prow shadows",
+        "name": "Dasht-e Lut Fluted Twin-Spindle Kaluts",
+        "region": "SE Iran / Dasht-e Lut–Kerman Kaluts & Basalt Margin",
+        "status": "Unverified Orbital Candidate",
+        "lat": 30.057208,
+        "lng": 58.601074,
+        "zoom": 17,
+        "cvScore": 71.99,
+        "scale": "~380–520 m long × ~120–150 m wide",
+        "summary": "Unverified orbital morphology pending human/field review. Two sharply sculpted, isolated canoe-shaped kalut (yardang) cores exhibit dense transverse rib-gullying and pronounced NW windward prow shadows across smooth dark silt deflation corridors.",
+        "notes": "Selected from top-30 visual audit (rank #3). Clean natural aeolian erosion; zero modern roads, tracks, farms, or settlements visible. Represents high-relief isolated yardang cores distinct from continuous ridges.",
+        "img": "img/finds/TI-B109D-001.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          58.557129,
+          30.339695
+        ]
+      },
+      "properties": {
+        "id": "TI-B109D-002",
+        "batch": "B109",
+        "grade": "A-",
+        "gradeRank": 4,
+        "category": "Geological / Structural",
+        "morphology": "Giant isolated ovoid-spindle yardang outlier with scour tail",
+        "name": "Central Lut Solitary Spindle Kalut Outlier",
+        "region": "SE Iran / Dasht-e Lut–Kerman Kaluts & Basalt Margin",
+        "status": "Unverified Orbital Candidate",
+        "lat": 30.339695,
+        "lng": 58.557129,
+        "zoom": 17,
+        "cvScore": 48.48,
+        "scale": "~580 m long × ~190 m wide",
+        "summary": "Unverified orbital morphology pending human/field review. Solitary large spindle-shaped kalut mesa rises from a flat dark-silt deflation plain with bilateral transverse rill fluting and an elongated SE leeward wind-scour apron.",
+        "notes": "Selected from top-30 visual audit (rank #30). Highest isolation contrast of all audited mosaics; zero modern infrastructure or sensor artifacts.",
+        "img": "img/finds/TI-B109D-002.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          58.650513,
+          30.061963
+        ]
+      },
+      "properties": {
+        "id": "TI-B109D-003",
+        "batch": "B109",
+        "grade": "B+",
+        "gradeRank": 3,
+        "category": "Geological / Structural",
+        "morphology": "Rimmed nested boat-hull kaluts with incised interior basins",
+        "name": "Lut Margin Rimmed-Basin Kalut Complex",
+        "region": "SE Iran / Dasht-e Lut–Kerman Kaluts & Basalt Margin",
+        "status": "Unverified Orbital Candidate",
+        "lat": 30.061963,
+        "lng": 58.650513,
+        "zoom": 17,
+        "cvScore": 71.87,
+        "scale": "~300–450 m long × ~110–140 m wide",
+        "summary": "Unverified orbital morphology pending human/field review. Cluster of aligned tear-drop and boat-hull kalut mesas displaying raised perimeter rims and deeply fluted concave interiors separated by rippled sand-silt corridors.",
+        "notes": "Selected from top-30 visual audit (rank #4). Visually unusual rimmed-interior yardang form; verified natural aeolian origin with no anthropogenic enclosure walls or tracks.",
+        "img": "img/finds/TI-B109D-003.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          58.653259,
+          30.168876
+        ]
+      },
+      "properties": {
+        "id": "TI-B109D-004",
+        "batch": "B109",
+        "grade": "B+",
+        "gradeRank": 3,
+        "category": "Geological / Structural",
+        "morphology": "Fluted kalut ridges interlocked with transverse sand waves",
+        "name": "Lut Corridor Kalut–Dune Interference Lattice",
+        "region": "SE Iran / Dasht-e Lut–Kerman Kaluts & Basalt Margin",
+        "status": "Unverified Orbital Candidate",
+        "lat": 30.168876,
+        "lng": 58.653259,
+        "zoom": 17,
+        "cvScore": 48.64,
+        "scale": "~1.05 km field (ridge spacing ~140–220 m)",
+        "summary": "Unverified orbital morphology pending human/field review. Parallel deeply fluted kalut ridges frame wide olive-slate deflation troughs filled with crisp, pale-crested transverse and barchanoid sand-wave lattices.",
+        "notes": "Selected from top-30 visual audit (rank #29). Textbook two-regime aeolian interference morphology; clean imagery with zero modern footprints.",
+        "img": "img/finds/TI-B109D-004.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          58.230286,
+          30.052454
+        ]
+      },
+      "properties": {
+        "id": "TI-B109D-005",
+        "batch": "B109",
+        "grade": "B",
+        "gradeRank": 2,
+        "category": "Geological / Structural",
+        "morphology": "Rounded ovoid dome-kalut swarm in dark silt plain",
+        "name": "SW Lut Ovoid Dome-Kalut Swarm",
+        "region": "SE Iran / Dasht-e Lut–Kerman Kaluts & Basalt Margin",
+        "status": "Unverified Orbital Candidate",
+        "lat": 30.052454,
+        "lng": 58.230286,
+        "zoom": 17,
+        "cvScore": 53.22,
+        "scale": "~140–260 m diameter ovoid mesas",
+        "summary": "Unverified orbital morphology pending human/field review. Swarm of unusually rounded, egg-shaped dome kaluts with fine parallel flank striations standing isolated within dark wind-scoured silt flats.",
+        "notes": "Selected from top-30 visual audit (rank #24). Distinct low-aspect-ratio ovoid planform compared to elongated central-Lut spindle yardangs; zero human disturbance.",
+        "img": "img/finds/TI-B109D-005.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          59.290466,
+          30.727671
+        ]
+      },
+      "properties": {
+        "id": "TI-B109D-006",
+        "batch": "B109",
+        "grade": "B",
+        "gradeRank": 2,
+        "category": "Geological / Structural",
+        "morphology": "Complex star and intersecting transverse dune crest lattice",
+        "name": "Eastern Lut Compound Star-Dune Lattice",
+        "region": "SE Iran / Dasht-e Lut–Kerman Kaluts & Basalt Margin",
+        "status": "Unverified Orbital Candidate",
+        "lat": 30.727671,
+        "lng": 59.290466,
+        "zoom": 17,
+        "cvScore": 92.28,
+        "scale": "~1.05 km field (crest spacing ~80–180 m)",
+        "summary": "Unverified orbital morphology pending human/field review. High-relief compound dune network along the eastern Lut sand-sea margin displaying sharply intersecting pyramidal and sinuous crests with strong slip-face shadows.",
+        "notes": "Selected from top-30 visual audit (rank #1, cvScore 92.28). Natural aeolian dune morphology; zero roads, tracks, or artifacts.",
+        "img": "img/finds/TI-B109D-006.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          58.452759,
+          30.946991
+        ]
+      },
+      "properties": {
+        "id": "TI-B109D-007",
+        "batch": "B109",
+        "grade": "B-",
+        "gradeRank": 1,
+        "category": "Geological / Structural",
+        "morphology": "Fractured piedmont/basalt-margin dendritic badland dissection",
+        "name": "Northern Lut Margin Dissected Badland Fan",
+        "region": "SE Iran / Dasht-e Lut–Kerman Kaluts & Basalt Margin",
+        "status": "Unverified Orbital Candidate",
+        "lat": 30.946991,
+        "lng": 58.452759,
+        "zoom": 17,
+        "cvScore": 74.53,
+        "scale": "~1.05 km dissected outcrop field",
+        "summary": "Unverified orbital morphology pending human/field review. Densely fractured dark-varnished piedmont and fan terrain exhibiting intense radial-to-dendritic gully dissection adjacent to pale alluvial wash channels.",
+        "notes": "Selected from top-30 visual audit (rank #2). Natural geological/fluvial-erosional morphology on the northern Lut margin; no modern infrastructure or settlements.",
+        "img": "img/finds/TI-B109D-007.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.57959,
+          24.48715
+        ]
+      },
+      "properties": {
+        "id": "TI-B109E-001",
+        "batch": "B109",
+        "grade": "A-",
+        "gradeRank": 4,
+        "category": "Geological / Structural",
+        "morphology": "Linear Fault-Controlled Wadi Trench",
+        "name": "Messak Settafet Linear Fault-Line Wadi Trench",
+        "region": "W Libya / Messak Settafet–Acacus Sandstone Escarpment",
+        "status": "Unverified Orbital Candidate",
+        "lat": 24.48715,
+        "lng": 11.57959,
+        "zoom": 17,
+        "cvScore": 114.97,
+        "scale": "~1.4 km × 55 m visible linear corridor",
+        "summary": "Unverified orbital morphology pending human/field review. Razor-straight SW–NE sand-filled fracture trench cutting across dark varnished hamada pavement, integrating naturally with dendritic wadis at both ends.",
+        "notes": "ArcGIS World_Imagery z=17 4x4 mosaic (sector S230). Acacia-like shrubs line the trench margins with no graded shoulders, embankments, or asphalt roadbed visible. Likely tectonic fault or dike-controlled erosion corridor; field/DEM verification recommended to rule out historic caravan grading or subsurface utility corridor.",
+        "img": "img/finds/TI-B109E-001.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.651,
+          24.63953
+        ]
+      },
+      "properties": {
+        "id": "TI-B109E-002",
+        "batch": "B109",
+        "grade": "B+",
+        "gradeRank": 3,
+        "category": "Karst Pits & Caves",
+        "morphology": "Calcrete / Solution Pan Pit Cluster",
+        "name": "East Messak Plateau Bright Pan Depression Cluster",
+        "region": "W Libya / Messak Settafet–Acacus Sandstone Escarpment",
+        "status": "Unverified Orbital Candidate",
+        "lat": 24.63953,
+        "lng": 11.651,
+        "zoom": 17,
+        "cvScore": 115.38,
+        "scale": "~300 m × 900 m cluster; individual pans ~20–75 m",
+        "summary": "Unverified orbital morphology pending human/field review. Cluster of high-albedo circular-to-lobate pan depressions embedded in dark desert-varnished sandstone hamada along the eastern mosaic margin.",
+        "notes": "ArcGIS World_Imagery z=17 4x4 mosaic (sector S195). Natural-vs-anthropogenic caveat: these bright pale spots are most consistent with natural calcrete/evaporite solution pans, deflated silt depressions, or shallow karst-like pockets fed by delicate dendritic rills; however, without elevation data or sub-meter imagery, shallow pit clearings or historic/modern exploration disturbances cannot be definitively excluded.",
+        "img": "img/finds/TI-B109E-002.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.67871,
+          25.16517
+        ]
+      },
+      "properties": {
+        "id": "TI-B109E-003",
+        "batch": "B109",
+        "grade": "B+",
+        "gradeRank": 3,
+        "category": "Geological / Structural",
+        "morphology": "Concentric Sandstone Bedding Dome & Ring",
+        "name": "North Acacus Margin Concentric Strata Dome Cluster",
+        "region": "W Libya / Messak Settafet–Acacus Sandstone Escarpment",
+        "status": "Unverified Orbital Candidate",
+        "lat": 25.16517,
+        "lng": 10.67871,
+        "zoom": 17,
+        "cvScore": 130.24,
+        "scale": "~120–380 m concentric bedding structures",
+        "summary": "Unverified orbital morphology pending human/field review. Multiple crisp concentric erosional bedding rings exposed across dissected dark sandstone plateau, including an elongated upper-left fold and a lower-right circular outcrop.",
+        "notes": "ArcGIS World_Imagery z=17 4x4 mosaic (sector S055). Clear natural sedimentary/structural geology with layered cuesta dips and no visible modern roads, tracks, or settlement features. Retained as a clean geological reference structure for the north Acacus margin.",
+        "img": "img/finds/TI-B109E-003.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.57959,
+          25.09057
+        ]
+      },
+      "properties": {
+        "id": "TI-B109E-004",
+        "batch": "B109",
+        "grade": "B",
+        "gradeRank": 2,
+        "category": "Stone Enclosures & Rings",
+        "morphology": "Hamada Circular Clearing & Cairn Scatter",
+        "name": "Northeast Messak Rim Pale Ring & Cairn Bench",
+        "region": "W Libya / Messak Settafet–Acacus Sandstone Escarpment",
+        "status": "Unverified Orbital Candidate",
+        "lat": 25.09057,
+        "lng": 11.57959,
+        "zoom": 17,
+        "cvScore": 102.21,
+        "scale": "~500 m × 350 m scatter; individual features ~5–15 m",
+        "summary": "Unverified orbital morphology pending human/field review. Terraced dark hamada bench hosting dozens of crisp pale circular-to-ovoid spots (5–15 m) below an arcuate sandstone escarpment rim.",
+        "notes": "ArcGIS World_Imagery z=17 4x4 mosaic (sector S086). Pale circular features resemble Saharan pastoralist cleared stone rings, tumuli/bazina cairns, or shallow pebble pockets, though at z=17 they span only ~3–8 pixels. Caveat: modern sandy vehicle tracks cross the southern margin and eastern wadi floor outside the core bench; sub-meter imagery or ground review required to distinguish anthropogenic monuments from natural deflation pockets.",
+        "img": "img/finds/TI-B109E-004.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.71356,
+          18.13019
+        ]
+      },
+      "properties": {
+        "id": "TI-B109F-001",
+        "batch": "B109",
+        "grade": "B+",
+        "gradeRank": 3,
+        "category": "Stone Enclosures & Rings",
+        "morphology": "Clustered Circular Stone Ring Enclosures",
+        "name": "Red Sea Hills Wadi-Margin Clustered Stone Ring Enclosures (S180)",
+        "region": "E Sudan–NW Eritrea / Red Sea Hills–Tokar Foothills",
+        "status": "Unverified Orbital Candidate",
+        "lat": 18.13019,
+        "lng": 36.71356,
+        "zoom": 17,
+        "cvScore": 41.8,
+        "scale": "~8–20 m individual rings across two clusters spanning ~1.16 km mosaic (1.14 m/px)",
+        "summary": "Unverified orbital morphology pending human/field review. Two distinct clusters of circular stone ring enclosures (~8–20 m diameter) situated on sandy alluvial terraces and wadi margins amid dark metamorphic hills.",
+        "notes": "Full-res z=17 audit (S180, 1024×1024 px, ~1.14 m/px) confirms 6–8+ crisp circular ring-walls (~8–15 m diam.) in the NE sandy alluvial flat and 3 larger oval/circular enclosures (~15–20 m diam.) along the lower-central sandy wadi floor. No paved roads, gridded modern compounds, or irrigated fields visible. Caveat: May represent traditional/recent Beja pastoralist encampment corrals or older archaeological stone rings; requires multi-date imagery and field verification.",
+        "img": "img/finds/TI-B109F-001.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.66687,
+          18.10148
+        ]
+      },
+      "properties": {
+        "id": "TI-B109F-002",
+        "batch": "B109",
+        "grade": "B",
+        "gradeRank": 2,
+        "category": "Stone Enclosures & Rings",
+        "morphology": "Paired Wadi-Terrace Stone Ring Clusters",
+        "name": "Red Sea Hills Braided Wadi Terrace Stone Ring Clusters (S179)",
+        "region": "E Sudan–NW Eritrea / Red Sea Hills–Tokar Foothills",
+        "status": "Unverified Orbital Candidate",
+        "lat": 18.10148,
+        "lng": 36.66687,
+        "zoom": 17,
+        "cvScore": 52.9,
+        "scale": "~8–16 m individual rings in edge clusters across ~1.16 km mosaic (1.14 m/px)",
+        "summary": "Unverified orbital morphology pending human/field review. Two small clusters of circular stone enclosures (~8–16 m diameter) positioned on sandy terraces flanking a braided wadi junction.",
+        "notes": "Full-res z=17 audit (S179, 1024×1024 px, ~1.14 m/px) shows 3–5 circular stone rings on the W/SW sandy terrace edge and 4–5 crisp circular enclosures in the SE corner bordering rocky hills. Separated ~6.0 km (0.055°) SW of TI-B109F-001. No modern road grid or agricultural fields present. Caveat: Possible traditional pastoralist livestock corrals/encampment rings vs. prehistoric stone enclosures; multi-temporal imagery and ground check needed.",
+        "img": "img/finds/TI-B109F-002.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.42981,
+          -27.442478
+        ]
+      },
+      "properties": {
+        "id": "TI-B109G-001",
+        "batch": "B109",
+        "grade": "B+",
+        "gradeRank": 3,
+        "category": "Geological / Structural",
+        "morphology": "Arcuate banded escarpment bluff and isolated oval mesa/depression outlier",
+        "name": "Karas Arcuate Bluff & Oval Outlier",
+        "region": "S Namibia / Karas–Orange River Escarpment & Richtersveld North",
+        "status": "Unverified Orbital Candidate",
+        "lat": -27.442478,
+        "lng": 17.42981,
+        "zoom": 17,
+        "cvScore": 78.76,
+        "scale": "~1.08 km mosaic (~220 m oval outlier, ~1.0 km arcuate scarp)",
+        "summary": "Unverified orbital morphology pending human/field review. Distinct dark-rimmed oval outlier/depression (~220 m across) perched northeast of a sweeping arcuate banded escarpment cliff bordering a sandy alluvial floor.",
+        "notes": "Clean z=17 optical mosaic with zero modern roads, tracks, or infrastructure. Natural differential erosion/mesa remnant interpretation favored; confirm relief polarity with DEM.",
+        "img": "img/finds/TI-B109G-001.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.605591,
+          -27.724867
+        ]
+      },
+      "properties": {
+        "id": "TI-B109G-002",
+        "batch": "B109",
+        "grade": "B+",
+        "gradeRank": 3,
+        "category": "Geological / Structural",
+        "morphology": "Twin incised cliff-walled bedrock canyons with hairpin knickpoint headwall",
+        "name": "Karas Twin Canyon Knickpoint",
+        "region": "S Namibia / Karas–Orange River Escarpment & Richtersveld North",
+        "status": "Unverified Orbital Candidate",
+        "lat": -27.724867,
+        "lng": 17.605591,
+        "zoom": 17,
+        "cvScore": 78.46,
+        "scale": "~1.08 km mosaic (~180–350 m canyon width)",
+        "summary": "Unverified orbital morphology pending human/field review. Parallel-to-converging deeply incised cliff-walled gorges slicing through a flat arid plateau, terminating in a sharp pale-and-terracotta stratified hairpin headwall.",
+        "notes": "Clean z=17 optical mosaic; no roads, tracks, or settlement traces detected. High-contrast Karas plateau structural incision suitable for geological mapping.",
+        "img": "img/finds/TI-B109G-002.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.616577,
+          -27.559417
+        ]
+      },
+      "properties": {
+        "id": "TI-B109G-003",
+        "batch": "B109",
+        "grade": "B",
+        "gradeRank": 2,
+        "category": "Geological / Structural",
+        "morphology": "Angular horseshoe plateau-rim escarpment with radial talus aprons",
+        "name": "Karas Angular Rim Amphitheater",
+        "region": "S Namibia / Karas–Orange River Escarpment & Richtersveld North",
+        "status": "Unverified Orbital Candidate",
+        "lat": -27.559417,
+        "lng": 17.616577,
+        "zoom": 17,
+        "cvScore": 72.85,
+        "scale": "~1.08 km mosaic (~650 m escarpment arc)",
+        "summary": "Unverified orbital morphology pending human/field review. Sharp dogleg/horseshoe cliff rim cutting cleanly across a flat reddish tableland with shadowed vertical walls and radial gully aprons descending into a recessed basin.",
+        "notes": "Clean z=17 optical mosaic with zero modern disturbance. Fracture-controlled escarpment retreat morphology.",
+        "img": "img/finds/TI-B109G-003.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.297974,
+          -28.055015
+        ]
+      },
+      "properties": {
+        "id": "TI-B109G-004",
+        "batch": "B109",
+        "grade": "B",
+        "gradeRank": 2,
+        "category": "Geological / Structural",
+        "morphology": "Entrenched U-shaped meander gorge cutting folded/dipping layered bedrock",
+        "name": "Richtersveld North Folded Meander Gorge",
+        "region": "S Namibia / Karas–Orange River Escarpment & Richtersveld North",
+        "status": "Unverified Orbital Candidate",
+        "lat": -28.055015,
+        "lng": 17.297974,
+        "zoom": 17,
+        "cvScore": 69.79,
+        "scale": "~1.08 km mosaic (~900 m meander arc)",
+        "summary": "Unverified orbital morphology pending human/field review. Deeply entrenched U-shaped canyon bend carving through starkly stratified dipping bedrock layers, displaying prominent chevron-like bedding planes along the inner western spur.",
+        "notes": "Clean z=17 optical mosaic with no visible modern roads or infrastructure. Classic structural geology fold-and-incision exposure.",
+        "img": "img/finds/TI-B109G-004.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.276001,
+          -28.258425
+        ]
+      },
+      "properties": {
+        "id": "TI-B109G-005",
+        "batch": "B109",
+        "grade": "B-",
+        "gradeRank": 1,
+        "category": "Geological / Structural",
+        "morphology": "Linear north-south lithological contact/fault scarp bisecting terracotta badlands",
+        "name": "Orange Escarpment Fault-Line Contact",
+        "region": "S Namibia / Karas–Orange River Escarpment & Richtersveld North",
+        "status": "Unverified Orbital Candidate",
+        "lat": -28.258425,
+        "lng": 17.276001,
+        "zoom": 17,
+        "cvScore": 75.54,
+        "scale": "~1.08 km mosaic (~1.0 km linear boundary)",
+        "summary": "Unverified orbital morphology pending human/field review. Sharp linear north-south tonal and relief boundary bisecting terracotta-red fractured badlands and dark olive-gray ridge flanks, cross-cut by pale dendritic wadi channels.",
+        "notes": "Clean z=17 optical mosaic; zero modern roads/tracks. Graded B- because dendritic erosion dominates outside the central linear contact/fault zone.",
+        "img": "img/finds/TI-B109G-005.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          82.740784,
+          37.252194
+        ]
+      },
+      "properties": {
+        "id": "TI-B109H-001",
+        "batch": "B109",
+        "grade": "B",
+        "gradeRank": 2,
+        "category": "Geological / Structural",
+        "morphology": "Dark lobate playa/evaporite-veined fan margin (~600 m arc) abutting active sand dunes",
+        "name": "Taklamakan South Dark Lobate Playa Margin",
+        "region": "W China / Taklamakan South–Kunlun Piedmont Alluvial Fan Margin",
+        "status": "Unverified Orbital Candidate",
+        "lat": 37.252194,
+        "lng": 82.740784,
+        "zoom": 17,
+        "cvScore": 77.12,
+        "scale": "~600 m × 450 m visible lobe (~972 m mosaic width)",
+        "summary": "Unverified orbital morphology pending human/field review. Distinct high-contrast dark scalloped lobe with reticulated pale evaporite/crust veins encroaching from the southeast into active Taklamakan sand dunes; no modern roads, farms, or settlements visible inside the mosaic.",
+        "notes": "Sector S140 (rank #19/250, z=17 4x4 mosaic). CV metrics: edge=0.1011, circles=113, lines=207, green_frac=0.1198. High likelihood of natural dark desert-varnish gravel fan, groundwater-dampened alkali pan, or relict organic/scrub-stained playa floor.",
+        "img": "img/finds/TI-B109H-001.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          82.979736,
+          37.055177
+        ]
+      },
+      "properties": {
+        "id": "TI-B109H-002",
+        "batch": "B109",
+        "grade": "B-",
+        "gradeRank": 1,
+        "category": "Desert Structures & Ruins",
+        "morphology": "Cluster of 6–8 eroded sub-rectangular/polygonal bermed enclosures (~150 m × 220 m total footprint)",
+        "name": "Minfeng East Multi-Cell Sand-Drifted Enclosures",
+        "region": "W China / Taklamakan South–Kunlun Piedmont Alluvial Fan Margin",
+        "status": "Unverified Orbital Candidate",
+        "lat": 37.055177,
+        "lng": 82.979736,
+        "zoom": 17,
+        "cvScore": 73.25,
+        "scale": "~150 m × 220 m enclosure cluster; individual cells ~25–50 m across",
+        "summary": "Unverified orbital morphology pending human/field review. Tight cluster of sand-drifted, raised-rim sub-rectangular and polygonal walled cells located on an alluvial gravel flat near a dry wash. IMPORTANT CAVEAT: lies ~150 m north of a modern high-voltage transmission line and ~350 m northwest of a paved highway, so weathered construction spoil berms or abandoned pastoral corrals cannot be ruled out without multi-date imagery or ground verification.",
+        "notes": "Sector S195 (rank #29/250, z=17 4x4 mosaic). CV metrics: edge=0.054, circles=91, lines=51, green_frac=0.0022. No fresh vehicle tracks visibly enter the central cluster, distinguishing it from active highway staging pads, though proximity to modern corridor warrants strict caution.",
+        "img": "img/finds/TI-B109H-002.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.77454,
+          -32.54913
+        ]
+      },
+      "properties": {
+        "id": "TI-B109I-001",
+        "batch": "B109",
+        "grade": "B+",
+        "gradeRank": 3,
+        "category": "Geological / Structural",
+        "morphology": "Volcanic Mesa & Faceted Dome Escarpment",
+        "name": "Gawler Faceted Rhyodacite Dome",
+        "region": "S Australia / Gawler Ranges–Lake Gairdner Volcanic & Breakaway",
+        "status": "Unverified Orbital Candidate",
+        "lat": -32.54913,
+        "lng": 135.77454,
+        "zoom": 17,
+        "cvScore": 85.7,
+        "scale": "~450 m × 350 m primary dome; ~1.0 km mosaic",
+        "summary": "Unverified orbital morphology pending human/field review. Prominent faceted volcanic dome and steep shadowed breakaway escarpment rising abruptly above red alluvial plain in the southern Gawler Ranges.",
+        "notes": "Clean z=17 mosaic with no visible roads, fences, tracks, or settlement. Classic Mesoproterozoic Gawler Ranges Volcanics ignimbrite/rhyodacite relief with strong cliff shadowing on western and northern flanks.",
+        "img": "img/finds/TI-B109I-001.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          136.07666,
+          -32.52134
+        ]
+      },
+      "properties": {
+        "id": "TI-B109I-002",
+        "batch": "B109",
+        "grade": "B",
+        "gradeRank": 2,
+        "category": "Geological / Structural",
+        "morphology": "Double-Ringed / Annular Claypan & Scrub Collar",
+        "name": "Southeastern Gawler Twin Annular Collar",
+        "region": "S Australia / Gawler Ranges–Lake Gairdner Volcanic & Breakaway",
+        "status": "Unverified Orbital Candidate",
+        "lat": -32.52134,
+        "lng": 136.07666,
+        "zoom": 17,
+        "cvScore": 91.01,
+        "scale": "~190 m × 125 m southern clearing; ~480 m twin complex",
+        "summary": "Unverified orbital morphology pending human/field review. Paired oval bare claypan clearing and adjacent circular scrub-rimmed ring forming a distinct figure-8 margin along a dark curvilinear breakaway drainage collar.",
+        "notes": "Clean orbital frame with zero modern tracks or fencelines. Likely natural claypan deflation/volcanic subcrop ring with differential moisture supporting the dense bounding mallee/acacia collar.",
+        "img": "img/finds/TI-B109I-002.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.70038,
+          -31.95915
+        ]
+      },
+      "properties": {
+        "id": "TI-B109I-003",
+        "batch": "B109",
+        "grade": "B",
+        "gradeRank": 2,
+        "category": "Geological / Structural",
+        "morphology": "Scalloped Breakaway / Dark Volcaniclastic Band",
+        "name": "Central Gawler Scalloped Dark Breakaway",
+        "region": "S Australia / Gawler Ranges–Lake Gairdner Volcanic & Breakaway",
+        "status": "Unverified Orbital Candidate",
+        "lat": -31.95915,
+        "lng": 135.70038,
+        "zoom": 17,
+        "cvScore": 86.53,
+        "scale": "~250–380 m wide × ~1,000 m exposed strike",
+        "summary": "Unverified orbital morphology pending human/field review. Continuous north–south dark stony breakaway band with sharp scalloped and cuspate margins contrasting strongly against flanking red sandplain.",
+        "notes": "No visible modern infrastructure or vehicle tracks. Represents differential erosion of dark rocky outcrop/stony gibber mantle bordered by lighter aeolian red sand.",
+        "img": "img/finds/TI-B109I-003.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.33234,
+          -32.2035
+        ]
+      },
+      "properties": {
+        "id": "TI-B109I-004",
+        "batch": "B109",
+        "grade": "B-",
+        "gradeRank": 1,
+        "category": "Geological / Structural",
+        "morphology": "Curved Breakaway Scarp & Rocky Ridge Margin",
+        "name": "Western Gawler Arcuate Breakaway Scarp",
+        "region": "S Australia / Gawler Ranges–Lake Gairdner Volcanic & Breakaway",
+        "status": "Unverified Orbital Candidate",
+        "lat": -32.2035,
+        "lng": 135.33234,
+        "zoom": 17,
+        "cvScore": 84.44,
+        "scale": "~600 m arcuate escarpment; ~1.0 km mosaic",
+        "summary": "Unverified orbital morphology pending human/field review. Broad arcuate breakaway scarp and incised dendritic gully transitioning into a dark rounded volcanic ridge flank along the eastern edge.",
+        "notes": "Incised SW gully is sinuous and natural with shadow relief; no graded road or fence visible. Representative western Gawler Ranges weathered volcanic margin.",
+        "img": "img/finds/TI-B109I-004.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          135.33234,
+          -32.14073
+        ]
+      },
+      "properties": {
+        "id": "TI-B109I-005",
+        "batch": "B109",
+        "grade": "B-",
+        "gradeRank": 1,
+        "category": "Geological / Structural",
+        "morphology": "Exposed Volcanic Dome Flank & Scree Apron",
+        "name": "Western Gawler Boulder-Strewn Dome Flank",
+        "region": "S Australia / Gawler Ranges–Lake Gairdner Volcanic & Breakaway",
+        "status": "Unverified Orbital Candidate",
+        "lat": -32.14073,
+        "lng": 135.33234,
+        "zoom": 17,
+        "cvScore": 83.83,
+        "scale": "~550 m × 480 m exposed rocky flank",
+        "summary": "Unverified orbital morphology pending human/field review. Steep rounded rocky dome flank with dark weathered boulder/scree apron and shallow radiating gullies across red sandplain.",
+        "notes": "Clean z=17 imagery with no roads, fences, or anthropogenic structures. Minor pale deflation spots along the eastern flank.",
+        "img": "img/finds/TI-B109I-005.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -116.477051,
+          36.370433
+        ]
+      },
+      "properties": {
+        "id": "TI-B109J-001",
+        "batch": "B109",
+        "grade": "A-",
+        "gradeRank": 4,
+        "category": "Geological / Structural",
+        "morphology": "Chevron-folded polychrome sedimentary/volcanic strata cut by transverse wash",
+        "name": "Amargosa–Funeral Margin Polychrome Fold Complex",
+        "region": "SW USA / Mojave–Death Valley East–Amargosa Karst & Fan Margin",
+        "status": "Unverified Orbital Candidate",
+        "lat": 36.370433,
+        "lng": -116.477051,
+        "zoom": 17,
+        "cvScore": 78.82,
+        "scale": "~980 m mosaic; fold limbs 120–450 m",
+        "summary": "Unverified orbital morphology pending human/field review. Tightly folded red, ochre, teal-green, and cream bedrock strata exhibiting sharp chevron and arcuate hinges incised by a transverse desert wash, with zero visible modern infrastructure.",
+        "notes": "Natural structural bedrock folding along the Mojave–Death Valley East–Amargosa margin; selected from z=17 optical audit for exceptional bedding contrast and intact geomorphology.",
+        "img": "img/finds/TI-B109J-001.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -116.3974,
+          36.899391
+        ]
+      },
+      "properties": {
+        "id": "TI-B109J-002",
+        "batch": "B109",
+        "grade": "B+",
+        "gradeRank": 3,
+        "category": "Geological / Structural",
+        "morphology": "Paired dark caprock butte/plug outliers on pale tuffaceous apron",
+        "name": "Amargosa North Paired Caprock Butte Outliers",
+        "region": "SW USA / Mojave–Death Valley East–Amargosa Karst & Fan Margin",
+        "status": "Unverified Orbital Candidate",
+        "lat": 36.899391,
+        "lng": -116.3974,
+        "zoom": 17,
+        "cvScore": 74.72,
+        "scale": "~980 m mosaic; outliers ~60–110 m across",
+        "summary": "Unverified orbital morphology pending human/field review. Two isolated elliptical dark caprock outliers stand sharply above lighter eroded ash-flow/tuffaceous terrain alongside a larger dark mesa lobe in the southeast quadrant, with no visible roads or structures.",
+        "notes": "Natural erosional volcanic/caprock remnants; visually audited at full 1024x1024 resolution to confirm absence of quarries, pads, or modern tracks.",
+        "img": "img/finds/TI-B109J-002.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -116.792908,
+          36.304059
+        ]
+      },
+      "properties": {
+        "id": "TI-B109J-003",
+        "batch": "B109",
+        "grade": "B+",
+        "gradeRank": 3,
+        "category": "Geological / Structural",
+        "morphology": "Isolated hydrothermally altered inselberg and dark knob on alluvial fan",
+        "name": "Death Valley East Altered Inselberg & Dark Knob",
+        "region": "SW USA / Mojave–Death Valley East–Amargosa Karst & Fan Margin",
+        "status": "Unverified Orbital Candidate",
+        "lat": 36.304059,
+        "lng": -116.792908,
+        "zoom": 17,
+        "cvScore": 73.73,
+        "scale": "~980 m mosaic; main inselberg ~240–320 m",
+        "summary": "Unverified orbital morphology pending human/field review. High-contrast pale cream and green-tinted layered inselberg outcrop and adjacent dark varnished knobs rise abruptly from a smooth brown alluvial apron bordered by deeply incised western channels.",
+        "notes": "Natural differential erosion / alteration outlier on basin margin; free of modern tracks, roads, or settlement features.",
+        "img": "img/finds/TI-B109J-003.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -116.161194,
+          36.701458
+        ]
+      },
+      "properties": {
+        "id": "TI-B109J-004",
+        "batch": "B109",
+        "grade": "B",
+        "gradeRank": 2,
+        "category": "Geological / Structural",
+        "morphology": "Arcuate pale limestone/tuff escarpment with radial rills",
+        "name": "Specter Margin Arcuate Escarpment Ridge",
+        "region": "SW USA / Mojave–Death Valley East–Amargosa Karst & Fan Margin",
+        "status": "Unverified Orbital Candidate",
+        "lat": 36.701458,
+        "lng": -116.161194,
+        "zoom": 17,
+        "cvScore": 73.81,
+        "scale": "~980 m mosaic; curving scarp ~750 m arc",
+        "summary": "Unverified orbital morphology pending human/field review. Prominent curving pale escarpment cuts east-to-northeast across the sector with radial erosional rills on its flank and sub-parallel incised washes along the southeastern apron.",
+        "notes": "Natural structural/erosional ridge scarp; full-resolution inspection confirmed no graded roads, drill pads, or man-made enclosures.",
+        "img": "img/finds/TI-B109J-004.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -115.765686,
+          36.635366
+        ]
+      },
+      "properties": {
+        "id": "TI-B109J-005",
+        "batch": "B109",
+        "grade": "B-",
+        "gradeRank": 1,
+        "category": "Geological / Structural",
+        "morphology": "Sharp carbonate range-front scarp meeting braided alluvial apron",
+        "name": "East Margin Carbonate Piedmont Scarp Contact",
+        "region": "SW USA / Mojave–Death Valley East–Amargosa Karst & Fan Margin",
+        "status": "Unverified Orbital Candidate",
+        "lat": 36.635366,
+        "lng": -115.765686,
+        "zoom": 17,
+        "cvScore": 70.76,
+        "scale": "~980 m mosaic; scarp contact ~980 m span",
+        "summary": "Unverified orbital morphology pending human/field review. Abrupt east-west piedmont contact separates pale jointed carbonate ridges (with dark cliff-shadow recesses) in the north from finely braided alluvial fan channels across the southern half.",
+        "notes": "Classified as Geological / Structural rather than Karst Pits & Caves because dark pockets in the northern cliff face cannot be distinguished from overhanging ledge shadows without stereo/field elevation data.",
+        "img": "img/finds/TI-B109J-005.jpg"
       }
     }
   ]
