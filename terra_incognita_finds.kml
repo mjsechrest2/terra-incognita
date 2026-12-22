@@ -2,7 +2,7 @@
 <kml xmlns="http://www.opengis.net/kml/2.2">
 <Document>
 <name>Terra Incognita Orbital Anomaly Registry</name>
-<description>v12.52 (Batches 1-112, 1023 entries, 60,870 frontier sectors)</description>
+<description>v12.53 (Batches 1-113, 1,136 entries, 63,370 frontier sectors)</description>
 <Placemark>
 <name>TI-B14A-001 — Burqu NW Qa'a Shoreline Multi-Cellular Basalt Jellyfish &amp; Enclosure Complex</name>
 <description>[A+] Stone Enclosures &amp; Rings | Black Desert (Harrat al-Sham), Jordan | CV 72.3 | Prehistoric Archaeology in Black Desert (Harrat al-Sham), Jordan (unverified orbital morphology pending review).</description>
@@ -5117,5 +5117,570 @@
 <name>TI-B112J-012 — Canyonlands Rim Badlands &amp; Circular Depression</name>
 <description>[B-] Geological / Structural | SW USA (Utah–San Rafael Swell &amp; Canyonlands Rim) | CV 99.9 | Unverified orbital morphology pending human/field review. Multi-toned sandstone and mudstone badlands escarpment featuring small pale concentric benches and a compact circular depression in the lower-right quadrant.</description>
 <Point><coordinates>-110.31921,38.84399,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B113A-001 — Hisma Desert Depression Pit Cluster</name>
+<description>[A-] Karst Pits &amp; Caves | S Jordan–NW Saudi (Wadi Rum–Hisma Sandstone) | CV 75.47 | Unverified orbital morphology pending human/field review: cluster of roughly 15 sharp circular, oval, and scalloped dark-floored depressions set within an ochre sand plain. Prominent textbook circular pit (~150 m) near north-center and multi-lobed dark basins centrally.</description>
+<Point><coordinates>36.633911,29.563902,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B113A-002 — Wadi Rum Eastern Fault Scarp</name>
+<description>[A-] Geological / Structural | S Jordan–NW Saudi (Wadi Rum–Hisma Sandstone) | CV 83.42 | Unverified orbital morphology pending human/field review: dramatic north-south sandstone escarpment exhibiting steep fluted cliff faces and dark desert varnish contrasting sharply against wind-swept pale alluvial sand in the western valley floor.</description>
+<Point><coordinates>35.623169,29.434808,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B113A-003 — Hisma Banded Dome Outcrop</name>
+<description>[A-] Geological / Structural | S Jordan–NW Saudi (Wadi Rum–Hisma Sandstone) | CV 65.89 | Unverified orbital morphology pending human/field review: striking concentric stratified outcrop in the southwest quadrant displaying vivid red, ochre, pale green, and charcoal-varnished contour ledges surrounded by dendritic canyon erosion.</description>
+<Point><coordinates>35.733032,29.75007,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B113A-004 — Arcuate Banded Sandstone Horseshoe</name>
+<description>[A-] Geological / Structural | S Jordan–NW Saudi (Wadi Rum–Hisma Sandstone) | CV 66.72 | Unverified orbital morphology pending human/field review: dramatic curved horseshoe escarpment in the southwest quadrant exposing red, cream, and yellow mineral bands casting crisp shadows over braided dendritic wadi channels extending northeast.</description>
+<Point><coordinates>36.051636,29.668963,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B113A-005 — Dark Varnished Escarpment &amp; Perched Pans</name>
+<description>[A-] Geological / Structural | S Jordan–NW Saudi (Wadi Rum–Hisma Sandstone) | CV 70.18 | Unverified orbital morphology pending human/field review: steep dark-varnished sandstone escarpment running east-west with deep shadow walls and multiple oval/circular perched depressions and terraced ledges across the adjacent ochre sand pediment.</description>
+<Point><coordinates>36.524048,29.252859,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B113A-006 — Hisma Layered Mesa Archipelago</name>
+<description>[A-] Geological / Structural | S Jordan–NW Saudi (Wadi Rum–Hisma Sandstone) | CV 67.83 | Unverified orbital morphology pending human/field review: textbook cluster of layered sandstone mesas and residual outliers exhibiting crisp concentric bedding contours rising abruptly from smooth ochre sand aprons, including a small conical outlier west-center.</description>
+<Point><coordinates>35.765991,29.45873,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B113A-007 — Wadi Rum Inselberg Dome Field</name>
+<description>[B+] Geological / Structural | S Jordan–NW Saudi (Wadi Rum–Hisma Sandstone) | CV 82.8 | Unverified orbital morphology pending human/field review: dramatic dark-varnished sandstone inselbergs and fragmented castle-kopje domes emerging from bright ochre-orange wind-blown sand plains with sharp cliff shadows and small drainage pans.</description>
+<Point><coordinates>35.683594,29.353449,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B113A-008 — South Hisma Conjugate Ridge Swarm</name>
+<description>[B+] Geological / Structural | S Jordan–NW Saudi (Wadi Rum–Hisma Sandstone) | CV 82.08 | Unverified orbital morphology pending human/field review: intensely fractured rocky massif displaying sub-parallel east-west ridges bisected by diagonal conjugate fault lineaments casting strong high-angle shadows.</description>
+<Point><coordinates>35.716553,29.017748,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B113A-009 — Dissected Massif &amp; Southern Basin Hollow</name>
+<description>[B+] Geological / Structural | S Jordan–NW Saudi (Wadi Rum–Hisma Sandstone) | CV 77.53 | Unverified orbital morphology pending human/field review: rugged dissected sandstone massif bisected by a pale sinuous dry wadi wash, featuring a distinct circular dark-floored basin hollow in the south-central sector.</description>
+<Point><coordinates>35.765991,29.252859,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B113A-010 — North-Central Wadi Escarpment Wall</name>
+<description>[B+] Geological / Structural | S Jordan–NW Saudi (Wadi Rum–Hisma Sandstone) | CV 75.67 | Unverified orbital morphology pending human/field review: steep SW-NE trending sandstone escarpment casting broad shadow relief across an open pale alluvial wadi channel flanked by rugged dissected plateau terrain to the east.</description>
+<Point><coordinates>35.623169,29.645095,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B113A-011 — Stratigraphic Fold &amp; Breached Oval Outlier</name>
+<description>[B+] Geological / Structural | S Jordan–NW Saudi (Wadi Rum–Hisma Sandstone) | CV 69.9 | Unverified orbital morphology pending human/field review: folded sedimentary outcrops displaying alternating terracotta, cream, and olive-charcoal bands surrounding a distinct oval breached-dome outlier northwest of center.</description>
+<Point><coordinates>35.683594,29.773912,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B113A-012 — Dendritic Amphitheater Scarp Complex</name>
+<description>[B+] Geological / Structural | S Jordan–NW Saudi (Wadi Rum–Hisma Sandstone) | CV 64.3 | Unverified orbital morphology pending human/field review: dramatic dark-varnished plateau incised by finger-like steep-walled canyon-head amphitheaters radiating into ochre sand, paired with a textbook concentric ringed erosion mound in the northeast.</description>
+<Point><coordinates>36.524048,29.041763,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B113A-013 — East Hisma Scalloped Rim &amp; Ringed Pit</name>
+<description>[B] Karst Pits &amp; Caves | S Jordan–NW Saudi (Wadi Rum–Hisma Sandstone) | CV 62.0 | Unverified orbital morphology pending human/field review: scalloped sandstone/limestone escarpment rim indented by semicircular dark-floored collapse alcoves and accompanied by an isolated ringed dark circular pit near the southern margin.</description>
+<Point><coordinates>36.617432,29.45873,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B113A-014 — Central Oval Caprock &amp; Wadi Bend</name>
+<description>[B] Geological / Structural | S Jordan–NW Saudi (Wadi Rum–Hisma Sandstone) | CV 73.79 | Unverified orbital morphology pending human/field review: dark-toned dendritic plateau descending to a wide pale meandering wadi channel, punctuated centrally by a sharply defined oval caprock mesa/butte bounded by bright talus aprons.</description>
+<Point><coordinates>35.826416,29.959688,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B113A-015 — Terraced Mesa &amp; Pan Complex</name>
+<description>[B] Geological / Structural | S Jordan–NW Saudi (Wadi Rum–Hisma Sandstone) | CV 65.98 | Unverified orbital morphology pending human/field review: group of crisp terraced flat-topped sandstone mesas and isolated ringed residual pans emerging from a pale ochre-olive desert floor.</description>
+<Point><coordinates>35.952759,29.252859,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B113A-016 — Triplet Residual Mesa Caps</name>
+<description>[B] Geological / Structural | S Jordan–NW Saudi (Wadi Rum–Hisma Sandstone) | CV 62.63 | Unverified orbital morphology pending human/field review: broad braided pale-ochre wadi fan sweeping around three aligned dark-capped oval residual mesas in the center of the sector with fine radial rill erosion.</description>
+<Point><coordinates>36.430664,29.878757,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B113A-017 — Southern Horseshoe Canyon Head</name>
+<description>[B-] Geological / Structural | S Jordan–NW Saudi (Wadi Rum–Hisma Sandstone) | CV 58.76 | Unverified orbital morphology pending human/field review: prominent U-shaped sandstone canyon-head amphitheater in the north-central frame rising sharply from a pale windswept sand plain with faint parallel drainage rills.</description>
+<Point><coordinates>36.617432,29.041763,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B113A-018 — NE Hisma Dendritic Cuesta Network</name>
+<description>[B-] Geological / Structural | S Jordan–NW Saudi (Wadi Rum–Hisma Sandstone) | CV 58.01 | Unverified orbital morphology pending human/field review: dense fractal dendritic badland drainage dissecting dark-varnished cuesta interfluves bordered by steep pale-ochre sandstone scarps.</description>
+<Point><coordinates>36.617432,29.878757,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B113B-001 — Jiddat al-Harasis SW Radial Ring Dome</name>
+<description>[A] Geological / Structural | C Oman (Jiddat al-Harasis Limestone) | CV 66.98 | Unverified orbital morphology pending human/field review. Distinct circular radial dome/outlier with pale concentric inner collar, recessed central core, and radially eroded perimeter ridges, free of modern tracks or industrial features.</description>
+<Point><coordinates>55.90219,20.04182,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B113B-002 — Harasis Breached Amphitheater Basin &amp; Wadi</name>
+<description>[A-] Geological / Structural | C Oman (Jiddat al-Harasis Limestone) | CV 73.16 | Unverified orbital morphology pending human/field review. Isolated horseshoe-shaped rimmed limestone outlier enclosing a scalloped pale floor, breaching westward into a braided pale wadi drainage fan with zero modern infrastructure.</description>
+<Point><coordinates>55.38019,19.42497,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B113B-003 — Harasis Central-Mound Solution Hollow</name>
+<description>[A-] Karst Pits &amp; Caves | C Oman (Jiddat al-Harasis Limestone) | CV 67.31 | Unverified orbital morphology pending human/field review. Sub-circular rimmed depression with a distinct inner central mound, flanked by adjacent elongated closed hollows on the flat limestone plateau. Natural-vs-anthropogenic caveat: appearance is consistent with natural karstic dissolution/collapse or differential bedrock erosion, though possible human modification cannot be ruled out without field inspection.</description>
+<Point><coordinates>55.22758,19.3552,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B113B-004 — Harasis West Concentric Ring Plateau</name>
+<description>[B+] Geological / Structural | C Oman (Jiddat al-Harasis Limestone) | CV 80.23 | Unverified orbital morphology pending human/field review. High-density plateau complex featuring multiple double-walled circular and ovoid limestone depressions (including a sharp central concentric ring and SE pit-ring) plus iron-stained northern caprock.</description>
+<Point><coordinates>55.22827,19.60637,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B113B-005 — Harasis Terraced Bedding-Ring Outcrop</name>
+<description>[B+] Geological / Structural | C Oman (Jiddat al-Harasis Limestone) | CV 68.77 | Unverified orbital morphology pending human/field review. Elongated terraced exposure displaying tightly nested concentric carbonate bedding rings resembling a breached micro-anticline or differential-erosion dome.</description>
+<Point><coordinates>55.44615,19.67447,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B113B-006 — Harasis Scalloped Limestone Plateau Rim</name>
+<description>[B+] Geological / Structural | C Oman (Jiddat al-Harasis Limestone) | CV 81.83 | Unverified orbital morphology pending human/field review. Highest CV-scored sector in B113B (81.8): intricate scalloped limestone cliff margins with isolated heart-shaped and ovoid enclosed mesa embayments and zero modern roads (lines=0).</description>
+<Point><coordinates>55.37659,19.35779,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B113B-007 — Harasis Sinuous Bench &amp; Nested Hollows</name>
+<description>[B] Geological / Structural | C Oman (Jiddat al-Harasis Limestone) | CV 79.57 | Unverified orbital morphology pending human/field review. Sinuous terraced limestone benches enclosing nested sub-circular and teardrop-shaped pale-rimmed depressions with no modern road or pipeline interference (lines=0).</description>
+<Point><coordinates>55.22827,19.48213,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B113B-008 — Harasis Circular Dark Caprock Outlier</name>
+<description>[B] Geological / Structural | C Oman (Jiddat al-Harasis Limestone) | CV 65.59 | Unverified orbital morphology pending human/field review. Isolated circular flat-topped dark limestone caprock outlier encircled by eroded pale rim slopes and radiating perimeter gullies.</description>
+<Point><coordinates>55.45044,19.36219,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B113B-009 — Harasis Clustered Ovoid Solution Pans</name>
+<description>[B] Karst Pits &amp; Caves | C Oman (Jiddat al-Harasis Limestone) | CV 69.49 | Unverified orbital morphology pending human/field review. Tight cluster of sharp ovoid and elongated closed depressions incised into flat limestone plateau with distinct shadowed rims. Natural-vs-anthropogenic caveat: morphology strongly favors natural karstic solution/collapse pans or deflation hollows, though ground truthing is required to exclude any surface modification.</description>
+<Point><coordinates>55.30749,19.35966,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B113B-010 — Harasis Dark-Capped Limestone Butte Field</name>
+<description>[B] Geological / Structural | C Oman (Jiddat al-Harasis Limestone) | CV 66.14 | Unverified orbital morphology pending human/field review. Cluster of jagged dark-capped erosional limestone buttes casting strong shadow relief across pale braided alluvial aprons.</description>
+<Point><coordinates>55.45349,19.41997,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B113B-011 — Harasis Lobate Plateau &amp; Outlier Ridges</name>
+<description>[B-] Geological / Structural | C Oman (Jiddat al-Harasis Limestone) | CV 73.54 | Unverified orbital morphology pending human/field review. Broad lobate limestone plateau margins flanked on the northeast by aligned dark desert-varnished remnant ridges and incised shallow wadis.</description>
+<Point><coordinates>55.5304,19.54426,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B113B-012 — Harasis Fractured Platform &amp; Pale Wadi</name>
+<description>[B-] Geological / Structural | C Oman (Jiddat al-Harasis Limestone) | CV 71.48 | Unverified orbital morphology pending human/field review. Sinuous pale alluvial wadi cutting through dark-varnished fractured limestone bedrock with scattered small rimmed depressions along the western bench.</description>
+<Point><coordinates>55.45349,19.54426,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B113C-001 — Annular Sand-Apron Ring &amp; Stratified Pale Core Outlier</name>
+<description>[A] Geological / Structural | SE Iran (Lut Desert–Kaluts Yardangs) | CV 54.5 | Ringed Outlier / Aeolian-Bedrock Complex in SE Iran (Lut Desert–Kaluts Yardangs) (unverified orbital morphology pending human/field review).</description>
+<Point><coordinates>58.74939,30.21636,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B113C-002 — Folded Evaporite Anticline Swirl &amp; Banded Playa Beds</name>
+<description>[A-] Geological / Structural | SE Iran (Lut Desert–Kaluts Yardangs) | CV 39.7 | Folded Strata / Evaporite Playa in SE Iran (Lut Desert–Kaluts Yardangs) (unverified orbital morphology pending human/field review).</description>
+<Point><coordinates>58.49121,30.82206,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B113C-003 — Terraced Whaleback Kalut Yardang Towers &amp; Deflation Aprons</name>
+<description>[A-] Geological / Structural | SE Iran (Lut Desert–Kaluts Yardangs) | CV 39.1 | Kalut Yardang Complex in SE Iran (Lut Desert–Kaluts Yardangs) (unverified orbital morphology pending human/field review).</description>
+<Point><coordinates>58.62305,30.53861,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B113C-004 — Teardrop Kalut Yardang Swarm &amp; Salt-Crust Wadi Channel</name>
+<description>[A-] Geological / Structural | SE Iran (Lut Desert–Kaluts Yardangs) | CV 42.1 | Yardang Swarm / Channel Margin in SE Iran (Lut Desert–Kaluts Yardangs) (unverified orbital morphology pending human/field review).</description>
+<Point><coordinates>58.24951,30.85979,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B113C-005 — Plunging-Fold Banded Ridge &amp; Wind-Scoured Corridor</name>
+<description>[A-] Geological / Structural | SE Iran (Lut Desert–Kaluts Yardangs) | CV 44.5 | Stratified Folded Ridge in SE Iran (Lut Desert–Kaluts Yardangs) (unverified orbital morphology pending human/field review).</description>
+<Point><coordinates>58.5022,30.44394,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B113C-006 — Rig-e Yalan Interdune Hollow Cluster &amp; Linear Draa Complex</name>
+<description>[B+] Geological / Structural | SE Iran (Lut Desert–Kaluts Yardangs) | CV 70.8 | Star/Linear Megadune Complex in SE Iran (Lut Desert–Kaluts Yardangs) (unverified orbital morphology pending human/field review).</description>
+<Point><coordinates>59.27124,30.53388,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B113C-007 — Rig-e Yalan Star-Dune Pyramidal Peaks &amp; Deep Shadow Basins</name>
+<description>[B+] Geological / Structural | SE Iran (Lut Desert–Kaluts Yardangs) | CV 55.7 | Pyramidal Star Dunes in SE Iran (Lut Desert–Kaluts Yardangs) (unverified orbital morphology pending human/field review).</description>
+<Point><coordinates>59.28223,30.22585,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B113C-008 — Parallel Fluted Yardang Ridges &amp; Pale Marl Exposures</name>
+<description>[B+] Geological / Structural | SE Iran (Lut Desert–Kaluts Yardangs) | CV 57.8 | Fluted Bedrock Ridges in SE Iran (Lut Desert–Kaluts Yardangs) (unverified orbital morphology pending human/field review).</description>
+<Point><coordinates>59.27124,30.88337,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B113C-009 — Breached Pale Strata Outlier &amp; Rippled Deflation Sheet</name>
+<description>[B+] Geological / Structural | SE Iran (Lut Desert–Kaluts Yardangs) | CV 42.1 | Breached Outlier / Aeolian Sheet in SE Iran (Lut Desert–Kaluts Yardangs) (unverified orbital morphology pending human/field review).</description>
+<Point><coordinates>58.75488,30.53388,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B113C-010 — Marbled Evaporite Flow Bands &amp; Streamlined Kalut Spires</name>
+<description>[B+] Geological / Structural | SE Iran (Lut Desert–Kaluts Yardangs) | CV 35.3 | Banded Playa &amp; Yardangs in SE Iran (Lut Desert–Kaluts Yardangs) (unverified orbital morphology pending human/field review).</description>
+<Point><coordinates>58.3374,30.80791,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B113C-011 — Scalloped Fluted Escarpment Rim &amp; Dendritic Bajada</name>
+<description>[B+] Geological / Structural | SE Iran (Lut Desert–Kaluts Yardangs) | CV 34.6 | Dissected Escarpment / Bajada in SE Iran (Lut Desert–Kaluts Yardangs) (unverified orbital morphology pending human/field review).</description>
+<Point><coordinates>58.76587,30.17837,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B113C-012 — Regimented Linear Kalut Yardang Field on Clay Playa</name>
+<description>[B+] Geological / Structural | SE Iran (Lut Desert–Kaluts Yardangs) | CV 30.5 | Linear Yardang Field in SE Iran (Lut Desert–Kaluts Yardangs) (unverified orbital morphology pending human/field review).</description>
+<Point><coordinates>58.3374,30.88808,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B113C-013 — Giant Barchanoid-Star Dune Ridges &amp; Sharp Slip-Faces</name>
+<description>[B] Geological / Structural | SE Iran (Lut Desert–Kaluts Yardangs) | CV 60.2 | Megadune Ridge System in SE Iran (Lut Desert–Kaluts Yardangs) (unverified orbital morphology pending human/field review).</description>
+<Point><coordinates>59.10645,30.01203,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B113C-014 — Isolated Shadowed Bedrock Butte &amp; Sweeping Alluvial Fan</name>
+<description>[B] Geological / Structural | SE Iran (Lut Desert–Kaluts Yardangs) | CV 46.9 | Inselberg Butte / Bajada in SE Iran (Lut Desert–Kaluts Yardangs) (unverified orbital morphology pending human/field review).</description>
+<Point><coordinates>59.10645,30.92108,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B113C-015 — Transverse-Star Dune Margin &amp; Pale Interdune Basin</name>
+<description>[B] Geological / Structural | SE Iran (Lut Desert–Kaluts Yardangs) | CV 41.4 | Dune-Playa Margin in SE Iran (Lut Desert–Kaluts Yardangs) (unverified orbital morphology pending human/field review).</description>
+<Point><coordinates>59.11743,30.05008,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B113C-016 — Dissected Radial Massif &amp; Braided Dendritic Wash Apron</name>
+<description>[B] Geological / Structural | SE Iran (Lut Desert–Kaluts Yardangs) | CV 37.8 | Dissected Massif / Dendritic Fans in SE Iran (Lut Desert–Kaluts Yardangs) (unverified orbital morphology pending human/field review).</description>
+<Point><coordinates>59.26025,30.69461,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B113D-001 — Eastern Chink Fluted Escarpment &amp; Southern Ringed Outlier</name>
+<description>[A-] Geological / Structural | SW Turkmenistan (Ustyurt–Karabogaz Margin) | CV 87.27 | Unverified orbital morphology pending human/field review: high-relief scalloped carbonate escarpment (Ustyurt chink margin) stretching ~1.8 km along the eastern edge with deeply incised fluted spur buttresses, paired with a sharply delineated concentric elliptical ringed dome/outlier (~260 m diameter) at the southern margin.</description>
+<Point><coordinates>54.70093,41.37681,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B113D-002 — Nested U-Fold Banded Strata Escarpment Ribbons</name>
+<description>[A-] Geological / Structural | SW Turkmenistan (Ustyurt–Karabogaz Margin) | CV 82.99 | Unverified orbital morphology pending human/field review: dramatic nested U-shaped and S-curved concentric sedimentary bedding ribbons wrapping around a stepped plateau lobe (~1.1 km span), accompanied by arcuate terraced scarp benches along the southern flank.</description>
+<Point><coordinates>54.62402,41.67701,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B113D-003 — Ustyurt Pale-Claypan Clustered Pit &amp; Doline Field</name>
+<description>[A-] Karst Pits &amp; Caves | SW Turkmenistan (Ustyurt–Karabogaz Margin) | CV 85.52 | Unverified orbital morphology pending human/field review: a ~600 m sub-circular pale silt/claypan depression enclosing a tight cluster of ~12 discrete dark-centered circular to lobate pit/hollow features (~20–45 m across) with bright pale evaporite/calcrete rims, adjacent to a bright NE–SW playa margin. Natural-vs-anthropogenic caveat: circular dark-centered pits cannot be distinguished from natural karst/suffosion dolines, evaporite collapse hollows, or shrub-ringed solution pans versus anthropogenic shafts/wells/cisterns from orbital imagery alone without field verification.</description>
+<Point><coordinates>54.81628,41.87774,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B113D-004 — Northern Margin Takyr-Karst Slot &amp; Ringed Island Complex</name>
+<description>[B+] Karst Pits &amp; Caves | SW Turkmenistan (Ustyurt–Karabogaz Margin) | CV 90.21 | Unverified orbital morphology pending human/field review: interlocking pale-floored evaporite/takyr depression pockets bracketing a sharply incised curved dark channel/collapse slot (~380 m long), an ovoid dark-capped plateau island (~320 m), and a cluster of dark sub-circular hollows in the NW pale pan. Natural-vs-anthropogenic caveat: apparent pits and curved dark slots may represent natural karstic dissolution, evaporite suffosion, or seasonal moisture channels rather than excavated wells, cisterns, or subterranean cave openings; ground inspection is required.</description>
+<Point><coordinates>54.77783,41.97991,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B113D-005 — SE Margin Red-Ochre Badlands &amp; Dark Mesa Contact</name>
+<description>[B+] Geological / Structural | SW Turkmenistan (Ustyurt–Karabogaz Margin) | CV 88.86 | Unverified orbital morphology pending human/field review: sharp lithological contact between dark-varnished caprock slopes, an isolated oval residual mesa (~450 m × 300 m), incised terracotta/red-ochre badland strata to the southeast, and a pale windblown sand apron with dendritic drainage to the southwest.</description>
+<Point><coordinates>54.9646,41.24064,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B113D-006 — Central Fluted Carbonate Escarpment Headland</name>
+<description>[B+] Geological / Structural | SW Turkmenistan (Ustyurt–Karabogaz Margin) | CV 86.76 | Unverified orbital morphology pending human/field review: high-relief scalloped pale-limestone escarpment headland dominating the northern half of the frame, exhibiting tightly spaced dendritic flutes and sharp shadow-casting ridges descending to a dark desert plain.</description>
+<Point><coordinates>54.29993,41.43449,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B113D-007 — Southern Scarp Dendritic Badlands &amp; Pale Clay Apron</name>
+<description>[B] Geological / Structural | SW Turkmenistan (Ustyurt–Karabogaz Margin) | CV 85.3 | Unverified orbital morphology pending human/field review: abrupt E–W pale plateau margin breaking downward into densely packed dendritic badlands gullies with subtle blue-grey marl/clay pockets exposed along the upper scarp face.</description>
+<Point><coordinates>54.83826,41.28193,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B113D-008 — Parallel E–W Cuesta Bedding Ribs &amp; Cross-Tracks</name>
+<description>[B-] Geological / Structural | SW Turkmenistan (Ustyurt–Karabogaz Margin) | CV 83.23 | Unverified orbital morphology pending human/field review: rhythmic parallel E–W differential-erosion cuesta ridges and pale bedding-plane outcrops spanning the full 1.8 km frame, showing consistent strike orientation across low-relief terrain.</description>
+<Point><coordinates>54.62402,41.34795,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B113E-001 — Tassili n'Ajjer Concentric Sandstone Dome Ring &amp; Twin Contour Oval</name>
+<description>[A] Geological / Structural | SE Algeria (Tassili n'Ajjer Sandstone Plateau) | CV 70.4 | Concentric sandstone dome/ring depression (~450 m) nested inside curving stratified escarpments with a smaller ~150 m twin oval contour to the NW (unverified orbital morphology pending human/field review).</description>
+<Point><coordinates>9.44824,24.89142,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B113E-002 — Tassili n'Ajjer Banded Concentric Strata &amp; Jointed Cliff Scarp</name>
+<description>[A] Geological / Structural | SE Algeria (Tassili n'Ajjer Sandstone Plateau) | CV 68.7 | Sweeping parallel and concentric folded sandstone bedding bands terminating at a steep joint-fractured cliff escarpment above dendritic wadi channels (unverified orbital morphology pending human/field review).</description>
+<Point><coordinates>9.21753,24.89142,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B113E-003 — Tassili n'Ajjer Amphitheater Sandstone Dome &amp; Ochre Sand-Spill Fan</name>
+<description>[A-] Geological / Structural | SE Algeria (Tassili n'Ajjer Sandstone Plateau) | CV 77.2 | Crescentic shadowed sandstone cliff amphitheater capped by a rounded mesa dome with a bright ochre sand-spill fan draining southward (unverified orbital morphology pending human/field review).</description>
+<Point><coordinates>10.3656,25.2745,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B113E-004 — Tassili n'Ajjer Fault-Aligned Deep Slot Canyon &amp; Olive Rock Basin</name>
+<description>[A-] Geological / Structural | SE Algeria (Tassili n'Ajjer Sandstone Plateau) | CV 76.9 | Steeply incised, heavily shadowed slot canyon cutting NNE-SSW through layered sandstone benches beside an olive-gray rock terrace basin (unverified orbital morphology pending human/field review).</description>
+<Point><coordinates>10.29419,25.0856,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B113E-005 — Tassili n'Ajjer Twin Dark Inselberg Windows in Crescentic Erg Dunes</name>
+<description>[B+] Geological / Structural | SE Algeria (Tassili n'Ajjer Sandstone Plateau) | CV 73.4 | Two dark, fractured rocky outcrop windows protruding through sweeping orange crescentic erg dunes alongside a pale interdune clay patch (unverified orbital morphology pending human/field review).</description>
+<Point><coordinates>10.22827,25.21488,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B113E-006 — Tassili n'Ajjer Digitate Sandstone Plateau &amp; Paired Wadi Basins</name>
+<description>[B+] Geological / Structural | SE Algeria (Tassili n'Ajjer Sandstone Plateau) | CV 71.6 | Finger-like dark sandstone plateau promontory deeply incised into radial lobes between pale olive-tan wadi floors (unverified orbital morphology pending human/field review).</description>
+<Point><coordinates>9.54163,25.2745,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B113E-007 — Tassili n'Ajjer Sculpted Clay Basin with Enclosed Dark Rim Pit &amp; Pillars</name>
+<description>[B+] Karst Pits &amp; Caves | SE Algeria (Tassili n'Ajjer Sandstone Plateau) | CV 76.0 | Localized dark enclosed depression (~220 m) on the SE margin of a sculpted pale clay-flat basin surrounded by sandstone outlier pillars (unverified orbital morphology pending human/field review). Natural-vs-anthropogenic caveat: in Tassili n'Ajjer sandstone terrain, localized dark depressions and enclosed pits are most plausibly natural differential weathering, pseudokarst/deflation hollows, or shadowed cliff alcoves rather than anthropogenic excavations; field or higher-res stereo verification required.</description>
+<Point><coordinates>9.45923,25.40358,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B113E-008 — Tassili n'Ajjer Polygonal Pale Clay Pan on Jointed Sandstone Plateau</name>
+<description>[B] Geological / Structural | SE Algeria (Tassili n'Ajjer Sandstone Plateau) | CV 74.3 | Bright pale clay/playa polygon patches partitioned by dark intersecting rock fractures atop a weathered sandstone plateau (unverified orbital morphology pending human/field review).</description>
+<Point><coordinates>9.52515,24.89142,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B113E-009 — Tassili n'Ajjer Star-Dune Erg Transition &amp; Turquoise Interdune Pans</name>
+<description>[B] Geological / Structural | SE Algeria (Tassili n'Ajjer Sandstone Plateau) | CV 73.6 | Sharp transition from orange star/crescentic dune ridges to greenish-turquoise pale interdune clay pans (unverified orbital morphology pending human/field review).</description>
+<Point><coordinates>10.29419,25.77021,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B113E-010 — Tassili n'Ajjer Scalloped Sandstone Canyon Rims &amp; Braided Wadi</name>
+<description>[B-] Geological / Structural | SE Algeria (Tassili n'Ajjer Sandstone Plateau) | CV 78.5 | Deeply scalloped dark sandstone canyon rims flanking a pale braided wadi floor across the western plateau edge (unverified orbital morphology pending human/field review).</description>
+<Point><coordinates>9.44275,25.51766,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B113F-001 — SE Ennedi Concentric Layered Dome &amp; Cliff-Alcove Gorge</name>
+<description>[A-] Geological / Structural | NE Chad (Ennedi Plateau–Gueltas &amp; Arches) | CV 72.7 | Unverified orbital morphology in NE Chad (Ennedi Plateau–Gueltas &amp; Arches) pending human/field review: concentric sandstone bedding domes flanking deep fractured cliff alcoves and a vegetated canyon floor.</description>
+<Point><coordinates>22.43129,16.94185,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B113F-002 — West Ennedi Digitate Sandstone Mesas &amp; Pale Basin</name>
+<description>[A-] Geological / Structural | NE Chad (Ennedi Plateau–Gueltas &amp; Arches) | CV 64.6 | Unverified orbital morphology in NE Chad (Ennedi Plateau–Gueltas &amp; Arches) pending human/field review: twin digitate dark-varnished sandstone mesas framing a curved ridge and pale evaporite/guelta basin.</description>
+<Point><coordinates>21.48818,17.10096,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B113F-003 — North Ennedi Aligned Remnant Dome &amp; Ring-Basin Chain</name>
+<description>[B+] Geological / Structural | NE Chad (Ennedi Plateau–Gueltas &amp; Arches) | CV 61.4 | Unverified orbital morphology in NE Chad (Ennedi Plateau–Gueltas &amp; Arches) pending human/field review: NNW–SSE chain of circular-to-ovoid dark sandstone remnant domes partially exhumed from orange sand.</description>
+<Point><coordinates>22.36592,17.71371,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B113F-004 — East-Central Ennedi Curved Canyon Escarpment &amp; Terraced Dome</name>
+<description>[B+] Geological / Structural | NE Chad (Ennedi Plateau–Gueltas &amp; Arches) | CV 55.4 | Unverified orbital morphology in NE Chad (Ennedi Plateau–Gueltas &amp; Arches) pending human/field review: deeply shadowed curved sandstone escarpment wrapping around a layered inner dome beside a vegetated wadi.</description>
+<Point><coordinates>22.35412,17.4429,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B113F-005 — Central-West Ennedi Dark-Capped Oval Outlier Mesa</name>
+<description>[B+] Geological / Structural | NE Chad (Ennedi Plateau–Gueltas &amp; Arches) | CV 73.8 | Unverified orbital morphology in NE Chad (Ennedi Plateau–Gueltas &amp; Arches) pending human/field review: isolated oval dark-varnished sandstone mesa with concentric erosional ledges in an alluvial plain.</description>
+<Point><coordinates>21.63988,17.22337,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B113F-006 — NW Ennedi Clustered Annular Sandstone Basins &amp; Barchan Fringe</name>
+<description>[B] Geological / Structural | NE Chad (Ennedi Plateau–Gueltas &amp; Arches) | CV 58.9 | Unverified orbital morphology in NE Chad (Ennedi Plateau–Gueltas &amp; Arches) pending human/field review: cluster of dark ovoid sandstone basins and low annular ridges emerging from active rippled orange dunes.</description>
+<Point><coordinates>21.43022,17.78332,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B113F-007 — NW Ennedi Stratified Escarpment &amp; Dune-Flank Wadi</name>
+<description>[B] Geological / Structural | NE Chad (Ennedi Plateau–Gueltas &amp; Arches) | CV 82.3 | Unverified orbital morphology in NE Chad (Ennedi Plateau–Gueltas &amp; Arches) pending human/field review: sharp dark stratified sandstone ridge abutting an ochre dune apron and shrub-lined drainage corridor.</description>
+<Point><coordinates>21.57779,17.70762,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B113F-008 — East Ennedi Isolated Elongated Rim-Shadowed Hollow</name>
+<description>[B-] Karst Pits &amp; Caves | NE Chad (Ennedi Plateau–Gueltas &amp; Arches) | CV 42.0 | Unverified orbital morphology in NE Chad (Ennedi Plateau–Gueltas &amp; Arches) pending human/field review: isolated elongated shadowed hollow bordered by ochre rim strata. Natural-vs-anthropogenic caveat: likely a natural differential-erosion or collapse feature rather than an artificial structure.</description>
+<Point><coordinates>22.34303,17.15238,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B113F-009 — NE Ennedi Terrace Pit &amp; Fractured Cliff Ledge</name>
+<description>[B-] Karst Pits &amp; Caves | NE Chad (Ennedi Plateau–Gueltas &amp; Arches) | CV 50.9 | Unverified orbital morphology in NE Chad (Ennedi Plateau–Gueltas &amp; Arches) pending human/field review: compact dark-floored circular-ovoid pit on a fractured sandstone terrace. Natural-vs-anthropogenic caveat: likely a natural weathering/collapse pit or shadowed alcove rather than an anthropogenic shaft.</description>
+<Point><coordinates>22.32499,17.51901,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B113G-001 — Polychrome Hydrothermal Alteration &amp; Curved Banded Volcanic Ridge</name>
+<description>[A] Geological / Structural | NW Argentina (Puna–Salar de Arizaro Volcanic) | CV 75.0 | Unverified orbital morphology pending human/field review. Striking polychrome volcanic/hydrothermal alteration zone featuring vivid crimson iron-oxide domes juxtaposed against turquoise-green phyllosilicate bands and a curved, concentrically layered ochre-cream ridge.</description>
+<Point><coordinates>-67.31323,-24.14675,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B113G-002 — Scalloped Terraced Ignimbrite Ridge &amp; Olive-Basalt Facets</name>
+<description>[A-] Geological / Structural | NW Argentina (Puna–Salar de Arizaro Volcanic) | CV 81.79 | Unverified orbital morphology pending human/field review. Sculpted volcanic/sedimentary ridges displaying olive-green basaltic or tuffaceous bedding draped by terracotta colluvium, dissected into crisp leaf-like scalloped facets along the lower slope.</description>
+<Point><coordinates>-67.07703,-24.76678,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B113G-003 — Lobate Folded Olive–Ochre Cuesta &amp; Incised Arroyo Complex</name>
+<description>[A-] Geological / Structural | NW Argentina (Puna–Salar de Arizaro Volcanic) | CV 70.07 | Unverified orbital morphology pending human/field review. Dense network of repeating curved, lobate ridges exposing alternating olive-gray and warm ochre strata separated by sharp sinuous arroyos.</description>
+<Point><coordinates>-67.05505,-24.82164,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B113G-004 — Stepped Terracotta Escarpment Strata &amp; Rimmed Pale Pocket</name>
+<description>[A-] Geological / Structural | NW Argentina (Puna–Salar de Arizaro Volcanic) | CV 67.78 | Unverified orbital morphology pending human/field review. Steeply terraced terracotta rock massif exposing sharply defined parallel bedding planes across a canyon wall, with a small (~65 m) pale-filled, rimmed circular basin pocket near the upper-left flank.</description>
+<Point><coordinates>-67.29126,-24.67198,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B113G-005 — Breached Horseshoe Volcanic Cone &amp; Arcuate Outer Rim</name>
+<description>[B+] Geological / Structural | NW Argentina (Puna–Salar de Arizaro Volcanic) | CV 163.84 | Unverified orbital morphology pending human/field review. Prominent breached horseshoe-shaped volcanic cone/depression nested inside a sweeping outer arcuate ridge on high-altitude dark tephra terrain.</description>
+<Point><coordinates>-67.60437,-24.06653,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B113G-006 — Multi-Hued Altered Volcanic Massif &amp; Fractured Crags</name>
+<description>[B+] Geological / Structural | NW Argentina (Puna–Salar de Arizaro Volcanic) | CV 96.83 | Unverified orbital morphology pending human/field review. Rugged volcanic ridge displaying mottled blue-green, pale ochre, and terracotta hydrothermal alteration across steep talus aprons and fractured dark crag outcrops.</description>
+<Point><coordinates>-67.8241,-24.56711,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B113G-007 — Swirling Banded Red-Bed Strata, Layered Butte &amp; Tor Cluster</name>
+<description>[B+] Geological / Structural | NW Argentina (Puna–Salar de Arizaro Volcanic) | CV 73.97 | Unverified orbital morphology pending human/field review. Sinuous, banded pale-and-terracotta volcanic/sedimentary strata sweeping across the frame between a rounded layered butte on the lower right and dark vesicular boulder/tor clusters on the lower left.</description>
+<Point><coordinates>-67.30774,-24.70192,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B113G-008 — Parallel Dark-Capped Volcanic Hogback Ridges</name>
+<description>[B] Geological / Structural | NW Argentina (Puna–Salar de Arizaro Volcanic) | CV 73.51 | Unverified orbital morphology pending human/field review. Series of crisp, east–west trending parallel volcanic hogback ridges with stark light-vs-dark caprock contrast and rugged talus outcrops along the scarp faces.</description>
+<Point><coordinates>-67.31323,-24.56711,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B113H-001 — Nemegt Rill-Lens Circular Anomaly</name>
+<description>[A-] Geological / Structural | S Mongolia (Gobi–Nemegt Badlands) | CV 96.1 | Unverified orbital morphology pending human/field review: sub-parallel snow/salt-lined dendritic gullies sweep diagonally across dark desert pavement around a crisp isolated dark circular ring-like mound/depression (~35 m wide) nested within an ochre alluvial lens.</description>
+<Point><coordinates>101.02478,43.70759,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B113H-002 — Gobi Northern Scarp Fracture Complex</name>
+<description>[B+] Geological / Structural | S Mongolia (Gobi–Nemegt Badlands) | CV 98.73 | Unverified orbital morphology pending human/field review: sharp NE–SW and E–W linear fault scarps and joint fractures intersect across exposed dark basement ridges with prominent pale evaporite/snow-highlighted drainage channels.</description>
+<Point><coordinates>100.77209,43.97305,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B113H-003 — Nemegt Conjugate Bedrock Lattice</name>
+<description>[B+] Geological / Structural | S Mongolia (Gobi–Nemegt Badlands) | CV 97.62 | Unverified orbital morphology pending human/field review: dense conjugate rectilinear fracture/dike lattice crosscuts exposed dark metamorphic or volcanic massif bedrock with sharp linear offsets and bright-infilled joint seams.</description>
+<Point><coordinates>100.70068,43.98096,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B113H-004 — Nemegt High-Relief Badland Basin</name>
+<description>[B] Geological / Structural | S Mongolia (Gobi–Nemegt Badlands) | CV 100.75 | Unverified orbital morphology pending human/field review: steeply dissected badland crags and ridges with pale salt/snow-draped aprons draining into a broad NW–SE braided trunk canyon.</description>
+<Point><coordinates>100.79956,43.72347,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B113H-005 — Nemegt Rose–Slate Stratified Contact</name>
+<description>[B] Geological / Structural | S Mongolia (Gobi–Nemegt Badlands) | CV 87.94 | Unverified orbital morphology pending human/field review: sharp lithologic boundary separating bluish-gray and rose-ochre stratified badland beds, incised by parallel E–W gullies and truncated by a straight-trending N–S ephemeral canyon.</description>
+<Point><coordinates>100.62378,43.98096,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B113H-006 — Southern Nemegt Sinuous Gorge</name>
+<description>[B-] Geological / Structural | S Mongolia (Gobi–Nemegt Badlands) | CV 99.56 | Unverified orbital morphology pending human/field review: narrow sinuous ephemeral canyon incising deeply through steep dark craggy bedrock walls with pale snow/salt pockets clinging to shadowed lower bends.</description>
+<Point><coordinates>100.65125,43.27721,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B113H-007 — Nemegt Hogback Strike Ridge Series</name>
+<description>[B-] Geological / Structural | S Mongolia (Gobi–Nemegt Badlands) | CV 109.05 | Unverified orbital morphology pending human/field review: sharp parallel E–W hogback/cuesta strike ridges displaying pronounced shadow relief and cross-cutting NNE–SSW structural fracture gullies.</description>
+<Point><coordinates>100.85449,43.33317,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B113I-001 — Western MacDonnell Fractured Quartzite Massif &amp; Canyon Headwall</name>
+<description>[A] Geological / Structural | C Australia (MacDonnell Ranges–Gosse Bluff) | CV 80.2 | Fractured Quartzite Massif &amp; Escarpment in C Australia (MacDonnell Ranges–Gosse Bluff) (unverified orbital morphology pending human/field review).</description>
+<Point><coordinates>132.44293,-23.5237,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B113I-002 — Krichauff-Finke Rim Canyon Confluence &amp; Concentric Terraced Butte</name>
+<description>[A] Geological / Structural | C Australia (MacDonnell Ranges–Gosse Bluff) | CV 79.3 | Incised Canyon Confluence &amp; Concentric Butte in C Australia (MacDonnell Ranges–Gosse Bluff) (unverified orbital morphology pending human/field review).</description>
+<Point><coordinates>132.84119,-24.09662,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B113I-003 — Dissected Red Sandstone Dome Massif &amp; Shadowed Fracture Alcoves</name>
+<description>[A] Geological / Structural | C Australia (MacDonnell Ranges–Gosse Bluff) | CV 75.9 | Dissected Sandstone Dome &amp; Alcove Complex in C Australia (MacDonnell Ranges–Gosse Bluff) (unverified orbital morphology pending human/field review).</description>
+<Point><coordinates>132.77527,-24.15678,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B113I-004 — Steep Red Sandstone Gorge Wall &amp; White-Sand Braided Riverbed</name>
+<description>[A-] Geological / Structural | C Australia (MacDonnell Ranges–Gosse Bluff) | CV 79.9 | Sheer Sandstone Gorge &amp; Braided Channel in C Australia (MacDonnell Ranges–Gosse Bluff) (unverified orbital morphology pending human/field review).</description>
+<Point><coordinates>132.75879,-24.0264,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B113I-005 — Parallel Upturned Sandstone Hogback &amp; Cuesta Strike Ridges</name>
+<description>[A-] Geological / Structural | C Australia (MacDonnell Ranges–Gosse Bluff) | CV 77.9 | Upturned Sedimentary Hogback Ridges in C Australia (MacDonnell Ranges–Gosse Bluff) (unverified orbital morphology pending human/field review).</description>
+<Point><coordinates>132.36877,-24.09662,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B113I-006 — Sub-Parallel Red Sandstone Fins &amp; Deeply Incised Slot Ravines</name>
+<description>[A-] Geological / Structural | C Australia (MacDonnell Ranges–Gosse Bluff) | CV 75.4 | Sub-Parallel Sandstone Fin &amp; Slot Complex in C Australia (MacDonnell Ranges–Gosse Bluff) (unverified orbital morphology pending human/field review).</description>
+<Point><coordinates>132.68738,-24.02138,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B113I-007 — Sinuous Red Sandstone Plateau Canyon &amp; Fractured Cliff Rims</name>
+<description>[A-] Geological / Structural | C Australia (MacDonnell Ranges–Gosse Bluff) | CV 75.2 | Sinuous Incised Plateau Canyon in C Australia (MacDonnell Ranges–Gosse Bluff) (unverified orbital morphology pending human/field review).</description>
+<Point><coordinates>132.77527,-24.0916,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B113I-008 — Entrenched U-Shaped River Meander &amp; Dark Scree Terrace Dome</name>
+<description>[B+] Geological / Structural | C Australia (MacDonnell Ranges–Gosse Bluff) | CV 79.1 | Entrenched Ring-Like River Meander in C Australia (MacDonnell Ranges–Gosse Bluff) (unverified orbital morphology pending human/field review).</description>
+<Point><coordinates>132.7066,-23.66968,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B113I-009 — Diagonally Striking Folded Red Sandstone Ridges &amp; Ravines</name>
+<description>[B+] Geological / Structural | C Australia (MacDonnell Ranges–Gosse Bluff) | CV 76.3 | Folded Sandstone Ridge Belt in C Australia (MacDonnell Ranges–Gosse Bluff) (unverified orbital morphology pending human/field review).</description>
+<Point><coordinates>132.17102,-24.09662,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B113I-010 — Steeply Dipping Light-Buff Quartzite Ridge &amp; Fracture Cleats</name>
+<description>[B+] Geological / Structural | C Australia (MacDonnell Ranges–Gosse Bluff) | CV 75.7 | Dipping Quartzite Strike Ridge in C Australia (MacDonnell Ranges–Gosse Bluff) (unverified orbital morphology pending human/field review).</description>
+<Point><coordinates>132.83844,-23.59419,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B113I-011 — Upturned Sedimentary Strike-Ridge Wall &amp; Narrow Water-Gap Gorge</name>
+<description>[B+] Geological / Structural | C Australia (MacDonnell Ranges–Gosse Bluff) | CV 74.9 | Strike Ridge Water-Gap Breach in C Australia (MacDonnell Ranges–Gosse Bluff) (unverified orbital morphology pending human/field review).</description>
+<Point><coordinates>132.97302,-23.80545,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B113I-012 — Corrugated Joint-Controlled Sandstone Ridge &amp; Gully Labyrinth</name>
+<description>[B+] Geological / Structural | C Australia (MacDonnell Ranges–Gosse Bluff) | CV 71.8 | Jointed Sandstone Labyrinth Ridges in C Australia (MacDonnell Ranges–Gosse Bluff) (unverified orbital morphology pending human/field review).</description>
+<Point><coordinates>132.5061,-24.08157,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B113I-013 — Clustered Red Sandstone Domes &amp; Deep Intersecting Joint Cliffs</name>
+<description>[B+] Geological / Structural | C Australia (MacDonnell Ranges–Gosse Bluff) | CV 70.9 | Clustered Rounded Sandstone Domes in C Australia (MacDonnell Ranges–Gosse Bluff) (unverified orbital morphology pending human/field review).</description>
+<Point><coordinates>132.97302,-24.10163,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B113I-014 — Parallel Banded Sandstone Escarpment Ribs &amp; Strike Slope</name>
+<description>[B] Geological / Structural | C Australia (MacDonnell Ranges–Gosse Bluff) | CV 70.4 | Banded Sandstone Escarpment Ribs in C Australia (MacDonnell Ranges–Gosse Bluff) (unverified orbital morphology pending human/field review).</description>
+<Point><coordinates>132.4292,-24.09662,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B113J-001 — Eastern Chinle Labyrinth Canyon Meander</name>
+<description>[A-] Geological / Structural | SW USA (Arizona–Painted Desert / Chinle) | CV 2.79 | Deeply entrenched, labyrinthine red-rock canyon meanders exhibiting sheer vertical sandstone walls, stark shadowed alcoves, and sweeping slickrock benches; unverified orbital morphology pending human/field review.</description>
+<Point><coordinates>-109.47327,36.13344,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B113J-002 — Chinle NW Wind-Carved Sandstone Spine</name>
+<description>[A-] Geological / Structural | SW USA (Arizona–Painted Desert / Chinle) | CV 2.93 | Isolated, jagged NNE–SSW sandstone outlier ridge emerging abruptly from a flat arid basin flanked by linear aeolian sand streaks and a small oval basin pocket to the east; unverified orbital morphology pending human/field review.</description>
+<Point><coordinates>-109.70398,36.13344,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B113J-003 — Southern Painted Desert Fluted Mesa Tongue</name>
+<description>[B+] Geological / Structural | SW USA (Arizona–Painted Desert / Chinle) | CV 2.87 | Dark-varnished caprock mesa tongue bounded on three sides by bright white-to-buff fluted claystone badland escarpments characteristic of Chinle Formation erosion; unverified orbital morphology pending human/field review.</description>
+<Point><coordinates>-109.85229,35.44277,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B113J-004 — Chinle Canyon Confluence &amp; Alcove Walls</name>
+<description>[B+] Geological / Structural | SW USA (Arizona–Painted Desert / Chinle) | CV 5.04 | Deeply cut sandstone canyon confluence with steep shadowed north-facing walls, narrow tributary slots, and banded slickrock benches; unverified orbital morphology pending human/field review.</description>
+<Point><coordinates>-109.52271,36.15562,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B113J-005 — Western Painted Desert Polychrome Badlands</name>
+<description>[B+] Geological / Structural | SW USA (Arizona–Painted Desert / Chinle) | CV 4.67 | High-resolution dissected claystone and sandstone ridges displaying polychrome yellow, ochre, terracotta, and sage-green incised drainage channels; unverified orbital morphology pending human/field review.</description>
+<Point><coordinates>-110.38239,35.7532,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B113J-006 — Central Defiance Dendritic White Badlands</name>
+<description>[B+] Geological / Structural | SW USA (Arizona–Painted Desert / Chinle) | CV 3.4 | Crisp dendritic amphitheater of bright white-buff claystone flutes eroding headward into a smooth brown plateau surface along a sinuous wash; unverified orbital morphology pending human/field review.</description>
+<Point><coordinates>-109.8468,35.6573,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B113J-007 — Northern Chinle Banded Dome &amp; Arroyo Basin</name>
+<description>[B] Geological / Structural | SW USA (Arizona–Painted Desert / Chinle) | CV 4.75 | Sculpted badland basin featuring a rounded buff dome spur surrounded by banded red-tan ridges and tightly meandering arroyos; unverified orbital morphology pending human/field review.</description>
+<Point><coordinates>-109.80286,36.34168,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B113J-008 — Central Chinle Banded Gorge Escarpment</name>
+<description>[B] Geological / Structural | SW USA (Arizona–Painted Desert / Chinle) | CV 3.68 | Banded red, tan, and pale-green Chinle badland lobes overlooking a deeply entrenched meandering canyon gorge along the eastern margin; unverified orbital morphology pending human/field review.</description>
+<Point><coordinates>-109.51172,35.96467,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B113J-009 — NE Chinle Rim Double-Walled Meander</name>
+<description>[B-] Geological / Structural | SW USA (Arizona–Painted Desert / Chinle) | CV 2.97 | Deeply incised canyon meander framed by pale cream-white sedimentary rimrock ledges across the southern half of a broad desert plateau; unverified orbital morphology pending human/field review.</description>
+<Point><coordinates>-109.3634,36.35495,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B113J-010 — Central-West High-Relief Badland Massif</name>
+<description>[B-] Geological / Structural | SW USA (Arizona–Painted Desert / Chinle) | CV 3.24 | High-contrast sculpted badland/canyon massif in the northwest quadrant contrasting sharply against a smooth rolling desert plain with a small circular depression near the western margin; unverified orbital morphology pending human/field review.</description>
+<Point><coordinates>-110.04456,35.77326,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B113J-011 — North-Central Chinle Striated Bedrock Wash</name>
+<description>[B-] Geological / Structural | SW USA (Arizona–Painted Desert / Chinle) | CV 2.63 | Pale-green and buff striated sedimentary bedding planes and braided sheetwash channels sweeping NE–SW across a gently sloped plateau; unverified orbital morphology pending human/field review.</description>
+<Point><coordinates>-109.75342,36.16005,0</coordinates></Point>
 </Placemark>
 </Document></kml>
