@@ -47618,6 +47618,4252 @@
         "notes": "Prominent stratified orange sandstone escarpment with shadowed cliff alcoves and sparse conifer bench along the north edge overlooking a broad redrock talus fan.",
         "img": "img/finds/TI-B117J-010.jpg"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          43.98926,
+          17.17228
+        ]
+      },
+      "properties": {
+        "id": "TI-B118A-001",
+        "batch": "B118A",
+        "grade": "A",
+        "gradeRank": 5,
+        "category": "Geological / Structural",
+        "morphology": "Chevron-Folded Strata & Doubly-Plunging Dome",
+        "name": "Chevron-Folded Basalt–Limestone Escarpment & Central Dome",
+        "region": "NW Yemen (Saada–Amran Highlands)",
+        "status": "VERIFIED GEOLOGICAL",
+        "lat": 17.17228,
+        "lng": 43.98926,
+        "zoom": 16,
+        "cvScore": 76.8,
+        "scale": "~2.3 km × 2.3 km mosaic · z=16 optical",
+        "summary": "Chevron-Folded Strata & Doubly-Plunging Dome in NW Yemen (Saada–Amran Highlands) (visually audited z=16 optical mosaic).",
+        "notes": "Textbook zigzag/chevron-folded pale limestone and dark basaltic beds in the NW quadrant with a prominent concentric elliptical doubly-plunging dome in the center and folded basin in the SW. Zero modern roads or settlements.",
+        "img": "img/finds/TI-B118A-001.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          43.84644,
+          16.91494
+        ]
+      },
+      "properties": {
+        "id": "TI-B118A-002",
+        "batch": "B118A",
+        "grade": "A",
+        "gradeRank": 5,
+        "category": "Geological / Structural",
+        "morphology": "Concentric Ringed Outcrop & Highland Basin",
+        "name": "Concentric Basalt–Limestone Ring Outcrop & Ochre Basin",
+        "region": "NW Yemen (Saada–Amran Highlands)",
+        "status": "VERIFIED GEOLOGICAL",
+        "lat": 16.91494,
+        "lng": 43.84644,
+        "zoom": 16,
+        "cvScore": 80.8,
+        "scale": "~2.3 km × 2.3 km mosaic · z=16 optical",
+        "summary": "Concentric Ringed Outcrop & Highland Basin in NW Yemen (Saada–Amran Highlands) (visually audited z=16 optical mosaic).",
+        "notes": "Striking circular dark-rimmed outcrop with a nested pale concentric ring (~60–100 m) in the center-left massif, surrounded by folded sedimentary ridges and warm ochre basins. No modern towns or paved roads.",
+        "img": "img/finds/TI-B118A-002.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.02222,
+          17.07779
+        ]
+      },
+      "properties": {
+        "id": "TI-B118A-003",
+        "batch": "B118A",
+        "grade": "A",
+        "gradeRank": 5,
+        "category": "Geological / Structural",
+        "morphology": "Folded Basalt–Limestone Synclinal Arcs",
+        "name": "Curvilinear Folded Basalt–Limestone Escarpment Arcs",
+        "region": "NW Yemen (Saada–Amran Highlands)",
+        "status": "VERIFIED GEOLOGICAL",
+        "lat": 17.07779,
+        "lng": 44.02222,
+        "zoom": 16,
+        "cvScore": 77.0,
+        "scale": "~2.3 km × 2.3 km mosaic · z=16 optical",
+        "summary": "Folded Basalt–Limestone Synclinal Arcs in NW Yemen (Saada–Amran Highlands) (visually audited z=16 optical mosaic).",
+        "notes": "Sweeping curvilinear bedding planes and terraced synclinal arcs alternating dark basaltic/metasedimentary rock and pale limestone strata with nested ridge pockets. Untouched wilderness terrain.",
+        "img": "img/finds/TI-B118A-003.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.72534,
+          16.60987
+        ]
+      },
+      "properties": {
+        "id": "TI-B118A-004",
+        "batch": "B118A",
+        "grade": "A-",
+        "gradeRank": 4,
+        "category": "Geological / Structural",
+        "morphology": "Fault-Lineament Gorge Junction",
+        "name": "Bifurcating Fault-Lineament Gorge Junction",
+        "region": "NW Yemen (Saada–Amran Highlands)",
+        "status": "VERIFIED GEOLOGICAL",
+        "lat": 16.60987,
+        "lng": 44.72534,
+        "zoom": 16,
+        "cvScore": 75.2,
+        "scale": "~2.3 km × 2.3 km mosaic · z=16 optical",
+        "summary": "Fault-Lineament Gorge Junction in NW Yemen (Saada–Amran Highlands) (visually audited z=16 optical mosaic).",
+        "notes": "Razor-sharp intersecting linear fault-controlled gorges splitting SW into twin incised canyons across stratified red-ochre highland limestone. Zero modern roads or agricultural plots.",
+        "img": "img/finds/TI-B118A-004.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.88464,
+          16.91494
+        ]
+      },
+      "properties": {
+        "id": "TI-B118A-005",
+        "batch": "B118A",
+        "grade": "B+",
+        "gradeRank": 3,
+        "category": "Geological / Structural",
+        "morphology": "Braided Alluvial Wadi Fan & Ridge",
+        "name": "Braided Gravel Wadi Fan & Dissected Dark Ridge",
+        "region": "NW Yemen (Saada–Amran Highlands)",
+        "status": "VERIFIED GEOLOGICAL",
+        "lat": 16.91494,
+        "lng": 44.88464,
+        "zoom": 16,
+        "cvScore": 83.9,
+        "scale": "~2.3 km × 2.3 km mosaic · z=16 optical",
+        "summary": "Braided Alluvial Wadi Fan & Ridge in NW Yemen (Saada–Amran Highlands) (visually audited z=16 optical mosaic).",
+        "notes": "Broad natural braided gravel wadi fan dotted with organically spaced wild acacia/ziziphus trees abutting deeply dissected dark metamorphic and basaltic highland ridges.",
+        "img": "img/finds/TI-B118A-005.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          45.06592,
+          16.28851
+        ]
+      },
+      "properties": {
+        "id": "TI-B118A-006",
+        "batch": "B118A",
+        "grade": "B+",
+        "gradeRank": 3,
+        "category": "Geological / Structural",
+        "morphology": "Fractured Plateau & Meandering Wadi",
+        "name": "Fractured Highland Plateau & Incised Meandering Wadi",
+        "region": "NW Yemen (Saada–Amran Highlands)",
+        "status": "VERIFIED GEOLOGICAL",
+        "lat": 16.28851,
+        "lng": 45.06592,
+        "zoom": 16,
+        "cvScore": 79.5,
+        "scale": "~2.3 km × 2.3 km mosaic · z=16 optical",
+        "summary": "Fractured Plateau & Meandering Wadi in NW Yemen (Saada–Amran Highlands) (visually audited z=16 optical mosaic).",
+        "notes": "Intensely fractured pale-ochre plateau bedrock in the NW quadrant draining into a sinuous incised meandering wadi canyon across the SE. No modern structures visible.",
+        "img": "img/finds/TI-B118A-006.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          45.01648,
+          16.91494
+        ]
+      },
+      "properties": {
+        "id": "TI-B118A-007",
+        "batch": "B118A",
+        "grade": "B+",
+        "gradeRank": 3,
+        "category": "Geological / Structural",
+        "morphology": "Confined Sandy Wadi Corridor",
+        "name": "Confined Pale Sandy Wadi Corridor & Dark Massifs",
+        "region": "NW Yemen (Saada–Amran Highlands)",
+        "status": "VERIFIED GEOLOGICAL",
+        "lat": 16.91494,
+        "lng": 45.01648,
+        "zoom": 16,
+        "cvScore": 75.8,
+        "scale": "~2.3 km × 2.3 km mosaic · z=16 optical",
+        "summary": "Confined Sandy Wadi Corridor in NW Yemen (Saada–Amran Highlands) (visually audited z=16 optical mosaic).",
+        "notes": "Wild pale wind-blown and alluvial sandy wadi corridor winding between steep dark fractured basalt–limestone highland massifs. Zero human infrastructure.",
+        "img": "img/finds/TI-B118A-007.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          45.09338,
+          16.34123
+        ]
+      },
+      "properties": {
+        "id": "TI-B118A-008",
+        "batch": "B118A",
+        "grade": "B+",
+        "gradeRank": 3,
+        "category": "Geological / Structural",
+        "morphology": "Meandering Wadi Canyon & Escarpment",
+        "name": "Meandering Pale Wadi Canyon & Ochre Highland Escarpment",
+        "region": "NW Yemen (Saada–Amran Highlands)",
+        "status": "VERIFIED GEOLOGICAL",
+        "lat": 16.34123,
+        "lng": 45.09338,
+        "zoom": 16,
+        "cvScore": 75.0,
+        "scale": "~2.3 km × 2.3 km mosaic · z=16 optical",
+        "summary": "Meandering Wadi Canyon & Escarpment in NW Yemen (Saada–Amran Highlands) (visually audited z=16 optical mosaic).",
+        "notes": "Bright pale braided wadi canyon meandering east–west beneath deeply fractured reddish-brown highland ridges and sparse riparian scrub. Untouched terrain.",
+        "img": "img/finds/TI-B118A-008.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.6759,
+          16.52037
+        ]
+      },
+      "properties": {
+        "id": "TI-B118A-009",
+        "batch": "B118A",
+        "grade": "B+",
+        "gradeRank": 3,
+        "category": "Geological / Structural",
+        "morphology": "Fault Scarps & Braided Canyon Confluence",
+        "name": "Red-Ochre Fault Scarps & Braided Canyon Confluence",
+        "region": "NW Yemen (Saada–Amran Highlands)",
+        "status": "VERIFIED GEOLOGICAL",
+        "lat": 16.52037,
+        "lng": 44.6759,
+        "zoom": 16,
+        "cvScore": 79.0,
+        "scale": "~2.3 km × 2.3 km mosaic · z=16 optical",
+        "summary": "Fault Scarps & Braided Canyon Confluence in NW Yemen (Saada–Amran Highlands) (visually audited z=16 optical mosaic).",
+        "notes": "Sharp reddish-ochre fault-scarped highland ridges framing a bright braided canyon confluence across the NW and central frame. No modern settlements visible.",
+        "img": "img/finds/TI-B118A-009.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.08264,
+          17.19327
+        ]
+      },
+      "properties": {
+        "id": "TI-B118A-010",
+        "batch": "B118A",
+        "grade": "B",
+        "gradeRank": 2,
+        "category": "Geological / Structural",
+        "morphology": "Dark Basaltic Massif & Scrub Wadi",
+        "name": "Dark Basaltic Massif & Scrub-Lined Dry Wadi",
+        "region": "NW Yemen (Saada–Amran Highlands)",
+        "status": "VERIFIED GEOLOGICAL",
+        "lat": 17.19327,
+        "lng": 44.08264,
+        "zoom": 16,
+        "cvScore": 81.6,
+        "scale": "~2.3 km × 2.3 km mosaic · z=16 optical",
+        "summary": "Dark Basaltic Massif & Scrub Wadi in NW Yemen (Saada–Amran Highlands) (visually audited z=16 optical mosaic).",
+        "notes": "Dark basaltic/metasedimentary highland ridges overlooking a pale dry wadi channel lined with natural scrub in the SE corner.",
+        "img": "img/finds/TI-B118A-010.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.6814,
+          16.39393
+        ]
+      },
+      "properties": {
+        "id": "TI-B118A-011",
+        "batch": "B118A",
+        "grade": "B",
+        "gradeRank": 2,
+        "category": "Geological / Structural",
+        "morphology": "Dendritic Highland Drainage Network",
+        "name": "Dendritic Incised Limestone–Basalt Drainage Network",
+        "region": "NW Yemen (Saada–Amran Highlands)",
+        "status": "VERIFIED GEOLOGICAL",
+        "lat": 16.39393,
+        "lng": 44.6814,
+        "zoom": 16,
+        "cvScore": 79.2,
+        "scale": "~2.3 km × 2.3 km mosaic · z=16 optical",
+        "summary": "Dendritic Highland Drainage Network in NW Yemen (Saada–Amran Highlands) (visually audited z=16 optical mosaic).",
+        "notes": "Tightly branching dendritic wadi channels incised across rugged ochre-brown highland slopes with sparse natural vegetation.",
+        "img": "img/finds/TI-B118A-011.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.17053,
+          16.99376
+        ]
+      },
+      "properties": {
+        "id": "TI-B118A-012",
+        "batch": "B118A",
+        "grade": "B",
+        "gradeRank": 2,
+        "category": "Geological / Structural",
+        "morphology": "Sharp-Crested Ridges & Bent Wadi",
+        "name": "Sharp-Crested Highland Ridges & Bent Sand Wadi",
+        "region": "NW Yemen (Saada–Amran Highlands)",
+        "status": "VERIFIED GEOLOGICAL",
+        "lat": 16.99376,
+        "lng": 44.17053,
+        "zoom": 16,
+        "cvScore": 79.2,
+        "scale": "~2.3 km × 2.3 km mosaic · z=16 optical",
+        "summary": "Sharp-Crested Ridges & Bent Wadi in NW Yemen (Saada–Amran Highlands) (visually audited z=16 optical mosaic).",
+        "notes": "Rugged sharp-crested dark basaltic and limestone ridges cut by a sharply bent bright sandy wadi channel in the SE quadrant.",
+        "img": "img/finds/TI-B118A-012.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.35181,
+          16.6204
+        ]
+      },
+      "properties": {
+        "id": "TI-B118A-013",
+        "batch": "B118A",
+        "grade": "B",
+        "gradeRank": 2,
+        "category": "Geological / Structural",
+        "morphology": "Dark Basalt Slope & Incised Wadi",
+        "name": "Dark Basalt Highland Slope & Incised Western Wadi",
+        "region": "NW Yemen (Saada–Amran Highlands)",
+        "status": "VERIFIED GEOLOGICAL",
+        "lat": 16.6204,
+        "lng": 44.35181,
+        "zoom": 16,
+        "cvScore": 78.3,
+        "scale": "~2.3 km × 2.3 km mosaic · z=16 optical",
+        "summary": "Dark Basalt Slope & Incised Wadi in NW Yemen (Saada–Amran Highlands) (visually audited z=16 optical mosaic).",
+        "notes": "Steep dark-toned fractured basaltic highland slope bordered by a bright sinuous wadi along the western edge.",
+        "img": "img/finds/TI-B118A-013.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.15955,
+          16.75195
+        ]
+      },
+      "properties": {
+        "id": "TI-B118A-014",
+        "batch": "B118A",
+        "grade": "B",
+        "gradeRank": 2,
+        "category": "Geological / Structural",
+        "morphology": "Dissected Red-Ochre Ridge & Arroyo",
+        "name": "Dissected Red-Ochre Highland Ridge & Dendritic Arroyo",
+        "region": "NW Yemen (Saada–Amran Highlands)",
+        "status": "VERIFIED GEOLOGICAL",
+        "lat": 16.75195,
+        "lng": 44.15955,
+        "zoom": 16,
+        "cvScore": 77.7,
+        "scale": "~2.3 km × 2.3 km mosaic · z=16 optical",
+        "summary": "Dissected Red-Ochre Ridge & Arroyo in NW Yemen (Saada–Amran Highlands) (visually audited z=16 optical mosaic).",
+        "notes": "Weathered red-ochre highland slopes incised by narrow dendritic arroyos with scattered natural scrub.",
+        "img": "img/finds/TI-B118A-014.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.57703,
+          16.52563
+        ]
+      },
+      "properties": {
+        "id": "TI-B118A-015",
+        "batch": "B118A",
+        "grade": "B",
+        "gradeRank": 2,
+        "category": "Geological / Structural",
+        "morphology": "Banded Escarpment & Confluence Wadi",
+        "name": "Banded Highland Escarpment & Dry Wadi Confluence",
+        "region": "NW Yemen (Saada–Amran Highlands)",
+        "status": "VERIFIED GEOLOGICAL",
+        "lat": 16.52563,
+        "lng": 44.57703,
+        "zoom": 16,
+        "cvScore": 77.1,
+        "scale": "~2.3 km × 2.3 km mosaic · z=16 optical",
+        "summary": "Banded Escarpment & Confluence Wadi in NW Yemen (Saada–Amran Highlands) (visually audited z=16 optical mosaic).",
+        "notes": "Steep banded dark rock escarpment rising above a dry pale wadi confluence running along the SW margin.",
+        "img": "img/finds/TI-B118A-015.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.56055,
+          16.94121
+        ]
+      },
+      "properties": {
+        "id": "TI-B118A-016",
+        "batch": "B118A",
+        "grade": "B",
+        "gradeRank": 2,
+        "category": "Geological / Structural",
+        "morphology": "Sinuous Pale Canyon & Terraced Slopes",
+        "name": "Sinuous Pale Wadi Canyon & Terraced Highland Slopes",
+        "region": "NW Yemen (Saada–Amran Highlands)",
+        "status": "VERIFIED GEOLOGICAL",
+        "lat": 16.94121,
+        "lng": 44.56055,
+        "zoom": 16,
+        "cvScore": 76.5,
+        "scale": "~2.3 km × 2.3 km mosaic · z=16 optical",
+        "summary": "Sinuous Pale Canyon & Terraced Slopes in NW Yemen (Saada–Amran Highlands) (visually audited z=16 optical mosaic).",
+        "notes": "Sinuous pale-floored wadi canyon carving diagonally through layered dark-and-ochre highland slopes.",
+        "img": "img/finds/TI-B118A-016.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.31335,
+          17.2405
+        ]
+      },
+      "properties": {
+        "id": "TI-B118A-017",
+        "batch": "B118A",
+        "grade": "B",
+        "gradeRank": 2,
+        "category": "Geological / Structural",
+        "morphology": "Fault-Guided Highland Ravine",
+        "name": "Deeply Incised NE–SW Fault-Guided Ravine",
+        "region": "NW Yemen (Saada–Amran Highlands)",
+        "status": "VERIFIED GEOLOGICAL",
+        "lat": 17.2405,
+        "lng": 44.31335,
+        "zoom": 16,
+        "cvScore": 76.2,
+        "scale": "~2.3 km × 2.3 km mosaic · z=16 optical",
+        "summary": "Fault-Guided Highland Ravine in NW Yemen (Saada–Amran Highlands) (visually audited z=16 optical mosaic).",
+        "notes": "Straight NE–SW incised fault-guided ravine cutting across fractured dark highland bedrock.",
+        "img": "img/finds/TI-B118A-017.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.01672,
+          17.27722
+        ]
+      },
+      "properties": {
+        "id": "TI-B118A-018",
+        "batch": "B118A",
+        "grade": "B-",
+        "gradeRank": 1,
+        "category": "Geological / Structural",
+        "morphology": "Steep Shadowed Escarpment Face",
+        "name": "Steep Shadowed Basalt–Limestone Escarpment Face",
+        "region": "NW Yemen (Saada–Amran Highlands)",
+        "status": "VERIFIED GEOLOGICAL",
+        "lat": 17.27722,
+        "lng": 44.01672,
+        "zoom": 16,
+        "cvScore": 76.0,
+        "scale": "~2.3 km × 2.3 km mosaic · z=16 optical",
+        "summary": "Steep Shadowed Escarpment Face in NW Yemen (Saada–Amran Highlands) (visually audited z=16 optical mosaic).",
+        "notes": "Steep shadowed highland escarpment displaying rugged ridge relief and narrow dry gullies.",
+        "img": "img/finds/TI-B118A-018.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.06067,
+          17.27197
+        ]
+      },
+      "properties": {
+        "id": "TI-B118A-019",
+        "batch": "B118A",
+        "grade": "B-",
+        "gradeRank": 1,
+        "category": "Geological / Structural",
+        "morphology": "Dark Massif & Gravel Channels",
+        "name": "Dark Highland Massif & Braided Gravel Channels",
+        "region": "NW Yemen (Saada–Amran Highlands)",
+        "status": "VERIFIED GEOLOGICAL",
+        "lat": 17.27197,
+        "lng": 44.06067,
+        "zoom": 16,
+        "cvScore": 76.0,
+        "scale": "~2.3 km × 2.3 km mosaic · z=16 optical",
+        "summary": "Dark Massif & Gravel Channels in NW Yemen (Saada–Amran Highlands) (visually audited z=16 optical mosaic).",
+        "notes": "Dark weathered highland massif drained by narrow pale gravel wadi channels along the NW and southern flanks.",
+        "img": "img/finds/TI-B118A-019.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.63745,
+          16.84661
+        ]
+      },
+      "properties": {
+        "id": "TI-B118A-020",
+        "batch": "B118A",
+        "grade": "B-",
+        "gradeRank": 1,
+        "category": "Geological / Structural",
+        "morphology": "Pale-Rimmed Highland Basin & Gullies",
+        "name": "Pale-Rimmed Highland Basin & Dendritic Gullies",
+        "region": "NW Yemen (Saada–Amran Highlands)",
+        "status": "VERIFIED GEOLOGICAL",
+        "lat": 16.84661,
+        "lng": 44.63745,
+        "zoom": 16,
+        "cvScore": 75.7,
+        "scale": "~2.3 km × 2.3 km mosaic · z=16 optical",
+        "summary": "Pale-Rimmed Highland Basin & Gullies in NW Yemen (Saada–Amran Highlands) (visually audited z=16 optical mosaic).",
+        "notes": "Pale ochre highland depression drained by fine dendritic gullies flanked by rocky ridges.",
+        "img": "img/finds/TI-B118A-020.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.49463,
+          16.96223
+        ]
+      },
+      "properties": {
+        "id": "TI-B118A-021",
+        "batch": "B118A",
+        "grade": "B-",
+        "gradeRank": 1,
+        "category": "Geological / Structural",
+        "morphology": "Rugged Fractured Ridge Terrain",
+        "name": "Rugged Fractured Basalt–Limestone Ridge Terrain",
+        "region": "NW Yemen (Saada–Amran Highlands)",
+        "status": "VERIFIED GEOLOGICAL",
+        "lat": 16.96223,
+        "lng": 44.49463,
+        "zoom": 16,
+        "cvScore": 74.0,
+        "scale": "~2.3 km × 2.3 km mosaic · z=16 optical",
+        "summary": "Rugged Fractured Ridge Terrain in NW Yemen (Saada–Amran Highlands) (visually audited z=16 optical mosaic).",
+        "notes": "Uniformly rugged fractured dark-and-ochre highland ridge terrain with minor dry drainage channels.",
+        "img": "img/finds/TI-B118A-021.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.8407,
+          16.5151
+        ]
+      },
+      "properties": {
+        "id": "TI-B118A-022",
+        "batch": "B118A",
+        "grade": "B-",
+        "gradeRank": 1,
+        "category": "Geological / Structural",
+        "morphology": "Divergent Alluvial Fan & Spurs",
+        "name": "Divergent Alluvial Wadi Fan & Dissected Spurs",
+        "region": "NW Yemen (Saada–Amran Highlands)",
+        "status": "VERIFIED GEOLOGICAL",
+        "lat": 16.5151,
+        "lng": 44.8407,
+        "zoom": 16,
+        "cvScore": 73.8,
+        "scale": "~2.3 km × 2.3 km mosaic · z=16 optical",
+        "summary": "Divergent Alluvial Fan & Spurs in NW Yemen (Saada–Amran Highlands) (visually audited z=16 optical mosaic).",
+        "notes": "Broad pale alluvial wadi channels diverging between dissected dark highland spurs across the SE corner.",
+        "img": "img/finds/TI-B118A-022.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.94629,
+          25.57218
+        ]
+      },
+      "properties": {
+        "id": "TI-B118B-001",
+        "batch": "B118B",
+        "grade": "A+",
+        "gradeRank": 6,
+        "category": "Geological / Structural",
+        "morphology": "Felsic Tuff Cone & Basalt Flow Contact",
+        "name": "Harrat Khaybar Pale Felsic Tuff Cone, Dark Basalt Flow & Tumuli Field",
+        "region": "W Saudi Arabia (Harrat Khaybar–Rahat)",
+        "status": "VERIFIED GEOLOGICAL",
+        "lat": 25.57218,
+        "lng": 39.94629,
+        "zoom": 16,
+        "cvScore": 59.0,
+        "scale": "~1.4 km × 1.4 km mosaic · z=16 optical",
+        "summary": "Felsic Tuff Cone & Basalt Flow Contact in W Saudi Arabia (Harrat Khaybar–Rahat) (visually audited z=16 optical mosaic).",
+        "notes": "Monumental deeply gullied pale felsic/comendite tuff cone and dome with crisp radial barrancas meeting a dark lobate basalt lava field along a bright pale playa apron, flanked by hummocky basalt tumuli to the southeast. Zero modern disturbance.",
+        "img": "img/finds/TI-B118B-001.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.97375,
+          25.46807
+        ]
+      },
+      "properties": {
+        "id": "TI-B118B-002",
+        "batch": "B118B",
+        "grade": "A",
+        "gradeRank": 5,
+        "category": "Geological / Structural",
+        "morphology": "Aa Basalt Lava Tongue & Scoria Cone",
+        "name": "Fresh Dark Aa Basalt Lava Tongue, Kipuka Pocket & Red Scoria Cone",
+        "region": "W Saudi Arabia (Harrat Khaybar–Rahat)",
+        "status": "VERIFIED GEOLOGICAL",
+        "lat": 25.46807,
+        "lng": 39.97375,
+        "zoom": 16,
+        "cvScore": 56.4,
+        "scale": "~1.4 km × 1.4 km mosaic · z=16 optical",
+        "summary": "Aa Basalt Lava Tongue & Scoria Cone in W Saudi Arabia (Harrat Khaybar–Rahat) (visually audited z=16 optical mosaic).",
+        "notes": "Sharp-edged dark aa basalt lava tongue flowing southwest over older pale volcanic plains, enclosing an isolated golden-brown kipuka/playa pocket alongside a fractured pale ash sheet and a radially furrowed red-brown scoria cone in the southeast corner.",
+        "img": "img/finds/TI-B118B-002.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          40.27039,
+          25.83945
+        ]
+      },
+      "properties": {
+        "id": "TI-B118B-003",
+        "batch": "B118B",
+        "grade": "A-",
+        "gradeRank": 4,
+        "category": "Geological / Structural",
+        "morphology": "Lobate Basalt Lava Field Margin",
+        "name": "Fractured Lobate Basalt Flow Margin & Scalloped Playa Contact",
+        "region": "W Saudi Arabia (Harrat Khaybar–Rahat)",
+        "status": "VERIFIED GEOLOGICAL",
+        "lat": 25.83945,
+        "lng": 40.27039,
+        "zoom": 16,
+        "cvScore": 62.5,
+        "scale": "~1.4 km × 1.4 km mosaic · z=16 optical",
+        "summary": "Lobate Basalt Lava Field Margin in W Saudi Arabia (Harrat Khaybar–Rahat) (visually audited z=16 optical mosaic).",
+        "notes": "Dense dark basalt lava field deeply textured by cooling fissures and wind-blown pale silt pockets, terminating in crisp scalloped lobate margins against olive-brown ash plains (NE) and bright pale playa sediments (SE).",
+        "img": "img/finds/TI-B118B-003.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          40.06714,
+          25.5474
+        ]
+      },
+      "properties": {
+        "id": "TI-B118B-004",
+        "batch": "B118B",
+        "grade": "A-",
+        "gradeRank": 4,
+        "category": "Geological / Structural",
+        "morphology": "Breached Scoria Cone Crater",
+        "name": "Breached Red-Brown Scoria Cone Crater with Interior Playa Pan",
+        "region": "W Saudi Arabia (Harrat Khaybar–Rahat)",
+        "status": "VERIFIED GEOLOGICAL",
+        "lat": 25.5474,
+        "lng": 40.06714,
+        "zoom": 16,
+        "cvScore": 60.9,
+        "scale": "~1.4 km × 1.4 km mosaic · z=16 optical",
+        "summary": "Breached Scoria Cone Crater in W Saudi Arabia (Harrat Khaybar–Rahat) (visually audited z=16 optical mosaic).",
+        "notes": "Distinct red-brown scoria cone in the southwest corner featuring a breached summit crater enclosing a bright pale interior playa pan, shedding radial gullies across dark basalt plains crossed by braided dendritic pale wadis.",
+        "img": "img/finds/TI-B118B-004.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.89685,
+          24.82164
+        ]
+      },
+      "properties": {
+        "id": "TI-B118B-005",
+        "batch": "B118B",
+        "grade": "B+",
+        "gradeRank": 3,
+        "category": "Geological / Structural",
+        "morphology": "Dissected Volcanic Escarpment",
+        "name": "Dissected Terracotta Volcanic Escarpment & Basalt Cap Canyons",
+        "region": "W Saudi Arabia (Harrat Khaybar–Rahat)",
+        "status": "VERIFIED GEOLOGICAL",
+        "lat": 24.82164,
+        "lng": 39.89685,
+        "zoom": 16,
+        "cvScore": 60.7,
+        "scale": "~1.4 km × 1.4 km mosaic · z=16 optical",
+        "summary": "Dissected Volcanic Escarpment in W Saudi Arabia (Harrat Khaybar–Rahat) (visually audited z=16 optical mosaic).",
+        "notes": "Incised dendritic canyon network cutting stratified terracotta and red-brown volcanic/basement ridges beneath a dark flat basalt plateau cap.",
+        "img": "img/finds/TI-B118B-005.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          40.00671,
+          25.41847
+        ]
+      },
+      "properties": {
+        "id": "TI-B118B-006",
+        "batch": "B118B",
+        "grade": "B+",
+        "gradeRank": 3,
+        "category": "Geological / Structural",
+        "morphology": "Elongated Crater Ridge & Playa",
+        "name": "Elongated Oval Volcanic Ridge Crater & Central Playa Floor",
+        "region": "W Saudi Arabia (Harrat Khaybar–Rahat)",
+        "status": "VERIFIED GEOLOGICAL",
+        "lat": 25.41847,
+        "lng": 40.00671,
+        "zoom": 16,
+        "cvScore": 57.5,
+        "scale": "~1.4 km × 1.4 km mosaic · z=16 optical",
+        "summary": "Elongated Crater Ridge & Playa in W Saudi Arabia (Harrat Khaybar–Rahat) (visually audited z=16 optical mosaic).",
+        "notes": "Elongated oval dark volcanic ridge enclosing a smooth pale central playa floor with radial drainage gullies descending onto fractured basalt plains with pale silt pockets to the north.",
+        "img": "img/finds/TI-B118B-006.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          40.30334,
+          25.27947
+        ]
+      },
+      "properties": {
+        "id": "TI-B118B-007",
+        "batch": "B118B",
+        "grade": "B+",
+        "gradeRank": 3,
+        "category": "Geological / Structural",
+        "morphology": "Incised Wadi & Volcanic Rises",
+        "name": "Incised Tree-Lined Wadi Between Twin Basalt Scoria Rises",
+        "region": "W Saudi Arabia (Harrat Khaybar–Rahat)",
+        "status": "VERIFIED GEOLOGICAL",
+        "lat": 25.27947,
+        "lng": 40.30334,
+        "zoom": 16,
+        "cvScore": 59.8,
+        "scale": "~1.4 km × 1.4 km mosaic · z=16 optical",
+        "summary": "Incised Wadi & Volcanic Rises in W Saudi Arabia (Harrat Khaybar–Rahat) (visually audited z=16 optical mosaic).",
+        "notes": "Sinuous desert wadi lined with sparse natural acacia/shrub vegetation cutting between twin dark volcanic scoria rises, with a small pale-floored rimmed depression on the northwest rise.",
+        "img": "img/finds/TI-B118B-007.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.56726,
+          25.75042
+        ]
+      },
+      "properties": {
+        "id": "TI-B118B-008",
+        "batch": "B118B",
+        "grade": "B+",
+        "gradeRank": 3,
+        "category": "Geological / Structural",
+        "morphology": "Dendritic Basalt Drainage Network",
+        "name": "Dense Dendritic Basalt Plateau Drainage Network & Playa Edge",
+        "region": "W Saudi Arabia (Harrat Khaybar–Rahat)",
+        "status": "VERIFIED GEOLOGICAL",
+        "lat": 25.75042,
+        "lng": 39.56726,
+        "zoom": 16,
+        "cvScore": 60.9,
+        "scale": "~1.4 km × 1.4 km mosaic · z=16 optical",
+        "summary": "Dendritic Basalt Drainage Network in W Saudi Arabia (Harrat Khaybar–Rahat) (visually audited z=16 optical mosaic).",
+        "notes": "High-density dendritic pale wadi network dissecting a dark basalt plateau between a volcanic cone flank (west edge) and a smooth oval playa margin (east edge).",
+        "img": "img/finds/TI-B118B-008.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.97375,
+          25.19997
+        ]
+      },
+      "properties": {
+        "id": "TI-B118B-009",
+        "batch": "B118B",
+        "grade": "B",
+        "gradeRank": 2,
+        "category": "Geological / Structural",
+        "morphology": "Mottled Basalt Flow & Silt Pockets",
+        "name": "High-Contrast Mottled Basalt Lava Sheet & Pale Silt Depressions",
+        "region": "W Saudi Arabia (Harrat Khaybar–Rahat)",
+        "status": "VERIFIED GEOLOGICAL",
+        "lat": 25.19997,
+        "lng": 39.97375,
+        "zoom": 16,
+        "cvScore": 72.9,
+        "scale": "~1.4 km × 1.4 km mosaic · z=16 optical",
+        "summary": "Mottled Basalt Flow & Silt Pockets in W Saudi Arabia (Harrat Khaybar–Rahat) (visually audited z=16 optical mosaic).",
+        "notes": "High-contrast mottled dark basalt lava flow sheet inlaid with dense irregular pale wind-blown silt and playa pockets across the central Harrat Khaybar interior.",
+        "img": "img/finds/TI-B118B-009.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.9353,
+          25.21985
+        ]
+      },
+      "properties": {
+        "id": "TI-B118B-010",
+        "batch": "B118B",
+        "grade": "B",
+        "gradeRank": 2,
+        "category": "Geological / Structural",
+        "morphology": "Fissured Basalt & Qa'a Playa Margin",
+        "name": "Fractured Basalt Fissure Field Meeting Pale Qa'a Playa Margin",
+        "region": "W Saudi Arabia (Harrat Khaybar–Rahat)",
+        "status": "VERIFIED GEOLOGICAL",
+        "lat": 25.21985,
+        "lng": 39.9353,
+        "zoom": 16,
+        "cvScore": 63.4,
+        "scale": "~1.4 km × 1.4 km mosaic · z=16 optical",
+        "summary": "Fissured Basalt & Qa'a Playa Margin in W Saudi Arabia (Harrat Khaybar–Rahat) (visually audited z=16 optical mosaic).",
+        "notes": "Fractured dark basalt flow terrain with pale silt-filled fissures stepping down along the east side to a bright pale qa'a playa margin (faint off-road tracks limited to the far-east playa flat).",
+        "img": "img/finds/TI-B118B-010.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.91333,
+          25.3887
+        ]
+      },
+      "properties": {
+        "id": "TI-B118B-011",
+        "batch": "B118B",
+        "grade": "B",
+        "gradeRank": 2,
+        "category": "Geological / Structural",
+        "morphology": "Scoria Apron & Curved Basin",
+        "name": "Red-Brown Scoria Cone Apron, Curved Basin & Basalt Wadis",
+        "region": "W Saudi Arabia (Harrat Khaybar–Rahat)",
+        "status": "VERIFIED GEOLOGICAL",
+        "lat": 25.3887,
+        "lng": 39.91333,
+        "zoom": 16,
+        "cvScore": 61.4,
+        "scale": "~1.4 km × 1.4 km mosaic · z=16 optical",
+        "summary": "Scoria Apron & Curved Basin in W Saudi Arabia (Harrat Khaybar–Rahat) (visually audited z=16 optical mosaic).",
+        "notes": "Edge of a red-brown scoria cone in the northeast corner paired with a narrow curved brown silt basin in the southeast and intersecting pale wadis across dark basalt plains.",
+        "img": "img/finds/TI-B118B-011.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.79797,
+          25.21985
+        ]
+      },
+      "properties": {
+        "id": "TI-B118B-012",
+        "batch": "B118B",
+        "grade": "B-",
+        "gradeRank": 1,
+        "category": "Geological / Structural",
+        "morphology": "Basalt Cooling Channels",
+        "name": "Sinuous Basalt Cooling Channels & Silt-Filled Flow Fractures",
+        "region": "W Saudi Arabia (Harrat Khaybar–Rahat)",
+        "status": "VERIFIED GEOLOGICAL",
+        "lat": 25.21985,
+        "lng": 39.79797,
+        "zoom": 16,
+        "cvScore": 65.8,
+        "scale": "~1.4 km × 1.4 km mosaic · z=16 optical",
+        "summary": "Basalt Cooling Channels in W Saudi Arabia (Harrat Khaybar–Rahat) (visually audited z=16 optical mosaic).",
+        "notes": "Dark fractured basalt surface traversed by sinuous pale silt-filled cooling channels and irregular sand pockets with zero modern structures.",
+        "img": "img/finds/TI-B118B-012.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          54.59106,
+          28.49766
+        ]
+      },
+      "properties": {
+        "id": "TI-B118C-001",
+        "batch": "B118C",
+        "grade": "A+",
+        "gradeRank": 6,
+        "category": "Geological / Structural",
+        "morphology": "Salt Glacier & Caprock Block",
+        "name": "Hormuz-Type Salt Glacier Flow & Limestone Caprock Block",
+        "region": "SW Iran (Zagros Salt Domes)",
+        "status": "VERIFIED GEOLOGICAL",
+        "lat": 28.49766,
+        "lng": 54.59106,
+        "zoom": 16,
+        "cvScore": 95.2,
+        "scale": "~1.4 km × 1.4 km mosaic · z=16 optical",
+        "summary": "Salt Glacier & Caprock Block in SW Iran (Zagros Salt Domes) (visually audited z=16 optical mosaic).",
+        "notes": "Dramatic contact between a rugged tan limestone caprock block and flowing blue-gray evaporite/salt glacier sheets with concentric pressure ridges and entrained caprock nodules. Zero human disturbance.",
+        "img": "img/finds/TI-B118C-001.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          54.06921,
+          27.91677
+        ]
+      },
+      "properties": {
+        "id": "TI-B118C-002",
+        "batch": "B118C",
+        "grade": "A+",
+        "gradeRank": 6,
+        "category": "Geological / Structural",
+        "morphology": "Breached Plunging Anticline",
+        "name": "Breached Plunging Anticline & Evaporite Core Ribs",
+        "region": "SW Iran (Zagros Salt Domes)",
+        "status": "VERIFIED GEOLOGICAL",
+        "lat": 27.91677,
+        "lng": 54.06921,
+        "zoom": 16,
+        "cvScore": 92.9,
+        "scale": "~1.4 km × 1.4 km mosaic · z=16 optical",
+        "summary": "Breached Plunging Anticline in SW Iran (Zagros Salt Domes) (visually audited z=16 optical mosaic).",
+        "notes": "Spectacular S-curving plunging anticline core exposing bright cream evaporite/gypsum strata encircled by deeply eroded concentric limestone fold ribs and dark dipping escarpments. Completely pristine.",
+        "img": "img/finds/TI-B118C-002.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          54.06921,
+          27.83422
+        ]
+      },
+      "properties": {
+        "id": "TI-B118C-003",
+        "batch": "B118C",
+        "grade": "A",
+        "gradeRank": 5,
+        "category": "Geological / Structural",
+        "morphology": "Stratified Carbonate Hogbacks",
+        "name": "Parallel Stratified Carbonate Hogback & Marl Trough Ridges",
+        "region": "SW Iran (Zagros Salt Domes)",
+        "status": "VERIFIED GEOLOGICAL",
+        "lat": 27.83422,
+        "lng": 54.06921,
+        "zoom": 16,
+        "cvScore": 97.2,
+        "scale": "~1.4 km × 1.4 km mosaic · z=16 optical",
+        "summary": "Stratified Carbonate Hogbacks in SW Iran (Zagros Salt Domes) (visually audited z=16 optical mosaic).",
+        "notes": "Multiple razor-sharp parallel dipping limestone and gypsum hogback beds separated by pale marl troughs along the Zagros fold belt, with zero modern roads or agriculture.",
+        "img": "img/finds/TI-B118C-003.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          53.1134,
+          27.9944
+        ]
+      },
+      "properties": {
+        "id": "TI-B118C-004",
+        "batch": "B118C",
+        "grade": "A",
+        "gradeRank": 5,
+        "category": "Geological / Structural",
+        "morphology": "Zagros Sawtooth Flatirons",
+        "name": "Sawtooth Zagros Flatirons & Dipping Limestone Escarpment",
+        "region": "SW Iran (Zagros Salt Domes)",
+        "status": "VERIFIED GEOLOGICAL",
+        "lat": 27.9944,
+        "lng": 53.1134,
+        "zoom": 16,
+        "cvScore": 94.3,
+        "scale": "~1.4 km × 1.4 km mosaic · z=16 optical",
+        "summary": "Zagros Sawtooth Flatirons in SW Iran (Zagros Salt Domes) (visually audited z=16 optical mosaic).",
+        "notes": "Textbook NW–SE striking parallel sawtooth flatirons and steeply dipping limestone hogbacks casting crisp linear shadows across barren arid slopes.",
+        "img": "img/finds/TI-B118C-004.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          53.63525,
+          27.93133
+        ]
+      },
+      "properties": {
+        "id": "TI-B118C-005",
+        "batch": "B118C",
+        "grade": "A-",
+        "gradeRank": 4,
+        "category": "Geological / Structural",
+        "morphology": "Plunging Anticline Chevron Ribs",
+        "name": "Plunging Anticline Chevron Ribs & Transverse Dry Valley",
+        "region": "SW Iran (Zagros Salt Domes)",
+        "status": "VERIFIED GEOLOGICAL",
+        "lat": 27.93133,
+        "lng": 53.63525,
+        "zoom": 16,
+        "cvScore": 95.5,
+        "scale": "~1.4 km × 1.4 km mosaic · z=16 optical",
+        "summary": "Plunging Anticline Chevron Ribs in SW Iran (Zagros Salt Domes) (visually audited z=16 optical mosaic).",
+        "notes": "Classic Zagros plunging fold structure displaying rhythmic chevron-eroded carbonate ribs bisected obliquely by a broad dry canyon floor. Pristine terrain.",
+        "img": "img/finds/TI-B118C-005.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          54.71191,
+          28.12528
+        ]
+      },
+      "properties": {
+        "id": "TI-B118C-006",
+        "batch": "B118C",
+        "grade": "A-",
+        "gradeRank": 4,
+        "category": "Geological / Structural",
+        "morphology": "Meandering Evaporite Canyon",
+        "name": "Meandering Evaporite Canyon & Incised Pale Caprock Rim",
+        "region": "SW Iran (Zagros Salt Domes)",
+        "status": "VERIFIED GEOLOGICAL",
+        "lat": 28.12528,
+        "lng": 54.71191,
+        "zoom": 16,
+        "cvScore": 94.3,
+        "scale": "~1.4 km × 1.4 km mosaic · z=16 optical",
+        "summary": "Meandering Evaporite Canyon in SW Iran (Zagros Salt Domes) (visually audited z=16 optical mosaic).",
+        "notes": "Deeply incised meandering canyon carved through tilted pale-bedded evaporite and limestone strata with steep shadowed escarpment walls along the northern rim.",
+        "img": "img/finds/TI-B118C-006.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          54.74487,
+          28.54593
+        ]
+      },
+      "properties": {
+        "id": "TI-B118C-007",
+        "batch": "B118C",
+        "grade": "A-",
+        "gradeRank": 4,
+        "category": "Geological / Structural",
+        "morphology": "Cuesta Fold Ridges",
+        "name": "Rhythmic Cuesta Fold Ridges & Gullied Dip Slopes",
+        "region": "SW Iran (Zagros Salt Domes)",
+        "status": "VERIFIED GEOLOGICAL",
+        "lat": 28.54593,
+        "lng": 54.74487,
+        "zoom": 16,
+        "cvScore": 93.7,
+        "scale": "~1.4 km × 1.4 km mosaic · z=16 optical",
+        "summary": "Cuesta Fold Ridges in SW Iran (Zagros Salt Domes) (visually audited z=16 optical mosaic).",
+        "notes": "Tightly spaced diagonal cuesta escarpments and parallel fold ridges exhibiting rhythmic dendritic gullying on bare arid dip slopes.",
+        "img": "img/finds/TI-B118C-007.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          54.61853,
+          28.60381
+        ]
+      },
+      "properties": {
+        "id": "TI-B118C-008",
+        "batch": "B118C",
+        "grade": "A-",
+        "gradeRank": 4,
+        "category": "Geological / Structural",
+        "morphology": "Asymmetric Hogback Chain",
+        "name": "WNW–ESE Asymmetric Fold Ribs & Hogback Chain",
+        "region": "SW Iran (Zagros Salt Domes)",
+        "status": "VERIFIED GEOLOGICAL",
+        "lat": 28.60381,
+        "lng": 54.61853,
+        "zoom": 16,
+        "cvScore": 93.2,
+        "scale": "~1.4 km × 1.4 km mosaic · z=16 optical",
+        "summary": "Asymmetric Hogback Chain in SW Iran (Zagros Salt Domes) (visually audited z=16 optical mosaic).",
+        "notes": "Prominent series of parallel asymmetric fold ribs and cuesta ridges trending WNW–ESE with strong shadow relief and zero visible settlement.",
+        "img": "img/finds/TI-B118C-008.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          54.65149,
+          27.77105
+        ]
+      },
+      "properties": {
+        "id": "TI-B118C-009",
+        "batch": "B118C",
+        "grade": "A-",
+        "gradeRank": 4,
+        "category": "Geological / Structural",
+        "morphology": "Fold Massif & Evaporite Outcrop",
+        "name": "Jagged Fold Massif & Blue-Gray Evaporite Canyon Bend",
+        "region": "SW Iran (Zagros Salt Domes)",
+        "status": "VERIFIED GEOLOGICAL",
+        "lat": 27.77105,
+        "lng": 54.65149,
+        "zoom": 16,
+        "cvScore": 93.2,
+        "scale": "~1.4 km × 1.4 km mosaic · z=16 optical",
+        "summary": "Fold Massif & Evaporite Outcrop in SW Iran (Zagros Salt Domes) (visually audited z=16 optical mosaic).",
+        "notes": "High-relief jagged limestone fold massif overlooking a braided canyon bend exposing blue-gray evaporite/salt dome rock along the southern margin.",
+        "img": "img/finds/TI-B118C-009.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          54.4043,
+          27.63487
+        ]
+      },
+      "properties": {
+        "id": "TI-B118C-010",
+        "batch": "B118C",
+        "grade": "A-",
+        "gradeRank": 4,
+        "category": "Geological / Structural",
+        "morphology": "Breached Thrust Ridge",
+        "name": "Breached Pale-Crested Thrust Ridge & Transverse Water Gap",
+        "region": "SW Iran (Zagros Salt Domes)",
+        "status": "VERIFIED GEOLOGICAL",
+        "lat": 27.63487,
+        "lng": 54.4043,
+        "zoom": 16,
+        "cvScore": 91.2,
+        "scale": "~1.4 km × 1.4 km mosaic · z=16 optical",
+        "summary": "Breached Thrust Ridge in SW Iran (Zagros Salt Domes) (visually audited z=16 optical mosaic).",
+        "notes": "Sharp east-west pale-crested limestone thrust ridge and breached anticline flank cut cleanly by a winding transverse canyon water gap.",
+        "img": "img/finds/TI-B118C-010.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          54.05823,
+          28.83024
+        ]
+      },
+      "properties": {
+        "id": "TI-B118C-011",
+        "batch": "B118C",
+        "grade": "B+",
+        "gradeRank": 3,
+        "category": "Geological / Structural",
+        "morphology": "Fault-Bounded Escarpment",
+        "name": "Crescentic Red-Brown Fault Escarpment & Talus Gullies",
+        "region": "SW Iran (Zagros Salt Domes)",
+        "status": "VERIFIED GEOLOGICAL",
+        "lat": 28.83024,
+        "lng": 54.05823,
+        "zoom": 16,
+        "cvScore": 95.5,
+        "scale": "~1.4 km × 1.4 km mosaic · z=16 optical",
+        "summary": "Fault-Bounded Escarpment in SW Iran (Zagros Salt Domes) (visually audited z=16 optical mosaic).",
+        "notes": "Steep stratified red-brown escarpment featuring a sharp crescentic rim overhang and shadowed talus chutes with no visible human tracks.",
+        "img": "img/finds/TI-B118C-011.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          54.73389,
+          28.75803
+        ]
+      },
+      "properties": {
+        "id": "TI-B118C-012",
+        "batch": "B118C",
+        "grade": "B+",
+        "gradeRank": 3,
+        "category": "Geological / Structural",
+        "morphology": "Dipping Sandstone Slope",
+        "name": "Rust-Red Dipping Sandstone Slope & Dendritic Rills",
+        "region": "SW Iran (Zagros Salt Domes)",
+        "status": "VERIFIED GEOLOGICAL",
+        "lat": 28.75803,
+        "lng": 54.73389,
+        "zoom": 16,
+        "cvScore": 93.1,
+        "scale": "~1.4 km × 1.4 km mosaic · z=16 optical",
+        "summary": "Dipping Sandstone Slope in SW Iran (Zagros Salt Domes) (visually audited z=16 optical mosaic).",
+        "notes": "Broad rust-red dipping sandstone/siltstone fold slope scored by fine dendritic rills and subtle parallel bedding bands across wild terrain.",
+        "img": "img/finds/TI-B118C-012.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          53.20679,
+          28.59899
+        ]
+      },
+      "properties": {
+        "id": "TI-B118C-013",
+        "batch": "B118C",
+        "grade": "B+",
+        "gradeRank": 3,
+        "category": "Geological / Structural",
+        "morphology": "Monocline Hogback Ridges",
+        "name": "NE–SW Monocline Hogback Ridges & Shadowed Canyons",
+        "region": "SW Iran (Zagros Salt Domes)",
+        "status": "VERIFIED GEOLOGICAL",
+        "lat": 28.59899,
+        "lng": 53.20679,
+        "zoom": 16,
+        "cvScore": 93.0,
+        "scale": "~1.4 km × 1.4 km mosaic · z=16 optical",
+        "summary": "Monocline Hogback Ridges in SW Iran (Zagros Salt Domes) (visually audited z=16 optical mosaic).",
+        "notes": "Sharp NE–SW dipping monocline with sawtooth hogback ridges and deep shadowed canyon incisions across barren limestone bedrock.",
+        "img": "img/finds/TI-B118C-013.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          53.86047,
+          27.84393
+        ]
+      },
+      "properties": {
+        "id": "TI-B118C-014",
+        "batch": "B118C",
+        "grade": "B+",
+        "gradeRank": 3,
+        "category": "Geological / Structural",
+        "morphology": "Polychrome Evaporite Badlands",
+        "name": "Polychrome Marl–Evaporite Badlands & Canyon Pool Arm",
+        "region": "SW Iran (Zagros Salt Domes)",
+        "status": "VERIFIED GEOLOGICAL",
+        "lat": 27.84393,
+        "lng": 53.86047,
+        "zoom": 16,
+        "cvScore": 92.0,
+        "scale": "~1.4 km × 1.4 km mosaic · z=16 optical",
+        "summary": "Polychrome Evaporite Badlands in SW Iran (Zagros Salt Domes) (visually audited z=16 optical mosaic).",
+        "notes": "Vibrant blue-green, rust, and cream stratified marl-evaporite badlands framing a dark sinuous canyon impoundment arm on the eastern edge.",
+        "img": "img/finds/TI-B118C-014.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          52.93762,
+          28.83505
+        ]
+      },
+      "properties": {
+        "id": "TI-B118C-015",
+        "batch": "B118C",
+        "grade": "B",
+        "gradeRank": 2,
+        "category": "Geological / Structural",
+        "morphology": "Ochre Folded Karst Ridge",
+        "name": "Ochre Folded Karst Ridge & Sinuous Dry Canyon",
+        "region": "SW Iran (Zagros Salt Domes)",
+        "status": "VERIFIED GEOLOGICAL",
+        "lat": 28.83505,
+        "lng": 52.93762,
+        "zoom": 16,
+        "cvScore": 93.0,
+        "scale": "~1.4 km × 1.4 km mosaic · z=16 optical",
+        "summary": "Ochre Folded Karst Ridge in SW Iran (Zagros Salt Domes) (visually audited z=16 optical mosaic).",
+        "notes": "Red-ochre folded limestone/karst slopes with sparse wild scrub and a sinuous dry canyon tracing the upper-right margin.",
+        "img": "img/finds/TI-B118C-015.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          54.7229,
+          27.66893
+        ]
+      },
+      "properties": {
+        "id": "TI-B118C-016",
+        "batch": "B118C",
+        "grade": "B",
+        "gradeRank": 2,
+        "category": "Geological / Structural",
+        "morphology": "Braided Evaporite Wadi",
+        "name": "Braided Evaporite Wadi & Dark Gravel Pediment",
+        "region": "SW Iran (Zagros Salt Domes)",
+        "status": "VERIFIED GEOLOGICAL",
+        "lat": 27.66893,
+        "lng": 54.7229,
+        "zoom": 16,
+        "cvScore": 92.6,
+        "scale": "~1.4 km × 1.4 km mosaic · z=16 optical",
+        "summary": "Braided Evaporite Wadi in SW Iran (Zagros Salt Domes) (visually audited z=16 optical mosaic).",
+        "notes": "Intricate braided alluvial wadi network with pale evaporite silt bars carving across dark gray-tan desert pediment gravels.",
+        "img": "img/finds/TI-B118C-016.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          54.71191,
+          28.1834
+        ]
+      },
+      "properties": {
+        "id": "TI-B118C-017",
+        "batch": "B118C",
+        "grade": "B-",
+        "gradeRank": 1,
+        "category": "Geological / Structural",
+        "morphology": "Alluvial Pediment & Rills",
+        "name": "Pale Alluvial Pediment Rills & Dark Cliff Peaks",
+        "region": "SW Iran (Zagros Salt Domes)",
+        "status": "VERIFIED GEOLOGICAL",
+        "lat": 28.1834,
+        "lng": 54.71191,
+        "zoom": 16,
+        "cvScore": 91.7,
+        "scale": "~1.4 km × 1.4 km mosaic · z=16 optical",
+        "summary": "Alluvial Pediment & Rills in SW Iran (Zagros Salt Domes) (visually audited z=16 optical mosaic).",
+        "notes": "Broad pale alluvial pediment fan scored by crisp dendritic rill channels rising toward dark shadowed limestone cliff peaks at the SW edge.",
+        "img": "img/finds/TI-B118C-017.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          58.15063,
+          45.57945
+        ]
+      },
+      "properties": {
+        "id": "TI-B118D-001",
+        "batch": "B118D",
+        "grade": "A-",
+        "gradeRank": 4,
+        "category": "Stone Enclosures & Rings",
+        "morphology": "Twin Walled Polygonal Enclosures",
+        "name": "Twin Polygonal Desert Enclosures Along Pale Dry Wash",
+        "region": "NW Kazakhstan (Ustyurt North–Aral)",
+        "status": "VERIFIED CANDIDATE",
+        "lat": 45.57945,
+        "lng": 58.15063,
+        "zoom": 16,
+        "cvScore": 94.2,
+        "scale": "~1.7 km × 1.7 km mosaic · z=16 optical",
+        "summary": "Twin Walled Polygonal Enclosures in NW Kazakhstan (Ustyurt North–Aral) (visually audited z=16 optical mosaic).",
+        "notes": "Two distinct circular/polygonal walled stone or earth enclosures (~35–45 m across each) with dark rimmed walls and pale sandy interiors situated along a shallow dry wash/takyr floor on the Ustyurt steppe margin. Faint linear dirt track passes along the western edge; zero modern buildings or urban grids.",
+        "img": "img/finds/TI-B118D-001.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          59.29321,
+          44.99588
+        ]
+      },
+      "properties": {
+        "id": "TI-B118D-002",
+        "batch": "B118D",
+        "grade": "A-",
+        "gradeRank": 4,
+        "category": "Geological / Structural",
+        "morphology": "Nested Paleo-Shoreline Beach Ridges",
+        "name": "Nested Aral Paleo-Shoreline Beach Ridges & Ringed Depression",
+        "region": "NW Kazakhstan (Ustyurt North–Aral)",
+        "status": "VERIFIED GEOLOGICAL",
+        "lat": 44.99588,
+        "lng": 59.29321,
+        "zoom": 16,
+        "cvScore": 93.5,
+        "scale": "~1.7 km × 1.7 km mosaic · z=16 optical",
+        "summary": "Nested Paleo-Shoreline Beach Ridges in NW Kazakhstan (Ustyurt North–Aral) (visually audited z=16 optical mosaic).",
+        "notes": "Three to four crisp parallel NE–SW paleo-shoreline beach ridges colonized by dark desert shrubs, recording receding Aral Sea strandlines between pale dendritic clay channels (NW) and a bright white evaporite crust / blue-gray residual brine margin (SE). Includes a distinct ~150 m shrub-ringed depression in the SW corner.",
+        "img": "img/finds/TI-B118D-002.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          57.91992,
+          45.74453
+        ]
+      },
+      "properties": {
+        "id": "TI-B118D-003",
+        "batch": "B118D",
+        "grade": "B+",
+        "gradeRank": 3,
+        "category": "Geological / Structural",
+        "morphology": "Dissected Plateau Ravine & Erosional Benches",
+        "name": "Dissected Ustyurt Plateau Ravine & Stepped Erosional Benches",
+        "region": "NW Kazakhstan (Ustyurt North–Aral)",
+        "status": "VERIFIED GEOLOGICAL",
+        "lat": 45.74453,
+        "lng": 57.91992,
+        "zoom": 16,
+        "cvScore": 94.2,
+        "scale": "~1.7 km × 1.7 km mosaic · z=16 optical",
+        "summary": "Dissected Plateau Ravine & Erosional Benches in NW Kazakhstan (Ustyurt North–Aral) (visually audited z=16 optical mosaic).",
+        "notes": "Dramatic dissected Ustyurt plateau terrain featuring a winding N–S pale-floored ravine channel, stepped erosional contour stripping along the flanking slopes, and pale alkali takyr hollows in the SW quadrant. Faint unimproved dirt track crosses mid-frame.",
+        "img": "img/finds/TI-B118D-003.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          59.65027,
+          45.77519
+        ]
+      },
+      "properties": {
+        "id": "TI-B118D-004",
+        "batch": "B118D",
+        "grade": "B+",
+        "gradeRank": 3,
+        "category": "Geological / Structural",
+        "morphology": "Braided Deltaic Paleochannel & Salt Crusts",
+        "name": "Braided Aral Deltaic Paleochannel & Scroll-Bar Ridge",
+        "region": "NW Kazakhstan (Ustyurt North–Aral)",
+        "status": "VERIFIED GEOLOGICAL",
+        "lat": 45.77519,
+        "lng": 59.65027,
+        "zoom": 16,
+        "cvScore": 93.5,
+        "scale": "~1.7 km × 1.7 km mosaic · z=16 optical",
+        "summary": "Braided Deltaic Paleochannel & Scroll-Bar Ridge in NW Kazakhstan (Ustyurt North–Aral) (visually audited z=16 optical mosaic).",
+        "notes": "Former Aral Sea deltaic/seabed surface showing dark silt-lined distributary channels sweeping SW–NE, a curved meander/scroll-bar ridge along the southern edge, and high-contrast white evaporite salt-crust flats. Minor vehicle tracks in far NE corner.",
+        "img": "img/finds/TI-B118D-004.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          58.9856,
+          44.8909
+        ]
+      },
+      "properties": {
+        "id": "TI-B118D-005",
+        "batch": "B118D",
+        "grade": "B",
+        "gradeRank": 2,
+        "category": "Geological / Structural",
+        "morphology": "Evaporite Basin Mounds & Dune Strandlines",
+        "name": "Wind-Sculpted Aral Evaporite Mounds & Strandline Basin",
+        "region": "NW Kazakhstan (Ustyurt North–Aral)",
+        "status": "VERIFIED GEOLOGICAL",
+        "lat": 44.8909,
+        "lng": 58.9856,
+        "zoom": 16,
+        "cvScore": 92.6,
+        "scale": "~1.7 km × 1.7 km mosaic · z=16 optical",
+        "summary": "Evaporite Basin Mounds & Dune Strandlines in NW Kazakhstan (Ustyurt North–Aral) (visually audited z=16 optical mosaic).",
+        "notes": "Wind-sculpted Aral evaporite basin with bright white crystalline salt-encrusted mounds, sweeping dark shrub-colonized strandlines, and smooth tan aeolian sand sheets along the eastern edge. Narrow straight white berm/track grazes the far SW corner.",
+        "img": "img/finds/TI-B118D-005.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          57.6178,
+          45.5756
+        ]
+      },
+      "properties": {
+        "id": "TI-B118D-006",
+        "batch": "B118D",
+        "grade": "B-",
+        "gradeRank": 1,
+        "category": "Geological / Structural",
+        "morphology": "Patterned Alkali Hollows & Outcrops",
+        "name": "Patterned Ustyurt Plateau Alkali Hollows & Ringed Scrub Outcrops",
+        "region": "NW Kazakhstan (Ustyurt North–Aral)",
+        "status": "VERIFIED GEOLOGICAL",
+        "lat": 45.5756,
+        "lng": 57.6178,
+        "zoom": 16,
+        "cvScore": 93.5,
+        "scale": "~1.7 km × 1.7 km mosaic · z=16 optical",
+        "summary": "Patterned Alkali Hollows & Outcrops in NW Kazakhstan (Ustyurt North–Aral) (visually audited z=16 optical mosaic).",
+        "notes": "Textured Ustyurt plateau surface with bright eroded alkali/caliche outcrops (SW) and small central clusters of dark shrub-ringed depressions (~40–80 m) likely reflecting shallow deflation or karst/takyr hollows; natural origin favored over anthropogenic.",
+        "img": "img/finds/TI-B118D-006.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          59.65027,
+          45.34828
+        ]
+      },
+      "properties": {
+        "id": "TI-B118D-007",
+        "batch": "B118D",
+        "grade": "B-",
+        "gradeRank": 1,
+        "category": "Geological / Structural",
+        "morphology": "Concentric Evaporite Salt-Pan Depressions",
+        "name": "Concentric Aral Salt-Pan Depressions & Exposed Evaporite Flats",
+        "region": "NW Kazakhstan (Ustyurt North–Aral)",
+        "status": "VERIFIED GEOLOGICAL",
+        "lat": 45.34828,
+        "lng": 59.65027,
+        "zoom": 16,
+        "cvScore": 94.5,
+        "scale": "~1.7 km × 1.7 km mosaic · z=16 optical",
+        "summary": "Concentric Evaporite Salt-Pan Depressions in NW Kazakhstan (Ustyurt North–Aral) (visually audited z=16 optical mosaic).",
+        "notes": "Cluster of elongate concentrically rimmed evaporite salt-pan depressions along the southern margin of the exposed Aral seabed. Moderate modern vehicle/survey tracks cross the NW and NE corners, reducing grade to B-.",
+        "img": "img/finds/TI-B118D-007.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.58582,
+          18.2137
+        ]
+      },
+      "properties": {
+        "id": "TI-B118E-001",
+        "batch": "B118E",
+        "grade": "A",
+        "gradeRank": 5,
+        "category": "Geological / Structural",
+        "morphology": "Geological / Structural",
+        "name": "Aïr–Ténéré Volcanic/Granite Ring-Dike Arc & Concentric Ridges",
+        "region": "N Niger (Aïr Mountains–Ténéré)",
+        "status": "VISUAL-AUDIT KEPT",
+        "lat": 18.2137,
+        "lng": 8.58582,
+        "zoom": 16,
+        "cvScore": 92.18,
+        "scale": "~2.4 km x 2.4 km mosaic (z=16, 4x4 tiles, 1024x1024)",
+        "summary": "Geological / Structural in N Niger (Aïr Mountains–Ténéré) (visually audited z=16 orbital imagery).",
+        "notes": "Audited rank #01 (sector 039, cvScore=92.18). Prominent semicircular dark volcanic/granite ring-complex margin at south edge paired with concentric E-W arcuate dike ridges and radial sandy wadis; zero modern disturbance.",
+        "img": "img/finds/TI-B118E-001.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.62427,
+          18.91668
+        ]
+      },
+      "properties": {
+        "id": "TI-B118E-002",
+        "batch": "B118E",
+        "grade": "A",
+        "gradeRank": 5,
+        "category": "Geological / Structural",
+        "morphology": "Geological / Structural",
+        "name": "Sheared NE–SW Volcanic/Metamorphic Cuesta Ridges & Braided Wadi",
+        "region": "N Niger (Aïr Mountains–Ténéré)",
+        "status": "VISUAL-AUDIT KEPT",
+        "lat": 18.91668,
+        "lng": 8.62427,
+        "zoom": 16,
+        "cvScore": 84.22,
+        "scale": "~2.4 km x 2.4 km mosaic (z=16, 4x4 tiles, 1024x1024)",
+        "summary": "Geological / Structural in N Niger (Aïr Mountains–Ténéré) (visually audited z=16 orbital imagery).",
+        "notes": "Audited rank #28 (sector 060, cvScore=84.22). Striking parallel SW-NE sheared metamorphic/volcanic ridge cuestas dropping sharply into a broad pale braided wadi valley; crisp structural relief and zero modern disturbance.",
+        "img": "img/finds/TI-B118E-002.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.85498,
+          18.2137
+        ]
+      },
+      "properties": {
+        "id": "TI-B118E-003",
+        "batch": "B118E",
+        "grade": "A-",
+        "gradeRank": 4,
+        "category": "Geological / Structural",
+        "morphology": "Geological / Structural",
+        "name": "Aïr East–West Fault Scarp & Deeply Carved Gorge Massif",
+        "region": "N Niger (Aïr Mountains–Ténéré)",
+        "status": "VISUAL-AUDIT KEPT",
+        "lat": 18.2137,
+        "lng": 8.85498,
+        "zoom": 16,
+        "cvScore": 86.18,
+        "scale": "~2.4 km x 2.4 km mosaic (z=16, 4x4 tiles, 1024x1024)",
+        "summary": "Geological / Structural in N Niger (Aïr Mountains–Ténéré) (visually audited z=16 orbital imagery).",
+        "notes": "Audited rank #15 (sector 245, cvScore=86.18). Razor-sharp dark E-W fault scarp and deeply shadowed gorges bisecting a rugged granite/volcanic ridge massif; unblemished natural terrain.",
+        "img": "img/finds/TI-B118E-003.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.54736,
+          18.94786
+        ]
+      },
+      "properties": {
+        "id": "TI-B118E-004",
+        "batch": "B118E",
+        "grade": "A-",
+        "gradeRank": 4,
+        "category": "Geological / Structural",
+        "morphology": "Geological / Structural",
+        "name": "NE–SW Tilted Strata Cuestas & Incised Canyon",
+        "region": "N Niger (Aïr Mountains–Ténéré)",
+        "status": "VISUAL-AUDIT KEPT",
+        "lat": 18.94786,
+        "lng": 8.54736,
+        "zoom": 16,
+        "cvScore": 85.51,
+        "scale": "~2.4 km x 2.4 km mosaic (z=16, 4x4 tiles, 1024x1024)",
+        "summary": "Geological / Structural in N Niger (Aïr Mountains–Ténéré) (visually audited z=16 orbital imagery).",
+        "notes": "Audited rank #18 (sector 136, cvScore=85.51). Tilted dark volcanic/metamorphic strata forming stacked NE-SW cuestas flanking a deeply incised wadi canyon along the SW corner.",
+        "img": "img/finds/TI-B118E-004.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.22302,
+          18.76071
+        ]
+      },
+      "properties": {
+        "id": "TI-B118E-005",
+        "batch": "B118E",
+        "grade": "A-",
+        "gradeRank": 4,
+        "category": "Geological / Structural",
+        "morphology": "Geological / Structural",
+        "name": "Fault-Bounded Granite Escarpment & Twin-Bar Alluvial Trough",
+        "region": "N Niger (Aïr Mountains–Ténéré)",
+        "status": "VISUAL-AUDIT KEPT",
+        "lat": 18.76071,
+        "lng": 9.22302,
+        "zoom": 16,
+        "cvScore": 85.0,
+        "scale": "~2.4 km x 2.4 km mosaic (z=16, 4x4 tiles, 1024x1024)",
+        "summary": "Geological / Structural in N Niger (Aïr Mountains–Ténéré) (visually audited z=16 orbital imagery).",
+        "notes": "Audited rank #22 (sector 235, cvScore=85.00). Crisp N-S fault-bounded trough separating dark granite/volcanic cliff blocks (west) from a broad pale sandy channel containing twin bright elongate bedrock/evaporite bars (east).",
+        "img": "img/finds/TI-B118E-005.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.60779,
+          18.25544
+        ]
+      },
+      "properties": {
+        "id": "TI-B118E-006",
+        "batch": "B118E",
+        "grade": "B+",
+        "gradeRank": 3,
+        "category": "Geological / Structural",
+        "morphology": "Geological / Structural",
+        "name": "Dendritic Sand-Fan Drainage & E–W Dike Scarp",
+        "region": "N Niger (Aïr Mountains–Ténéré)",
+        "status": "VISUAL-AUDIT KEPT",
+        "lat": 18.25544,
+        "lng": 8.60779,
+        "zoom": 16,
+        "cvScore": 91.39,
+        "scale": "~2.4 km x 2.4 km mosaic (z=16, 4x4 tiles, 1024x1024)",
+        "summary": "Geological / Structural in N Niger (Aïr Mountains–Ténéré) (visually audited z=16 orbital imagery).",
+        "notes": "Audited rank #03 (sector 214, cvScore=91.39). Dramatic dendritic pale sand-fan drainage carving dark granite ridges with a straight dark E-W fault/dike scarp across the south edge.",
+        "img": "img/finds/TI-B118E-006.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.20679,
+          18.23457
+        ]
+      },
+      "properties": {
+        "id": "TI-B118E-007",
+        "batch": "B118E",
+        "grade": "B+",
+        "gradeRank": 3,
+        "category": "Geological / Structural",
+        "morphology": "Geological / Structural",
+        "name": "Incised Winding Wadis & Exposed Bedrock Dome",
+        "region": "N Niger (Aïr Mountains–Ténéré)",
+        "status": "VISUAL-AUDIT KEPT",
+        "lat": 18.23457,
+        "lng": 8.20679,
+        "zoom": 16,
+        "cvScore": 89.91,
+        "scale": "~2.4 km x 2.4 km mosaic (z=16, 4x4 tiles, 1024x1024)",
+        "summary": "Geological / Structural in N Niger (Aïr Mountains–Ténéré) (visually audited z=16 orbital imagery).",
+        "notes": "Audited rank #07 (sector 200, cvScore=89.91). Tightly winding incised wadis carving dark volcanic/metamorphic terrain around a paler exposed bedrock dome in the SW quadrant.",
+        "img": "img/finds/TI-B118E-007.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.68469,
+          18.62022
+        ]
+      },
+      "properties": {
+        "id": "TI-B118E-008",
+        "batch": "B118E",
+        "grade": "B+",
+        "gradeRank": 3,
+        "category": "Geological / Structural",
+        "morphology": "Geological / Structural",
+        "name": "Sharp E–W Massif-to-Wadi Fault Contact",
+        "region": "N Niger (Aïr Mountains–Ténéré)",
+        "status": "VISUAL-AUDIT KEPT",
+        "lat": 18.62022,
+        "lng": 8.68469,
+        "zoom": 16,
+        "cvScore": 88.23,
+        "scale": "~2.4 km x 2.4 km mosaic (z=16, 4x4 tiles, 1024x1024)",
+        "summary": "Geological / Structural in N Niger (Aïr Mountains–Ténéré) (visually audited z=16 orbital imagery).",
+        "notes": "Audited rank #08 (sector 109, cvScore=88.23). Clean E-W fault/lithologic boundary separating dark fractured volcanic/crystalline massif (north) from pale shrub-dotted wadi floor (south).",
+        "img": "img/finds/TI-B118E-008.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.62976,
+          18.66706
+        ]
+      },
+      "properties": {
+        "id": "TI-B118E-009",
+        "batch": "B118E",
+        "grade": "B+",
+        "gradeRank": 3,
+        "category": "Geological / Structural",
+        "morphology": "Geological / Structural",
+        "name": "Exfoliating Dark Granite/Volcanic Inselberg Cluster",
+        "region": "N Niger (Aïr Mountains–Ténéré)",
+        "status": "VISUAL-AUDIT KEPT",
+        "lat": 18.66706,
+        "lng": 8.62976,
+        "zoom": 16,
+        "cvScore": 85.1,
+        "scale": "~2.4 km x 2.4 km mosaic (z=16, 4x4 tiles, 1024x1024)",
+        "summary": "Geological / Structural in N Niger (Aïr Mountains–Ténéré) (visually audited z=16 orbital imagery).",
+        "notes": "Audited rank #21 (sector 042, cvScore=85.10). Prominent cluster of dark exfoliating granite/volcanic inselbergs encircled by pale sandy pediments and radiating wash channels.",
+        "img": "img/finds/TI-B118E-009.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.50891,
+          18.2763
+        ]
+      },
+      "properties": {
+        "id": "TI-B118E-010",
+        "batch": "B118E",
+        "grade": "B",
+        "gradeRank": 2,
+        "category": "Geological / Structural",
+        "morphology": "Geological / Structural",
+        "name": "Fractured Granite Ridge & Braided Wadi Corridor",
+        "region": "N Niger (Aïr Mountains–Ténéré)",
+        "status": "VISUAL-AUDIT KEPT",
+        "lat": 18.2763,
+        "lng": 8.50891,
+        "zoom": 16,
+        "cvScore": 91.76,
+        "scale": "~2.4 km x 2.4 km mosaic (z=16, 4x4 tiles, 1024x1024)",
+        "summary": "Geological / Structural in N Niger (Aïr Mountains–Ténéré) (visually audited z=16 orbital imagery).",
+        "notes": "Audited rank #02 (sector 059, cvScore=91.76). Steep fractured dark granite/volcanic slopes flanking a shrub-dotted braided wadi corridor.",
+        "img": "img/finds/TI-B118E-010.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.72864,
+          18.44835
+        ]
+      },
+      "properties": {
+        "id": "TI-B118E-011",
+        "batch": "B118E",
+        "grade": "B",
+        "gradeRank": 2,
+        "category": "Geological / Structural",
+        "morphology": "Geological / Structural",
+        "name": "Weathered Granite Outcrop Ridges & Sandy Pediments",
+        "region": "N Niger (Aïr Mountains–Ténéré)",
+        "status": "VISUAL-AUDIT KEPT",
+        "lat": 18.44835,
+        "lng": 8.72864,
+        "zoom": 16,
+        "cvScore": 91.11,
+        "scale": "~2.4 km x 2.4 km mosaic (z=16, 4x4 tiles, 1024x1024)",
+        "summary": "Geological / Structural in N Niger (Aïr Mountains–Ténéré) (visually audited z=16 orbital imagery).",
+        "notes": "Audited rank #05 (sector 241, cvScore=91.11). Dark weathered granite/volcanic outcrop ridges surrounded by pale sandy pediments and shallow braided wadis.",
+        "img": "img/finds/TI-B118E-011.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.33862,
+          17.86375
+        ]
+      },
+      "properties": {
+        "id": "TI-B118E-012",
+        "batch": "B118E",
+        "grade": "B",
+        "gradeRank": 2,
+        "category": "Geological / Structural",
+        "morphology": "Geological / Structural",
+        "name": "Joint-Controlled Reddish Basement Drainage Grid",
+        "region": "N Niger (Aïr Mountains–Ténéré)",
+        "status": "VISUAL-AUDIT KEPT",
+        "lat": 17.86375,
+        "lng": 8.33862,
+        "zoom": 16,
+        "cvScore": 88.04,
+        "scale": "~2.4 km x 2.4 km mosaic (z=16, 4x4 tiles, 1024x1024)",
+        "summary": "Geological / Structural in N Niger (Aïr Mountains–Ténéré) (visually audited z=16 orbital imagery).",
+        "notes": "Audited rank #10 (sector 176, cvScore=88.04). Reddish-ochre fractured crystalline basement traversed by intersecting linear joint-controlled wadis.",
+        "img": "img/finds/TI-B118E-012.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.9978,
+          17.99441
+        ]
+      },
+      "properties": {
+        "id": "TI-B118E-013",
+        "batch": "B118E",
+        "grade": "B",
+        "gradeRank": 2,
+        "category": "Geological / Structural",
+        "morphology": "Geological / Structural",
+        "name": "Fractured Reddish-Ochre Volcanic/Granite Plateau",
+        "region": "N Niger (Aïr Mountains–Ténéré)",
+        "status": "VISUAL-AUDIT KEPT",
+        "lat": 17.99441,
+        "lng": 8.9978,
+        "zoom": 16,
+        "cvScore": 87.47,
+        "scale": "~2.4 km x 2.4 km mosaic (z=16, 4x4 tiles, 1024x1024)",
+        "summary": "Geological / Structural in N Niger (Aïr Mountains–Ténéré) (visually audited z=16 orbital imagery).",
+        "notes": "Audited rank #12 (sector 110, cvScore=87.47). Reddish-ochre fractured volcanic/granite plateau with strong jointing and dark ridge blocks above a pale wadi channel.",
+        "img": "img/finds/TI-B118E-013.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.61328,
+          17.87943
+        ]
+      },
+      "properties": {
+        "id": "TI-B118E-014",
+        "batch": "B118E",
+        "grade": "B",
+        "gradeRank": 2,
+        "category": "Geological / Structural",
+        "morphology": "Geological / Structural",
+        "name": "NW–SE Linear Fault/Dike Lineament in Basement Rock",
+        "region": "N Niger (Aïr Mountains–Ténéré)",
+        "status": "VISUAL-AUDIT KEPT",
+        "lat": 17.87943,
+        "lng": 8.61328,
+        "zoom": 16,
+        "cvScore": 85.31,
+        "scale": "~2.4 km x 2.4 km mosaic (z=16, 4x4 tiles, 1024x1024)",
+        "summary": "Geological / Structural in N Niger (Aïr Mountains–Ténéré) (visually audited z=16 orbital imagery).",
+        "notes": "Audited rank #19 (sector 158, cvScore=85.31). Fractured reddish-tan basement rock cut by a distinct NW-SE linear fault/dike lineament.",
+        "img": "img/finds/TI-B118E-014.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.72314,
+          18.7191
+        ]
+      },
+      "properties": {
+        "id": "TI-B118E-015",
+        "batch": "B118E",
+        "grade": "B",
+        "gradeRank": 2,
+        "category": "Geological / Structural",
+        "morphology": "Geological / Structural",
+        "name": "Isolated Dark Knolls & Radiating Alluvial Fans",
+        "region": "N Niger (Aïr Mountains–Ténéré)",
+        "status": "VISUAL-AUDIT KEPT",
+        "lat": 18.7191,
+        "lng": 8.72314,
+        "zoom": 16,
+        "cvScore": 84.92,
+        "scale": "~2.4 km x 2.4 km mosaic (z=16, 4x4 tiles, 1024x1024)",
+        "summary": "Geological / Structural in N Niger (Aïr Mountains–Ténéré) (visually audited z=16 orbital imagery).",
+        "notes": "Audited rank #24 (sector 098, cvScore=84.92). Isolated dark granite/volcanic knolls with broad radiating pale alluvial fans crossing the pediment plain.",
+        "img": "img/finds/TI-B118E-015.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.39355,
+          18.09887
+        ]
+      },
+      "properties": {
+        "id": "TI-B118E-016",
+        "batch": "B118E",
+        "grade": "B",
+        "gradeRank": 2,
+        "category": "Geological / Structural",
+        "morphology": "Geological / Structural",
+        "name": "NNE–SSW Banded Metamorphic-Volcanic Ridges",
+        "region": "N Niger (Aïr Mountains–Ténéré)",
+        "status": "VISUAL-AUDIT KEPT",
+        "lat": 18.09887,
+        "lng": 8.39355,
+        "zoom": 16,
+        "cvScore": 84.78,
+        "scale": "~2.4 km x 2.4 km mosaic (z=16, 4x4 tiles, 1024x1024)",
+        "summary": "Geological / Structural in N Niger (Aïr Mountains–Ténéré) (visually audited z=16 orbital imagery).",
+        "notes": "Audited rank #25 (sector 242, cvScore=84.78). NNE-SSW banded/folded metamorphic-volcanic ridges incised by narrow wadis.",
+        "img": "img/finds/TI-B118E-016.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.25073,
+          17.92648
+        ]
+      },
+      "properties": {
+        "id": "TI-B118E-017",
+        "batch": "B118E",
+        "grade": "B",
+        "gradeRank": 2,
+        "category": "Geological / Structural",
+        "morphology": "Geological / Structural",
+        "name": "Angular Zigzagging Bedrock Canyon & Dark Knolls",
+        "region": "N Niger (Aïr Mountains–Ténéré)",
+        "status": "VISUAL-AUDIT KEPT",
+        "lat": 17.92648,
+        "lng": 8.25073,
+        "zoom": 16,
+        "cvScore": 84.05,
+        "scale": "~2.4 km x 2.4 km mosaic (z=16, 4x4 tiles, 1024x1024)",
+        "summary": "Geological / Structural in N Niger (Aïr Mountains–Ténéré) (visually audited z=16 orbital imagery).",
+        "notes": "Audited rank #29 (sector 197, cvScore=84.05). Angular zigzagging bedrock canyon/wadi cutting reddish-ochre rocky terrain between dark granite/volcanic knolls.",
+        "img": "img/finds/TI-B118E-017.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.93188,
+          18.00486
+        ]
+      },
+      "properties": {
+        "id": "TI-B118E-018",
+        "batch": "B118E",
+        "grade": "B-",
+        "gradeRank": 1,
+        "category": "Geological / Structural",
+        "morphology": "Geological / Structural",
+        "name": "Boulder Inselberg Pediment Basin",
+        "region": "N Niger (Aïr Mountains–Ténéré)",
+        "status": "VISUAL-AUDIT KEPT",
+        "lat": 18.00486,
+        "lng": 8.93188,
+        "zoom": 16,
+        "cvScore": 91.05,
+        "scale": "~2.4 km x 2.4 km mosaic (z=16, 4x4 tiles, 1024x1024)",
+        "summary": "Geological / Structural in N Niger (Aïr Mountains–Ténéré) (visually audited z=16 orbital imagery).",
+        "notes": "Audited rank #06 (sector 231, cvScore=91.05). Pale granite/sand pediment basin dotted with dark boulder inselbergs and shallow wadi channel.",
+        "img": "img/finds/TI-B118E-018.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.12988,
+          18.14063
+        ]
+      },
+      "properties": {
+        "id": "TI-B118E-019",
+        "batch": "B118E",
+        "grade": "B-",
+        "gradeRank": 1,
+        "category": "Geological / Structural",
+        "morphology": "Geological / Structural",
+        "name": "Converging Multi-Branch Wadi in Volcanic Hills",
+        "region": "N Niger (Aïr Mountains–Ténéré)",
+        "status": "VISUAL-AUDIT KEPT",
+        "lat": 18.14063,
+        "lng": 8.12988,
+        "zoom": 16,
+        "cvScore": 87.95,
+        "scale": "~2.4 km x 2.4 km mosaic (z=16, 4x4 tiles, 1024x1024)",
+        "summary": "Geological / Structural in N Niger (Aïr Mountains–Ténéré) (visually audited z=16 orbital imagery).",
+        "notes": "Audited rank #11 (sector 203, cvScore=87.95). Multi-branch braided wadi system converging through dark volcanic hills.",
+        "img": "img/finds/TI-B118E-019.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.27271,
+          18.15107
+        ]
+      },
+      "properties": {
+        "id": "TI-B118E-020",
+        "batch": "B118E",
+        "grade": "B-",
+        "gradeRank": 1,
+        "category": "Geological / Structural",
+        "morphology": "Geological / Structural",
+        "name": "Fractured Volcanic Hills & Dendritic Gullies",
+        "region": "N Niger (Aïr Mountains–Ténéré)",
+        "status": "VISUAL-AUDIT KEPT",
+        "lat": 18.15107,
+        "lng": 8.27271,
+        "zoom": 16,
+        "cvScore": 85.81,
+        "scale": "~2.4 km x 2.4 km mosaic (z=16, 4x4 tiles, 1024x1024)",
+        "summary": "Geological / Structural in N Niger (Aïr Mountains–Ténéré) (visually audited z=16 orbital imagery).",
+        "notes": "Audited rank #16 (sector 208, cvScore=85.81). Fractured volcanic/metamorphic terrain with dark dendritic wadi gullies.",
+        "img": "img/finds/TI-B118E-020.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.85498,
+          18.14063
+        ]
+      },
+      "properties": {
+        "id": "TI-B118E-021",
+        "batch": "B118E",
+        "grade": "B-",
+        "gradeRank": 1,
+        "category": "Geological / Structural",
+        "morphology": "Geological / Structural",
+        "name": "Incised Winding Wadi in Dark Granite Hills",
+        "region": "N Niger (Aïr Mountains–Ténéré)",
+        "status": "VISUAL-AUDIT KEPT",
+        "lat": 18.14063,
+        "lng": 8.85498,
+        "zoom": 16,
+        "cvScore": 85.22,
+        "scale": "~2.4 km x 2.4 km mosaic (z=16, 4x4 tiles, 1024x1024)",
+        "summary": "Geological / Structural in N Niger (Aïr Mountains–Ténéré) (visually audited z=16 orbital imagery).",
+        "notes": "Audited rank #20 (sector 126, cvScore=85.22). Winding incised bedrock wadi threading between dark granite/volcanic hills.",
+        "img": "img/finds/TI-B118E-021.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.15247,
+          20.09205
+        ]
+      },
+      "properties": {
+        "id": "TI-B118F-001",
+        "batch": "B118F",
+        "grade": "A",
+        "gradeRank": 5,
+        "category": "Geological / Structural",
+        "morphology": "Structural Geology",
+        "name": "Concentric Folded Sandstone Dome & Bedding Outcrop",
+        "region": "NW Sudan (Dongola–Uweinat)",
+        "status": "VISUALLY-AUDITED-Z16",
+        "lat": 20.09205,
+        "lng": 28.15247,
+        "zoom": 16,
+        "cvScore": 63.5,
+        "scale": "~500 m concentric dome within 2.2 km mosaic · z=16 (2.1 m/px) · >10 km wild",
+        "summary": "Structural Geology in NW Sudan (Dongola–Uweinat), visually audited at z=16 (Esri World Imagery).",
+        "notes": "Visually verified at full 1024x1024 resolution (Esri World Imagery z=16): crisp nested elliptical bedding rings in right-center overlooking broad pale dune basin; zero clouds, seams, or modern structures.",
+        "img": "img/finds/TI-B118F-001.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.46008,
+          19.9527
+        ]
+      },
+      "properties": {
+        "id": "TI-B118F-002",
+        "batch": "B118F",
+        "grade": "A",
+        "gradeRank": 5,
+        "category": "Geological / Structural",
+        "morphology": "Structural Geology",
+        "name": "Sculpted Sandstone Massif & Circular Rim Depression",
+        "region": "NW Sudan (Dongola–Uweinat)",
+        "status": "VISUALLY-AUDITED-Z16",
+        "lat": 19.9527,
+        "lng": 28.46008,
+        "zoom": 16,
+        "cvScore": 61.9,
+        "scale": "~1.2 km central massif (~80 m circular rim depression) · z=16 (2.1 m/px) · >10 km wild",
+        "summary": "Structural Geology in NW Sudan (Dongola–Uweinat), visually audited at z=16 (Esri World Imagery).",
+        "notes": "Visually verified at full 1024x1024 resolution (Esri World Imagery z=16): bold cliffed triangular sandstone promontory enclosing a distinct circular rim/depression feature on central crest; clean imagery, zero modern features.",
+        "img": "img/finds/TI-B118F-002.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.45459,
+          20.04561
+        ]
+      },
+      "properties": {
+        "id": "TI-B118F-003",
+        "batch": "B118F",
+        "grade": "A-",
+        "gradeRank": 4,
+        "category": "Geological / Structural",
+        "morphology": "Aeolian / Structural Geomorphology",
+        "name": "Dark Inselberg Cluster & Aeolian Dune Aprons",
+        "region": "NW Sudan (Dongola–Uweinat)",
+        "status": "VISUALLY-AUDITED-Z16",
+        "lat": 20.04561,
+        "lng": 28.45459,
+        "zoom": 16,
+        "cvScore": 58.6,
+        "scale": "~250–600 m dark buttes · z=16 (2.1 m/px) · >10 km wild",
+        "summary": "Aeolian / Structural Geomorphology in NW Sudan (Dongola–Uweinat), visually audited at z=16 (Esri World Imagery).",
+        "notes": "Visually verified at full 1024x1024 resolution (Esri World Imagery z=16): sharply defined dark sandstone/ferricrete inselbergs casting cliff shadows with sweeping wind-streaked dune aprons and an isolated northern outlier pit.",
+        "img": "img/finds/TI-B118F-003.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.10852,
+          19.92688
+        ]
+      },
+      "properties": {
+        "id": "TI-B118F-004",
+        "batch": "B118F",
+        "grade": "A-",
+        "gradeRank": 4,
+        "category": "Geological / Structural",
+        "morphology": "Structural Geology",
+        "name": "Elongated Dark Sandstone Ridge & Scalloped Escarpment",
+        "region": "NW Sudan (Dongola–Uweinat)",
+        "status": "VISUALLY-AUDITED-Z16",
+        "lat": 19.92688,
+        "lng": 28.10852,
+        "zoom": 16,
+        "cvScore": 57.2,
+        "scale": "~1.6 km × 0.35 km N–S ridge · z=16 (2.1 m/px) · >10 km wild",
+        "summary": "Structural Geology in NW Sudan (Dongola–Uweinat), visually audited at z=16 (Esri World Imagery).",
+        "notes": "Visually verified at full 1024x1024 resolution (Esri World Imagery z=16): prominent dark sandstone/ironstone ridge protruding cleanly through the rippled sand sea with scalloped cliff margins; zero seams or artifacts.",
+        "img": "img/finds/TI-B118F-004.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.59766,
+          20.17972
+        ]
+      },
+      "properties": {
+        "id": "TI-B118F-005",
+        "batch": "B118F",
+        "grade": "B+",
+        "gradeRank": 3,
+        "category": "Geological / Structural",
+        "morphology": "Plateau Escarpment",
+        "name": "Dissected Sandstone Plateau & Southern Dune Escarpment",
+        "region": "NW Sudan (Dongola–Uweinat)",
+        "status": "VISUALLY-AUDITED-Z16",
+        "lat": 20.17972,
+        "lng": 27.59766,
+        "zoom": 16,
+        "cvScore": 64.7,
+        "scale": "~2.2 km plateau rim · z=16 (2.1 m/px) · >10 km wild",
+        "summary": "Plateau Escarpment in NW Sudan (Dongola–Uweinat), visually audited at z=16 (Esri World Imagery).",
+        "notes": "Visually verified at full 1024x1024 resolution (Esri World Imagery z=16): rugged dark sandstone plateau rim dissected by pale sand channels feeding crisp orange dune slip-faces along the southern edge.",
+        "img": "img/finds/TI-B118F-005.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.74048,
+          19.97851
+        ]
+      },
+      "properties": {
+        "id": "TI-B118F-006",
+        "batch": "B118F",
+        "grade": "B+",
+        "gradeRank": 3,
+        "category": "Geological / Structural",
+        "morphology": "Plateau Escarpment",
+        "name": "Scalloped Sandstone Buttes & Central Sand Corridor",
+        "region": "NW Sudan (Dongola–Uweinat)",
+        "status": "VISUALLY-AUDITED-Z16",
+        "lat": 19.97851,
+        "lng": 27.74048,
+        "zoom": 16,
+        "cvScore": 64.1,
+        "scale": "~2.2 km corridor & cliff margins · z=16 (2.1 m/px) · >10 km wild",
+        "summary": "Plateau Escarpment in NW Sudan (Dongola–Uweinat), visually audited at z=16 (Esri World Imagery).",
+        "notes": "Visually verified at full 1024x1024 resolution (Esri World Imagery z=16): opposing sculpted dark sandstone mesa rims framing a smooth pale diagonal sand corridor; clean remote desert.",
+        "img": "img/finds/TI-B118F-006.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.24585,
+          19.74602
+        ]
+      },
+      "properties": {
+        "id": "TI-B118F-007",
+        "batch": "B118F",
+        "grade": "B+",
+        "gradeRank": 3,
+        "category": "Geological / Structural",
+        "morphology": "Structural Geology",
+        "name": "Linear Sandstone Escarpment & Wind-Grooved Ridge",
+        "region": "NW Sudan (Dongola–Uweinat)",
+        "status": "VISUALLY-AUDITED-Z16",
+        "lat": 19.74602,
+        "lng": 28.24585,
+        "zoom": 16,
+        "cvScore": 62.5,
+        "scale": "~2.0 km N–S stepped scarp · z=16 (2.1 m/px) · >10 km wild",
+        "summary": "Structural Geology in NW Sudan (Dongola–Uweinat), visually audited at z=16 (Esri World Imagery).",
+        "notes": "Visually verified at full 1024x1024 resolution (Esri World Imagery z=16): sharp N–S stepped sandstone scarp face flanked by deep parallel aeolian abrasion troughs; zero clouds or modern disturbance.",
+        "img": "img/finds/TI-B118F-007.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.24585,
+          20.05593
+        ]
+      },
+      "properties": {
+        "id": "TI-B118F-008",
+        "batch": "B118F",
+        "grade": "B",
+        "gradeRank": 2,
+        "category": "Geological / Structural",
+        "morphology": "Structural Geology",
+        "name": "Arcuate Folded Sandstone Bedding Plane",
+        "region": "NW Sudan (Dongola–Uweinat)",
+        "status": "VISUALLY-AUDITED-Z16",
+        "lat": 20.05593,
+        "lng": 28.24585,
+        "zoom": 16,
+        "cvScore": 63.7,
+        "scale": "~1.5 km arcuate fold trace · z=16 (2.1 m/px) · >10 km wild",
+        "summary": "Structural Geology in NW Sudan (Dongola–Uweinat), visually audited at z=16 (Esri World Imagery).",
+        "notes": "Visually verified at full 1024x1024 resolution (Esri World Imagery z=16): sweeping curved sandstone bedding ribs across a low-relief eroded plateau; natural geology, zero anthropogenic grids.",
+        "img": "img/finds/TI-B118F-008.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.38892,
+          20.33948
+        ]
+      },
+      "properties": {
+        "id": "TI-B118F-009",
+        "batch": "B118F",
+        "grade": "B",
+        "gradeRank": 2,
+        "category": "Geological / Structural",
+        "morphology": "Structural Geology",
+        "name": "Arcuate Eroded Sandstone Rim & Basin",
+        "region": "NW Sudan (Dongola–Uweinat)",
+        "status": "VISUALLY-AUDITED-Z16",
+        "lat": 20.33948,
+        "lng": 27.38892,
+        "zoom": 16,
+        "cvScore": 57.2,
+        "scale": "~1.1 km sub-circular rim · z=16 (2.1 m/px) · >10 km wild",
+        "summary": "Structural Geology in NW Sudan (Dongola–Uweinat), visually audited at z=16 (Esri World Imagery).",
+        "notes": "Visually verified at full 1024x1024 resolution (Esri World Imagery z=16): broad sub-circular raised sandstone rim enclosing darker basin floor; note faint E–W desert track visible near eastern edge.",
+        "img": "img/finds/TI-B118F-009.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.43262,
+          19.77187
+        ]
+      },
+      "properties": {
+        "id": "TI-B118F-010",
+        "batch": "B118F",
+        "grade": "B",
+        "gradeRank": 2,
+        "category": "Geological / Structural",
+        "morphology": "Aeolian / Structural Geomorphology",
+        "name": "NE-Trending Wind-Scoured Sandstone Yardangs",
+        "region": "NW Sudan (Dongola–Uweinat)",
+        "status": "VISUALLY-AUDITED-Z16",
+        "lat": 19.77187,
+        "lng": 28.43262,
+        "zoom": 16,
+        "cvScore": 65.7,
+        "scale": "~2.2 km ridge/yardang field · z=16 (2.1 m/px) · >10 km wild",
+        "summary": "Aeolian / Structural Geomorphology in NW Sudan (Dongola–Uweinat), visually audited at z=16 (Esri World Imagery).",
+        "notes": "Visually verified at full 1024x1024 resolution (Esri World Imagery z=16): strong NE–SW directional ridge fabric with exposed dark sandstone ribs and wind-sculpted orange sand ramps.",
+        "img": "img/finds/TI-B118F-010.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.64136,
+          20.24674
+        ]
+      },
+      "properties": {
+        "id": "TI-B118F-011",
+        "batch": "B118F",
+        "grade": "B-",
+        "gradeRank": 1,
+        "category": "Geological / Structural",
+        "morphology": "Plateau Outcrop",
+        "name": "Stratified Sandstone Ledge & Pale Sand Corridor",
+        "region": "NW Sudan (Dongola–Uweinat)",
+        "status": "VISUALLY-AUDITED-Z16",
+        "lat": 20.24674,
+        "lng": 28.64136,
+        "zoom": 16,
+        "cvScore": 58.0,
+        "scale": "~1.8 km outcrop margin · z=16 (2.1 m/px) · >10 km wild",
+        "summary": "Plateau Outcrop in NW Sudan (Dongola–Uweinat), visually audited at z=16 (Esri World Imagery).",
+        "notes": "Visually audited on contact sheet #3: modest terraced sandstone outcrops framing a pale wind-blown sand corridor; natural low-priority geological reference.",
+        "img": "img/finds/TI-B118F-011.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.43286,
+          19.87006
+        ]
+      },
+      "properties": {
+        "id": "TI-B118F-012",
+        "batch": "B118F",
+        "grade": "B-",
+        "gradeRank": 1,
+        "category": "Geological / Structural",
+        "morphology": "Plateau Outcrop",
+        "name": "Dissected Sandstone Wadi Margin & Dune Crest",
+        "region": "NW Sudan (Dongola–Uweinat)",
+        "status": "VISUALLY-AUDITED-Z16",
+        "lat": 19.87006,
+        "lng": 27.43286,
+        "zoom": 16,
+        "cvScore": 57.1,
+        "scale": "~2.2 km mixed terrain · z=16 (2.1 m/px) · >10 km wild",
+        "summary": "Plateau Outcrop in NW Sudan (Dongola–Uweinat), visually audited at z=16 (Esri World Imagery).",
+        "notes": "Visually audited on contact sheet #3: minor eroded sandstone terrace meeting crisp orange dune ridge at NE corner; natural low-priority geological reference.",
+        "img": "img/finds/TI-B118F-012.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.67407,
+          -14.28568
+        ]
+      },
+      "properties": {
+        "id": "TI-B118G-001",
+        "batch": "B118G",
+        "grade": "A-",
+        "gradeRank": 3,
+        "gradeScore": 4,
+        "category": "Geological / Structural",
+        "morphology": "Geological / Structural",
+        "name": "Concentric Rock-Cored Highland Dome & Flanked Escarpment",
+        "region": "S Peru (Nazca–Palpa Foothills)",
+        "status": "B118G VISUAL-AUDIT KEPT",
+        "lat": -14.28568,
+        "lng": -74.67407,
+        "zoom": 16,
+        "cvScore": 72.51,
+        "scale": "~2.3 km mosaic (4x4 z=16, ~2.3 m/px) · Nazca–Palpa frontier",
+        "summary": "Geological / Structural in S Peru (Nazca–Palpa Foothills) (unverified orbital morphology pending review).",
+        "notes": "B118G z=16 Esri World Imagery visual audit: Distinct ~450 m circular rock-cored outcrop dome with concentric talus skirt in lower-right quadrant, flanked by pale weathered ridge slopes and faint pastoral footpaths; zero modern structures or farms. (CV=72.51, rings=11, sector=S090).",
+        "img": "img/finds/TI-B118G-001.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.3772,
+          -14.65268
+        ]
+      },
+      "properties": {
+        "id": "TI-B118G-002",
+        "batch": "B118G",
+        "grade": "B+",
+        "gradeRank": 4,
+        "gradeScore": 3,
+        "category": "Geological / Structural",
+        "morphology": "Geological / Structural",
+        "name": "Cellular Arid Bedrock & Dune-Mantled Ridge Labyrinth",
+        "region": "S Peru (Nazca–Palpa Foothills)",
+        "status": "B118G VISUAL-AUDIT KEPT",
+        "lat": -14.65268,
+        "lng": -75.3772,
+        "zoom": 16,
+        "cvScore": 80.75,
+        "scale": "~2.3 km mosaic (4x4 z=16, ~2.3 m/px) · Nazca–Palpa frontier",
+        "summary": "Geological / Structural in S Peru (Nazca–Palpa Foothills) (unverified orbital morphology pending review).",
+        "notes": "B118G z=16 Esri World Imagery visual audit: High-density differentially eroded bedrock hollows and wind-sculpted ridge cells (~2.3 km mosaic) bordered by a dark reddish scarp on the east flank; zero modern roads, farms, or clouds. (CV=80.75, rings=63, sector=S013).",
+        "img": "img/finds/TI-B118G-002.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.42114,
+          -14.70051
+        ]
+      },
+      "properties": {
+        "id": "TI-B118G-003",
+        "batch": "B118G",
+        "grade": "B+",
+        "gradeRank": 4,
+        "gradeScore": 3,
+        "category": "Geological / Structural",
+        "morphology": "Geological / Structural",
+        "name": "Fluted Badland Massif & Radial Erosion Apron",
+        "region": "S Peru (Nazca–Palpa Foothills)",
+        "status": "B118G VISUAL-AUDIT KEPT",
+        "lat": -14.70051,
+        "lng": -75.42114,
+        "zoom": 16,
+        "cvScore": 75.78,
+        "scale": "~2.3 km mosaic (4x4 z=16, ~2.3 m/px) · Nazca–Palpa frontier",
+        "summary": "Geological / Structural in S Peru (Nazca–Palpa Foothills) (unverified orbital morphology pending review).",
+        "notes": "B118G z=16 Esri World Imagery visual audit: Sharply fluted dark highland crest in the NE feeding radial gullies across pale siltstone slopes with isolated crescentic sand forms in the SW; wild coastal desert with zero modern features. (CV=75.78, rings=31, sector=S074).",
+        "img": "img/finds/TI-B118G-003.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.31128,
+          -14.658
+        ]
+      },
+      "properties": {
+        "id": "TI-B118G-004",
+        "batch": "B118G",
+        "grade": "B",
+        "gradeRank": 5,
+        "gradeScore": 2,
+        "category": "Geological / Structural",
+        "morphology": "Geological / Structural",
+        "name": "Eroded Badland Ridge Complex West of Dry Arroyo",
+        "region": "S Peru (Nazca–Palpa Foothills)",
+        "status": "B118G VISUAL-AUDIT KEPT",
+        "lat": -14.658,
+        "lng": -75.31128,
+        "zoom": 16,
+        "cvScore": 79.54,
+        "scale": "~2.3 km mosaic (4x4 z=16, ~2.3 m/px) · Nazca–Palpa frontier",
+        "summary": "Geological / Structural in S Peru (Nazca–Palpa Foothills) (unverified orbital morphology pending review).",
+        "notes": "B118G z=16 Esri World Imagery visual audit: Dissected coastal-desert badland ridges and wind-scoured hollows west of a braided scrub-dotted arroyo; zero modern farm grids or urban development. (CV=79.54, rings=57, sector=S146).",
+        "img": "img/finds/TI-B118G-004.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.20691,
+          -14.75364
+        ]
+      },
+      "properties": {
+        "id": "TI-B118G-005",
+        "batch": "B118G",
+        "grade": "B",
+        "gradeRank": 5,
+        "gradeScore": 2,
+        "category": "Geological / Structural",
+        "morphology": "Geological / Structural",
+        "name": "Dendritic Arid Mesa Escarpment & Canyon Network",
+        "region": "S Peru (Nazca–Palpa Foothills)",
+        "status": "B118G VISUAL-AUDIT KEPT",
+        "lat": -14.75364,
+        "lng": -75.20691,
+        "zoom": 16,
+        "cvScore": 79.18,
+        "scale": "~2.3 km mosaic (4x4 z=16, ~2.3 m/px) · Nazca–Palpa frontier",
+        "summary": "Geological / Structural in S Peru (Nazca–Palpa Foothills) (unverified orbital morphology pending review).",
+        "notes": "B118G z=16 Esri World Imagery visual audit: Clean dendritic canyon erosion carving pale sedimentary ridges into a flat alluvial wash floor; zero modern infrastructure or cloud cover. (CV=79.18, rings=47, sector=S150).",
+        "img": "img/finds/TI-B118G-005.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.19592,
+          -14.17386
+        ]
+      },
+      "properties": {
+        "id": "TI-B118G-006",
+        "batch": "B118G",
+        "grade": "B",
+        "gradeRank": 5,
+        "gradeScore": 2,
+        "category": "Geological / Structural",
+        "morphology": "Geological / Structural",
+        "name": "Stratified Andean Foothill Canyon & Ridge Spurs",
+        "region": "S Peru (Nazca–Palpa Foothills)",
+        "status": "B118G VISUAL-AUDIT KEPT",
+        "lat": -14.17386,
+        "lng": -75.19592,
+        "zoom": 16,
+        "cvScore": 77.99,
+        "scale": "~2.3 km mosaic (4x4 z=16, ~2.3 m/px) · Nazca–Palpa frontier",
+        "summary": "Geological / Structural in S Peru (Nazca–Palpa Foothills) (unverified orbital morphology pending review).",
+        "notes": "B118G z=16 Esri World Imagery visual audit: Deeply incised arid mountain canyon displaying tilted reddish-buff strata and sharp interlocking ridge spurs; minimal riparian green only at far SE corner. (CV=77.99, rings=26, sector=S043).",
+        "img": "img/finds/TI-B118G-006.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.84985,
+          -14.22179
+        ]
+      },
+      "properties": {
+        "id": "TI-B118G-007",
+        "batch": "B118G",
+        "grade": "B",
+        "gradeRank": 5,
+        "gradeScore": 2,
+        "category": "Geological / Structural",
+        "morphology": "Geological / Structural",
+        "name": "Mottled Highland Gorge & Mineralized Outcrop Ridges",
+        "region": "S Peru (Nazca–Palpa Foothills)",
+        "status": "B118G VISUAL-AUDIT KEPT",
+        "lat": -14.22179,
+        "lng": -74.84985,
+        "zoom": 16,
+        "cvScore": 73.48,
+        "scale": "~2.3 km mosaic (4x4 z=16, ~2.3 m/px) · Nazca–Palpa frontier",
+        "summary": "Geological / Structural in S Peru (Nazca–Palpa Foothills) (unverified orbital morphology pending review).",
+        "notes": "B118G z=16 Esri World Imagery visual audit: Wild high-elevation rocky gorge with pale exposed bedrock patches and branching gullies; zero modern farms or settlements. (CV=73.48, rings=12, sector=S041).",
+        "img": "img/finds/TI-B118G-007.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.02563,
+          -14.71645
+        ]
+      },
+      "properties": {
+        "id": "TI-B118G-008",
+        "batch": "B118G",
+        "grade": "B",
+        "gradeRank": 5,
+        "gradeScore": 2,
+        "category": "Geological / Structural",
+        "morphology": "Geological / Structural",
+        "name": "Dark Outlier Cerro & Braided Alluvial Fan Apron",
+        "region": "S Peru (Nazca–Palpa Foothills)",
+        "status": "B118G VISUAL-AUDIT KEPT",
+        "lat": -14.71645,
+        "lng": -75.02563,
+        "zoom": 16,
+        "cvScore": 72.84,
+        "scale": "~2.3 km mosaic (4x4 z=16, ~2.3 m/px) · Nazca–Palpa frontier",
+        "summary": "Geological / Structural in S Peru (Nazca–Palpa Foothills) (unverified orbital morphology pending review).",
+        "notes": "B118G z=16 Esri World Imagery visual audit: Isolated dark rocky outlier massif rising from pale braided desert washes and fine scrubland fan; zero modern roads or farms. (CV=72.84, rings=7, sector=S205).",
+        "img": "img/finds/TI-B118G-008.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.1355,
+          -14.8917
+        ]
+      },
+      "properties": {
+        "id": "TI-B118G-009",
+        "batch": "B118G",
+        "grade": "B-",
+        "gradeRank": 6,
+        "gradeScore": 1,
+        "category": "Geological / Structural",
+        "morphology": "Geological / Structural",
+        "name": "Linear Scarp Wash & Banded Coastal Foothill Ridges",
+        "region": "S Peru (Nazca–Palpa Foothills)",
+        "status": "B118G VISUAL-AUDIT KEPT",
+        "lat": -14.8917,
+        "lng": -75.1355,
+        "zoom": 16,
+        "cvScore": 75.43,
+        "scale": "~2.3 km mosaic (4x4 z=16, ~2.3 m/px) · Nazca–Palpa frontier",
+        "summary": "Geological / Structural in S Peru (Nazca–Palpa Foothills) (unverified orbital morphology pending review).",
+        "notes": "B118G z=16 Esri World Imagery visual audit: Straight NW-SE dry canyon/fault-controlled wash bisecting weathered banded rocky foothills; unpopulated arid terrain. (CV=75.43, rings=29, sector=S033).",
+        "img": "img/finds/TI-B118G-009.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.81689,
+          -14.04067
+        ]
+      },
+      "properties": {
+        "id": "TI-B118G-010",
+        "batch": "B118G",
+        "grade": "B-",
+        "gradeRank": 6,
+        "gradeScore": 1,
+        "category": "Geological / Structural",
+        "morphology": "Geological / Structural",
+        "name": "Fractured Highland Massif & Bedrock Ridge System",
+        "region": "S Peru (Nazca–Palpa Foothills)",
+        "status": "B118G VISUAL-AUDIT KEPT",
+        "lat": -14.04067,
+        "lng": -74.81689,
+        "zoom": 16,
+        "cvScore": 73.5,
+        "scale": "~2.3 km mosaic (4x4 z=16, ~2.3 m/px) · Nazca–Palpa frontier",
+        "summary": "Geological / Structural in S Peru (Nazca–Palpa Foothills) (unverified orbital morphology pending review).",
+        "notes": "B118G z=16 Esri World Imagery visual audit: Rugged high-altitude metamorphic/volcanic ridge massif with prominent E-W canyon fracture; faint switchback track at far NW edge only. (CV=73.50, rings=7, sector=S019).",
+        "img": "img/finds/TI-B118G-010.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.84985,
+          -14.89701
+        ]
+      },
+      "properties": {
+        "id": "TI-B118G-011",
+        "batch": "B118G",
+        "grade": "B-",
+        "gradeRank": 6,
+        "gradeScore": 1,
+        "category": "Geological / Structural",
+        "morphology": "Geological / Structural",
+        "name": "Incised Twin-Fluted Foothill Gorge",
+        "region": "S Peru (Nazca–Palpa Foothills)",
+        "status": "B118G VISUAL-AUDIT KEPT",
+        "lat": -14.89701,
+        "lng": -74.84985,
+        "zoom": 16,
+        "cvScore": 72.93,
+        "scale": "~2.3 km mosaic (4x4 z=16, ~2.3 m/px) · Nazca–Palpa frontier",
+        "summary": "Geological / Structural in S Peru (Nazca–Palpa Foothills) (unverified orbital morphology pending review).",
+        "notes": "B118G z=16 Esri World Imagery visual audit: Steep V-shaped arid gorge separating twin fluted rock ridges above a narrow green riparian strip on far south edge. (CV=72.93, rings=7, sector=S234).",
+        "img": "img/finds/TI-B118G-011.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.77295,
+          -14.36019
+        ]
+      },
+      "properties": {
+        "id": "TI-B118G-012",
+        "batch": "B118G",
+        "grade": "B-",
+        "gradeRank": 6,
+        "gradeScore": 1,
+        "category": "Geological / Structural",
+        "morphology": "Geological / Structural",
+        "name": "Reddish-Brown Highland Escarpment & Spur Ridges",
+        "region": "S Peru (Nazca–Palpa Foothills)",
+        "status": "B118G VISUAL-AUDIT KEPT",
+        "lat": -14.36019,
+        "lng": -74.77295,
+        "zoom": 16,
+        "cvScore": 72.63,
+        "scale": "~2.3 km mosaic (4x4 z=16, ~2.3 m/px) · Nazca–Palpa frontier",
+        "summary": "Geological / Structural in S Peru (Nazca–Palpa Foothills) (unverified orbital morphology pending review).",
+        "notes": "B118G z=16 Esri World Imagery visual audit: Remote eroded reddish-brown volcanic/sedimentary foothills with layered ridge spurs and zero modern development. (CV=72.63, rings=6, sector=S135).",
+        "img": "img/finds/TI-B118G-012.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.85095,
+          38.32011
+        ]
+      },
+      "properties": {
+        "id": "TI-B118H-001",
+        "batch": "B118H",
+        "grade": "A+",
+        "gradeRank": 6,
+        "category": "Geological / Structural",
+        "morphology": "Streamlined Teardrop Yardang Swarm",
+        "name": "Streamlined Teardrop Yardang Swarm on Pale Evaporite Floor",
+        "region": "NW China (Qaidam Basin Core)",
+        "status": "VERIFIED GEOLOGICAL",
+        "lat": 38.32011,
+        "lng": 92.85095,
+        "zoom": 16,
+        "cvScore": 64.0,
+        "scale": "~1.4 km × 1.4 km mosaic · z=16 optical",
+        "summary": "Streamlined Teardrop Yardang Swarm in NW China (Qaidam Basin Core) (visually audited z=16 optical mosaic).",
+        "notes": "Dense field of aligned NW-SE teardrop and oval yardang domes rising from smooth pale-olive evaporite deflation corridors, with layered windward caps and tapering tails. Zero roads, clouds, or mosaic seams.",
+        "img": "img/finds/TI-B118H-001.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.74658,
+          38.68122
+        ]
+      },
+      "properties": {
+        "id": "TI-B118H-002",
+        "batch": "B118H",
+        "grade": "A+",
+        "gradeRank": 6,
+        "category": "Geological / Structural",
+        "morphology": "Linear Evaporite Yardang Corridors",
+        "name": "Parallel Fluted Evaporite Ridge-and-Corridor Yardang Array",
+        "region": "NW China (Qaidam Basin Core)",
+        "status": "VERIFIED GEOLOGICAL",
+        "lat": 38.68122,
+        "lng": 92.74658,
+        "zoom": 16,
+        "cvScore": 69.1,
+        "scale": "~1.4 km × 1.4 km mosaic · z=16 optical",
+        "summary": "Linear Evaporite Yardang Corridors in NW China (Qaidam Basin Core) (visually audited z=16 optical mosaic).",
+        "notes": "Razor-straight parallel NNW-SSE wind-carved linear corridors slicing through densely corrugated gypsum and evaporite crust ridges. Exceptionally sharp structural regularity; zero modern artifacts.",
+        "img": "img/finds/TI-B118H-002.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          93.18054,
+          38.35458
+        ]
+      },
+      "properties": {
+        "id": "TI-B118H-003",
+        "batch": "B118H",
+        "grade": "A",
+        "gradeRank": 5,
+        "category": "Geological / Structural",
+        "morphology": "Crescentic Yardang Terraces",
+        "name": "Crescentic-Terraced Yardang Field & Deflected Paleomudstone Strata",
+        "region": "NW China (Qaidam Basin Core)",
+        "status": "VERIFIED GEOLOGICAL",
+        "lat": 38.35458,
+        "lng": 93.18054,
+        "zoom": 16,
+        "cvScore": 61.1,
+        "scale": "~1.4 km × 1.4 km mosaic · z=16 optical",
+        "summary": "Crescentic Yardang Terraces in NW China (Qaidam Basin Core) (visually audited z=16 optical mosaic).",
+        "notes": "Dense undulating field of terraced crescentic yardang heads wrapping around a pale breached dome in the NW quadrant, with sharp shadow relief across layered evaporite bedding.",
+        "img": "img/finds/TI-B118H-003.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          93.1311,
+          38.3632
+        ]
+      },
+      "properties": {
+        "id": "TI-B118H-004",
+        "batch": "B118H",
+        "grade": "A",
+        "gradeRank": 5,
+        "category": "Geological / Structural",
+        "morphology": "Stratified Whaleback Yardangs",
+        "name": "Stratified Whaleback Yardang Swarm with Scalloped Bedding Caps",
+        "region": "NW China (Qaidam Basin Core)",
+        "status": "VERIFIED GEOLOGICAL",
+        "lat": 38.3632,
+        "lng": 93.1311,
+        "zoom": 16,
+        "cvScore": 64.1,
+        "scale": "~1.4 km × 1.4 km mosaic · z=16 optical",
+        "summary": "Stratified Whaleback Yardangs in NW China (Qaidam Basin Core) (visually audited z=16 optical mosaic).",
+        "notes": "High-contrast parallel NW-SE sculpted whaleback yardang ridges exhibiting concentric scalloped bedding caps and dark cast shadows separated by clean deflation troughs.",
+        "img": "img/finds/TI-B118H-004.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          93.9386,
+          38.57823
+        ]
+      },
+      "properties": {
+        "id": "TI-B118H-005",
+        "batch": "B118H",
+        "grade": "A",
+        "gradeRank": 5,
+        "category": "Geological / Structural",
+        "morphology": "Incised Badland Gorge Network",
+        "name": "Incised Meandering Badland Gorge & Dendritic Massif",
+        "region": "NW China (Qaidam Basin Core)",
+        "status": "VERIFIED GEOLOGICAL",
+        "lat": 38.57823,
+        "lng": 93.9386,
+        "zoom": 16,
+        "cvScore": 60.5,
+        "scale": "~1.4 km × 1.4 km mosaic · z=16 optical",
+        "summary": "Incised Badland Gorge Network in NW China (Qaidam Basin Core) (visually audited z=16 optical mosaic).",
+        "notes": "Deeply carved meandering dry canyon network flanked by dark faceted bedrock ridges and braided pale gravel washes with high topographic relief.",
+        "img": "img/finds/TI-B118H-005.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          93.92212,
+          38.13024
+        ]
+      },
+      "properties": {
+        "id": "TI-B118H-006",
+        "batch": "B118H",
+        "grade": "A-",
+        "gradeRank": 4,
+        "category": "Geological / Structural",
+        "morphology": "Linear Yardang Ridge-and-Trough",
+        "name": "Linear NW-SE Evaporite Yardang Corridors & Wind-Sculpted Ribs",
+        "region": "NW China (Qaidam Basin Core)",
+        "status": "VERIFIED GEOLOGICAL",
+        "lat": 38.13024,
+        "lng": 93.92212,
+        "zoom": 16,
+        "cvScore": 61.3,
+        "scale": "~1.4 km × 1.4 km mosaic · z=16 optical",
+        "summary": "Linear Yardang Ridge-and-Trough in NW China (Qaidam Basin Core) (visually audited z=16 optical mosaic).",
+        "notes": "Crisp parallel NW-SE deflation troughs separating sculpted tan evaporite yardang ribs with consistent directional shadowing across the entire mosaic.",
+        "img": "img/finds/TI-B118H-006.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          94.37256,
+          38.34596
+        ]
+      },
+      "properties": {
+        "id": "TI-B118H-007",
+        "batch": "B118H",
+        "grade": "A-",
+        "gradeRank": 4,
+        "category": "Geological / Structural",
+        "morphology": "Dissected Dark Bedrock Massif",
+        "name": "High-Relief Dark Bedrock Massif & Alluvial Fan System",
+        "region": "NW China (Qaidam Basin Core)",
+        "status": "VERIFIED GEOLOGICAL",
+        "lat": 38.34596,
+        "lng": 94.37256,
+        "zoom": 16,
+        "cvScore": 61.7,
+        "scale": "~1.4 km × 1.4 km mosaic · z=16 optical",
+        "summary": "Dissected Dark Bedrock Massif in NW China (Qaidam Basin Core) (visually audited z=16 optical mosaic).",
+        "notes": "Rugged dark bedrock massif deeply dissected by dendritic canyons feeding pale coalescing alluvial fans at the eastern margin of the basin.",
+        "img": "img/finds/TI-B118H-007.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.91687,
+          38.27269
+        ]
+      },
+      "properties": {
+        "id": "TI-B118H-008",
+        "batch": "B118H",
+        "grade": "A-",
+        "gradeRank": 4,
+        "category": "Geological / Structural",
+        "morphology": "Oval Yardang Dome Field",
+        "name": "Dense Oval Yardang Dome Field & Shadowed Deflation Lanes",
+        "region": "NW China (Qaidam Basin Core)",
+        "status": "VERIFIED GEOLOGICAL",
+        "lat": 38.27269,
+        "lng": 92.91687,
+        "zoom": 16,
+        "cvScore": 60.9,
+        "scale": "~1.4 km × 1.4 km mosaic · z=16 optical",
+        "summary": "Oval Yardang Dome Field in NW China (Qaidam Basin Core) (visually audited z=16 optical mosaic).",
+        "notes": "Tightly packed field of streamlined NW-SE oval evaporite yardang domes casting crisp dark shadows along uniform wind deflation corridors.",
+        "img": "img/finds/TI-B118H-008.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          93.74634,
+          38.77978
+        ]
+      },
+      "properties": {
+        "id": "TI-B118H-009",
+        "batch": "B118H",
+        "grade": "B+",
+        "gradeRank": 3,
+        "category": "Geological / Structural",
+        "morphology": "Desert Escarpment & Pediment",
+        "name": "Faceted Desert Escarpment & Intermontane Pediment Trough",
+        "region": "NW China (Qaidam Basin Core)",
+        "status": "VERIFIED GEOLOGICAL",
+        "lat": 38.77978,
+        "lng": 93.74634,
+        "zoom": 16,
+        "cvScore": 60.7,
+        "scale": "~1.4 km × 1.4 km mosaic · z=16 optical",
+        "summary": "Desert Escarpment & Pediment in NW China (Qaidam Basin Core) (visually audited z=16 optical mosaic).",
+        "notes": "High-relief shadowed ridgelines and faceted desert spurs overlooking a pale sand-draped intermontane basin floor with clean natural morphology.",
+        "img": "img/finds/TI-B118H-009.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          94.47144,
+          38.66836
+        ]
+      },
+      "properties": {
+        "id": "TI-B118H-010",
+        "batch": "B118H",
+        "grade": "B+",
+        "gradeRank": 3,
+        "category": "Geological / Structural",
+        "morphology": "Evaporite Salt-Crust Shoreline",
+        "name": "Evaporite Salt-Crust Scarp & Ripple-Textured Shoreline Margin",
+        "region": "NW China (Qaidam Basin Core)",
+        "status": "VERIFIED GEOLOGICAL",
+        "lat": 38.66836,
+        "lng": 94.47144,
+        "zoom": 16,
+        "cvScore": 69.3,
+        "scale": "~1.4 km × 1.4 km mosaic · z=16 optical",
+        "summary": "Evaporite Salt-Crust Shoreline in NW China (Qaidam Basin Core) (visually audited z=16 optical mosaic).",
+        "notes": "Sharp natural contact between a smooth pale playa mudflat and rough ripple-textured halite/evaporite crust along the western margin of the mosaic.",
+        "img": "img/finds/TI-B118H-010.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          94.40552,
+          38.07837
+        ]
+      },
+      "properties": {
+        "id": "TI-B118H-011",
+        "batch": "B118H",
+        "grade": "B+",
+        "gradeRank": 3,
+        "category": "Geological / Structural",
+        "morphology": "Polychrome Mineral Playa & Brine Pits",
+        "name": "Polychrome Mineral Playa Floor & Small Dark Brine Pits",
+        "region": "NW China (Qaidam Basin Core)",
+        "status": "VERIFIED GEOLOGICAL",
+        "lat": 38.07837,
+        "lng": 94.40552,
+        "zoom": 16,
+        "cvScore": 65.3,
+        "scale": "~1.4 km × 1.4 km mosaic · z=16 optical",
+        "summary": "Polychrome Mineral Playa & Brine Pits in NW China (Qaidam Basin Core) (visually audited z=16 optical mosaic).",
+        "notes": "Mottled oxidized evaporite basin floor showing varied mineral coloration and small dark brine collapse pools/pits concentrated in the SW corner.",
+        "img": "img/finds/TI-B118H-011.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.76306,
+          38.3675
+        ]
+      },
+      "properties": {
+        "id": "TI-B118H-012",
+        "batch": "B118H",
+        "grade": "B",
+        "gradeRank": 2,
+        "category": "Geological / Structural",
+        "morphology": "Folded Evaporite Bedding",
+        "name": "Folded Pale Claystone & Evaporite Bedding Contours",
+        "region": "NW China (Qaidam Basin Core)",
+        "status": "VERIFIED GEOLOGICAL",
+        "lat": 38.3675,
+        "lng": 92.76306,
+        "zoom": 16,
+        "cvScore": 63.2,
+        "scale": "~1.4 km × 1.4 km mosaic · z=16 optical",
+        "summary": "Folded Evaporite Bedding in NW China (Qaidam Basin Core) (visually audited z=16 optical mosaic).",
+        "notes": "Clean curvilinear folded sedimentary banding across a low-relief eroded claystone and evaporite playa margin.",
+        "img": "img/finds/TI-B118H-012.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          94.77356,
+          38.24681
+        ]
+      },
+      "properties": {
+        "id": "TI-B118H-013",
+        "batch": "B118H",
+        "grade": "B",
+        "gradeRank": 2,
+        "category": "Geological / Structural",
+        "morphology": "Arid Mountain Flank & Wash",
+        "name": "Arid Mountain Flank & Broad Braided Alluvial Wash",
+        "region": "NW China (Qaidam Basin Core)",
+        "status": "VERIFIED GEOLOGICAL",
+        "lat": 38.24681,
+        "lng": 94.77356,
+        "zoom": 16,
+        "cvScore": 65.3,
+        "scale": "~1.4 km × 1.4 km mosaic · z=16 optical",
+        "summary": "Arid Mountain Flank & Wash in NW China (Qaidam Basin Core) (visually audited z=16 optical mosaic).",
+        "notes": "Dark rocky pediment spurs flanking a broad pale braided alluvial wash with sparse natural surface dissection.",
+        "img": "img/finds/TI-B118H-013.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          93.92761,
+          37.97885
+        ]
+      },
+      "properties": {
+        "id": "TI-B118H-014",
+        "batch": "B118H",
+        "grade": "B-",
+        "gradeRank": 1,
+        "category": "Geological / Structural",
+        "morphology": "Wind-Deflation Evaporite Ridges",
+        "name": "Fine-Grained Parallel Wind-Deflation Evaporite Ridges",
+        "region": "NW China (Qaidam Basin Core)",
+        "status": "VERIFIED GEOLOGICAL",
+        "lat": 37.97885,
+        "lng": 93.92761,
+        "zoom": 16,
+        "cvScore": 63.8,
+        "scale": "~1.4 km × 1.4 km mosaic · z=16 optical",
+        "summary": "Wind-Deflation Evaporite Ridges in NW China (Qaidam Basin Core) (visually audited z=16 optical mosaic).",
+        "notes": "Subtle fine-grained parallel NW-SE deflation ridges and textured evaporite crust across the southern Qaidam Basin floor.",
+        "img": "img/finds/TI-B118H-014.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          128.52356,
+          -17.35064
+        ]
+      },
+      "properties": {
+        "id": "TI-B118I-001",
+        "batch": "B118I",
+        "grade": "A+",
+        "gradeRank": 6,
+        "category": "Geological / Structural",
+        "morphology": "Beehive Sandstone Dome Cluster",
+        "name": "Beehive Sandstone Dome Cluster & Sinuous Gorge",
+        "region": "NW Australia (Kimberley–Bungle Range)",
+        "status": "VERIFIED GEOLOGICAL",
+        "lat": -17.35064,
+        "lng": 128.52356,
+        "zoom": 16,
+        "cvScore": 84.6,
+        "scale": "~2.3 km × 2.3 km mosaic · z=16 optical",
+        "summary": "Beehive Sandstone Dome Cluster in NW Australia (Kimberley–Bungle Range) (visually audited z=16 optical mosaic).",
+        "notes": "Dense Bungle Bungle-style cluster of conical, ribbed sandstone domes carved by narrow vegetation-lined slot fissures directly south of a sinuous gorge.",
+        "img": "img/finds/TI-B118I-001.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          128.4082,
+          -17.43451
+        ]
+      },
+      "properties": {
+        "id": "TI-B118I-002",
+        "batch": "B118I",
+        "grade": "A",
+        "gradeRank": 5,
+        "category": "Geological / Structural",
+        "morphology": "Fault-Controlled Sandstone Gorge",
+        "name": "Deep Diagonal Sandstone Gorge & Stratified Ridge",
+        "region": "NW Australia (Kimberley–Bungle Range)",
+        "status": "VERIFIED GEOLOGICAL",
+        "lat": -17.43451,
+        "lng": 128.4082,
+        "zoom": 16,
+        "cvScore": 88.5,
+        "scale": "~2.3 km × 2.3 km mosaic · z=16 optical",
+        "summary": "Fault-Controlled Sandstone Gorge in NW Australia (Kimberley–Bungle Range) (visually audited z=16 optical mosaic).",
+        "notes": "Deep shadowed sandstone gorge slicing diagonally through steeply dipping, stratified bedrock ridges with pronounced vertical relief.",
+        "img": "img/finds/TI-B118I-002.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          128.32031,
+          -17.07254
+        ]
+      },
+      "properties": {
+        "id": "TI-B118I-003",
+        "batch": "B118I",
+        "grade": "A",
+        "gradeRank": 5,
+        "category": "Geological / Structural",
+        "morphology": "Stratified Sandstone Mesa Escarpment",
+        "name": "Jagged-Rim Sandstone Mesa & Concentric Bench",
+        "region": "NW Australia (Kimberley–Bungle Range)",
+        "status": "VERIFIED GEOLOGICAL",
+        "lat": -17.07254,
+        "lng": 128.32031,
+        "zoom": 16,
+        "cvScore": 84.8,
+        "scale": "~2.3 km × 2.3 km mosaic · z=16 optical",
+        "summary": "Stratified Sandstone Mesa Escarpment in NW Australia (Kimberley–Bungle Range) (visually audited z=16 optical mosaic).",
+        "notes": "Bold cliff-rimmed sandstone mesa casting a sharp shadow along its SW escarpment, flanked by a flat-topped stratified bench and concentric bedding bands.",
+        "img": "img/finds/TI-B118I-003.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          128.35327,
+          -17.12504
+        ]
+      },
+      "properties": {
+        "id": "TI-B118I-004",
+        "batch": "B118I",
+        "grade": "A",
+        "gradeRank": 5,
+        "category": "Geological / Structural",
+        "morphology": "Multi-Tiered Stratified Mesa Escarpment",
+        "name": "Overhanging Caprock Mesa & Folded Hogback Strata",
+        "region": "NW Australia (Kimberley–Bungle Range)",
+        "status": "VERIFIED GEOLOGICAL",
+        "lat": -17.12504,
+        "lng": 128.35327,
+        "zoom": 16,
+        "cvScore": 83.4,
+        "scale": "~2.3 km × 2.3 km mosaic · z=16 optical",
+        "summary": "Multi-Tiered Stratified Mesa Escarpment in NW Australia (Kimberley–Bungle Range) (visually audited z=16 optical mosaic).",
+        "notes": "Textbook multi-tiered sandstone mesa escarpment with razor-sharp caprock shadow above curved hogback ridges and banded terracotta-and-cream strata.",
+        "img": "img/finds/TI-B118I-004.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          128.04016,
+          -17.04628
+        ]
+      },
+      "properties": {
+        "id": "TI-B118I-005",
+        "batch": "B118I",
+        "grade": "A-",
+        "gradeRank": 4,
+        "category": "Geological / Structural",
+        "morphology": "Ironstone Dome & Mesa Outcrop",
+        "name": "Ferruginous Red Sandstone Domes & Scree Slopes",
+        "region": "NW Australia (Kimberley–Bungle Range)",
+        "status": "VERIFIED GEOLOGICAL",
+        "lat": -17.04628,
+        "lng": 128.04016,
+        "zoom": 16,
+        "cvScore": 88.9,
+        "scale": "~2.3 km × 2.3 km mosaic · z=16 optical",
+        "summary": "Ironstone Dome & Mesa Outcrop in NW Australia (Kimberley–Bungle Range) (visually audited z=16 optical mosaic).",
+        "notes": "Dark-red ironstone and ferruginous sandstone domes rising abruptly above dark talus and scree slopes across the northern Kimberley plateau.",
+        "img": "img/finds/TI-B118I-005.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          127.41394,
+          -17.28246
+        ]
+      },
+      "properties": {
+        "id": "TI-B118I-006",
+        "batch": "B118I",
+        "grade": "A-",
+        "gradeRank": 4,
+        "category": "Geological / Structural",
+        "morphology": "Stratified Sandstone Dome Lobes",
+        "name": "Sculpted Terracotta Sandstone Dome Lobes & Canyons",
+        "region": "NW Australia (Kimberley–Bungle Range)",
+        "status": "VERIFIED GEOLOGICAL",
+        "lat": -17.28246,
+        "lng": 127.41394,
+        "zoom": 16,
+        "cvScore": 84.6,
+        "scale": "~2.3 km × 2.3 km mosaic · z=16 optical",
+        "summary": "Stratified Sandstone Dome Lobes in NW Australia (Kimberley–Bungle Range) (visually audited z=16 optical mosaic).",
+        "notes": "Cluster of sculpted terracotta stratified sandstone dome lobes separated by curved, vegetation-lined joint canyons.",
+        "img": "img/finds/TI-B118I-006.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          128.02368,
+          -17.17228
+        ]
+      },
+      "properties": {
+        "id": "TI-B118I-007",
+        "batch": "B118I",
+        "grade": "B+",
+        "gradeRank": 3,
+        "category": "Geological / Structural",
+        "morphology": "Joint-Dissected Sandstone Plateau",
+        "name": "Joint-Fractured Terracotta Sandstone Pavement",
+        "region": "NW Australia (Kimberley–Bungle Range)",
+        "status": "VERIFIED GEOLOGICAL",
+        "lat": -17.17228,
+        "lng": 128.02368,
+        "zoom": 16,
+        "cvScore": 89.0,
+        "scale": "~2.3 km × 2.3 km mosaic · z=16 optical",
+        "summary": "Joint-Dissected Sandstone Plateau in NW Australia (Kimberley–Bungle Range) (visually audited z=16 optical mosaic).",
+        "notes": "Dissected terracotta sandstone plateau incised by a dense orthogonal and dendritic network of shadowed joint fissures.",
+        "img": "img/finds/TI-B118I-007.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          128.40271,
+          -17.14079
+        ]
+      },
+      "properties": {
+        "id": "TI-B118I-008",
+        "batch": "B118I",
+        "grade": "B+",
+        "gradeRank": 3,
+        "category": "Geological / Structural",
+        "morphology": "Dendritic Canyon Sandstone Plateau",
+        "name": "Dendritic Joint-Canyon Red Sandstone Plateau",
+        "region": "NW Australia (Kimberley–Bungle Range)",
+        "status": "VERIFIED GEOLOGICAL",
+        "lat": -17.14079,
+        "lng": 128.40271,
+        "zoom": 16,
+        "cvScore": 86.8,
+        "scale": "~2.3 km × 2.3 km mosaic · z=16 optical",
+        "summary": "Dendritic Canyon Sandstone Plateau in NW Australia (Kimberley–Bungle Range) (visually audited z=16 optical mosaic).",
+        "notes": "Red sandstone tableland cut by curving, vegetation-lined dendritic joint canyons creating distinct polygonal bedrock blocks.",
+        "img": "img/finds/TI-B118I-008.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          128.72681,
+          -17.16703
+        ]
+      },
+      "properties": {
+        "id": "TI-B118I-009",
+        "batch": "B118I",
+        "grade": "B+",
+        "gradeRank": 3,
+        "category": "Geological / Structural",
+        "morphology": "Basalt-Rimmed Escarpment Plateau",
+        "name": "Dark-Rimmed Red Scarp Plateau & Riparian Gorge",
+        "region": "NW Australia (Kimberley–Bungle Range)",
+        "status": "VERIFIED GEOLOGICAL",
+        "lat": -17.16703,
+        "lng": 128.72681,
+        "zoom": 16,
+        "cvScore": 84.9,
+        "scale": "~2.3 km × 2.3 km mosaic · z=16 optical",
+        "summary": "Basalt-Rimmed Escarpment Plateau in NW Australia (Kimberley–Bungle Range) (visually audited z=16 optical mosaic).",
+        "notes": "Dark weathered plateau rim framing bare red-ochre sandstone scarps and pale eroded slopes beside a dense green riparian gallery corridor.",
+        "img": "img/finds/TI-B118I-009.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          127.44141,
+          -17.15654
+        ]
+      },
+      "properties": {
+        "id": "TI-B118I-010",
+        "batch": "B118I",
+        "grade": "B+",
+        "gradeRank": 3,
+        "category": "Geological / Structural",
+        "morphology": "Folded Sandstone Strike Ridge",
+        "name": "Curving Banded Strike Ridge & Fault Ravine",
+        "region": "NW Australia (Kimberley–Bungle Range)",
+        "status": "VERIFIED GEOLOGICAL",
+        "lat": -17.15654,
+        "lng": 127.44141,
+        "zoom": 16,
+        "cvScore": 84.7,
+        "scale": "~2.3 km × 2.3 km mosaic · z=16 optical",
+        "summary": "Folded Sandstone Strike Ridge in NW Australia (Kimberley–Bungle Range) (visually audited z=16 optical mosaic).",
+        "notes": "Curving sandstone fold/strike ridge displaying parallel banded bedding planes sliced cleanly by a linear fault-controlled ravine.",
+        "img": "img/finds/TI-B118I-010.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          128.6499,
+          -17.10929
+        ]
+      },
+      "properties": {
+        "id": "TI-B118I-011",
+        "batch": "B118I",
+        "grade": "B+",
+        "gradeRank": 3,
+        "category": "Geological / Structural",
+        "morphology": "Sub-Parallel Joint-Canyon Plateau",
+        "name": "Sub-Parallel Terracotta Sandstone Joint Canyons",
+        "region": "NW Australia (Kimberley–Bungle Range)",
+        "status": "VERIFIED GEOLOGICAL",
+        "lat": -17.10929,
+        "lng": 128.6499,
+        "zoom": 16,
+        "cvScore": 83.8,
+        "scale": "~2.3 km × 2.3 km mosaic · z=16 optical",
+        "summary": "Sub-Parallel Joint-Canyon Plateau in NW Australia (Kimberley–Bungle Range) (visually audited z=16 optical mosaic).",
+        "notes": "Terracotta sandstone plateau patterned with closely spaced, sub-parallel curving joint canyons lined with riparian scrub.",
+        "img": "img/finds/TI-B118I-011.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          127.95776,
+          -17.16703
+        ]
+      },
+      "properties": {
+        "id": "TI-B118I-012",
+        "batch": "B118I",
+        "grade": "B",
+        "gradeRank": 2,
+        "category": "Geological / Structural",
+        "morphology": "Dipping Sandstone Cuesta",
+        "name": "Parallel Diagonal Strike-Ridge Sandstone Cuesta",
+        "region": "NW Australia (Kimberley–Bungle Range)",
+        "status": "VERIFIED GEOLOGICAL",
+        "lat": -17.16703,
+        "lng": 127.95776,
+        "zoom": 16,
+        "cvScore": 86.7,
+        "scale": "~2.3 km × 2.3 km mosaic · z=16 optical",
+        "summary": "Dipping Sandstone Cuesta in NW Australia (Kimberley–Bungle Range) (visually audited z=16 optical mosaic).",
+        "notes": "Steeply dipping sandstone/quartzite cuesta with parallel diagonal strike ridges and incised transverse gullies.",
+        "img": "img/finds/TI-B118I-012.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          128.79272,
+          -17.12504
+        ]
+      },
+      "properties": {
+        "id": "TI-B118I-013",
+        "batch": "B118I",
+        "grade": "B",
+        "gradeRank": 2,
+        "category": "Geological / Structural",
+        "morphology": "Dissected Sandstone Ridge System",
+        "name": "Branching Terraced Sandstone Ridge & Gullies",
+        "region": "NW Australia (Kimberley–Bungle Range)",
+        "status": "VERIFIED GEOLOGICAL",
+        "lat": -17.12504,
+        "lng": 128.79272,
+        "zoom": 16,
+        "cvScore": 85.6,
+        "scale": "~2.3 km × 2.3 km mosaic · z=16 optical",
+        "summary": "Dissected Sandstone Ridge System in NW Australia (Kimberley–Bungle Range) (visually audited z=16 optical mosaic).",
+        "notes": "Sculpted red-brown sandstone ridge system with sharp branching drainage gullies and terraced bedrock flanks.",
+        "img": "img/finds/TI-B118I-013.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          128.12805,
+          -17.22476
+        ]
+      },
+      "properties": {
+        "id": "TI-B118I-014",
+        "batch": "B118I",
+        "grade": "B",
+        "gradeRank": 2,
+        "category": "Geological / Structural",
+        "morphology": "Incised Sandstone Tableland",
+        "name": "Cliff-Walled Branching Ravine Tableland",
+        "region": "NW Australia (Kimberley–Bungle Range)",
+        "status": "VERIFIED GEOLOGICAL",
+        "lat": -17.22476,
+        "lng": 128.12805,
+        "zoom": 16,
+        "cvScore": 83.3,
+        "scale": "~2.3 km × 2.3 km mosaic · z=16 optical",
+        "summary": "Incised Sandstone Tableland in NW Australia (Kimberley–Bungle Range) (visually audited z=16 optical mosaic).",
+        "notes": "Steeply incised sandstone tableland characterized by branching cliff-walled ravines and terraced mesa margins.",
+        "img": "img/finds/TI-B118I-014.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -108.41858,
+          36.39476
+        ]
+      },
+      "properties": {
+        "id": "TI-B118J-001",
+        "batch": "B118J",
+        "grade": "A",
+        "gradeRank": 5,
+        "category": "Geological / Structural",
+        "morphology": "Geological / Structural",
+        "name": "Badlands Hogback Ridge & Charcoal-Cream Rill Fans",
+        "region": "SW USA (Bisti–De-Na-Zin / Chaco Rim)",
+        "status": "VISUAL-AUDIT KEPT",
+        "lat": 36.39476,
+        "lng": -108.41858,
+        "zoom": 16,
+        "cvScore": 57.3,
+        "scale": "~1.9 km x 1.9 km z=16 4x4 mosaic (1024x1024 px)",
+        "summary": "Geological / Structural in SW USA (Bisti–De-Na-Zin / Chaco Rim): Badlands Hogback Ridge & Charcoal-Cream Rill Fans (unverified orbital morphology pending review).",
+        "notes": "B118J z=16 Esri World Imagery audit (S139, rank #21, edge=0.2921, lap=13695.5, rings=13): Untouched ~1.9 km swath of a steep elongated badlands hogback with intricate dendritic rill fans in pale cream, charcoal, and ochre shale. Zero roads, seams, or clouds.",
+        "img": "img/finds/TI-B118J-001.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -107.42432,
+          35.94688
+        ]
+      },
+      "properties": {
+        "id": "TI-B118J-002",
+        "batch": "B118J",
+        "grade": "A",
+        "gradeRank": 5,
+        "category": "Geological / Structural",
+        "morphology": "Geological / Structural",
+        "name": "Terraced Badlands Amphitheater & Banded Shale Knolls",
+        "region": "SW USA (Bisti–De-Na-Zin / Chaco Rim)",
+        "status": "VISUAL-AUDIT KEPT",
+        "lat": 35.94688,
+        "lng": -107.42432,
+        "zoom": 16,
+        "cvScore": 56.0,
+        "scale": "~1.9 km x 1.9 km z=16 4x4 mosaic (1024x1024 px)",
+        "summary": "Geological / Structural in SW USA (Bisti–De-Na-Zin / Chaco Rim): Terraced Badlands Amphitheater & Banded Shale Knolls (unverified orbital morphology pending review).",
+        "notes": "B118J z=16 Esri World Imagery audit (S016, rank #30, edge=0.3218, lap=16154.6, rings=10): Dramatic meandering pale-rimmed badlands canyon and terraced amphitheater studded with clustered rounded shale knolls in cream, sage, and rust-brown. Minimal faint track along north edge.",
+        "img": "img/finds/TI-B118J-002.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -108.11096,
+          36.38591
+        ]
+      },
+      "properties": {
+        "id": "TI-B118J-003",
+        "batch": "B118J",
+        "grade": "A-",
+        "gradeRank": 4,
+        "category": "Geological / Structural",
+        "morphology": "Geological / Structural",
+        "name": "Blue-Grey & Terracotta Bisti Badlands Outcrops",
+        "region": "SW USA (Bisti–De-Na-Zin / Chaco Rim)",
+        "status": "VISUAL-AUDIT KEPT",
+        "lat": 36.38591,
+        "lng": -108.11096,
+        "zoom": 16,
+        "cvScore": 67.9,
+        "scale": "~1.9 km x 1.9 km z=16 4x4 mosaic (1024x1024 px)",
+        "summary": "Geological / Structural in SW USA (Bisti–De-Na-Zin / Chaco Rim): Blue-Grey & Terracotta Bisti Badlands Outcrops (unverified orbital morphology pending review).",
+        "notes": "B118J z=16 Esri World Imagery audit (S137, rank #5, edge=0.143, lap=3281.6, rings=2): High-contrast Bisti / De-Na-Zin badlands exposure featuring vivid blue-grey and rust-red claystone with circular erosional pods in the NE quadrant; single graded dirt road crosses southern quarter.",
+        "img": "img/finds/TI-B118J-003.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -108.46802,
+          36.16449
+        ]
+      },
+      "properties": {
+        "id": "TI-B118J-004",
+        "batch": "B118J",
+        "grade": "A-",
+        "gradeRank": 4,
+        "category": "Geological / Structural",
+        "morphology": "Geological / Structural",
+        "name": "Braided Arroyo Fan & Red-Grey Banded Escarpment",
+        "region": "SW USA (Bisti–De-Na-Zin / Chaco Rim)",
+        "status": "VISUAL-AUDIT KEPT",
+        "lat": 36.16449,
+        "lng": -108.46802,
+        "zoom": 16,
+        "cvScore": 76.3,
+        "scale": "~1.9 km x 1.9 km z=16 4x4 mosaic (1024x1024 px)",
+        "summary": "Geological / Structural in SW USA (Bisti–De-Na-Zin / Chaco Rim): Braided Arroyo Fan & Red-Grey Banded Escarpment (unverified orbital morphology pending review).",
+        "notes": "B118J z=16 Esri World Imagery audit (S074, rank #1, edge=0.189, lap=5404.2, rings=6): Wide braided alluvial wash fan debouching past banded terracotta and grey badlands mesas; crisp dendritic feeder channels and minimal two-track trace.",
+        "img": "img/finds/TI-B118J-004.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -108.33618,
+          36.09794
+        ]
+      },
+      "properties": {
+        "id": "TI-B118J-005",
+        "batch": "B118J",
+        "grade": "B+",
+        "gradeRank": 3,
+        "category": "Geological / Structural",
+        "morphology": "Geological / Structural",
+        "name": "Deeply Incised Dark Arroyo Canyon in Pale Badlands",
+        "region": "SW USA (Bisti–De-Na-Zin / Chaco Rim)",
+        "status": "VISUAL-AUDIT KEPT",
+        "lat": 36.09794,
+        "lng": -108.33618,
+        "zoom": 16,
+        "cvScore": 63.0,
+        "scale": "~1.9 km x 1.9 km z=16 4x4 mosaic (1024x1024 px)",
+        "summary": "Geological / Structural in SW USA (Bisti–De-Na-Zin / Chaco Rim): Deeply Incised Dark Arroyo Canyon in Pale Badlands (unverified orbital morphology pending review).",
+        "notes": "B118J z=16 Esri World Imagery audit (S056, rank #12, edge=0.2058, lap=4709.4, rings=9): Sharp dark-floored incised arroyo slicing diagonally through pale folded badlands slopes and rilled terraces.",
+        "img": "img/finds/TI-B118J-005.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -107.91321,
+          35.92464
+        ]
+      },
+      "properties": {
+        "id": "TI-B118J-006",
+        "batch": "B118J",
+        "grade": "B+",
+        "gradeRank": 3,
+        "category": "Geological / Structural",
+        "morphology": "Geological / Structural",
+        "name": "Chaco Rim Serrated Pale Caprock Escarpment",
+        "region": "SW USA (Bisti–De-Na-Zin / Chaco Rim)",
+        "status": "VISUAL-AUDIT KEPT",
+        "lat": 35.92464,
+        "lng": -107.91321,
+        "zoom": 16,
+        "cvScore": 65.2,
+        "scale": "~1.9 km x 1.9 km z=16 4x4 mosaic (1024x1024 px)",
+        "summary": "Geological / Structural in SW USA (Bisti–De-Na-Zin / Chaco Rim): Chaco Rim Serrated Pale Caprock Escarpment (unverified orbital morphology pending review).",
+        "notes": "B118J z=16 Esri World Imagery audit (S007, rank #9, edge=0.1278, lap=3116.7, rings=1): Serrated white-buff sandstone caprock rim along the Chaco Rim margin with scalloped cliff shadows and sparsely vegetated benchland.",
+        "img": "img/finds/TI-B118J-006.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -107.34741,
+          36.3638
+        ]
+      },
+      "properties": {
+        "id": "TI-B118J-007",
+        "batch": "B118J",
+        "grade": "B+",
+        "gradeRank": 3,
+        "category": "Geological / Structural",
+        "morphology": "Geological / Structural",
+        "name": "Shadowed Sandstone Caprock Rim & Juniper Bench",
+        "region": "SW USA (Bisti–De-Na-Zin / Chaco Rim)",
+        "status": "VISUAL-AUDIT KEPT",
+        "lat": 36.3638,
+        "lng": -107.34741,
+        "zoom": 16,
+        "cvScore": 63.3,
+        "scale": "~1.9 km x 1.9 km z=16 4x4 mosaic (1024x1024 px)",
+        "summary": "Geological / Structural in SW USA (Bisti–De-Na-Zin / Chaco Rim): Shadowed Sandstone Caprock Rim & Juniper Bench (unverified orbital morphology pending review).",
+        "notes": "B118J z=16 Esri World Imagery audit (S127, rank #11, edge=0.2119, lap=8975.8, rings=4): Prominent dark-shadowed east-west sandstone cliff rim separating pinyon-juniper mesa top from lower badlands basin; crossed by several faint ranch/gas tracks.",
+        "img": "img/finds/TI-B118J-007.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -108.17688,
+          36.08018
+        ]
+      },
+      "properties": {
+        "id": "TI-B118J-008",
+        "batch": "B118J",
+        "grade": "B+",
+        "gradeRank": 3,
+        "category": "Geological / Structural",
+        "morphology": "Geological / Structural",
+        "name": "Scalloped Badlands Shoreline & Olive-Grey Playa",
+        "region": "SW USA (Bisti–De-Na-Zin / Chaco Rim)",
+        "status": "VISUAL-AUDIT KEPT",
+        "lat": 36.08018,
+        "lng": -108.17688,
+        "zoom": 16,
+        "cvScore": 56.4,
+        "scale": "~1.9 km x 1.9 km z=16 4x4 mosaic (1024x1024 px)",
+        "summary": "Geological / Structural in SW USA (Bisti–De-Na-Zin / Chaco Rim): Scalloped Badlands Shoreline & Olive-Grey Playa (unverified orbital morphology pending review).",
+        "notes": "B118J z=16 Esri World Imagery audit (S048, rank #26, edge=0.1842, lap=4613.4, rings=13): Broad flat olive-grey playa basin bordered by intricately scalloped pale badlands margins and dendritic inflow channels.",
+        "img": "img/finds/TI-B118J-008.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -108.34167,
+          36.06242
+        ]
+      },
+      "properties": {
+        "id": "TI-B118J-009",
+        "batch": "B118J",
+        "grade": "B",
+        "gradeRank": 2,
+        "category": "Geological / Structural",
+        "morphology": "Geological / Structural",
+        "name": "Dissected Dendritic Badlands & Arroyo Network",
+        "region": "SW USA (Bisti–De-Na-Zin / Chaco Rim)",
+        "status": "VISUAL-AUDIT KEPT",
+        "lat": 36.06242,
+        "lng": -108.34167,
+        "zoom": 16,
+        "cvScore": 72.6,
+        "scale": "~1.9 km x 1.9 km z=16 4x4 mosaic (1024x1024 px)",
+        "summary": "Geological / Structural in SW USA (Bisti–De-Na-Zin / Chaco Rim): Dissected Dendritic Badlands & Arroyo Network (unverified orbital morphology pending review).",
+        "notes": "B118J z=16 Esri World Imagery audit (S045, rank #2, edge=0.1816, lap=3117.1, rings=3): Moderately high-relief dissected badlands terrain with branching pale and buff arroyo channels and subtle strata bands.",
+        "img": "img/finds/TI-B118J-009.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -108.16589,
+          35.93354
+        ]
+      },
+      "properties": {
+        "id": "TI-B118J-010",
+        "batch": "B118J",
+        "grade": "B",
+        "gradeRank": 2,
+        "category": "Geological / Structural",
+        "morphology": "Geological / Structural",
+        "name": "Chaco Fringe Badlands with Pale Playas",
+        "region": "SW USA (Bisti–De-Na-Zin / Chaco Rim)",
+        "status": "VISUAL-AUDIT KEPT",
+        "lat": 35.93354,
+        "lng": -108.16589,
+        "zoom": 16,
+        "cvScore": 72.0,
+        "scale": "~1.9 km x 1.9 km z=16 4x4 mosaic (1024x1024 px)",
+        "summary": "Geological / Structural in SW USA (Bisti–De-Na-Zin / Chaco Rim): Chaco Fringe Badlands with Pale Playas (unverified orbital morphology pending review).",
+        "notes": "B118J z=16 Esri World Imagery audit (S010, rank #3, edge=0.1476, lap=3461.6, rings=6): Arid badlands fringe dotted with small pale deflation playas and sinuous dark-banked washes.",
+        "img": "img/finds/TI-B118J-010.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -108.26477,
+          35.9202
+        ]
+      },
+      "properties": {
+        "id": "TI-B118J-011",
+        "batch": "B118J",
+        "grade": "B",
+        "gradeRank": 2,
+        "category": "Geological / Structural",
+        "morphology": "Geological / Structural",
+        "name": "Sinuous Pale Sandstone Outcrop & Wash Drainage",
+        "region": "SW USA (Bisti–De-Na-Zin / Chaco Rim)",
+        "status": "VISUAL-AUDIT KEPT",
+        "lat": 35.9202,
+        "lng": -108.26477,
+        "zoom": 16,
+        "cvScore": 67.4,
+        "scale": "~1.9 km x 1.9 km z=16 4x4 mosaic (1024x1024 px)",
+        "summary": "Geological / Structural in SW USA (Bisti–De-Na-Zin / Chaco Rim): Sinuous Pale Sandstone Outcrop & Wash Drainage (unverified orbital morphology pending review).",
+        "notes": "B118J z=16 Esri World Imagery audit (S003, rank #6, edge=0.1238, lap=3364.7, rings=5): Curving pale sandstone and claystone exposure cutting through tan scrubland and minor badlands rills.",
+        "img": "img/finds/TI-B118J-011.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -108.46252,
+          35.99579
+        ]
+      },
+      "properties": {
+        "id": "TI-B118J-012",
+        "batch": "B118J",
+        "grade": "B",
+        "gradeRank": 2,
+        "category": "Geological / Structural",
+        "morphology": "Geological / Structural",
+        "name": "Winding Pale Badlands Rim & Eroded Shale Slopes",
+        "region": "SW USA (Bisti–De-Na-Zin / Chaco Rim)",
+        "status": "VISUAL-AUDIT KEPT",
+        "lat": 35.99579,
+        "lng": -108.46252,
+        "zoom": 16,
+        "cvScore": 63.8,
+        "scale": "~1.9 km x 1.9 km z=16 4x4 mosaic (1024x1024 px)",
+        "summary": "Geological / Structural in SW USA (Bisti–De-Na-Zin / Chaco Rim): Winding Pale Badlands Rim & Eroded Shale Slopes (unverified orbital morphology pending review).",
+        "notes": "B118J z=16 Esri World Imagery audit (S028, rank #10, edge=0.1639, lap=3819.2, rings=5): Arcing pale-toned badlands rim flanked by finely incised shale slopes along the western study margin.",
+        "img": "img/finds/TI-B118J-012.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -107.34741,
+          36.33283
+        ]
+      },
+      "properties": {
+        "id": "TI-B118J-013",
+        "batch": "B118J",
+        "grade": "B",
+        "gradeRank": 2,
+        "category": "Geological / Structural",
+        "morphology": "Geological / Structural",
+        "name": "Twin Pale-Rimmed Erosional Mesa Bowls",
+        "region": "SW USA (Bisti–De-Na-Zin / Chaco Rim)",
+        "status": "VISUAL-AUDIT KEPT",
+        "lat": 36.33283,
+        "lng": -107.34741,
+        "zoom": 16,
+        "cvScore": 58.9,
+        "scale": "~1.9 km x 1.9 km z=16 4x4 mosaic (1024x1024 px)",
+        "summary": "Geological / Structural in SW USA (Bisti–De-Na-Zin / Chaco Rim): Twin Pale-Rimmed Erosional Mesa Bowls (unverified orbital morphology pending review).",
+        "notes": "B118J z=16 Esri World Imagery audit (S123, rank #16, edge=0.1774, lap=5513.1, rings=0): Paired rounded erosional amphitheater bowls rimmed by pale cliff bands descending into broad tan basin fill.",
+        "img": "img/finds/TI-B118J-013.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -107.56165,
+          36.03577
+        ]
+      },
+      "properties": {
+        "id": "TI-B118J-014",
+        "batch": "B118J",
+        "grade": "B-",
+        "gradeRank": 1,
+        "category": "Geological / Structural",
+        "morphology": "Geological / Structural",
+        "name": "Stratified Pale Arc Ridge & Incised Slopes",
+        "region": "SW USA (Bisti–De-Na-Zin / Chaco Rim)",
+        "status": "VISUAL-AUDIT KEPT",
+        "lat": 36.03577,
+        "lng": -107.56165,
+        "zoom": 16,
+        "cvScore": 57.8,
+        "scale": "~1.9 km x 1.9 km z=16 4x4 mosaic (1024x1024 px)",
+        "summary": "Geological / Structural in SW USA (Bisti–De-Na-Zin / Chaco Rim): Stratified Pale Arc Ridge & Incised Slopes (unverified orbital morphology pending review).",
+        "notes": "B118J z=16 Esri World Imagery audit (S039, rank #20, edge=0.1705, lap=4475.5, rings=1): Subtle curved pale-toned stratified ridge rising above incised badlands drainage on the eastern margin.",
+        "img": "img/finds/TI-B118J-014.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -107.56165,
+          36.08462
+        ]
+      },
+      "properties": {
+        "id": "TI-B118J-015",
+        "batch": "B118J",
+        "grade": "B-",
+        "gradeRank": 1,
+        "category": "Geological / Structural",
+        "morphology": "Geological / Structural",
+        "name": "Deep Dendritic Badlands Gullies",
+        "region": "SW USA (Bisti–De-Na-Zin / Chaco Rim)",
+        "status": "VISUAL-AUDIT KEPT",
+        "lat": 36.08462,
+        "lng": -107.56165,
+        "zoom": 16,
+        "cvScore": 56.1,
+        "scale": "~1.9 km x 1.9 km z=16 4x4 mosaic (1024x1024 px)",
+        "summary": "Geological / Structural in SW USA (Bisti–De-Na-Zin / Chaco Rim): Deep Dendritic Badlands Gullies (unverified orbital morphology pending review).",
+        "notes": "B118J z=16 Esri World Imagery audit (S052, rank #28, edge=0.1686, lap=5282.2, rings=4): Parallel to dendritic incised badlands gullies cutting uniformly colored tan-brown shale slopes.",
+        "img": "img/finds/TI-B118J-015.jpg"
+      }
     }
   ]
 }
