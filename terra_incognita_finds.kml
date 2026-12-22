@@ -2,7 +2,7 @@
 <kml xmlns="http://www.opengis.net/kml/2.2">
 <Document>
 <name>Terra Incognita Orbital Anomaly Registry</name>
-<description>v12.53 (Batches 1-113, 1,136 entries, 63,370 frontier sectors)</description>
+<description>v12.54 (Batches 1-114, 1,235 entries, 65,870 frontier sectors)</description>
 <Placemark>
 <name>TI-B14A-001 — Burqu NW Qa'a Shoreline Multi-Cellular Basalt Jellyfish &amp; Enclosure Complex</name>
 <description>[A+] Stone Enclosures &amp; Rings | Black Desert (Harrat al-Sham), Jordan | CV 72.3 | Prehistoric Archaeology in Black Desert (Harrat al-Sham), Jordan (unverified orbital morphology pending review).</description>
@@ -5682,5 +5682,500 @@
 <name>TI-B113J-011 — North-Central Chinle Striated Bedrock Wash</name>
 <description>[B-] Geological / Structural | SW USA (Arizona–Painted Desert / Chinle) | CV 2.63 | Pale-green and buff striated sedimentary bedding planes and braided sheetwash channels sweeping NE–SW across a gently sloped plateau; unverified orbital morphology pending human/field review.</description>
 <Point><coordinates>-109.75342,36.16005,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B114A-001 — Wadi Al-Ula South Fluted Inselberg Spires &amp; Sand-Draped Outcrop Cluster</name>
+<description>[A-] Geological / Structural | NW Saudi Arabia (Al-Wajh–Harrat ar-Rahah) | CV 71.1 | Unverified orbital morphology pending human/field review: serrated, deeply fluted dark sandstone/basement inselberg ridge emerging from orange wind-drifted sand sheets alongside an annular sand-draped dark outcrop basin.</description>
+<Point><coordinates>37.90833,26.39187,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B114A-002 — Harrat ar-Rahah East Terraced Basalt Escarpment &amp; Sinuous Canyon</name>
+<description>[B+] Geological / Structural | NW Saudi Arabia (Al-Wajh–Harrat ar-Rahah) | CV 67.9 | Unverified orbital morphology pending human/field review: stepped dark volcanic/basalt plateau edge incised by a sinuous canyon and curved amphitheater scarps with crisp cliff-shadow relief.</description>
+<Point><coordinates>37.49084,26.93676,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B114A-003 — Uwayrid West Dissected Conical Massif &amp; Terraced Rim Canyon</name>
+<description>[A-] Geological / Structural | NW Saudi Arabia (Al-Wajh–Harrat ar-Rahah) | CV 63.1 | Unverified orbital morphology pending human/field review: prominent radially incised dark volcanic/caprock massif in the SW quadrant paired with a steep flat-topped rim canyon and braided pale wadi in the north.</description>
+<Point><coordinates>37.6062,27.07869,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B114A-004 — Harrat al-Uwayrid Margin Dendritic Plateau &amp; Shadowed Ledge Rim</name>
+<description>[B] Geological / Structural | NW Saudi Arabia (Al-Wajh–Harrat ar-Rahah) | CV 55.2 | Unverified orbital morphology pending human/field review: deeply incised dark basalt plateau cut by branching pale dry wadis and a sharply shadowed S-curved cliff rim.</description>
+<Point><coordinates>37.54578,26.93187,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B114A-005 — Al-Wajh Hinterland Arcuate Rust-Red Outcrop Band &amp; Ridge Spur</name>
+<description>[B+] Geological / Structural | NW Saudi Arabia (Al-Wajh–Harrat ar-Rahah) | CV 46.3 | Unverified orbital morphology pending human/field review: prominent crescent-shaped rust-red iron-oxide/ferruginous or scoria outcrop band sweeping across olive-grey basement rock and dissected drainages.</description>
+<Point><coordinates>37.25464,26.46566,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B114A-006 — Al-Wajh NE Dipping Hogback Strata Ribs &amp; Pale Wadi Transect</name>
+<description>[B] Geological / Structural | NW Saudi Arabia (Al-Wajh–Harrat ar-Rahah) | CV 57.8 | Unverified orbital morphology pending human/field review: tightly spaced parallel dipping sedimentary/metamorphic hogback ribs exhibiting alternating ochre and dark-grey bands, bisected by a wide pale braided wadi.</description>
+<Point><coordinates>37.00195,26.31311,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B114A-007 — Harrat ar-Rahah NW Sinuous Canyon &amp; Pale Rim Terrace</name>
+<description>[B-] Geological / Structural | NW Saudi Arabia (Al-Wajh–Harrat ar-Rahah) | CV 46.0 | Unverified orbital morphology pending human/field review: meandering incised canyon carving through dark volcanic/basement upland with contrasting pale sediment banks and reddish weathered southern shoulder.</description>
+<Point><coordinates>37.29858,27.17158,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B114B-001 — North Tuwaiq Dissected Limestone Escarpment &amp; Wadi Amphitheater</name>
+<description>[B+] Geological / Structural | C Saudi Arabia (Tuwaiq Escarpment North) | CV 18.32 | Unverified orbital morphology pending human/field review. Prominent multi-tiered limestone-marl cuesta rim bisecting the sector with incised wadi amphitheaters, terraced bedding benches, and isolated mesa outliers.</description>
+<Point><coordinates>45.09888,25.97286,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B114B-002 — Tuwaiq Plateau Concentric Bedding Outlier Complex</name>
+<description>[B+] Geological / Structural | C Saudi Arabia (Tuwaiq Escarpment North) | CV 26.9 | Unverified orbital morphology pending human/field review. Cluster of nested concentric circular-to-oval eroded sedimentary rock strata flanking a sinuous incised wadi drainage across the plateau.</description>
+<Point><coordinates>45.09888,25.34403,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B114B-003 — North-East Tuwaiq Concentric Marl Dome Cluster</name>
+<description>[B] Geological / Structural | C Saudi Arabia (Tuwaiq Escarpment North) | CV 19.42 | Unverified orbital morphology pending human/field review. Multiple sharp bullseye concentric erosional domes and sinuous caprock benches distributed across the central basin.</description>
+<Point><coordinates>45.34058,25.84934,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B114B-004 — West Tuwaiq Fringe Reticulate Dune Network</name>
+<description>[B-] Geological / Structural | C Saudi Arabia (Tuwaiq Escarpment North) | CV 21.31 | Unverified orbital morphology pending human/field review. High-relief cellular/reticulate aeolian dune clusters transitioning into broad deflated interdune flats along the western margin of the Tuwaiq region.</description>
+<Point><coordinates>44.79675,25.33906,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B114B-005 — Nafud-Tuwaiq Margin Cellular Dune Basin</name>
+<description>[B-] Geological / Structural | C Saudi Arabia (Tuwaiq Escarpment North) | CV 27.93 | Unverified orbital morphology pending human/field review. Dense honeycomb-like reticulate dune basin encircled by sweeping curved slip-face ridges and pale interdune depressions.</description>
+<Point><coordinates>44.59351,25.60686,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B114B-006 — Central Margin Dune Field &amp; Perched Sabkha Pan</name>
+<description>[B-] Geological / Structural | C Saudi Arabia (Tuwaiq Escarpment North) | CV 23.81 | Unverified orbital morphology pending human/field review. High-contrast belt of cellular reticulate dunes bordered by sweeping transverse sand ridges and a discrete pale elliptical playa/sabkha pan near the northern edge.</description>
+<Point><coordinates>44.66492,25.52757,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B114C-001 — Diagonal Parallel Flysch Ribs &amp; Transverse Canyon</name>
+<description>[A-] Geological / Structural | SW Pakistan / Balochistan (Makran Badlands) | CV 19.1 | Stacked diagonal parallel sandstone/flysch hogback ridges breached by a zigzagging transverse canyon in arid Makran badlands (unverified orbital morphology pending human/field review).</description>
+<Point><coordinates>62.85828,25.61181,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B114C-002 — Razor-Straight E-W Strike Ridges &amp; Twin Water Gaps</name>
+<description>[A-] Geological / Structural | SW Pakistan / Balochistan (Makran Badlands) | CV 38.5 | Razor-straight east-west dipping turbidite/sandstone bedding ribs cut by two sinuous transverse water gaps (unverified orbital morphology pending human/field review).</description>
+<Point><coordinates>62.78687,25.62172,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B114C-003 — E-W Folded Anticlinal Ridges &amp; Pale Marl Basin</name>
+<description>[A-] Geological / Structural | SW Pakistan / Balochistan (Makran Badlands) | CV 33.8 | Bold east-west folded sandstone/limestone anticlinal limb ridges bordering a pale eroded marl basin with dark tabular remnant beds (unverified orbital morphology pending human/field review).</description>
+<Point><coordinates>63.01758,26.51482,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B114C-004 — Sawtooth Flatiron Ridges &amp; Cross-Cutting Lineament</name>
+<description>[B+] Geological / Structural | SW Pakistan / Balochistan (Makran Badlands) | CV 10.0 | Sawtooth triangular flatiron facets across parallel E-W dipping turbidite beds with an apparent NNE-SSW cross-cutting lineament (unverified orbital morphology pending human/field review).</description>
+<Point><coordinates>63.3197,25.92841,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B114C-005 — Ochre &amp; Olive Folded Strata Hogback Complex</name>
+<description>[B+] Geological / Structural | SW Pakistan / Balochistan (Makran Badlands) | CV 39.8 | High-relief ochre and olive-grey folded strata with sharp knife-edge hogback ridges and dendritic gully dissection (unverified orbital morphology pending human/field review).</description>
+<Point><coordinates>63.39111,25.74053,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B114C-006 — Parallel Sandstone Strike-Ridges &amp; Transverse Gorge</name>
+<description>[B+] Geological / Structural | SW Pakistan / Balochistan (Makran Badlands) | CV 37.5 | Parallel dipping sandstone strike-ridges breached orthogonally by a sinuous transverse canyon and pale badlands floor (unverified orbital morphology pending human/field review).</description>
+<Point><coordinates>63.62183,26.32296,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B114C-007 — Curved Stacked Sedimentary Strike-Ledges</name>
+<description>[B+] Geological / Structural | SW Pakistan / Balochistan (Makran Badlands) | CV 27.1 | Heavy-relief stepped sedimentary strike-ledges and curved sandstone scarps across an incised badlands massif (unverified orbital morphology pending human/field review).</description>
+<Point><coordinates>62.78137,26.51482,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B114C-008 — Angular Deflected Canyon &amp; Folded Bedding Bands</name>
+<description>[B+] Geological / Structural | SW Pakistan / Balochistan (Makran Badlands) | CV 10.0 | Tightly folded plunging E-W sandstone strata bands with angular strike-deflected canyon elbows along a ridgeline (unverified orbital morphology pending human/field review).</description>
+<Point><coordinates>63.61633,26.14065,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B114C-009 — Meandering N-S Gorge Cutting E-W Cuesta Strata</name>
+<description>[B] Geological / Structural | SW Pakistan / Balochistan (Makran Badlands) | CV 32.1 | Steep east-west cuesta/hogback bedding planes sliced orthogonally by a tightly meandering N-S incised gorge (unverified orbital morphology pending human/field review).</description>
+<Point><coordinates>63.62183,26.19981,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B114C-010 — Dendritic Canyon Network &amp; Tightly Meandering Gorge</name>
+<description>[B] Geological / Structural | SW Pakistan / Balochistan (Makran Badlands) | CV 38.1 | Intricate dendritic canyon network and tightly meandering incised gorge cutting through arid Makran marl and sandstone badlands (unverified orbital morphology pending human/field review).</description>
+<Point><coordinates>62.85828,25.69104,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B114C-011 — Dark-Capped Hogback Ribs &amp; Curved Wadi Wrap</name>
+<description>[B] Geological / Structural | SW Pakistan / Balochistan (Makran Badlands) | CV 25.2 | Parallel dark-capped hogback/cuesta ribs wrapped by a braided pale wadi curving around the ridge nose (unverified orbital morphology pending human/field review).</description>
+<Point><coordinates>63.40759,25.80484,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B114C-012 — Deeply Incised Escarpment &amp; Meandering Wadi Canyons</name>
+<description>[B] Geological / Structural | SW Pakistan / Balochistan (Makran Badlands) | CV 10.0 | Sharp badlands escarpment transitioning into meandering deeply incised canyons with contrasting pale marl and dark caprock benches (unverified orbital morphology pending human/field review).</description>
+<Point><coordinates>63.70422,26.19981,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B114C-013 — Dense Eroded Ridge Labyrinth &amp; Eastern Cuesta Cliffs</name>
+<description>[B] Geological / Structural | SW Pakistan / Balochistan (Makran Badlands) | CV 20.1 | Ultra-dense sculpted badlands ridge labyrinth framed by sharp eastern cuesta cliffs (unverified orbital morphology pending human/field review).</description>
+<Point><coordinates>63.54492,25.74053,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B114C-014 — Dark-Capped Badlands Pediment Scarp &amp; Bajada</name>
+<description>[B-] Geological / Structural | SW Pakistan / Balochistan (Makran Badlands) | CV 72.2 | Dramatic dark-capped badlands pediment scarp with scalloped rill amphitheaters draining south onto an arid gravel bajada (unverified orbital morphology pending human/field review).</description>
+<Point><coordinates>62.8418,25.86417,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B114C-015 — E-W Dipping Strike-Ridges &amp; Sinuous Wadi Bisection</name>
+<description>[B-] Geological / Structural | SW Pakistan / Balochistan (Makran Badlands) | CV 10.0 | Parallel E-W dipping sedimentary strike-ridges bisected by a sinuous east-west transverse wadi gorge (unverified orbital morphology pending human/field review).</description>
+<Point><coordinates>63.63281,26.24416,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B114C-016 — Sculptural Terraced Canyon Walls &amp; Rilled Slopes</name>
+<description>[B-] Geological / Structural | SW Pakistan / Balochistan (Makran Badlands) | CV 35.7 | Sculptural terraced canyon amphitheater and rilled marl/sandstone slopes in remote coastal Makran badlands (unverified orbital morphology pending human/field review).</description>
+<Point><coordinates>62.77588,25.68609,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B114D-001 — Ustyurt South High-Contrast Evaporite Terrace &amp; Brine Channel Escarpment</name>
+<description>[A] Geological / Structural | W Uzbekistan (Ustyurt Plateau South) | CV 71.2 | Unverified orbital morphology showing sharp ochre bedrock terraces, pale evaporite margins, and a sinuous dark channel across the southern Ustyurt Plateau rim, pending human/field review.</description>
+<Point><coordinates>57.49146,43.43697,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B114D-002 — Scalloped Limestone Cuesta Amphitheater &amp; Takir Basin Margin</name>
+<description>[A] Geological / Structural | W Uzbekistan (Ustyurt Plateau South) | CV 70.1 | Unverified orbital morphology showing a scalloped dendritic escarpment with concentric bedrock terrace ridges opening onto a smooth pale takir/playa basin, pending human/field review.</description>
+<Point><coordinates>56.61804,42.86389,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B114D-003 — Interconnected Polygonal Evaporite Pan &amp; Dark Channel Network</name>
+<description>[A-] Geological / Structural | W Uzbekistan (Ustyurt Plateau South) | CV 67.6 | Unverified orbital morphology showing interconnected bright evaporite/takir pans bordered by dark margins and narrow linking channels in the eastern Ustyurt South basin, pending human/field review.</description>
+<Point><coordinates>57.71118,43.45691,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B114D-004 — Clustered Dark-Rimmed Collapse Pits &amp; Saline Basin Margin</name>
+<description>[A-] Karst Pits &amp; Caves | W Uzbekistan (Ustyurt Plateau South) | CV 67.8 | Unverified orbital morphology showing dozens of compact dark sub-circular pits clustered on pale basin flats below dark evaporite margins, pending human/field review. Natural-vs-anthropogenic caveat: pits may represent natural karst/suffosion sinkholes, deflated pans, or dense halophyte shrub clumps rather than anthropogenic shafts or wells.</description>
+<Point><coordinates>57.54089,43.44893,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B114D-005 — Gypsum-Crusted Braided Drainage Fan &amp; Depression Margin</name>
+<description>[B+] Geological / Structural | W Uzbekistan (Ustyurt Plateau South) | CV 67.6 | Unverified orbital morphology showing bright white-grey evaporite/gypsum crusts dissected by dark braided drainage channels discharging into a shallow basin, pending human/field review.</description>
+<Point><coordinates>57.52991,43.35314,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B114D-006 — Pale Takir Basin with Rimmed Ovoid Solution Depressions</name>
+<description>[B+] Karst Pits &amp; Caves | W Uzbekistan (Ustyurt Plateau South) | CV 68.9 | Unverified orbital morphology showing a bright pale clay-pan/takir margin punctuated by dark-rimmed ovoid depressions and outlier mounds, pending human/field review. Natural-vs-anthropogenic caveat: depressions are consistent with natural karst/erosional outliers or rimmed mudflat basins and should not be assumed anthropogenic without field inspection.</description>
+<Point><coordinates>57.052,43.27321,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B114D-007 — Banded Limestone Ridge &amp; Twin Playa Depressions</name>
+<description>[B] Geological / Structural | W Uzbekistan (Ustyurt Plateau South) | CV 69.8 | Unverified orbital morphology showing parallel banded plateau strata flanking a smooth pale playa containing two rounded darker depression spots, pending human/field review.</description>
+<Point><coordinates>57.27722,42.85181,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B114D-008 — Scattered Erosional Mesa Remnants in Shor Basin</name>
+<description>[B] Geological / Structural | W Uzbekistan (Ustyurt Plateau South) | CV 41.0 | Unverified orbital morphology showing high-contrast bedrock mesa remnants and bright saline margins scattered across a flat grey-brown shor/mudflat basin, pending human/field review.</description>
+<Point><coordinates>57.7771,43.46089,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B114D-009 — Diagonal Incised Lineament Across Karstic Plateau</name>
+<description>[B-] Geological / Structural | W Uzbekistan (Ustyurt Plateau South) | CV 68.1 | Unverified orbital morphology showing a dark incised drainage/structural lineament cutting diagonally across a mottled reddish-brown plateau surface, pending human/field review.</description>
+<Point><coordinates>56.95312,42.94838,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B114D-010 — Isolated Circular Terraced Ring Depression &amp; Track Junction</name>
+<description>[B-] Geological / Structural | W Uzbekistan (Ustyurt Plateau South) | CV 71.4 | Unverified orbital morphology showing an isolated ~140 m circular terraced ring depression on the western margin adjacent to a pale clearing and intersecting unsealed steppe tracks, pending human/field review.</description>
+<Point><coordinates>56.61255,42.62588,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B114E-001 — East Air Orthogonal Fracture Lattice</name>
+<description>[A-] Geological / Structural | N Niger (Air Mountains–Tenere Margin) | CV 99.5 | Unverified orbital morphology showing a ruler-straight N-S linear fault trace intersecting a dense polygonal and orthogonal network of pale sand-infilled bedrock joints across dark crystalline rock. Likely a structural fracture/dyke system pending human/field review.</description>
+<Point><coordinates>9.39331,18.66706,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B114E-002 — Tenere Margin Polygonal Dyke &amp; Fault Grid</name>
+<description>[B+] Geological / Structural | N Niger (Air Mountains–Tenere Margin) | CV 99.5 | Unverified orbital morphology showing dark dissected basement rock divided by polygonal pale-sand fracture cells and crossed in the south by a straight WNW-ESE vegetation-lined regional lineament. Pending human/field review.</description>
+<Point><coordinates>9.37683,18.5994,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B114E-003 — Air Pediment Teardrop Inselberg &amp; Twin Ridges</name>
+<description>[B+] Geological / Structural | N Niger (Air Mountains–Tenere Margin) | CV 99.5 | Unverified orbital morphology featuring an isolated dark teardrop-shaped rock inselberg/plug emerging sharply from pale pediment alluvium in the NE quadrant, paired with dark elongated NW-SE ridge bodies in the SW. Pending human/field review.</description>
+<Point><coordinates>8.62427,18.54212,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B114E-004 — North Air Razor-Straight Fault Escarpment</name>
+<description>[B+] Geological / Structural | N Niger (Air Mountains–Tenere Margin) | CV 99.5 | Unverified orbital morphology showing a continuous, razor-straight SW-NE fault/dyke escarpment bisecting the entire frame edge to edge, separating high-relief pale-jointed rock (NW) from a darker sheared crystalline block (SE). Pending human/field review.</description>
+<Point><coordinates>8.61877,19.05693,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B114E-005 — East Air Crescentic Massif &amp; Wadi Bend</name>
+<description>[B] Geological / Structural | N Niger (Air Mountains–Tenere Margin) | CV 99.5 | Unverified orbital morphology displaying a prominent rounded dark massif headland sharply wrapped by a sweeping pale sand-filled wadi canyon lined with sparse desert shrubs. Pending human/field review.</description>
+<Point><coordinates>9.245,18.47961,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B114E-006 — Tenere Margin Dark Dome &amp; Braided Fan Contact</name>
+<description>[B] Geological / Structural | N Niger (Air Mountains–Tenere Margin) | CV 99.5 | Unverified orbital morphology showing a massive dark crystalline dome abutting a high-contrast braided pale alluvial fan and vegetation-streaked pediment corridor. Pending human/field review.</description>
+<Point><coordinates>9.47571,18.40665,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B114E-007 — East Air N-S Incised Fracture Gorge</name>
+<description>[B] Geological / Structural | N Niger (Air Mountains–Tenere Margin) | CV 99.5 | Unverified orbital morphology featuring a crisp near-vertical N-S linear canyon/fault trace slicing continuously through dark incised highland ridges, flanked by parallel secondary fractures. Pending human/field review.</description>
+<Point><coordinates>9.37683,18.86471,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B114E-008 — South Air Parallel Shear Ridges &amp; Cross-Fault</name>
+<description>[B-] Geological / Structural | N Niger (Air Mountains–Tenere Margin) | CV 99.5 | Unverified orbital morphology exhibiting parallel NNE-SSW dipping structural ridge ribs intersected sharply by a curved NW-SE cross-cutting wadi/fault line. Pending human/field review.</description>
+<Point><coordinates>8.69568,18.29195,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B114F-001 — Messak Curved Amphitheater &amp; Alcove</name>
+<description>[A-] Geological / Structural | NW Libya (Akakus–Messak Settafet) | CV 86.42 | Unverified orbital morphology pending human/field review: dramatic curved dark-patinated sandstone escarpment forming a semi-circular amphitheater with a deep shadowed overhang/alcove beneath the central rim and a wrapping sand-filled wadi channel.</description>
+<Point><coordinates>11.40381,24.96614,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B114F-002 — Akakus Crenulated Crescent Escarpment</name>
+<description>[A-] Geological / Structural | NW Libya (Akakus–Messak Settafet) | CV 78.98 | Unverified orbital morphology pending human/field review: prominent scalloped crescent-shaped sandstone mesa rim enclosing a recessed semicircular basin with steep dark caprock walls and radiating alluvial fans.</description>
+<Point><coordinates>10.70068,25.76527,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B114F-003 — Messak Perched Basin &amp; NW Ring Outcrop</name>
+<description>[B+] Geological / Structural | NW Libya (Akakus–Messak Settafet) | CV 92.5 | Unverified orbital morphology pending human/field review: dark-varnished hamada hosting a perched pale-floored closed basin enclosed by a dark ridge collar on the west flank, alongside a polygonally fractured dark outcrop ring in the NW corner.</description>
+<Point><coordinates>11.54114,24.95618,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B114F-004 — Northern Akakus Circular Mesa &amp; Bleached Pits</name>
+<description>[B+] Geological / Structural | NW Libya (Akakus–Messak Settafet) | CV 96.61 | Unverified orbital morphology pending human/field review: dissected sandstone plateau with dendritic wadi drainage, a cluster of bright bleached bedrock exposures containing dark shadow/collapse pits in the NE quadrant, and an eroded circular dome-mesa in the SE quadrant.</description>
+<Point><coordinates>10.69519,25.64153,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B114F-005 — Messak Apron Dark-Rimmed Depression</name>
+<description>[B+] Karst Pits &amp; Caves | NW Libya (Akakus–Messak Settafet) | CV 86.71 | Unverified orbital morphology pending human/field review: isolated dark-rimmed sub-circular depression/ring feature situated on an alluvial apron below dark caprock ridges in the upper-center, accompanied by an adjacent oblong dark outlier pocket. Natural-vs-anthropogenic caveat: could represent natural karst/erosional collapse, a weathered caprock outlier, or a shadow trap rather than any human-made cavity or enclosure.</description>
+<Point><coordinates>11.32141,24.94124,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B114F-006 — Messak Settafet Main Scarp &amp; Fans</name>
+<description>[B] Geological / Structural | NW Libya (Akakus–Messak Settafet) | CV 101.83 | Unverified orbital morphology pending human/field review: steep N-S dark-varnished escarpment wall separating deeply incised plateau canyons on the west from pale branching dendritic alluvial fans on the east.</description>
+<Point><coordinates>11.52466,25.09555,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B114F-007 — Messak Ribbed Hamada Canyons</name>
+<description>[B] Geological / Structural | NW Libya (Akakus–Messak Settafet) | CV 81.85 | Unverified orbital morphology pending human/field review: tightly spaced, sub-parallel incised sandstone canyons and stepped structural ledges cutting across dark desert-varnished Messak hamada.</description>
+<Point><coordinates>11.43951,24.88145,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B114F-008 — Central Akakus Cuesta &amp; Headwater Valleys</name>
+<description>[B] Geological / Structural | NW Libya (Akakus–Messak Settafet) | CV 87.82 | Unverified orbital morphology pending human/field review: dissected cuesta escarpment displaying bright pale strata/evaporite exposures flanking steep dark-varnished dendritic headwater valleys.</description>
+<Point><coordinates>10.71716,25.43831,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B114F-009 — SE Messak Linear Scarp Ridge</name>
+<description>[B] Geological / Structural | NW Libya (Akakus–Messak Settafet) | CV 68.7 | Unverified orbital morphology pending human/field review: crisp linear structural scarp/joint ridge cutting across dark hamada in the NE quadrant, feeding radial sand-filled rills down into a sparse shrub-dotted wadi floor to the west.</description>
+<Point><coordinates>11.55762,24.83909,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B114F-010 — NW Akakus Terraced Step &amp; Outlier</name>
+<description>[B-] Geological / Structural | NW Libya (Akakus–Messak Settafet) | CV 77.1 | Unverified orbital morphology pending human/field review: linear N-S terraced escarpment step separating a broad western sandy wash from higher incised eastern plateau terrain, with a small elongated mesa outlier at the southern center.</description>
+<Point><coordinates>10.61279,25.72074,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B114F-011 — West Akakus Oval Terrace Ring</name>
+<description>[B-] Geological / Structural | NW Libya (Akakus–Messak Settafet) | CV 92.75 | Unverified orbital morphology pending human/field review: subtle oval raised ring/terrace (~180 m across) displaying radial erosion rills in the lower-center of a braided wadi terrace, flanked by scattered desert shrubs near dune margins in the SE.</description>
+<Point><coordinates>10.64575,25.26457,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B114G-001 — Salar de Pedernales North-Margin Brine Pools</name>
+<description>[A] Geological / Structural | N Chile (Atacama–Salar de Pedernales) | CV 6.21 | Pristine high-resolution evaporite shoreline lobe featuring bright white halite/salt-crust shelves encircling emerald-turquoise brine channels and a narrow olive halophyte fringe against brown mudflats; unverified orbital morphology pending human/field review.</description>
+<Point><coordinates>-68.77991,-26.32296,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B114G-002 — Southeast Pedernales Scalloped Ignimbrite Scarp</name>
+<description>[A-] Geological / Structural | N Chile (Atacama–Salar de Pedernales) | CV 6.12 | Sinuous cream-buff layered caprock escarpment casting sharp vertical cliff shadows over a dark slate-grey volcanic/ash-mantled basin floor with subtle wind-streaked apron deposits; unverified orbital morphology pending human/field review.</description>
+<Point><coordinates>-68.84583,-26.76033,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B114G-003 — East Salar de Pedernales Arcuate Scarp Plateau</name>
+<description>[A-] Geological / Structural | N Chile (Atacama–Salar de Pedernales) | CV 6.09 | Sweeping crescent-shaped pale stratified mesa rim enclosing a smooth ochre-brown plateau below darker volcanic uplands, with bright wind-drifted snow or salt pockets in leeward gullies; unverified orbital morphology pending human/field review.</description>
+<Point><coordinates>-68.42285,-26.40171,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B114G-004 — North-Central Atacama Black-Cliff Canyon</name>
+<description>[A-] Geological / Structural | N Chile (Atacama–Salar de Pedernales) | CV 6.4 | Deeply incised east-west canyon cutting dark basaltic/volcanic cliffs and lighter stratified southern plateau walls with a narrow ochre alluvial floor; unverified orbital morphology pending human/field review.</description>
+<Point><coordinates>-69.30725,-25.92347,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B114G-005 — South Pedernales Converging Fan Arroyo</name>
+<description>[B+] Geological / Structural | N Chile (Atacama–Salar de Pedernales) | CV 5.88 | Curving pale buff alluvial/evaporite fan lobes and crescentic scarp tongues converging into a rugged NE-SW incised arroyo across dark slate-grey volcanic talus; unverified orbital morphology pending human/field review.</description>
+<Point><coordinates>-68.76892,-26.60326,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B114G-006 — SW Atacama Oxidized-Alteration Ridge Zone</name>
+<description>[B+] Geological / Structural | N Chile (Atacama–Salar de Pedernales) | CV 6.23 | Broad rust-terracotta oxidized mineral alteration zone flanked by pale celadon-grey bedrock spurs and scattered high-altitude frost flecks on shaded slopes; unverified orbital morphology pending human/field review.</description>
+<Point><coordinates>-69.5105,-26.77014,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B114G-007 — West Atacama Striated Ochre Badlands</name>
+<description>[B+] Geological / Structural | N Chile (Atacama–Salar de Pedernales) | CV 7.25 | Dramatically sculpted parallel NW-SE canyons cutting warm ochre, rose-tan, and pale slate-green tilted sedimentary/volcanic strata; unverified orbital morphology pending human/field review.</description>
+<Point><coordinates>-69.37866,-26.04198,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B114G-008 — North-Central Atacama Pale-Band Fault Ridge</name>
+<description>[B+] Geological / Structural | N Chile (Atacama–Salar de Pedernales) | CV 7.17 | Stark NE-SW pale buff fault-block ridge slicing cleanly between a dark shadowed volcanic dome to the northwest and olive-tan banded slopes to the southeast; unverified orbital morphology pending human/field review.</description>
+<Point><coordinates>-69.18091,-25.9778,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B114G-009 — SW Atacama Crimson-Flank Outcrop</name>
+<description>[B] Geological / Structural | N Chile (Atacama–Salar de Pedernales) | CV 6.34 | Sharp contact between a deep crimson-maroon oxidized ironstone/volcanic lobe on the western flank and golden-ochre to olive-grey bedrock slopes bearing minor frost streaks; unverified orbital morphology pending human/field review.</description>
+<Point><coordinates>-69.42261,-26.63764,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B114G-010 — Central Atacama Celadon-Ridge Exposure</name>
+<description>[B] Geological / Structural | N Chile (Atacama–Salar de Pedernales) | CV 6.15 | Folded variegated celadon-green, buff, and dark slate ridges dominated by a sharp shadowed dark rocky crag in the NW quadrant and a rust-stained central gully; unverified orbital morphology pending human/field review.</description>
+<Point><coordinates>-69.18091,-26.49024,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B114G-011 — North-Central Atacama Dark-Crag Ridge</name>
+<description>[B] Geological / Structural | N Chile (Atacama–Salar de Pedernales) | CV 6.14 | Deep mahogany-brown volcanic ridge bisected by a serrated NNW-SSE black basaltic crag spine abutting a smooth pale-cream eastern fault wall; unverified orbital morphology pending human/field review.</description>
+<Point><coordinates>-69.31274,-26.11105,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B114G-012 — Central Atacama Parallel-Rib Strata</name>
+<description>[B] Geological / Structural | N Chile (Atacama–Salar de Pedernales) | CV 6.12 | Rhythmic SW-NE parallel ridges and troughs exposing alternating cream, russet-brown, and grey-green sedimentary/volcanic beds draining into a narrow southern wash; unverified orbital morphology pending human/field review.</description>
+<Point><coordinates>-69.30176,-26.26879,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B114G-013 — West Atacama Pastel-Banded Hillslope</name>
+<description>[B-] Geological / Structural | N Chile (Atacama–Salar de Pedernales) | CV 6.0 | Subtle rose-pink, celadon, and buff tilted sedimentary bedding planes incised by parallel gullies draining into a curving northern wash; unverified orbital morphology pending human/field review.</description>
+<Point><coordinates>-69.43909,-26.19981,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B114H-001 — Crescentic Yardang Amphitheater &amp; Lacustrine Scarp Array</name>
+<description>[A] Geological / Structural | NW China (Qinghai–Qaidam Yardang Basin) | CV 86.1 | Crescentic Aeolian Yardang &amp; Lacustrine Scarp in NW China (Qinghai–Qaidam Yardang Basin) (unverified orbital morphology pending human/field review).</description>
+<Point><coordinates>93.04047,38.18423,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B114H-002 — Concentric Oval Yardang Domes &amp; Breached Lacustrine Strata</name>
+<description>[A] Geological / Structural | NW China (Qinghai–Qaidam Yardang Basin) | CV 74.0 | Concentric Stratified Yardang Domes in NW China (Qinghai–Qaidam Yardang Basin) (unverified orbital morphology pending human/field review).</description>
+<Point><coordinates>92.99927,38.33519,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B114H-003 — Streamlined Whaleback Yardang &amp; Droplet Mound Field</name>
+<description>[A-] Geological / Structural | NW China (Qinghai–Qaidam Yardang Basin) | CV 88.9 | Streamlined Whaleback Yardang Field in NW China (Qinghai–Qaidam Yardang Basin) (unverified orbital morphology pending human/field review).</description>
+<Point><coordinates>92.90588,38.17127,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B114H-004 — Ochre-Olive Stratified Cuesta Ridge Belt &amp; Playa Margin</name>
+<description>[A-] Geological / Structural | NW China (Qinghai–Qaidam Yardang Basin) | CV 59.8 | Stratified Cuesta &amp; Yardang Ridge Belt in NW China (Qinghai–Qaidam Yardang Basin) (unverified orbital morphology pending human/field review).</description>
+<Point><coordinates>93.51013,38.36966,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B114H-005 — Hairpin Yardang Ridge System &amp; Sinuous Incised Channel</name>
+<description>[A-] Geological / Structural | NW China (Qinghai–Qaidam Yardang Basin) | CV 71.1 | Hairpin Yardang Ridge System in NW China (Qinghai–Qaidam Yardang Basin) (unverified orbital morphology pending human/field review).</description>
+<Point><coordinates>93.1778,38.07404,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B114H-006 — Lobate Evaporite Plateau &amp; Ribbed Micro-Yardang Swarm</name>
+<description>[A-] Geological / Structural | NW China (Qinghai–Qaidam Yardang Basin) | CV 55.5 | Lobate Evaporite Plateau &amp; Micro-Yardangs in NW China (Qinghai–Qaidam Yardang Basin) (unverified orbital morphology pending human/field review).</description>
+<Point><coordinates>92.6532,38.14536,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B114H-007 — Rhythmic Honeycomb Dome &amp; Rounded Yardang Field</name>
+<description>[A-] Geological / Structural | NW China (Qinghai–Qaidam Yardang Basin) | CV 66.8 | Rhythmic Honeycomb Dome Field in NW China (Qinghai–Qaidam Yardang Basin) (unverified orbital morphology pending human/field review).</description>
+<Point><coordinates>92.55432,37.87269,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B114H-008 — Parallel Terraced Lacustrine Yardang Ridges</name>
+<description>[B+] Geological / Structural | NW China (Qinghai–Qaidam Yardang Basin) | CV 75.8 | Terraced Lacustrine Yardang Ridges in NW China (Qinghai–Qaidam Yardang Basin) (unverified orbital morphology pending human/field review).</description>
+<Point><coordinates>92.86469,38.22524,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B114H-009 — Isolated Ovoid Whaleback Yardangs with Concentric Aprons</name>
+<description>[B+] Geological / Structural | NW China (Qinghai–Qaidam Yardang Basin) | CV 73.3 | Isolated Ovoid Whaleback Yardangs in NW China (Qinghai–Qaidam Yardang Basin) (unverified orbital morphology pending human/field review).</description>
+<Point><coordinates>93.03772,38.06323,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B114H-010 — North–South Aligned Yardang Pillar &amp; Badland Ridge Field</name>
+<description>[B+] Geological / Structural | NW China (Qinghai–Qaidam Yardang Basin) | CV 72.3 | Aligned Yardang Pillar &amp; Badland Field in NW China (Qinghai–Qaidam Yardang Basin) (unverified orbital morphology pending human/field review).</description>
+<Point><coordinates>92.40051,38.07837,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B114I-001 — Hamersley Scalloped BIF Strata Terrace</name>
+<description>[A] Geological / Structural | W Australia (Pilbara–Hamersley Banded Iron) | CV 45.44 | Unverified orbital morphology pending human/field review. Textbook scalloped, dipping Banded Iron Formation (BIF) strata forming nested parallel contour ledges across a NW–SE ridge belt with sharp natural cliff shadows and clean ochre-to-olive tonal banding.</description>
+<Point><coordinates>118.26782,-22.86732,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B114I-002 — Eastern Hamersley Domed Amphitheater &amp; Chasm</name>
+<description>[A-] Geological / Structural | W Australia (Pilbara–Hamersley Banded Iron) | CV 54.83 | Unverified orbital morphology pending human/field review. Prominent sub-circular domed ironstone caprock rim in the SW quadrant abutting a deeply incised, high-contrast N–S gorge with strong relief shadows.</description>
+<Point><coordinates>119.22913,-22.65457,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B114I-003 — Northern Pilbara Box-Canyon Cliff Headwall</name>
+<description>[B+] Geological / Structural | W Australia (Pilbara–Hamersley Banded Iron) | CV 58.74 | Unverified orbital morphology pending human/field review. High-relief E–W linear cliff headwall bordered by deeply shadowed parallel alcoves and stepped ironstone spurs incised into an ochre plateau.</description>
+<Point><coordinates>118.26782,-22.23318,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B114I-004 — Sinuous Stepped Ironstone Gorge Escarpment</name>
+<description>[B+] Geological / Structural | W Australia (Pilbara–Hamersley Banded Iron) | CV 57.04 | Unverified orbital morphology pending human/field review. Sweeping NW–SE sinuous canyon rim dropping into a shadowed gorge amphitheater, flanked by exposed curved BIF ledges in the NW and NE corners.</description>
+<Point><coordinates>118.22388,-22.23318,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B114I-005 — Layered E–W Banded Iron Escarpment &amp; Gullies</name>
+<description>[B] Geological / Structural | W Australia (Pilbara–Hamersley Banded Iron) | CV 49.75 | Unverified orbital morphology pending human/field review. Pronounced layered E–W banded-iron escarpment wall intersected from the north by sharply carved converging red-ochre ridge gullies.</description>
+<Point><coordinates>118.31726,-22.76099,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B114I-006 — Jointed Ironstone Plateau &amp; Shadowed Wedge Fault</name>
+<description>[B] Geological / Structural | W Australia (Pilbara–Hamersley Banded Iron) | CV 51.06 | Unverified orbital morphology pending human/field review. Crisp intersecting linear fractures/tension cracks cutting a red-ochre caprock block adjacent to a deeply shadowed V-shaped escarpment notch.</description>
+<Point><coordinates>118.55896,-22.97357,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B114I-007 — Fluted Red Ironstone Massif &amp; Radial Spurs</name>
+<description>[B-] Geological / Structural | W Australia (Pilbara–Hamersley Banded Iron) | CV 50.78 | Unverified orbital morphology pending human/field review. High-relief ribbed red ironstone massif incised by sharp, shadow-cast dendritic spurs radiating across the frame.</description>
+<Point><coordinates>119.22913,-22.86732,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B114I-008 — Central Hamersley Fluted Ridge Escarpment</name>
+<description>[B-] Geological / Structural | W Australia (Pilbara–Hamersley Banded Iron) | CV 44.17 | Unverified orbital morphology pending human/field review. Clean sequence of parallel fluted ironstone ridge slopes dropping sharply along a dark-shadowed lower-center plateau rim.</description>
+<Point><coordinates>118.79517,-22.44657,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B114J-001 — Bisti Cracked-Eggs Concretion Cluster</name>
+<description>[A] Geological / Structural | SW USA (New Mexico–Bisti/De-Na-Zin Badlands) | CV 81.4 | Unverified orbital morphology pending human/field review: high-contrast clusters of bright ochre-terracotta rounded mounds and sandstone-capped pinnacles emerging across pale gray and dark carbonaceous shale badlands, completely free of modern road grids.</description>
+<Point><coordinates>-108.22632,36.26199,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B114J-002 — Bisti Core Dendritic Badlands</name>
+<description>[A-] Geological / Structural | SW USA (New Mexico–Bisti/De-Na-Zin Badlands) | CV 75.0 | Unverified orbital morphology pending human/field review: dense maze of rust-red, ochre, and celadon-gray eroded badland ridges incised by branching pale-sand washes with exceptionally high edge complexity and relief contrast.</description>
+<Point><coordinates>-108.20984,36.26642,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B114J-003 — Bisti South Crimson Dome &amp; Wash</name>
+<description>[A-] Geological / Structural | SW USA (New Mexico–Bisti/De-Na-Zin Badlands) | CV 61.7 | Unverified orbital morphology pending human/field review: isolated bright crimson-terracotta dome and dark-shale eroded ridge juxtaposed against a wide sweeping braided sand wash and scalloped badland walls.</description>
+<Point><coordinates>-108.17688,36.2487,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B114J-004 — De-Na-Zin West Scalloped Arroyo</name>
+<description>[B+] Geological / Structural | SW USA (New Mexico–Bisti/De-Na-Zin Badlands) | CV 71.7 | Unverified orbital morphology pending human/field review: tightly meandering pale-sand wash carving through banded buff, cream, and blue-green mudstone badland slopes with crisp topographic fluting.</description>
+<Point><coordinates>-108.12195,36.29299,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B114J-005 — Chaco Margin Mesa Alcove &amp; Trace</name>
+<description>[B+] Geological / Structural | SW USA (New Mexico–Bisti/De-Na-Zin Badlands) | CV 63.4 | Unverified orbital morphology pending human/field review: dramatic shadowed mesa alcove and detached dark rim depression in the NW quadrant overlooking a road-free plateau exhibiting a faint rectilinear surface outline to the east (ambiguous: natural jointing vs. eroded earthen/stone feature).</description>
+<Point><coordinates>-107.96265,36.03577,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B114J-006 — Crow Canyon Escarpment Bend</name>
+<description>[B+] Geological / Structural | SW USA (New Mexico–Bisti/De-Na-Zin Badlands) | CV 95.2 | Unverified orbital morphology pending human/field review: steep dark-shadowed mesa walls and deeply incised sinuous sandstone canyon floor exhibiting strong relief contrast across piñon-juniper plateau terrain.</description>
+<Point><coordinates>-107.61658,36.4478,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B114J-007 — Bisti North Cellular Shale Scarp</name>
+<description>[B] Geological / Structural | SW USA (New Mexico–Bisti/De-Na-Zin Badlands) | CV 75.5 | Unverified orbital morphology pending human/field review: sharp diagonal plateau rim dropping into densely packed cellular dark-shale mounds and narrow pale drainage channels.</description>
+<Point><coordinates>-108.2373,36.28856,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B114J-008 — Ah-Shi-Sle-Pah Red Caprock Cluster</name>
+<description>[B] Geological / Structural | SW USA (New Mexico–Bisti/De-Na-Zin Badlands) | CV 43.1 | Unverified orbital morphology pending human/field review: prominent clusters of iron-stained terracotta sandstone caprock mounds rising from pale gray shale flats and shallow washes.</description>
+<Point><coordinates>-107.92969,36.129,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B114J-009 — De-Na-Zin Central Arroyo Bluffs</name>
+<description>[B-] Geological / Structural | SW USA (New Mexico–Bisti/De-Na-Zin Badlands) | CV 28.4 | Unverified orbital morphology pending human/field review: sinuous pale-sand arroyo cutting beneath scalloped light-buff shale bluffs and dark erosional hollows detected in the primary 250-sector grid scan.</description>
+<Point><coordinates>-108.078,36.27085,0</coordinates></Point>
+</Placemark>
+<Placemark>
+<name>TI-B114J-010 — De-Na-Zin Bench Circular Ring</name>
+<description>[B-] Stone Enclosures &amp; Rings | SW USA (New Mexico–Bisti/De-Na-Zin Badlands) | CV 38.2 | Unverified orbital morphology pending human/field review: isolated dark-rimmed circular enclosure/ring feature approximately 40–50 m across situated on a flat bench north of a meandering pale badland arroyo. Ambiguous origin: could represent a natural deflation basin/vegetation ring, modern earthen stock tank, or prehistoric circular feature.</description>
+<Point><coordinates>-108.05603,36.28414,0</coordinates></Point>
 </Placemark>
 </Document></kml>
