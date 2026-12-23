@@ -1,8 +1,21 @@
-# Terra Incognita (v12.66) — Multi-Sensor Global Anomaly & Archaeological Discovery Portal
+# Terra Incognita (v12.67) — Multi-Sensor Global Anomaly & Archaeological Discovery Portal
 
 **Live Portal:** https://mjsechrest2.github.io/terra-incognita/
 
-## Cumulative Audit Totals (v12.66 — Batches 1–126)
+## Cumulative Audit Totals (v12.67 — Batches 1–127)
+- **Global Coverage:** **85,010** frontier sectors | **1,708,448** core fused tiles (`170.84%` of 1M milestone: `1,546,481` ArcGIS `World_Imagery` optical `z=16–17` + `48,532` AWS Terrarium DEM `z=14` + `109,563` ArcGIS `World_Transportation` CivMask `z=14` + `3,872` ESA Sentinel-2 Cloudless `z=13`)
+- **Graded Registry:** **12,767** visually audited candidates → **2,626 total entries** (**2,625** active graded finds + **1** Calibration Control `D`) + **10,141** documented rejections (**79.4% cumulative rigor**)
+- **Grades:** `254` A+ | `408` A | `598` A- | `671` B+ | `425` B | `269` B- | `1` D
+- **Categories:** Geological / Structural (`1951`) | Stone Enclosures & Rings (`500`) | Karst Pits & Caves (`114`) | Desert Structures & Ruins (`35`) | Desert Kites & Tails (`25`) | Calibration Control (`1`)
+
+## Ultra-Batch 127 Summary (B127A–B127P — 346 Retained Finds, 134 Kills)
+- **4,000 frontier sectors** scanned across 16 arid/volcanic/karst/canyon regions; **64,000 unique** Esri `World_Imagery` `z=16` tiles fetched (**64,000** mosaic slots, **0** failed downloads).
+- **480** top CV candidates visually audited via 6×5 contact sheets (`30` per sub-batch) → **346 kept**, **134 killed** (`27.9%` batch rejection rate).
+- **Clearance:** Every sampled sector and kept record passed `>= 2.5 km` Haversine clearance against the prior `2,280`-entry `v12.66` archive.
+
+---
+
+## Prior Snapshot — Cumulative Audit Totals (v12.66 — Batches 1–126)
 - **Global Coverage:** **81,010** frontier sectors | **1,644,448** core fused tiles (`164.44%` of 1M milestone: `1,482,481` ArcGIS `World_Imagery` optical `z=16–17` + `48,532` AWS Terrarium DEM `z=14` + `109,563` ArcGIS `World_Transportation` CivMask `z=14` + `3,872` ESA Sentinel-2 Cloudless `z=13`)
 - **Graded Registry:** **12,287** visually audited candidates → **2,280 total entries** (**2,279** active graded finds + **1** Calibration Control `D`) + **10,007** documented rejections (**81.4% cumulative rigor**)
 - **Grades:** `184` A+ | `333` A | `506` A- | `582` B+ | `405` B | `269` B- | `1` D
