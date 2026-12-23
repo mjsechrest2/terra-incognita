@@ -1,4 +1,22 @@
-# Terra Incognita (v12.36) — Multi-Sensor Global Anomaly & Archaeological Discovery Portal
+# Terra Incognita (v12.66) — Multi-Sensor Global Anomaly & Archaeological Discovery Portal
+
+**Live Portal:** https://mjsechrest2.github.io/terra-incognita/
+
+## Cumulative Audit Totals (v12.66 — Batches 1–126)
+- **Global Coverage:** **81,010** frontier sectors | **1,644,448** core fused tiles (`164.44%` of 1M milestone: `1,482,481` ArcGIS `World_Imagery` optical `z=16–17` + `48,532` AWS Terrarium DEM `z=14` + `109,563` ArcGIS `World_Transportation` CivMask `z=14` + `3,872` ESA Sentinel-2 Cloudless `z=13`)
+- **Graded Registry:** **12,287** visually audited candidates → **2,280 total entries** (**2,279** active graded finds + **1** Calibration Control `D`) + **10,007** documented rejections (**81.4% cumulative rigor**)
+- **Grades:** `184` A+ | `333` A | `506` A- | `582` B+ | `405` B | `269` B- | `1` D
+- **Categories:** Geological / Structural (`1608`) | Stone Enclosures & Rings (`500`) | Karst Pits & Caves (`111`) | Desert Structures & Ruins (`35`) | Desert Kites & Tails (`25`) | Calibration Control (`1`)
+
+## Mega-Batch 126 Summary (B126A–B126J — 231 Retained Finds, 69 Kills)
+- **2,500 frontier sectors** scanned across 10 arid/volcanic/canyon regions; **39,848 unique** Esri `World_Imagery` `z=16` tiles fetched (**40,000** mosaic slots, **0** failed downloads).
+- **300** top CV candidates visually audited via 6×5 contact sheets (`30` per sub-batch) → **231 kept** (`50 A+, 66 A, 64 A-, 39 B+, 12 B`), **69 killed** (`23.0%` batch rejection rate).
+- **Clearance:** Every sampled sector and kept record passed `>= 2.5 km` Haversine clearance against the prior `2,049`-entry `v12.65` archive.
+
+---
+
+## Historical Release Notes
+
 
 **Live Portal:** https://mjsechrest2.github.io/terra-incognita/
 
