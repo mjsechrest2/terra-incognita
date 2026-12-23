@@ -1,10 +1,10 @@
-# Terra Incognita (v12.68) — Multi-Sensor Global Anomaly & Archaeological Discovery Portal
+# Terra Incognita (v12.69) — Multi-Sensor Global Anomaly & Archaeological Discovery Portal
 
 **Live Portal:** https://mjsechrest2.github.io/terra-incognita/
 
-## Cumulative Audit Totals (v12.68 — Batches 1–128)
-- **Global Coverage:** **89,010** frontier sectors | **1,772,088** core fused tiles (`177.21%` of 1M milestone: `1,610,121` ArcGIS `World_Imagery` optical `z=16–17` + `48,532` AWS Terrarium DEM `z=14` + `109,563` ArcGIS `World_Transportation` CivMask `z=14` + `3,872` ESA Sentinel-2 Cloudless `z=13`)
-- **Graded Registry:** **13,247** visually audited candidates → **2,969 total entries** (**2,968** active graded finds + **1** Calibration Control `D`) + **10,278** documented rejections (**77.6% cumulative rigor**)
+## Cumulative Audit Totals (v12.69 — Batches 1–128)
+- **Global Coverage:** **93,010** frontier sectors | **1,836,085** core fused tiles (`183.61%` of 1M milestone: `1,674,118` ArcGIS `World_Imagery` optical `z=16–17` + `48,532` AWS Terrarium DEM `z=14` + `109,563` ArcGIS `World_Transportation` CivMask `z=14` + `3,872` ESA Sentinel-2 Cloudless `z=13`)
+- **Graded Registry:** **13,727** visually audited candidates → **3,278 total entries** (**3,277** active graded finds + **1** Calibration Control `D`) + **10,449** documented rejections (**76.1% cumulative rigor**)
 - **Grades:** `298` A+ | `502` A | `687` A- | `749` B+ | `454` B | `278` B- | `1` D
 - **Categories:** Geological / Structural (`2294`) | Stone Enclosures & Rings (`500`) | Karst Pits & Caves (`114`) | Desert Structures & Ruins (`35`) | Desert Kites & Tails (`25`) | Calibration Control (`1`)
 

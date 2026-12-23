@@ -2972,5 +2972,2168 @@
     <Placemark><name>TI-B128P-019 — Pale-Ochre Mineralized Ridge &amp; Canyon Head</name><description>A- | Geological / Structural | S Peru (Nazca–Palpa–Andean Foothills) | Mineralized Canyon Head in S Peru (Nazca–Palpa–Andean Foothills) (visually audited z=16 Esri World_Imagery mosaic).</description><Point><coordinates>-74.44885,-14.51446,0</coordinates></Point></Placemark>
     <Placemark><name>TI-B128P-020 — Pale Weathered Upland Plateau &amp; Gullies</name><description>B+ | Geological / Structural | S Peru (Nazca–Palpa–Andean Foothills) | Fractured Upland Plateau in S Peru (Nazca–Palpa–Andean Foothills) (visually audited z=16 Esri World_Imagery mosaic).</description><Point><coordinates>-74.58069,-14.55168,0</coordinates></Point></Placemark>
     <Placemark><name>TI-B128P-021 — Parallel Chevron Foothill Ridges &amp; Canyons</name><description>A | Geological / Structural | S Peru (Nazca–Palpa–Andean Foothills) | Chevron Foothill Ridges in S Peru (Nazca–Palpa–Andean Foothills) (visually audited z=16 Esri World_Imagery mosaic).</description><Point><coordinates>-75.14648,-14.29632,0</coordinates></Point></Placemark>
+      <Placemark>
+      <name>[A+] TI-B129A-001 — Harrat al-Harrah High-Contrast Pale Wadi Channel Cutting Dark Basalt Plateau</name>
+      <description>Geological / Structural | Basalt-Plateau Channel Cut | NW Saudi Arabia (Harrat al-Harrah–Jawf Basalt Margin) | CV 89.5 | ~2.09 km tile mosaic (4x4 z=16) · 6.2 km clearance from prior finds
+Basalt-Plateau Channel Cut in NW Saudi Arabia (Harrat al-Harrah–Jawf Basalt Margin) (CV 89.5, Esri World_Imagery z=16 4x4 mosaic visually audited).
+B129 G1 visual audit of 6x5 contact sheet (#01/30); rejected settlements, roads, farms, clouds, glare, and flat plains. edge=0.211, grad=68.1, green=0.030.</description>
+      <Point><coordinates>38.7323,31.15171,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A] TI-B129A-002 — Harrat al-Harrah Dendritic Basaltic Wadi Canyon Dissecting Arid Plateau</name>
+      <description>Geological / Structural | Dendritic Wadi Canyon | NW Saudi Arabia (Harrat al-Harrah–Jawf Basalt Margin) | CV 83.8 | ~2.10 km tile mosaic (4x4 z=16) · 9.7 km clearance from prior finds
+Dendritic Wadi Canyon in NW Saudi Arabia (Harrat al-Harrah–Jawf Basalt Margin) (CV 83.8, Esri World_Imagery z=16 4x4 mosaic visually audited).
+B129 G1 visual audit of 6x5 contact sheet (#03/30); rejected settlements, roads, farms, clouds, glare, and flat plains. edge=0.239, grad=69.6, green=0.027.</description>
+      <Point><coordinates>38.95203,30.72295,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A] TI-B129A-003 — Harrat al-Harrah Branching Canyon Network with Pale Limestone Rim Walls</name>
+      <description>Geological / Structural | Incised Wadi Network | NW Saudi Arabia (Harrat al-Harrah–Jawf Basalt Margin) | CV 82.9 | ~2.10 km tile mosaic (4x4 z=16) · 5.3 km clearance from prior finds
+Incised Wadi Network in NW Saudi Arabia (Harrat al-Harrah–Jawf Basalt Margin) (CV 82.9, Esri World_Imagery z=16 4x4 mosaic visually audited).
+B129 G1 visual audit of 6x5 contact sheet (#04/30); rejected settlements, roads, farms, clouds, glare, and flat plains. edge=0.249, grad=70.0, green=0.017.</description>
+      <Point><coordinates>38.92456,30.66154,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A-] TI-B129A-004 — Harrat al-Harrah Dissected Sandstone Plateau Ridges and Sinuous Channels</name>
+      <description>Geological / Structural | Dissected Plateau Ridges | NW Saudi Arabia (Harrat al-Harrah–Jawf Basalt Margin) | CV 82.5 | ~2.10 km tile mosaic (4x4 z=16) · 8.9 km clearance from prior finds
+Dissected Plateau Ridges in NW Saudi Arabia (Harrat al-Harrah–Jawf Basalt Margin) (CV 82.5, Esri World_Imagery z=16 4x4 mosaic visually audited).
+B129 G1 visual audit of 6x5 contact sheet (#05/30); rejected settlements, roads, farms, clouds, glare, and flat plains. edge=0.257, grad=74.8, green=0.010.</description>
+      <Point><coordinates>38.99597,30.85979,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A+] TI-B129A-005 — Harrat al-Harrah High-Relief Scalloped Basalt Caprock Escarpment and Talus Aprons</name>
+      <description>Geological / Structural | Scalloped Basalt Escarpment | NW Saudi Arabia (Harrat al-Harrah–Jawf Basalt Margin) | CV 82.2 | ~2.09 km tile mosaic (4x4 z=16) · 6.3 km clearance from prior finds
+Scalloped Basalt Escarpment in NW Saudi Arabia (Harrat al-Harrah–Jawf Basalt Margin) (CV 82.2, Esri World_Imagery z=16 4x4 mosaic visually audited).
+B129 G1 visual audit of 6x5 contact sheet (#06/30); rejected settlements, roads, farms, clouds, glare, and flat plains. edge=0.223, grad=62.9, green=0.021.</description>
+      <Point><coordinates>38.95752,30.97761,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[B+] TI-B129A-006 — Harrat al-Harrah Braided Dry Wadi and Rounded Plateau Spurs</name>
+      <description>Geological / Structural | Braided Wadi Spurs | NW Saudi Arabia (Harrat al-Harrah–Jawf Basalt Margin) | CV 80.9 | ~2.10 km tile mosaic (4x4 z=16) · 8.4 km clearance from prior finds
+Braided Wadi Spurs in NW Saudi Arabia (Harrat al-Harrah–Jawf Basalt Margin) (CV 80.9, Esri World_Imagery z=16 4x4 mosaic visually audited).
+B129 G1 visual audit of 6x5 contact sheet (#07/30); rejected settlements, roads, farms, clouds, glare, and flat plains. edge=0.248, grad=67.0, green=0.003.</description>
+      <Point><coordinates>39.11133,30.93521,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A-] TI-B129A-007 — Harrat al-Harrah Incised Dendritic Wadi Fan Cutting Pale Marl Bench</name>
+      <description>Geological / Structural | Dendritic Wadi Fan | NW Saudi Arabia (Harrat al-Harrah–Jawf Basalt Margin) | CV 80.2 | ~2.10 km tile mosaic (4x4 z=16) · 11.1 km clearance from prior finds
+Dendritic Wadi Fan in NW Saudi Arabia (Harrat al-Harrah–Jawf Basalt Margin) (CV 80.2, Esri World_Imagery z=16 4x4 mosaic visually audited).
+B129 G1 visual audit of 6x5 contact sheet (#08/30); rejected settlements, roads, farms, clouds, glare, and flat plains. edge=0.213, grad=60.9, green=0.011.</description>
+      <Point><coordinates>39.01794,30.96348,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A] TI-B129A-008 — Harrat al-Harrah Dark-Capped Mesa Butte with Radiating Talus Aprons</name>
+      <description>Geological / Structural | Dark-Capped Mesa | NW Saudi Arabia (Harrat al-Harrah–Jawf Basalt Margin) | CV 80.1 | ~2.09 km tile mosaic (4x4 z=16) · 4.8 km clearance from prior finds
+Dark-Capped Mesa in NW Saudi Arabia (Harrat al-Harrah–Jawf Basalt Margin) (CV 80.1, Esri World_Imagery z=16 4x4 mosaic visually audited).
+B129 G1 visual audit of 6x5 contact sheet (#09/30); rejected settlements, roads, farms, clouds, glare, and flat plains. edge=0.173, grad=56.5, green=0.012.</description>
+      <Point><coordinates>39.13879,31.0294,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A-] TI-B129A-009 — Harrat al-Harrah Lobed Pale Qa'a Salt Pan Bordering Mottled Basalt Plain</name>
+      <description>Geological / Structural | Qa'a Salt Pan Margin | NW Saudi Arabia (Harrat al-Harrah–Jawf Basalt Margin) | CV 79.6 | ~2.10 km tile mosaic (4x4 z=16) · 8.5 km clearance from prior finds
+Qa'a Salt Pan Margin in NW Saudi Arabia (Harrat al-Harrah–Jawf Basalt Margin) (CV 79.6, Esri World_Imagery z=16 4x4 mosaic visually audited).
+B129 G1 visual audit of 6x5 contact sheet (#10/30); rejected settlements, roads, farms, clouds, glare, and flat plains. edge=0.243, grad=67.1, green=0.001.</description>
+      <Point><coordinates>39.11682,30.96348,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[B+] TI-B129A-010 — Harrat al-Harrah Mottled Basalt-Limestone Badland Surface with Circular Outcrops</name>
+      <description>Geological / Structural | Rocky Basalt Badland | NW Saudi Arabia (Harrat al-Harrah–Jawf Basalt Margin) | CV 79.2 | ~2.10 km tile mosaic (4x4 z=16) · 2.6 km clearance from prior finds
+Rocky Basalt Badland in NW Saudi Arabia (Harrat al-Harrah–Jawf Basalt Margin) (CV 79.2, Esri World_Imagery z=16 4x4 mosaic visually audited).
+B129 G1 visual audit of 6x5 contact sheet (#11/30); rejected settlements, roads, farms, clouds, glare, and flat plains. edge=0.249, grad=65.7, green=0.001.</description>
+      <Point><coordinates>38.94104,30.82206,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[B+] TI-B129A-011 — Harrat al-Harrah Dissected Stony Plateau with Sinuous Ridge Lines</name>
+      <description>Geological / Structural | Dissected Stony Plateau | NW Saudi Arabia (Harrat al-Harrah–Jawf Basalt Margin) | CV 79.1 | ~2.10 km tile mosaic (4x4 z=16) · 4.8 km clearance from prior finds
+Dissected Stony Plateau in NW Saudi Arabia (Harrat al-Harrah–Jawf Basalt Margin) (CV 79.1, Esri World_Imagery z=16 4x4 mosaic visually audited).
+B129 G1 visual audit of 6x5 contact sheet (#12/30); rejected settlements, roads, farms, clouds, glare, and flat plains. edge=0.235, grad=71.2, green=0.014.</description>
+      <Point><coordinates>39.14978,30.94464,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[B+] TI-B129A-012 — Harrat al-Harrah Curving Wadi Cliff Bench Across Arid Plateau</name>
+      <description>Geological / Structural | Curving Wadi Cliff Bench | NW Saudi Arabia (Harrat al-Harrah–Jawf Basalt Margin) | CV 79.0 | ~2.10 km tile mosaic (4x4 z=16) · 11.3 km clearance from prior finds
+Curving Wadi Cliff Bench in NW Saudi Arabia (Harrat al-Harrah–Jawf Basalt Margin) (CV 79.0, Esri World_Imagery z=16 4x4 mosaic visually audited).
+B129 G1 visual audit of 6x5 contact sheet (#13/30); rejected settlements, roads, farms, clouds, glare, and flat plains. edge=0.245, grad=63.3, green=0.008.</description>
+      <Point><coordinates>38.84766,30.90694,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A-] TI-B129A-013 — Harrat al-Harrah Rounded Pale Limestone Benches and Curving Ochre Rim</name>
+      <description>Geological / Structural | Limestone Ring Benches | NW Saudi Arabia (Harrat al-Harrah–Jawf Basalt Margin) | CV 78.7 | ~2.10 km tile mosaic (4x4 z=16) · 7.4 km clearance from prior finds
+Limestone Ring Benches in NW Saudi Arabia (Harrat al-Harrah–Jawf Basalt Margin) (CV 78.7, Esri World_Imagery z=16 4x4 mosaic visually audited).
+B129 G1 visual audit of 6x5 contact sheet (#15/30); rejected settlements, roads, farms, clouds, glare, and flat plains. edge=0.229, grad=66.2, green=0.001.</description>
+      <Point><coordinates>39.11682,30.86451,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A] TI-B129A-014 — Harrat al-Harrah Scalloped Dark-Rimmed Mesa Edge Overlooking Pale Floor</name>
+      <description>Geological / Structural | Scalloped Mesa Edge | NW Saudi Arabia (Harrat al-Harrah–Jawf Basalt Margin) | CV 78.6 | ~2.10 km tile mosaic (4x4 z=16) · 8.9 km clearance from prior finds
+Scalloped Mesa Edge in NW Saudi Arabia (Harrat al-Harrah–Jawf Basalt Margin) (CV 78.6, Esri World_Imagery z=16 4x4 mosaic visually audited).
+B129 G1 visual audit of 6x5 contact sheet (#16/30); rejected settlements, roads, farms, clouds, glare, and flat plains. edge=0.186, grad=59.8, green=0.015.</description>
+      <Point><coordinates>38.97949,30.87865,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A-] TI-B129A-015 — Harrat al-Harrah Mottled Dark Basalt Flow Ridges and Pale Silt Pockets</name>
+      <description>Geological / Structural | Basalt Flow Ridges | NW Saudi Arabia (Harrat al-Harrah–Jawf Basalt Margin) | CV 77.8 | ~2.09 km tile mosaic (4x4 z=16) · 6.4 km clearance from prior finds
+Basalt Flow Ridges in NW Saudi Arabia (Harrat al-Harrah–Jawf Basalt Margin) (CV 77.8, Esri World_Imagery z=16 4x4 mosaic visually audited).
+B129 G1 visual audit of 6x5 contact sheet (#18/30); rejected settlements, roads, farms, clouds, glare, and flat plains. edge=0.194, grad=56.6, green=0.017.</description>
+      <Point><coordinates>39.0509,31.01999,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[B] TI-B129A-016 — Harrat al-Harrah Moderate-Relief Rocky Bench with Dry Drainage Wash</name>
+      <description>Geological / Structural | Rocky Bench Wash | NW Saudi Arabia (Harrat al-Harrah–Jawf Basalt Margin) | CV 77.5 | ~2.09 km tile mosaic (4x4 z=16) · 4.6 km clearance from prior finds
+Rocky Bench Wash in NW Saudi Arabia (Harrat al-Harrah–Jawf Basalt Margin) (CV 77.5, Esri World_Imagery z=16 4x4 mosaic visually audited).
+B129 G1 visual audit of 6x5 contact sheet (#19/30); rejected settlements, roads, farms, clouds, glare, and flat plains. edge=0.173, grad=56.4, green=0.008.</description>
+      <Point><coordinates>38.85864,31.06705,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A-] TI-B129A-017 — Harrat al-Harrah Fractured Dark Basalt Carapace with Branching Silt Channels</name>
+      <description>Geological / Structural | Fractured Basalt Carapace | NW Saudi Arabia (Harrat al-Harrah–Jawf Basalt Margin) | CV 77.4 | ~2.10 km tile mosaic (4x4 z=16) · 7.0 km clearance from prior finds
+Fractured Basalt Carapace in NW Saudi Arabia (Harrat al-Harrah–Jawf Basalt Margin) (CV 77.4, Esri World_Imagery z=16 4x4 mosaic visually audited).
+B129 G1 visual audit of 6x5 contact sheet (#20/30); rejected settlements, roads, farms, clouds, glare, and flat plains. edge=0.208, grad=62.1, green=0.028.</description>
+      <Point><coordinates>38.92456,30.72767,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A+] TI-B129A-018 — Harrat al-Harrah Reticulated Pale Qa'a Silt Network Between Basalt Caprock Lobes</name>
+      <description>Geological / Structural | Reticulated Qa'a &amp; Basalt | NW Saudi Arabia (Harrat al-Harrah–Jawf Basalt Margin) | CV 77.3 | ~2.09 km tile mosaic (4x4 z=16) · 8.5 km clearance from prior finds
+Reticulated Qa'a &amp; Basalt in NW Saudi Arabia (Harrat al-Harrah–Jawf Basalt Margin) (CV 77.3, Esri World_Imagery z=16 4x4 mosaic visually audited).
+B129 G1 visual audit of 6x5 contact sheet (#21/30); rejected settlements, roads, farms, clouds, glare, and flat plains. edge=0.196, grad=60.3, green=0.032.</description>
+      <Point><coordinates>39.08936,31.00586,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A-] TI-B129A-019 — Harrat al-Harrah Sweeping Pale Layered Strata and Alluvial Wash Fan</name>
+      <description>Geological / Structural | Layered Wash Fan | NW Saudi Arabia (Harrat al-Harrah–Jawf Basalt Margin) | CV 76.5 | ~2.10 km tile mosaic (4x4 z=16) · 6.7 km clearance from prior finds
+Layered Wash Fan in NW Saudi Arabia (Harrat al-Harrah–Jawf Basalt Margin) (CV 76.5, Esri World_Imagery z=16 4x4 mosaic visually audited).
+B129 G1 visual audit of 6x5 contact sheet (#22/30); rejected settlements, roads, farms, clouds, glare, and flat plains. edge=0.203, grad=58.5, green=0.001.</description>
+      <Point><coordinates>39.06738,30.83621,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[B+] TI-B129A-020 — Harrat al-Harrah Eroded Dark-Toned Basaltic Ridges and Winding Washes</name>
+      <description>Geological / Structural | Eroded Basalt Ridges | NW Saudi Arabia (Harrat al-Harrah–Jawf Basalt Margin) | CV 76.5 | ~2.09 km tile mosaic (4x4 z=16) · 2.8 km clearance from prior finds
+Eroded Basalt Ridges in NW Saudi Arabia (Harrat al-Harrah–Jawf Basalt Margin) (CV 76.5, Esri World_Imagery z=16 4x4 mosaic visually audited).
+B129 G1 visual audit of 6x5 contact sheet (#23/30); rejected settlements, roads, farms, clouds, glare, and flat plains. edge=0.192, grad=57.0, green=0.012.</description>
+      <Point><coordinates>38.23242,31.09057,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[B+] TI-B129A-021 — Harrat al-Harrah Sinuous Sand-Filled Wadi Cutting Rocky Plateau Bench</name>
+      <description>Geological / Structural | Sinuous Sand Wadi | NW Saudi Arabia (Harrat al-Harrah–Jawf Basalt Margin) | CV 76.1 | ~2.10 km tile mosaic (4x4 z=16) · 15.3 km clearance from prior finds
+Sinuous Sand Wadi in NW Saudi Arabia (Harrat al-Harrah–Jawf Basalt Margin) (CV 76.1, Esri World_Imagery z=16 4x4 mosaic visually audited).
+B129 G1 visual audit of 6x5 contact sheet (#24/30); rejected settlements, roads, farms, clouds, glare, and flat plains. edge=0.170, grad=59.5, green=0.016.</description>
+      <Point><coordinates>38.77625,30.8928,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[B] TI-B129A-022 — Harrat al-Harrah Mottled Rocky Plain Bordering Subtle Dark Basin Margin</name>
+      <description>Geological / Structural | Rocky Basin Margin | NW Saudi Arabia (Harrat al-Harrah–Jawf Basalt Margin) | CV 75.1 | ~2.10 km tile mosaic (4x4 z=16) · 5.0 km clearance from prior finds
+Rocky Basin Margin in NW Saudi Arabia (Harrat al-Harrah–Jawf Basalt Margin) (CV 75.1, Esri World_Imagery z=16 4x4 mosaic visually audited).
+B129 G1 visual audit of 6x5 contact sheet (#25/30); rejected settlements, roads, farms, clouds, glare, and flat plains. edge=0.234, grad=64.2, green=0.019.</description>
+      <Point><coordinates>38.87512,30.65682,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A+] TI-B129A-023 — Harrat al-Harrah Amphitheater-Shaped Dark Basalt Escarpment Wrapping Sandy Basin</name>
+      <description>Geological / Structural | Amphitheater Basalt Rim | NW Saudi Arabia (Harrat al-Harrah–Jawf Basalt Margin) | CV 74.6 | ~2.09 km tile mosaic (4x4 z=16) · 7.4 km clearance from prior finds
+Amphitheater Basalt Rim in NW Saudi Arabia (Harrat al-Harrah–Jawf Basalt Margin) (CV 74.6, Esri World_Imagery z=16 4x4 mosaic visually audited).
+B129 G1 visual audit of 6x5 contact sheet (#27/30); rejected settlements, roads, farms, clouds, glare, and flat plains. edge=0.174, grad=52.7, green=0.024.</description>
+      <Point><coordinates>39.19373,31.00115,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A+] TI-B129A-024 — Harrat al-Harrah Radiating Dendritic Badlands Fan Carved into Basalt Slope</name>
+      <description>Geological / Structural | Radiating Badlands Fan | NW Saudi Arabia (Harrat al-Harrah–Jawf Basalt Margin) | CV 74.3 | ~2.09 km tile mosaic (4x4 z=16) · 13.6 km clearance from prior finds
+Radiating Badlands Fan in NW Saudi Arabia (Harrat al-Harrah–Jawf Basalt Margin) (CV 74.3, Esri World_Imagery z=16 4x4 mosaic visually audited).
+B129 G1 visual audit of 6x5 contact sheet (#28/30); rejected settlements, roads, farms, clouds, glare, and flat plains. edge=0.203, grad=61.7, green=0.030.</description>
+      <Point><coordinates>38.43018,31.08587,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A-] TI-B129A-025 — Harrat al-Harrah Pale Calcrete Silt Patches Contrasting Reddish-Brown Basalt Plain</name>
+      <description>Geological / Structural | Calcrete-Basalt Contrast | NW Saudi Arabia (Harrat al-Harrah–Jawf Basalt Margin) | CV 74.1 | ~2.09 km tile mosaic (4x4 z=16) · 2.6 km clearance from prior finds
+Calcrete-Basalt Contrast in NW Saudi Arabia (Harrat al-Harrah–Jawf Basalt Margin) (CV 74.1, Esri World_Imagery z=16 4x4 mosaic visually audited).
+B129 G1 visual audit of 6x5 contact sheet (#29/30); rejected settlements, roads, farms, clouds, glare, and flat plains. edge=0.127, grad=48.8, green=0.000.</description>
+      <Point><coordinates>39.47937,31.06705,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A+] TI-B129B-001 — Hadhramaut Escarpment High-Relief Folded Plateau Escarpment with Deep Shadowed Clefts</name>
+      <description>Geological / Structural | Folded Plateau Escarpment | W Yemen (Tihamah–Hadhramaut Western Escarpment) | CV 91.6 | ~2.36 km tile mosaic (4x4 z=16) · 88.9 km clearance from prior finds
+Folded Plateau Escarpment in W Yemen (Tihamah–Hadhramaut Western Escarpment) (CV 91.6, Esri World_Imagery z=16 4x4 mosaic visually audited).
+B129 G1 visual audit of 6x5 contact sheet (#03/30); rejected settlements, roads, farms, clouds, glare, and flat plains. edge=0.242, grad=84.5, green=0.001.</description>
+      <Point><coordinates>47.31262,14.81737,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A+] TI-B129B-002 — Hadhramaut Escarpment Deeply Incised Canyon Junction and Stepped Limestone Cliffs</name>
+      <description>Geological / Structural | Incised Canyon Junction | W Yemen (Tihamah–Hadhramaut Western Escarpment) | CV 89.8 | ~2.35 km tile mosaic (4x4 z=16) · 45.2 km clearance from prior finds
+Incised Canyon Junction in W Yemen (Tihamah–Hadhramaut Western Escarpment) (CV 89.8, Esri World_Imagery z=16 4x4 mosaic visually audited).
+B129 G1 visual audit of 6x5 contact sheet (#05/30); rejected settlements, roads, farms, clouds, glare, and flat plains. edge=0.229, grad=85.9, green=0.000.</description>
+      <Point><coordinates>47.14233,15.5225,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A] TI-B129B-003 — Hadhramaut Escarpment Winding Deep Limestone Gorge with Pale Wadi Floor</name>
+      <description>Geological / Structural | Winding Deep Gorge | W Yemen (Tihamah–Hadhramaut Western Escarpment) | CV 89.8 | ~2.36 km tile mosaic (4x4 z=16) · 53.1 km clearance from prior finds
+Winding Deep Gorge in W Yemen (Tihamah–Hadhramaut Western Escarpment) (CV 89.8, Esri World_Imagery z=16 4x4 mosaic visually audited).
+B129 G1 visual audit of 6x5 contact sheet (#06/30); rejected settlements, roads, farms, clouds, glare, and flat plains. edge=0.255, grad=89.4, green=0.008.</description>
+      <Point><coordinates>47.30164,15.17288,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A] TI-B129B-004 — Hadhramaut Escarpment Meandering Incised Bedrock Canyon and Plateau Spurs</name>
+      <description>Geological / Structural | Meandering Bedrock Canyon | W Yemen (Tihamah–Hadhramaut Western Escarpment) | CV 89.3 | ~2.36 km tile mosaic (4x4 z=16) · 49.0 km clearance from prior finds
+Meandering Bedrock Canyon in W Yemen (Tihamah–Hadhramaut Western Escarpment) (CV 89.3, Esri World_Imagery z=16 4x4 mosaic visually audited).
+B129 G1 visual audit of 6x5 contact sheet (#07/30); rejected settlements, roads, farms, clouds, glare, and flat plains. edge=0.214, grad=80.7, green=0.003.</description>
+      <Point><coordinates>47.31262,15.20999,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A+] TI-B129B-005 — Hadhramaut Escarpment High-Relief Meandering Canyon Loops with Layered Rim Cliffs</name>
+      <description>Geological / Structural | Meandering Canyon Loops | W Yemen (Tihamah–Hadhramaut Western Escarpment) | CV 89.2 | ~2.36 km tile mosaic (4x4 z=16) · 50.1 km clearance from prior finds
+Meandering Canyon Loops in W Yemen (Tihamah–Hadhramaut Western Escarpment) (CV 89.2, Esri World_Imagery z=16 4x4 mosaic visually audited).
+B129 G1 visual audit of 6x5 contact sheet (#08/30); rejected settlements, roads, farms, clouds, glare, and flat plains. edge=0.255, grad=81.4, green=0.000.</description>
+      <Point><coordinates>47.25769,15.23649,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A] TI-B129B-006 — Hadhramaut Escarpment Fracture-Controlled Deep Gorge Cutting Pale Plateau Bench</name>
+      <description>Geological / Structural | Fracture-Controlled Gorge | W Yemen (Tihamah–Hadhramaut Western Escarpment) | CV 88.4 | ~2.36 km tile mosaic (4x4 z=16) · 88.6 km clearance from prior finds
+Fracture-Controlled Gorge in W Yemen (Tihamah–Hadhramaut Western Escarpment) (CV 88.4, Esri World_Imagery z=16 4x4 mosaic visually audited).
+B129 G1 visual audit of 6x5 contact sheet (#09/30); rejected settlements, roads, farms, clouds, glare, and flat plains. edge=0.252, grad=83.2, green=0.000.</description>
+      <Point><coordinates>47.12585,14.90232,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A-] TI-B129B-007 — Hadhramaut Escarpment Braided Pale Wadi Channel Cutting Banded Escarpment Ridges</name>
+      <description>Geological / Structural | Braided Wadi Escarpment | W Yemen (Tihamah–Hadhramaut Western Escarpment) | CV 87.5 | ~2.36 km tile mosaic (4x4 z=16) · 46.4 km clearance from prior finds
+Braided Wadi Escarpment in W Yemen (Tihamah–Hadhramaut Western Escarpment) (CV 87.5, Esri World_Imagery z=16 4x4 mosaic visually audited).
+B129 G1 visual audit of 6x5 contact sheet (#10/30); rejected settlements, roads, farms, clouds, glare, and flat plains. edge=0.221, grad=78.7, green=0.000.</description>
+      <Point><coordinates>47.16431,15.41132,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A+] TI-B129B-008 — Hadhramaut Escarpment Dark-Capped Hourglass Mesa Isolated Between Pale Wadis</name>
+      <description>Geological / Structural | Hourglass Capped Mesa | W Yemen (Tihamah–Hadhramaut Western Escarpment) | CV 87.4 | ~2.36 km tile mosaic (4x4 z=16) · 33.2 km clearance from prior finds
+Hourglass Capped Mesa in W Yemen (Tihamah–Hadhramaut Western Escarpment) (CV 87.4, Esri World_Imagery z=16 4x4 mosaic visually audited).
+B129 G1 visual audit of 6x5 contact sheet (#11/30); rejected settlements, roads, farms, clouds, glare, and flat plains. edge=0.211, grad=77.9, green=0.002.</description>
+      <Point><coordinates>47.40601,15.32127,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A-] TI-B129B-009 — Hadhramaut Escarpment Crisp Eroded Plateau Edge with Deeply Notched Dry Valleys</name>
+      <description>Geological / Structural | Notched Plateau Edge | W Yemen (Tihamah–Hadhramaut Western Escarpment) | CV 86.7 | ~2.36 km tile mosaic (4x4 z=16) · 92.9 km clearance from prior finds
+Notched Plateau Edge in W Yemen (Tihamah–Hadhramaut Western Escarpment) (CV 86.7, Esri World_Imagery z=16 4x4 mosaic visually audited).
+B129 G1 visual audit of 6x5 contact sheet (#12/30); rejected settlements, roads, farms, clouds, glare, and flat plains. edge=0.243, grad=76.4, green=0.001.</description>
+      <Point><coordinates>47.14233,14.84923,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A] TI-B129B-010 — Hadhramaut Escarpment Sweeping Incised Rock Gorge Slicing Layered Limestone Plateau</name>
+      <description>Geological / Structural | Incised Rock Gorge | W Yemen (Tihamah–Hadhramaut Western Escarpment) | CV 86.3 | ~2.36 km tile mosaic (4x4 z=16) · 74.2 km clearance from prior finds
+Incised Rock Gorge in W Yemen (Tihamah–Hadhramaut Western Escarpment) (CV 86.3, Esri World_Imagery z=16 4x4 mosaic visually audited).
+B129 G1 visual audit of 6x5 contact sheet (#13/30); rejected settlements, roads, farms, clouds, glare, and flat plains. edge=0.183, grad=72.5, green=0.021.</description>
+      <Point><coordinates>47.33459,14.95009,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A+] TI-B129B-011 — Hadhramaut Escarpment Parallel Ribbed Cliff Spurs Descending Western Escarpment</name>
+      <description>Geological / Structural | Ribbed Cliff Spurs | W Yemen (Tihamah–Hadhramaut Western Escarpment) | CV 85.8 | ~2.36 km tile mosaic (4x4 z=16) · 86.4 km clearance from prior finds
+Ribbed Cliff Spurs in W Yemen (Tihamah–Hadhramaut Western Escarpment) (CV 85.8, Esri World_Imagery z=16 4x4 mosaic visually audited).
+B129 G1 visual audit of 6x5 contact sheet (#14/30); rejected settlements, roads, farms, clouds, glare, and flat plains. edge=0.235, grad=83.3, green=0.015.</description>
+      <Point><coordinates>47.38403,14.82268,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A-] TI-B129B-012 — Hadhramaut Escarpment Stepped Layered Canyon Wall and Dry Incised Gorge</name>
+      <description>Geological / Structural | Stepped Canyon Wall | W Yemen (Tihamah–Hadhramaut Western Escarpment) | CV 85.8 | ~2.36 km tile mosaic (4x4 z=16) · 87.0 km clearance from prior finds
+Stepped Canyon Wall in W Yemen (Tihamah–Hadhramaut Western Escarpment) (CV 85.8, Esri World_Imagery z=16 4x4 mosaic visually audited).
+B129 G1 visual audit of 6x5 contact sheet (#15/30); rejected settlements, roads, farms, clouds, glare, and flat plains. edge=0.229, grad=78.0, green=0.000.</description>
+      <Point><coordinates>47.30164,14.83861,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A] TI-B129B-013 — Hadhramaut Escarpment Alternating Dark-Pale Eroded Ridge Spurs Flanking Central Wadi</name>
+      <description>Geological / Structural | Alternating Ridge Spurs | W Yemen (Tihamah–Hadhramaut Western Escarpment) | CV 85.4 | ~2.36 km tile mosaic (4x4 z=16) · 37.7 km clearance from prior finds
+Alternating Ridge Spurs in W Yemen (Tihamah–Hadhramaut Western Escarpment) (CV 85.4, Esri World_Imagery z=16 4x4 mosaic visually audited).
+B129 G1 visual audit of 6x5 contact sheet (#16/30); rejected settlements, roads, farms, clouds, glare, and flat plains. edge=0.221, grad=72.8, green=0.001.</description>
+      <Point><coordinates>47.36206,15.30008,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A] TI-B129B-014 — Hadhramaut Escarpment Dark Fissure-Like Canyon Cleft Bisecting Flat Plateau</name>
+      <description>Geological / Structural | Vertical Canyon Fissure | W Yemen (Tihamah–Hadhramaut Western Escarpment) | CV 84.4 | ~2.36 km tile mosaic (4x4 z=16) · 82.0 km clearance from prior finds
+Vertical Canyon Fissure in W Yemen (Tihamah–Hadhramaut Western Escarpment) (CV 84.4, Esri World_Imagery z=16 4x4 mosaic visually audited).
+B129 G1 visual audit of 6x5 contact sheet (#20/30); rejected settlements, roads, farms, clouds, glare, and flat plains. edge=0.212, grad=70.3, green=0.001.</description>
+      <Point><coordinates>47.13684,14.96601,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A+] TI-B129B-015 — Hadhramaut Escarpment Sinuous Pale Incised Canyon Meanders Across Escarpment</name>
+      <description>Geological / Structural | Sinuous Canyon Meanders | W Yemen (Tihamah–Hadhramaut Western Escarpment) | CV 84.0 | ~2.36 km tile mosaic (4x4 z=16) · 70.6 km clearance from prior finds
+Sinuous Canyon Meanders in W Yemen (Tihamah–Hadhramaut Western Escarpment) (CV 84.0, Esri World_Imagery z=16 4x4 mosaic visually audited).
+B129 G1 visual audit of 6x5 contact sheet (#21/30); rejected settlements, roads, farms, clouds, glare, and flat plains. edge=0.241, grad=74.6, green=0.011.</description>
+      <Point><coordinates>47.27417,15.00846,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A] TI-B129B-016 — Hadhramaut Escarpment Sharp Folded Limestone Ridges and Sinuous Cliff-Rimmed Valleys</name>
+      <description>Geological / Structural | Folded Limestone Ridges | W Yemen (Tihamah–Hadhramaut Western Escarpment) | CV 83.9 | ~2.36 km tile mosaic (4x4 z=16) · 59.2 km clearance from prior finds
+Folded Limestone Ridges in W Yemen (Tihamah–Hadhramaut Western Escarpment) (CV 83.9, Esri World_Imagery z=16 4x4 mosaic visually audited).
+B129 G1 visual audit of 6x5 contact sheet (#22/30); rejected settlements, roads, farms, clouds, glare, and flat plains. edge=0.242, grad=73.4, green=0.006.</description>
+      <Point><coordinates>47.18079,15.19408,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A] TI-B129B-017 — Hadhramaut Escarpment Banded Contour Strata Forming Hairpin Canyon Bends</name>
+      <description>Geological / Structural | Banded Hairpin Canyons | W Yemen (Tihamah–Hadhramaut Western Escarpment) | CV 83.7 | ~2.36 km tile mosaic (4x4 z=16) · 65.1 km clearance from prior finds
+Banded Hairpin Canyons in W Yemen (Tihamah–Hadhramaut Western Escarpment) (CV 83.7, Esri World_Imagery z=16 4x4 mosaic visually audited).
+B129 G1 visual audit of 6x5 contact sheet (#23/30); rejected settlements, roads, farms, clouds, glare, and flat plains. edge=0.229, grad=69.8, green=0.002.</description>
+      <Point><coordinates>47.34009,15.03499,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A] TI-B129B-018 — Hadhramaut Escarpment Parallel Escarpment Ribs and Shadowed Ravine Clefts</name>
+      <description>Geological / Structural | Parallel Escarpment Ribs | W Yemen (Tihamah–Hadhramaut Western Escarpment) | CV 83.6 | ~2.36 km tile mosaic (4x4 z=16) · 85.2 km clearance from prior finds
+Parallel Escarpment Ribs in W Yemen (Tihamah–Hadhramaut Western Escarpment) (CV 83.6, Esri World_Imagery z=16 4x4 mosaic visually audited).
+B129 G1 visual audit of 6x5 contact sheet (#24/30); rejected settlements, roads, farms, clouds, glare, and flat plains. edge=0.209, grad=71.1, green=0.008.</description>
+      <Point><coordinates>47.36206,14.83861,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A-] TI-B129B-019 — Hadhramaut Escarpment Tight Gooseneck Incised Canyon Meander Cutting Rocky Plateau</name>
+      <description>Geological / Structural | Gooseneck Canyon Meander | W Yemen (Tihamah–Hadhramaut Western Escarpment) | CV 82.8 | ~2.36 km tile mosaic (4x4 z=16) · 60.9 km clearance from prior finds
+Gooseneck Canyon Meander in W Yemen (Tihamah–Hadhramaut Western Escarpment) (CV 82.8, Esri World_Imagery z=16 4x4 mosaic visually audited).
+B129 G1 visual audit of 6x5 contact sheet (#25/30); rejected settlements, roads, farms, clouds, glare, and flat plains. edge=0.220, grad=87.4, green=0.012.</description>
+      <Point><coordinates>47.18628,15.16758,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A] TI-B129B-020 — Hadhramaut Escarpment Sweeping Double-Hairpin Incised Canyon with Banded Benches</name>
+      <description>Geological / Structural | Double-Hairpin Canyon | W Yemen (Tihamah–Hadhramaut Western Escarpment) | CV 82.7 | ~2.36 km tile mosaic (4x4 z=16) · 64.0 km clearance from prior finds
+Double-Hairpin Canyon in W Yemen (Tihamah–Hadhramaut Western Escarpment) (CV 82.7, Esri World_Imagery z=16 4x4 mosaic visually audited).
+B129 G1 visual audit of 6x5 contact sheet (#27/30); rejected settlements, roads, farms, clouds, glare, and flat plains. edge=0.220, grad=69.9, green=0.005.</description>
+      <Point><coordinates>47.40601,15.02438,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[B+] TI-B129B-021 — Hadhramaut Escarpment Broad Braided Gravel Wadi Confluence Along Escarpment Base</name>
+      <description>Geological / Structural | Braided Wadi Confluence | W Yemen (Tihamah–Hadhramaut Western Escarpment) | CV 82.7 | ~2.36 km tile mosaic (4x4 z=16) · 93.8 km clearance from prior finds
+Braided Wadi Confluence in W Yemen (Tihamah–Hadhramaut Western Escarpment) (CV 82.7, Esri World_Imagery z=16 4x4 mosaic visually audited).
+B129 G1 visual audit of 6x5 contact sheet (#28/30); rejected settlements, roads, farms, clouds, glare, and flat plains. edge=0.221, grad=78.0, green=0.014.</description>
+      <Point><coordinates>47.03247,14.90763,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[B+] TI-B129B-022 — Hadhramaut Escarpment Layered Plateau Ridges Flanking Shadowed Dry Ravine</name>
+      <description>Geological / Structural | Layered Plateau Ravine | W Yemen (Tihamah–Hadhramaut Western Escarpment) | CV 81.6 | ~2.36 km tile mosaic (4x4 z=16) · 57.1 km clearance from prior finds
+Layered Plateau Ravine in W Yemen (Tihamah–Hadhramaut Western Escarpment) (CV 81.6, Esri World_Imagery z=16 4x4 mosaic visually audited).
+B129 G1 visual audit of 6x5 contact sheet (#30/30); rejected settlements, roads, farms, clouds, glare, and flat plains. edge=0.201, grad=66.6, green=0.000.</description>
+      <Point><coordinates>47.13684,15.26829,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[B+] TI-B129C-001 — Makran Fold Belt Eroded Coastal Fold Pediment with Moderate Rock Ridges</name>
+      <description>Geological / Structural | Eroded Coastal Pediment | S Iran (Hormozgan–Makran Coastal Fold Belt) | CV 86.9 | ~2.18 km tile mosaic (4x4 z=16) · 93.0 km clearance from prior finds
+Eroded Coastal Pediment in S Iran (Hormozgan–Makran Coastal Fold Belt) (CV 86.9, Esri World_Imagery z=16 4x4 mosaic visually audited).
+B129 G1 visual audit of 6x5 contact sheet (#01/30); rejected settlements, roads, farms, clouds, glare, and flat plains. edge=0.255, grad=87.6, green=0.005.</description>
+      <Point><coordinates>57.66174,26.64746,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A+] TI-B129C-002 — Makran Fold Belt Knife-Edge Makran Coastal Fold Ridges with Stark Shadow Relief</name>
+      <description>Geological / Structural | Knife-Edge Fold Ridges | S Iran (Hormozgan–Makran Coastal Fold Belt) | CV 85.7 | ~2.19 km tile mosaic (4x4 z=16) · 81.1 km clearance from prior finds
+Knife-Edge Fold Ridges in S Iran (Hormozgan–Makran Coastal Fold Belt) (CV 85.7, Esri World_Imagery z=16 4x4 mosaic visually audited).
+B129 G1 visual audit of 6x5 contact sheet (#02/30); rejected settlements, roads, farms, clouds, glare, and flat plains. edge=0.302, grad=161.3, green=0.003.</description>
+      <Point><coordinates>57.64526,26.51974,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A+] TI-B129C-003 — Makran Fold Belt Bold Parallel Folded Sandstone-Marl Hogback Ridges</name>
+      <description>Geological / Structural | Parallel Hogback Ridges | S Iran (Hormozgan–Makran Coastal Fold Belt) | CV 84.9 | ~2.18 km tile mosaic (4x4 z=16) · 87.4 km clearance from prior finds
+Parallel Hogback Ridges in S Iran (Hormozgan–Makran Coastal Fold Belt) (CV 84.9, Esri World_Imagery z=16 4x4 mosaic visually audited).
+B129 G1 visual audit of 6x5 contact sheet (#03/30); rejected settlements, roads, farms, clouds, glare, and flat plains. edge=0.295, grad=136.3, green=0.000.</description>
+      <Point><coordinates>57.64526,26.58361,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A] TI-B129C-004 — Makran Fold Belt Complex Folded Chevron Ridges and Cross-Cutting Ravines</name>
+      <description>Geological / Structural | Chevron Fold Ridges | S Iran (Hormozgan–Makran Coastal Fold Belt) | CV 84.3 | ~2.18 km tile mosaic (4x4 z=16) · 112.4 km clearance from prior finds
+Chevron Fold Ridges in S Iran (Hormozgan–Makran Coastal Fold Belt) (CV 84.3, Esri World_Imagery z=16 4x4 mosaic visually audited).
+B129 G1 visual audit of 6x5 contact sheet (#04/30); rejected settlements, roads, farms, clouds, glare, and flat plains. edge=0.305, grad=156.9, green=0.004.</description>
+      <Point><coordinates>57.59033,26.80936,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A+] TI-B129C-005 — Makran Fold Belt Asymmetric Makran Cuesta Ridges with Deep Shadow Troughs</name>
+      <description>Geological / Structural | Asymmetric Cuesta Ridges | S Iran (Hormozgan–Makran Coastal Fold Belt) | CV 84.2 | ~2.18 km tile mosaic (4x4 z=16) · 108.9 km clearance from prior finds
+Asymmetric Cuesta Ridges in S Iran (Hormozgan–Makran Coastal Fold Belt) (CV 84.2, Esri World_Imagery z=16 4x4 mosaic visually audited).
+B129 G1 visual audit of 6x5 contact sheet (#05/30); rejected settlements, roads, farms, clouds, glare, and flat plains. edge=0.291, grad=137.7, green=0.000.</description>
+      <Point><coordinates>57.62878,26.78975,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A] TI-B129C-006 — Makran Fold Belt Crisp Parallel Folded Ridges and Sinuous Notch Valleys</name>
+      <description>Geological / Structural | Parallel Folded Ridges | S Iran (Hormozgan–Makran Coastal Fold Belt) | CV 83.7 | ~2.19 km tile mosaic (4x4 z=16) · 82.0 km clearance from prior finds
+Parallel Folded Ridges in S Iran (Hormozgan–Makran Coastal Fold Belt) (CV 83.7, Esri World_Imagery z=16 4x4 mosaic visually audited).
+B129 G1 visual audit of 6x5 contact sheet (#07/30); rejected settlements, roads, farms, clouds, glare, and flat plains. edge=0.321, grad=160.9, green=0.019.</description>
+      <Point><coordinates>57.6178,26.51482,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A] TI-B129C-007 — Makran Fold Belt Steep Chevron Ridge Flanks and Entrenched Dry Stream</name>
+      <description>Geological / Structural | Chevron Ridge Flanks | S Iran (Hormozgan–Makran Coastal Fold Belt) | CV 83.4 | ~2.19 km tile mosaic (4x4 z=16) · 78.5 km clearance from prior finds
+Chevron Ridge Flanks in S Iran (Hormozgan–Makran Coastal Fold Belt) (CV 83.4, Esri World_Imagery z=16 4x4 mosaic visually audited).
+B129 G1 visual audit of 6x5 contact sheet (#08/30); rejected settlements, roads, farms, clouds, glare, and flat plains. edge=0.302, grad=146.2, green=0.002.</description>
+      <Point><coordinates>57.65076,26.49516,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A] TI-B129C-008 — Makran Fold Belt High-Relief Dendritic Badlands Carved into Folded Marls</name>
+      <description>Geological / Structural | Dendritic Fold Badlands | S Iran (Hormozgan–Makran Coastal Fold Belt) | CV 83.2 | ~2.19 km tile mosaic (4x4 z=16) · 70.2 km clearance from prior finds
+Dendritic Fold Badlands in S Iran (Hormozgan–Makran Coastal Fold Belt) (CV 83.2, Esri World_Imagery z=16 4x4 mosaic visually audited).
+B129 G1 visual audit of 6x5 contact sheet (#09/30); rejected settlements, roads, farms, clouds, glare, and flat plains. edge=0.336, grad=165.6, green=0.006.</description>
+      <Point><coordinates>57.6178,26.38695,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A+] TI-B129C-009 — Makran Fold Belt Razor-Sharp Parallel Dipping Strike-Ridges in Upturned Strata</name>
+      <description>Geological / Structural | Dipping Strike-Ridges | S Iran (Hormozgan–Makran Coastal Fold Belt) | CV 83.0 | ~2.18 km tile mosaic (4x4 z=16) · 120.1 km clearance from prior finds
+Dipping Strike-Ridges in S Iran (Hormozgan–Makran Coastal Fold Belt) (CV 83.0, Esri World_Imagery z=16 4x4 mosaic visually audited).
+B129 G1 visual audit of 6x5 contact sheet (#10/30); rejected settlements, roads, farms, clouds, glare, and flat plains. edge=0.353, grad=177.7, green=0.005.</description>
+      <Point><coordinates>57.17285,26.65728,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A+] TI-B129C-010 — Makran Fold Belt Pale Braided River Channel Slicing Blue-Grey Marl Badlands</name>
+      <description>Geological / Structural | Braided Channel &amp; Marl | S Iran (Hormozgan–Makran Coastal Fold Belt) | CV 83.0 | ~2.19 km tile mosaic (4x4 z=16) · 85.1 km clearance from prior finds
+Braided Channel &amp; Marl in S Iran (Hormozgan–Makran Coastal Fold Belt) (CV 83.0, Esri World_Imagery z=16 4x4 mosaic visually audited).
+B129 G1 visual audit of 6x5 contact sheet (#11/30); rejected settlements, roads, farms, clouds, glare, and flat plains. edge=0.329, grad=155.2, green=0.026.</description>
+      <Point><coordinates>57.41455,26.42631,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A] TI-B129C-011 — Makran Fold Belt High-Relief Folded Hogback Ridges and Sharp Gullies</name>
+      <description>Geological / Structural | Folded Hogback Gullies | S Iran (Hormozgan–Makran Coastal Fold Belt) | CV 82.9 | ~2.19 km tile mosaic (4x4 z=16) · 55.1 km clearance from prior finds
+Folded Hogback Gullies in S Iran (Hormozgan–Makran Coastal Fold Belt) (CV 82.9, Esri World_Imagery z=16 4x4 mosaic visually audited).
+B129 G1 visual audit of 6x5 contact sheet (#12/30); rejected settlements, roads, farms, clouds, glare, and flat plains. edge=0.313, grad=160.3, green=0.006.</description>
+      <Point><coordinates>57.86499,26.3525,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A-] TI-B129C-012 — Makran Fold Belt Dense Chevron-Eroded Sandstone Ridges in Coastal Belt</name>
+      <description>Geological / Structural | Chevron Sandstone Ridges | S Iran (Hormozgan–Makran Coastal Fold Belt) | CV 82.4 | ~2.19 km tile mosaic (4x4 z=16) · 72.1 km clearance from prior finds
+Chevron Sandstone Ridges in S Iran (Hormozgan–Makran Coastal Fold Belt) (CV 82.4, Esri World_Imagery z=16 4x4 mosaic visually audited).
+B129 G1 visual audit of 6x5 contact sheet (#13/30); rejected settlements, roads, farms, clouds, glare, and flat plains. edge=0.282, grad=129.3, green=0.000.</description>
+      <Point><coordinates>57.52441,26.3525,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A] TI-B129C-013 — Makran Fold Belt Intricate Dendritic Badlands Dissection Across Fold Belt</name>
+      <description>Geological / Structural | Coastal Badlands Dissection | S Iran (Hormozgan–Makran Coastal Fold Belt) | CV 82.0 | ~2.19 km tile mosaic (4x4 z=16) · 73.8 km clearance from prior finds
+Coastal Badlands Dissection in S Iran (Hormozgan–Makran Coastal Fold Belt) (CV 82.0, Esri World_Imagery z=16 4x4 mosaic visually audited).
+B129 G1 visual audit of 6x5 contact sheet (#14/30); rejected settlements, roads, farms, clouds, glare, and flat plains. edge=0.331, grad=170.9, green=0.015.</description>
+      <Point><coordinates>57.65076,26.44598,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A-] TI-B129C-014 — Makran Fold Belt Parallel Faulted Ridge Crests with Deep Erosion Relief</name>
+      <description>Geological / Structural | Faulted Ridge Crests | S Iran (Hormozgan–Makran Coastal Fold Belt) | CV 81.5 | ~2.18 km tile mosaic (4x4 z=16) · 111.8 km clearance from prior finds
+Faulted Ridge Crests in S Iran (Hormozgan–Makran Coastal Fold Belt) (CV 81.5, Esri World_Imagery z=16 4x4 mosaic visually audited).
+B129 G1 visual audit of 6x5 contact sheet (#15/30); rejected settlements, roads, farms, clouds, glare, and flat plains. edge=0.295, grad=123.1, green=0.000.</description>
+      <Point><coordinates>57.64526,26.82407,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A] TI-B129C-015 — Makran Fold Belt Bold Folded Anticlinal Ribs and Shadowed Ravines</name>
+      <description>Geological / Structural | Anticlinal Fold Ribs | S Iran (Hormozgan–Makran Coastal Fold Belt) | CV 81.5 | ~2.19 km tile mosaic (4x4 z=16) · 65.8 km clearance from prior finds
+Anticlinal Fold Ribs in S Iran (Hormozgan–Makran Coastal Fold Belt) (CV 81.5, Esri World_Imagery z=16 4x4 mosaic visually audited).
+B129 G1 visual audit of 6x5 contact sheet (#16/30); rejected settlements, roads, farms, clouds, glare, and flat plains. edge=0.321, grad=144.8, green=0.001.</description>
+      <Point><coordinates>57.6123,26.33281,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[B+] TI-B129C-016 — Makran Fold Belt Eroded Coastal Mudstone Ridge Complex</name>
+      <description>Geological / Structural | Eroded Mudstone Ridges | S Iran (Hormozgan–Makran Coastal Fold Belt) | CV 81.4 | ~2.19 km tile mosaic (4x4 z=16) · 63.9 km clearance from prior finds
+Eroded Mudstone Ridges in S Iran (Hormozgan–Makran Coastal Fold Belt) (CV 81.4, Esri World_Imagery z=16 4x4 mosaic visually audited).
+B129 G1 visual audit of 6x5 contact sheet (#17/30); rejected settlements, roads, farms, clouds, glare, and flat plains. edge=0.303, grad=127.2, green=0.002.</description>
+      <Point><coordinates>57.60132,26.30819,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A-] TI-B129C-017 — Makran Fold Belt Steeply Dipping Fractured Sandstone Ridges</name>
+      <description>Geological / Structural | Fractured Sandstone Ridges | S Iran (Hormozgan–Makran Coastal Fold Belt) | CV 81.3 | ~2.19 km tile mosaic (4x4 z=16) · 67.5 km clearance from prior finds
+Fractured Sandstone Ridges in S Iran (Hormozgan–Makran Coastal Fold Belt) (CV 81.3, Esri World_Imagery z=16 4x4 mosaic visually audited).
+B129 G1 visual audit of 6x5 contact sheet (#18/30); rejected settlements, roads, farms, clouds, glare, and flat plains. edge=0.312, grad=137.3, green=0.005.</description>
+      <Point><coordinates>57.49146,26.27864,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A] TI-B129C-018 — Makran Fold Belt Dark Domed Peak Outcrop Overlooking Curved Alluvial Floor</name>
+      <description>Geological / Structural | Dark Domed Outcrop | S Iran (Hormozgan–Makran Coastal Fold Belt) | CV 81.2 | ~2.19 km tile mosaic (4x4 z=16) · 69.2 km clearance from prior finds
+Dark Domed Outcrop in S Iran (Hormozgan–Makran Coastal Fold Belt) (CV 81.2, Esri World_Imagery z=16 4x4 mosaic visually audited).
+B129 G1 visual audit of 6x5 contact sheet (#20/30); rejected settlements, roads, farms, clouds, glare, and flat plains. edge=0.318, grad=139.0, green=0.009.</description>
+      <Point><coordinates>57.59033,26.35742,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A-] TI-B129C-019 — Makran Fold Belt Parallel Makran Strike Ridges and Dry Gullies</name>
+      <description>Geological / Structural | Parallel Strike Ridges | S Iran (Hormozgan–Makran Coastal Fold Belt) | CV 81.2 | ~2.18 km tile mosaic (4x4 z=16) · 118.2 km clearance from prior finds
+Parallel Strike Ridges in S Iran (Hormozgan–Makran Coastal Fold Belt) (CV 81.2, Esri World_Imagery z=16 4x4 mosaic visually audited).
+B129 G1 visual audit of 6x5 contact sheet (#21/30); rejected settlements, roads, farms, clouds, glare, and flat plains. edge=0.313, grad=145.2, green=0.001.</description>
+      <Point><coordinates>57.56836,26.85838,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A-] TI-B129C-020 — Makran Fold Belt Sweeping Dipping Sandstone Strata Across Folded Ridge</name>
+      <description>Geological / Structural | Sweeping Dipping Strata | S Iran (Hormozgan–Makran Coastal Fold Belt) | CV 81.1 | ~2.19 km tile mosaic (4x4 z=16) · 90.3 km clearance from prior finds
+Sweeping Dipping Strata in S Iran (Hormozgan–Makran Coastal Fold Belt) (CV 81.1, Esri World_Imagery z=16 4x4 mosaic visually audited).
+B129 G1 visual audit of 6x5 contact sheet (#22/30); rejected settlements, roads, farms, clouds, glare, and flat plains. edge=0.308, grad=132.8, green=0.003.</description>
+      <Point><coordinates>57.54089,26.55905,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[B+] TI-B129C-021 — Makran Fold Belt Layered Sandstone Ridges Cut by Deep Dry Gullies</name>
+      <description>Geological / Structural | Layered Sandstone Ridges | S Iran (Hormozgan–Makran Coastal Fold Belt) | CV 80.9 | ~2.18 km tile mosaic (4x4 z=16) · 115.0 km clearance from prior finds
+Layered Sandstone Ridges in S Iran (Hormozgan–Makran Coastal Fold Belt) (CV 80.9, Esri World_Imagery z=16 4x4 mosaic visually audited).
+B129 G1 visual audit of 6x5 contact sheet (#23/30); rejected settlements, roads, farms, clouds, glare, and flat plains. edge=0.313, grad=142.5, green=0.000.</description>
+      <Point><coordinates>57.57385,26.82897,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A+] TI-B129C-022 — Makran Fold Belt Dark Caprock Peaks with Ochre Evaporitic Marl Dome Exposure</name>
+      <description>Geological / Structural | Evaporitic Dome Exposure | S Iran (Hormozgan–Makran Coastal Fold Belt) | CV 80.6 | ~2.18 km tile mosaic (4x4 z=16) · 82.4 km clearance from prior finds
+Evaporitic Dome Exposure in S Iran (Hormozgan–Makran Coastal Fold Belt) (CV 80.6, Esri World_Imagery z=16 4x4 mosaic visually audited).
+B129 G1 visual audit of 6x5 contact sheet (#24/30); rejected settlements, roads, farms, clouds, glare, and flat plains. edge=0.296, grad=122.7, green=0.018.</description>
+      <Point><coordinates>57.80457,26.59344,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[B+] TI-B129C-023 — Makran Fold Belt Intricately Dissected Mudstone Badlands Ridge Crests</name>
+      <description>Geological / Structural | Dissected Badland Crests | S Iran (Hormozgan–Makran Coastal Fold Belt) | CV 80.6 | ~2.19 km tile mosaic (4x4 z=16) · 59.5 km clearance from prior finds
+Dissected Badland Crests in S Iran (Hormozgan–Makran Coastal Fold Belt) (CV 80.6, Esri World_Imagery z=16 4x4 mosaic visually audited).
+B129 G1 visual audit of 6x5 contact sheet (#25/30); rejected settlements, roads, farms, clouds, glare, and flat plains. edge=0.325, grad=144.2, green=0.001.</description>
+      <Point><coordinates>57.55737,26.2343,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[B+] TI-B129C-024 — Makran Fold Belt Deeply Incised Folded Ridges Bordering Pale Wadi Margin</name>
+      <description>Geological / Structural | Incised Folded Margin | S Iran (Hormozgan–Makran Coastal Fold Belt) | CV 80.6 | ~2.19 km tile mosaic (4x4 z=16) · 60.1 km clearance from prior finds
+Incised Folded Margin in S Iran (Hormozgan–Makran Coastal Fold Belt) (CV 80.6, Esri World_Imagery z=16 4x4 mosaic visually audited).
+B129 G1 visual audit of 6x5 contact sheet (#26/30); rejected settlements, roads, farms, clouds, glare, and flat plains. edge=0.283, grad=118.8, green=0.001.</description>
+      <Point><coordinates>57.58484,26.25894,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[B] TI-B129C-025 — Makran Fold Belt Lower-Contrast Eroded Foothill Ridges in Fold Belt</name>
+      <description>Geological / Structural | Eroded Foothill Ridges | S Iran (Hormozgan–Makran Coastal Fold Belt) | CV 80.0 | ~2.18 km tile mosaic (4x4 z=16) · 87.7 km clearance from prior finds
+Eroded Foothill Ridges in S Iran (Hormozgan–Makran Coastal Fold Belt) (CV 80.0, Esri World_Imagery z=16 4x4 mosaic visually audited).
+B129 G1 visual audit of 6x5 contact sheet (#27/30); rejected settlements, roads, farms, clouds, glare, and flat plains. edge=0.255, grad=70.1, green=0.002.</description>
+      <Point><coordinates>57.68372,26.60326,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A] TI-B129C-026 — Makran Fold Belt Blue-Grey Dry Channel Cutting Bold Folded Sandstone Ridge</name>
+      <description>Geological / Structural | Channel-Cut Fold Ridge | S Iran (Hormozgan–Makran Coastal Fold Belt) | CV 79.8 | ~2.18 km tile mosaic (4x4 z=16) · 120.3 km clearance from prior finds
+Channel-Cut Fold Ridge in S Iran (Hormozgan–Makran Coastal Fold Belt) (CV 79.8, Esri World_Imagery z=16 4x4 mosaic visually audited).
+B129 G1 visual audit of 6x5 contact sheet (#29/30); rejected settlements, roads, farms, clouds, glare, and flat plains. edge=0.297, grad=116.2, green=0.010.</description>
+      <Point><coordinates>57.66724,26.91227,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A-] TI-B129C-027 — Makran Fold Belt Deeply Shadowed Folded Cliff Scarps and Ridges</name>
+      <description>Geological / Structural | Shadowed Cliff Scarps | S Iran (Hormozgan–Makran Coastal Fold Belt) | CV 79.7 | ~2.18 km tile mosaic (4x4 z=16) · 103.7 km clearance from prior finds
+Shadowed Cliff Scarps in S Iran (Hormozgan–Makran Coastal Fold Belt) (CV 79.7, Esri World_Imagery z=16 4x4 mosaic visually audited).
+B129 G1 visual audit of 6x5 contact sheet (#30/30); rejected settlements, roads, farms, clouds, glare, and flat plains. edge=0.308, grad=122.3, green=0.000.</description>
+      <Point><coordinates>57.59583,26.72599,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A+] TI-B129D-001 — Sulaiman-Zhob Knife-Edge Sulaiman Limestone Hogback Ridges with Stark Relief</name>
+      <description>Geological / Structural | Limestone Hogback Ridges | W Pakistan (Sulaiman Range–Zhob Limestone Ridges) | CV 99.9 | ~2.10 km tile mosaic (4x4 z=16) · 400.1 km clearance from prior finds
+Limestone Hogback Ridges in W Pakistan (Sulaiman Range–Zhob Limestone Ridges) (CV 99.9, Esri World_Imagery z=16 4x4 mosaic visually audited).
+B129 G1 visual audit of 6x5 contact sheet (#01/30); rejected settlements, roads, farms, clouds, glare, and flat plains. edge=0.207, grad=102.8, green=0.000.</description>
+      <Point><coordinates>68.26355,30.63791,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A+] TI-B129D-002 — Sulaiman-Zhob Pale Upturned Limestone Strike-Ridge Slicing Diagonally</name>
+      <description>Geological / Structural | Upturned Strike-Ridge | W Pakistan (Sulaiman Range–Zhob Limestone Ridges) | CV 99.9 | ~2.11 km tile mosaic (4x4 z=16) · 455.4 km clearance from prior finds
+Upturned Strike-Ridge in W Pakistan (Sulaiman Range–Zhob Limestone Ridges) (CV 99.9, Esri World_Imagery z=16 4x4 mosaic visually audited).
+B129 G1 visual audit of 6x5 contact sheet (#02/30); rejected settlements, roads, farms, clouds, glare, and flat plains. edge=0.252, grad=89.4, green=0.001.</description>
+      <Point><coordinates>68.9447,30.32073,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A+] TI-B129D-003 — Sulaiman-Zhob Dark-Shadowed Fault Scarp Crest and Winding River Gorge</name>
+      <description>Geological / Structural | Fault Scarp &amp; Gorge | W Pakistan (Sulaiman Range–Zhob Limestone Ridges) | CV 96.7 | ~2.10 km tile mosaic (4x4 z=16) · 424.7 km clearance from prior finds
+Fault Scarp &amp; Gorge in W Pakistan (Sulaiman Range–Zhob Limestone Ridges) (CV 96.7, Esri World_Imagery z=16 4x4 mosaic visually audited).
+B129 G1 visual audit of 6x5 contact sheet (#03/30); rejected settlements, roads, farms, clouds, glare, and flat plains. edge=0.248, grad=91.6, green=0.001.</description>
+      <Point><coordinates>68.41736,30.93521,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A+] TI-B129D-004 — Sulaiman-Zhob Diagonal Dark Limestone Escarpment Ridge with Ochre Talus Band</name>
+      <description>Geological / Structural | Escarpment &amp; Ochre Talus | W Pakistan (Sulaiman Range–Zhob Limestone Ridges) | CV 96.0 | ~2.10 km tile mosaic (4x4 z=16) · 481.8 km clearance from prior finds
+Escarpment &amp; Ochre Talus in W Pakistan (Sulaiman Range–Zhob Limestone Ridges) (CV 96.0, Esri World_Imagery z=16 4x4 mosaic visually audited).
+B129 G1 visual audit of 6x5 contact sheet (#04/30); rejected settlements, roads, farms, clouds, glare, and flat plains. edge=0.243, grad=90.6, green=0.004.</description>
+      <Point><coordinates>69.18091,30.51495,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A] TI-B129D-005 — Sulaiman-Zhob Crisp Parallel Upturned Limestone Hogback Ridges</name>
+      <description>Geological / Structural | Parallel Limestone Hogbacks | W Pakistan (Sulaiman Range–Zhob Limestone Ridges) | CV 91.4 | ~2.10 km tile mosaic (4x4 z=16) · 404.4 km clearance from prior finds
+Parallel Limestone Hogbacks in W Pakistan (Sulaiman Range–Zhob Limestone Ridges) (CV 91.4, Esri World_Imagery z=16 4x4 mosaic visually audited).
+B129 G1 visual audit of 6x5 contact sheet (#06/30); rejected settlements, roads, farms, clouds, glare, and flat plains. edge=0.180, grad=78.3, green=0.000.</description>
+      <Point><coordinates>68.29651,30.67572,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A] TI-B129D-006 — Sulaiman-Zhob Tight Parallel Folded Limestone Ridges with Entrenched Ravine</name>
+      <description>Geological / Structural | Folded Limestone Ridges | W Pakistan (Sulaiman Range–Zhob Limestone Ridges) | CV 90.0 | ~2.10 km tile mosaic (4x4 z=16) · 416.4 km clearance from prior finds
+Folded Limestone Ridges in W Pakistan (Sulaiman Range–Zhob Limestone Ridges) (CV 90.0, Esri World_Imagery z=16 4x4 mosaic visually audited).
+B129 G1 visual audit of 6x5 contact sheet (#07/30); rejected settlements, roads, farms, clouds, glare, and flat plains. edge=0.205, grad=85.1, green=0.001.</description>
+      <Point><coordinates>68.34045,30.89751,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A-] TI-B129D-007 — Sulaiman-Zhob Steeply Incised Limestone Badlands Ridge System</name>
+      <description>Geological / Structural | Limestone Badlands System | W Pakistan (Sulaiman Range–Zhob Limestone Ridges) | CV 89.1 | ~2.10 km tile mosaic (4x4 z=16) · 395.5 km clearance from prior finds
+Limestone Badlands System in W Pakistan (Sulaiman Range–Zhob Limestone Ridges) (CV 89.1, Esri World_Imagery z=16 4x4 mosaic visually audited).
+B129 G1 visual audit of 6x5 contact sheet (#09/30); rejected settlements, roads, farms, clouds, glare, and flat plains. edge=0.234, grad=90.6, green=0.001.</description>
+      <Point><coordinates>68.2251,30.60482,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A+] TI-B129D-008 — Sulaiman-Zhob Sweeping Blue-Grey River Bend Carving High Limestone Massif</name>
+      <description>Geological / Structural | River-Carved Massif Bend | W Pakistan (Sulaiman Range–Zhob Limestone Ridges) | CV 88.6 | ~2.11 km tile mosaic (4x4 z=16) · 415.8 km clearance from prior finds
+River-Carved Massif Bend in W Pakistan (Sulaiman Range–Zhob Limestone Ridges) (CV 88.6, Esri World_Imagery z=16 4x4 mosaic visually audited).
+B129 G1 visual audit of 6x5 contact sheet (#10/30); rejected settlements, roads, farms, clouds, glare, and flat plains. edge=0.174, grad=71.5, green=0.013.</description>
+      <Point><coordinates>68.47778,30.50075,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A] TI-B129D-009 — Sulaiman-Zhob Dendritic Ridge-and-Ravine Limestone Massif</name>
+      <description>Geological / Structural | Dendritic Ridge Massif | W Pakistan (Sulaiman Range–Zhob Limestone Ridges) | CV 88.4 | ~2.10 km tile mosaic (4x4 z=16) · 405.4 km clearance from prior finds
+Dendritic Ridge Massif in W Pakistan (Sulaiman Range–Zhob Limestone Ridges) (CV 88.4, Esri World_Imagery z=16 4x4 mosaic visually audited).
+B129 G1 visual audit of 6x5 contact sheet (#11/30); rejected settlements, roads, farms, clouds, glare, and flat plains. edge=0.254, grad=96.4, green=0.001.</description>
+      <Point><coordinates>68.34045,30.58118,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A+] TI-B129D-010 — Sulaiman-Zhob Linear Pale Limestone Wall-Ridge Crossing Arid Plain</name>
+      <description>Geological / Structural | Linear Limestone Hogback | W Pakistan (Sulaiman Range–Zhob Limestone Ridges) | CV 87.6 | ~2.11 km tile mosaic (4x4 z=16) · 487.6 km clearance from prior finds
+Linear Limestone Hogback in W Pakistan (Sulaiman Range–Zhob Limestone Ridges) (CV 87.6, Esri World_Imagery z=16 4x4 mosaic visually audited).
+B129 G1 visual audit of 6x5 contact sheet (#13/30); rejected settlements, roads, farms, clouds, glare, and flat plains. edge=0.206, grad=71.9, green=0.005.</description>
+      <Point><coordinates>69.25232,30.47708,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A] TI-B129D-011 — Sulaiman-Zhob Sweeping Pale Chalky Limestone Outcrop Along Dipping Ridge</name>
+      <description>Geological / Structural | Chalky Limestone Outcrop | W Pakistan (Sulaiman Range–Zhob Limestone Ridges) | CV 87.1 | ~2.10 km tile mosaic (4x4 z=16) · 518.7 km clearance from prior finds
+Chalky Limestone Outcrop in W Pakistan (Sulaiman Range–Zhob Limestone Ridges) (CV 87.1, Esri World_Imagery z=16 4x4 mosaic visually audited).
+B129 G1 visual audit of 6x5 contact sheet (#15/30); rejected settlements, roads, farms, clouds, glare, and flat plains. edge=0.216, grad=66.6, green=0.005.</description>
+      <Point><coordinates>69.505,30.7796,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A] TI-B129D-012 — Sulaiman-Zhob Braided Fan Dissecting Dark Gravel Plain Against Crescent Ridge</name>
+      <description>Geological / Structural | Braided Fan &amp; Crescent Ridge | W Pakistan (Sulaiman Range–Zhob Limestone Ridges) | CV 87.0 | ~2.11 km tile mosaic (4x4 z=16) · 475.3 km clearance from prior finds
+Braided Fan &amp; Crescent Ridge in W Pakistan (Sulaiman Range–Zhob Limestone Ridges) (CV 87.0, Esri World_Imagery z=16 4x4 mosaic visually audited).
+B129 G1 visual audit of 6x5 contact sheet (#16/30); rejected settlements, roads, farms, clouds, glare, and flat plains. edge=0.231, grad=93.4, green=0.005.</description>
+      <Point><coordinates>69.14246,30.38235,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A] TI-B129D-013 — Sulaiman-Zhob Stepped Limestone Cuesta Ridge and Shadowed Clefts</name>
+      <description>Geological / Structural | Stepped Limestone Cuesta | W Pakistan (Sulaiman Range–Zhob Limestone Ridges) | CV 86.7 | ~2.10 km tile mosaic (4x4 z=16) · 505.5 km clearance from prior finds
+Stepped Limestone Cuesta in W Pakistan (Sulaiman Range–Zhob Limestone Ridges) (CV 86.7, Esri World_Imagery z=16 4x4 mosaic visually audited).
+B129 G1 visual audit of 6x5 contact sheet (#17/30); rejected settlements, roads, farms, clouds, glare, and flat plains. edge=0.256, grad=83.4, green=0.005.</description>
+      <Point><coordinates>69.43359,30.51495,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A-] TI-B129D-014 — Sulaiman-Zhob Clean Parallel Tilted Limestone Strike-Ridges</name>
+      <description>Geological / Structural | Tilted Strike-Ridges | W Pakistan (Sulaiman Range–Zhob Limestone Ridges) | CV 86.7 | ~2.11 km tile mosaic (4x4 z=16) · 493.2 km clearance from prior finds
+Tilted Strike-Ridges in W Pakistan (Sulaiman Range–Zhob Limestone Ridges) (CV 86.7, Esri World_Imagery z=16 4x4 mosaic visually audited).
+B129 G1 visual audit of 6x5 contact sheet (#18/30); rejected settlements, roads, farms, clouds, glare, and flat plains. edge=0.197, grad=75.2, green=0.005.</description>
+      <Point><coordinates>69.30725,30.49602,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A+] TI-B129D-015 — Sulaiman-Zhob Banded Multi-Hued Anticline-Syncline Limestone Strata Curving Across Valley</name>
+      <description>Geological / Structural | Banded Folded Anticline | W Pakistan (Sulaiman Range–Zhob Limestone Ridges) | CV 86.3 | ~2.10 km tile mosaic (4x4 z=16) · 505.5 km clearance from prior finds
+Banded Folded Anticline in W Pakistan (Sulaiman Range–Zhob Limestone Ridges) (CV 86.3, Esri World_Imagery z=16 4x4 mosaic visually audited).
+B129 G1 visual audit of 6x5 contact sheet (#20/30); rejected settlements, roads, farms, clouds, glare, and flat plains. edge=0.220, grad=76.6, green=0.007.</description>
+      <Point><coordinates>69.42261,30.56226,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A-] TI-B129D-016 — Sulaiman-Zhob Sweeping Curved Bright Dry Fan and Limestone Beds</name>
+      <description>Geological / Structural | Curved Dry Fan Beds | W Pakistan (Sulaiman Range–Zhob Limestone Ridges) | CV 85.7 | ~2.11 km tile mosaic (4x4 z=16) · 454.6 km clearance from prior finds
+Curved Dry Fan Beds in W Pakistan (Sulaiman Range–Zhob Limestone Ridges) (CV 85.7, Esri World_Imagery z=16 4x4 mosaic visually audited).
+B129 G1 visual audit of 6x5 contact sheet (#24/30); rejected settlements, roads, farms, clouds, glare, and flat plains. edge=0.239, grad=80.3, green=0.014.</description>
+      <Point><coordinates>68.92273,30.38235,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A-] TI-B129D-017 — Sulaiman-Zhob Parallel Folded Dipping Limestone Strata Ridges</name>
+      <description>Geological / Structural | Folded Dipping Ridges | W Pakistan (Sulaiman Range–Zhob Limestone Ridges) | CV 85.6 | ~2.10 km tile mosaic (4x4 z=16) · 521.1 km clearance from prior finds
+Folded Dipping Ridges in W Pakistan (Sulaiman Range–Zhob Limestone Ridges) (CV 85.6, Esri World_Imagery z=16 4x4 mosaic visually audited).
+B129 G1 visual audit of 6x5 contact sheet (#25/30); rejected settlements, roads, farms, clouds, glare, and flat plains. edge=0.220, grad=69.9, green=0.001.</description>
+      <Point><coordinates>69.53247,30.77488,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A+] TI-B129D-018 — Sulaiman-Zhob High-Relief Craggy Limestone Peak Massif and Deep Shadow Canyons</name>
+      <description>Geological / Structural | Craggy Limestone Massif | W Pakistan (Sulaiman Range–Zhob Limestone Ridges) | CV 85.6 | ~2.11 km tile mosaic (4x4 z=16) · 481.7 km clearance from prior finds
+Craggy Limestone Massif in W Pakistan (Sulaiman Range–Zhob Limestone Ridges) (CV 85.6, Esri World_Imagery z=16 4x4 mosaic visually audited).
+B129 G1 visual audit of 6x5 contact sheet (#26/30); rejected settlements, roads, farms, clouds, glare, and flat plains. edge=0.313, grad=152.3, green=0.002.</description>
+      <Point><coordinates>69.20837,30.39183,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A-] TI-B129D-019 — Sulaiman-Zhob Clean Steep Tilted Limestone Mountain Flank</name>
+      <description>Geological / Structural | Tilted Mountain Flank | W Pakistan (Sulaiman Range–Zhob Limestone Ridges) | CV 85.1 | ~2.09 km tile mosaic (4x4 z=16) · 480.8 km clearance from prior finds
+Tilted Mountain Flank in W Pakistan (Sulaiman Range–Zhob Limestone Ridges) (CV 85.1, Esri World_Imagery z=16 4x4 mosaic visually audited).
+B129 G1 visual audit of 6x5 contact sheet (#28/30); rejected settlements, roads, farms, clouds, glare, and flat plains. edge=0.248, grad=76.0, green=0.009.</description>
+      <Point><coordinates>68.99963,31.03882,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[B+] TI-B129D-020 — Sulaiman-Zhob Subtle Folded Limestone Nose and Pale Outcrop Dome</name>
+      <description>Geological / Structural | Folded Limestone Nose | W Pakistan (Sulaiman Range–Zhob Limestone Ridges) | CV 85.1 | ~2.10 km tile mosaic (4x4 z=16) · 513.5 km clearance from prior finds
+Folded Limestone Nose in W Pakistan (Sulaiman Range–Zhob Limestone Ridges) (CV 85.1, Esri World_Imagery z=16 4x4 mosaic visually audited).
+B129 G1 visual audit of 6x5 contact sheet (#29/30); rejected settlements, roads, farms, clouds, glare, and flat plains. edge=0.242, grad=79.3, green=0.013.</description>
+      <Point><coordinates>69.47205,30.69934,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A-] TI-B129D-021 — Sulaiman-Zhob Braided Limestone Canyon Floor Between Rugged Pale Cliffs</name>
+      <description>Geological / Structural | Braided Canyon Floor | W Pakistan (Sulaiman Range–Zhob Limestone Ridges) | CV 85.0 | ~2.11 km tile mosaic (4x4 z=16) · 454.1 km clearance from prior finds
+Braided Canyon Floor in W Pakistan (Sulaiman Range–Zhob Limestone Ridges) (CV 85.0, Esri World_Imagery z=16 4x4 mosaic visually audited).
+B129 G1 visual audit of 6x5 contact sheet (#30/30); rejected settlements, roads, farms, clouds, glare, and flat plains. edge=0.235, grad=84.6, green=0.010.</description>
+      <Point><coordinates>68.92273,30.35866,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A] TI-B129E-001 — Adrar Sand-Floored Canyon Gorge &amp; Parallel Strata</name>
+      <description>Geological / Structural | Sandstone Gorge &amp; Stratified Ridge | Adrar-Richat-Ouadane Escarpment, N Mauritania | CV 54.2 | ~2.28 km mosaic · z16 4x4 · 6.1 km clr
+Steep-walled sandstone gorge with sharply stratified dark ridges flanking a bright sand-filled wadi floor.
+Zero roads or settlements visible at z=16; strong cliff relief.</description>
+      <Point><coordinates>-11.58508,21.05374,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A] TI-B129E-002 — Ouadane Margin Curved Sandstone Escarpment</name>
+      <description>Geological / Structural | Arcuate Escarpment Wall | Adrar-Richat-Ouadane Escarpment, N Mauritania | CV 37.6 | ~2.28 km mosaic · z16 4x4 · 8.5 km clr
+Crisp arcuate cliff face dropping from an elevated dark sandstone plateau onto a lower rocky bench.
+Clean natural escarpment with high structural continuity.</description>
+      <Point><coordinates>-11.84875,21.22794,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A-] TI-B129E-003 — Adrar Escarpment Sinuous Rock Canyon</name>
+      <description>Geological / Structural | Incised Sinuous Wadi | Adrar-Richat-Ouadane Escarpment, N Mauritania | CV 45.3 | ~2.28 km mosaic · z16 4x4 · 9.8 km clr
+Deeply incised meandering canyon cutting across dark stratified sandstone strata.
+No modern tracks; strong canyon shadow contrast.</description>
+      <Point><coordinates>-11.65649,20.98709,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A-] TI-B129E-004 — Adrar Branching Sandstone Wadi Network</name>
+      <description>Geological / Structural | Dendritic Canyon System | Adrar-Richat-Ouadane Escarpment, N Mauritania | CV 39.8 | ~2.28 km mosaic · z16 4x4 · 6.1 km clr
+Branching incised sandstone wadi channels carving into dark plateau bedrock.
+Remote escarpment drainage; pristine surface.</description>
+      <Point><coordinates>-11.58508,20.95118,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[B+] TI-B129E-005 — Richat Margin Fractured Sandstone Outcrop</name>
+      <description>Geological / Structural | Fractured Bedrock Pavement | Adrar-Richat-Ouadane Escarpment, N Mauritania | CV 65.1 | ~2.28 km mosaic · z16 4x4 · 11.7 km clr
+Dark fractured sandstone caprock interlaced with pale sand-filled joint corridors.
+Clean natural outcrop; moderate relief.</description>
+      <Point><coordinates>-11.64001,21.24842,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[B+] TI-B129E-006 — NE Adrar Eroded Dark Mesa Shelf</name>
+      <description>Geological / Structural | Mesa Caprock Margin | Adrar-Richat-Ouadane Escarpment, N Mauritania | CV 47.1 | ~2.28 km mosaic · z16 4x4 · 5.6 km clr
+Dark eroded mesa caprock framed by pale sand incursions and shallow embayments.
+Natural plateau edge, no human features.</description>
+      <Point><coordinates>-11.38184,21.32008,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[B+] TI-B129E-007 — Adrar Plateau Branching Sand Washes</name>
+      <description>Geological / Structural | Dendritic Sand-Filled Channels | Adrar-Richat-Ouadane Escarpment, N Mauritania | CV 39.2 | ~2.28 km mosaic · z16 4x4 · 12.6 km clr
+Network of bright pale sand drainage channels dissecting a dark sandstone bench.
+Clear structural drainage contrast.</description>
+      <Point><coordinates>-11.65649,21.18185,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[B] TI-B129E-008 — Adrar NW Eroded Bedrock Outcrop</name>
+      <description>Geological / Structural | Weathered Sandstone Shelf | Adrar-Richat-Ouadane Escarpment, N Mauritania | CV 63.2 | ~2.28 km mosaic · z16 4x4 · 17.3 km clr
+Irregular dark bedrock exposure surrounded by regolith and sand sheets.
+Natural rock pavement; lower macro relief.</description>
+      <Point><coordinates>-11.68396,21.28937,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[B] TI-B129E-009 — Adrar Central Fractured Rock Sheet</name>
+      <description>Geological / Structural | Jointed Sandstone Pavement | Adrar-Richat-Ouadane Escarpment, N Mauritania | CV 61.4 | ~2.28 km mosaic · z16 4x4 · 8.0 km clr
+Broad dark jointed bedrock pavement pitted with pale windblown sand pockets.
+Free of modern tracks or structures.</description>
+      <Point><coordinates>-11.61255,21.21258,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[B] TI-B129E-010 — Adrar West Eroded Rock Platform</name>
+      <description>Geological / Structural | Bedrock Margin Shelf | Adrar-Richat-Ouadane Escarpment, N Mauritania | CV 44.2 | ~2.28 km mosaic · z16 4x4 · 16.9 km clr
+Dark eroded plateau surface broken by sinuous pale sand pockets.
+Clean desert rock surface.</description>
+      <Point><coordinates>-11.74988,21.24842,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A+] TI-B129F-001 — Ennedi East Arcuate Sandstone Amphitheater Rings</name>
+      <description>Geological / Structural | Concentric Eroded Sandstone Domes | Ennedi East-Mourdi Sandstone Rim, NE Chad | CV 81.2 | ~2.34 km mosaic · z16 4x4 · 19.9 km clr
+Concentric and arcuate eroded sandstone domes forming dramatic amphitheater-like rock rings.
+Top-tier Ennedi sandstone structural anomaly; zero human imprint.</description>
+      <Point><coordinates>22.88452,17.2405,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A] TI-B129F-002 — Ennedi East Deep E-W Canyon Corridor</name>
+      <description>Geological / Structural | Deep Sandstone Gorge | Ennedi East-Mourdi Sandstone Rim, NE Chad | CV 84.2 | ~2.34 km mosaic · z16 4x4 · 16.1 km clr
+Deep east-west sandstone canyon gorge flanked by dark vertical cliffs and a bright sandy floor.
+High-relief gorge; pristine wilderness.</description>
+      <Point><coordinates>22.8241,17.27197,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A] TI-B129F-003 — Mourdi Rim Fractured Rock Spire Field</name>
+      <description>Geological / Structural | Jointed Sandstone Labyrinth | Ennedi East-Mourdi Sandstone Rim, NE Chad | CV 83.7 | ~2.33 km mosaic · z16 4x4 · 17.6 km clr
+Heavily jointed dark sandstone labyrinth and faulted rock spires emerging from orange sand.
+Classic Ennedi ruiniform sandstone relief.</description>
+      <Point><coordinates>22.62634,17.54453,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A] TI-B129F-004 — Ennedi East Towering Cliff Wall &amp; Gorge</name>
+      <description>Geological / Structural | Cliff Rim &amp; Sand Ramp | Ennedi East-Mourdi Sandstone Rim, NE Chad | CV 82.9 | ~2.33 km mosaic · z16 4x4 · 16.9 km clr
+Dramatic dark sandstone cliff rim towering over a swept orange sand ramp and narrow gorge.
+Strong shadow geometry; completely remote.</description>
+      <Point><coordinates>22.7417,17.61261,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A] TI-B129F-005 — Mourdi Margin Sweeping Sandstone Cuesta</name>
+      <description>Geological / Structural | Banded Cuesta Ridges | Ennedi East-Mourdi Sandstone Rim, NE Chad | CV 82.3 | ~2.33 km mosaic · z16 4x4 · 22.9 km clr
+Sharply banded sandstone cuesta ridges curving around an orange dune-filled pocket.
+Distinct curved structural bedding.</description>
+      <Point><coordinates>22.72522,17.66496,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A] TI-B129F-006 — Ennedi East Diagonal Fault Canyon</name>
+      <description>Geological / Structural | Rift Canyon Defile | Ennedi East-Mourdi Sandstone Rim, NE Chad | CV 78.8 | ~2.33 km mosaic · z16 4x4 · 24.1 km clr
+Deeply incised diagonal rift canyon splitting a dark massive sandstone block.
+Linear structural control; zero tracks.</description>
+      <Point><coordinates>22.64282,17.64402,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A] TI-B129F-007 — Ennedi East Curved Escarpment Amphitheater</name>
+      <description>Geological / Structural | Stepped Cliff Amphitheater | Ennedi East-Mourdi Sandstone Rim, NE Chad | CV 76.7 | ~2.33 km mosaic · z16 4x4 · 19.3 km clr
+Bold curved dark sandstone escarpment wall with stepped amphitheater ledges.
+Sharp vertical cliff shadows; pristine.</description>
+      <Point><coordinates>22.88452,17.32966,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A] TI-B129F-008 — Ennedi East Sinuous White-Sand Canyon</name>
+      <description>Geological / Structural | S-Bend Canyon Gorge | Ennedi East-Mourdi Sandstone Rim, NE Chad | CV 76.4 | ~2.33 km mosaic · z16 4x4 · 11.7 km clr
+Sharp S-bend bright sandy canyon meandering between towering dark sandstone cliff walls.
+High-contrast fluvial gorge.</description>
+      <Point><coordinates>22.6593,17.45023,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A-] TI-B129F-009 — Ennedi East Braided Canyon Floor Wadi</name>
+      <description>Geological / Structural | Braided Sandstone Wadi | Ennedi East-Mourdi Sandstone Rim, NE Chad | CV 85.3 | ~2.33 km mosaic · z16 4x4 · 13.3 km clr
+Braided sandy wadi with scattered dark vegetation curving past steep sandstone massifs.
+Natural seasonal wash; no settlements.</description>
+      <Point><coordinates>22.79114,17.3454,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A-] TI-B129F-010 — Ennedi East N-S Terraced Sandstone Gorge</name>
+      <description>Geological / Structural | Incised Canyon Terrace | Ennedi East-Mourdi Sandstone Rim, NE Chad | CV 81.3 | ~2.33 km mosaic · z16 4x4 · 7.9 km clr
+Incised bright-sand canyon running north-south beside dark terraced rock mesas.
+Clean high-contrast gorge.</description>
+      <Point><coordinates>22.77466,17.39258,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A-] TI-B129F-011 — Ennedi East Fractured Arcuate Outcrop</name>
+      <description>Geological / Structural | Curved Ridge Massif | Ennedi East-Mourdi Sandstone Rim, NE Chad | CV 80.4 | ~2.34 km mosaic · z16 4x4 · 7.0 km clr
+Fractured sandstone massif with curved perimeter ridge walls and shadowed clefts.
+Strong structural texture.</description>
+      <Point><coordinates>22.70874,17.28246,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A-] TI-B129F-012 — Ennedi East Horseshoe Basin &amp; Canyon</name>
+      <description>Geological / Structural | Horseshoe Sandstone Ridge | Ennedi East-Mourdi Sandstone Rim, NE Chad | CV 77.2 | ~2.34 km mosaic · z16 4x4 · 20.1 km clr
+Horseshoe-shaped dark sandstone ridge enclosing a pale basin alongside a branching canyon.
+Clear enclosed natural geometry.</description>
+      <Point><coordinates>22.85706,17.30344,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[B+] TI-B129F-013 — Mourdi Rim Dissected Plateau Surface</name>
+      <description>Geological / Structural | Eroded Sandstone Plateau | Ennedi East-Mourdi Sandstone Rim, NE Chad | CV 85.6 | ~2.34 km mosaic · z16 4x4 · 17.5 km clr
+Dissected sandstone plateau scored by small dendritic dry channels.
+Remote rocky terrain; zero human imprint.</description>
+      <Point><coordinates>22.05505,17.27722,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[B+] TI-B129F-014 — Ennedi East Diagonal Rock Bench Wadi</name>
+      <description>Geological / Structural | Rocky Wadi Escarpment | Ennedi East-Mourdi Sandstone Rim, NE Chad | CV 83.1 | ~2.34 km mosaic · z16 4x4 · 15.7 km clr
+Diagonal rocky wadi flanked by dark stepped sandstone benches.
+Clean natural drainage feature.</description>
+      <Point><coordinates>22.80762,17.2982,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[B+] TI-B129F-015 — Ennedi East Sandstone Mesa Margin</name>
+      <description>Geological / Structural | Mesa Edge &amp; Braided Plain | Ennedi East-Mourdi Sandstone Rim, NE Chad | CV 79.6 | ~2.34 km mosaic · z16 4x4 · 9.1 km clr
+Sandstone mesa cliff edge dropping onto a sandy braided drainage plain.
+Natural scarp-to-plain transition.</description>
+      <Point><coordinates>22.78564,17.21426,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[B+] TI-B129F-016 — Mourdi Rim Sandstone Basin &amp; Pale Pan</name>
+      <description>Geological / Structural | Amphitheater &amp; Dry Playa | Ennedi East-Mourdi Sandstone Rim, NE Chad | CV 79.5 | ~2.33 km mosaic · z16 4x4 · 8.6 km clr
+Eroded sandstone amphitheater opening into a bright pale dry playa pan.
+No tracks; clean desert basin.</description>
+      <Point><coordinates>22.17041,17.7016,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[B+] TI-B129F-017 — Ennedi East Shadowed Cliff &amp; Sand Apron</name>
+      <description>Geological / Structural | Canyon Corner &amp; Sand Apron | Ennedi East-Mourdi Sandstone Rim, NE Chad | CV 78.0 | ~2.33 km mosaic · z16 4x4 · 5.9 km clr
+Steep shadowed sandstone canyon corner fronting a broad orange sand apron.
+Clean cliff-apron contact.</description>
+      <Point><coordinates>22.8241,17.45547,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[B+] TI-B129F-018 — Ennedi East Sinuous Sandstone Gully</name>
+      <description>Geological / Structural | Winding Rock Gully | Ennedi East-Mourdi Sandstone Rim, NE Chad | CV 77.8 | ~2.34 km mosaic · z16 4x4 · 18.8 km clr
+Winding pale-sand gully cutting between low dark sandstone ridges.
+Natural drainage channel.</description>
+      <Point><coordinates>22.85156,17.27722,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[B+] TI-B129F-019 — Ennedi East Dissected Canyon Wall</name>
+      <description>Geological / Structural | Canyon Slope &amp; Gullies | Ennedi East-Mourdi Sandstone Rim, NE Chad | CV 76.6 | ~2.34 km mosaic · z16 4x4 · 12.1 km clr
+Steep shadowed canyon slope incised by branching dry gullies in dark bedrock.
+Pristine rock wall.</description>
+      <Point><coordinates>22.74719,17.31393,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[B+] TI-B129F-020 — Ennedi East Straight Canyon Rim Wall</name>
+      <description>Geological / Structural | Linear Cliff Rim | Ennedi East-Mourdi Sandstone Rim, NE Chad | CV 76.5 | ~2.33 km mosaic · z16 4x4 · 12.4 km clr
+Narrow straight canyon cliff rim bordering a flat pale valley floor.
+Structural lineament control.</description>
+      <Point><coordinates>22.65381,17.48167,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[B] TI-B129F-021 — Mourdi Rim Low Rocky Drainage Flats</name>
+      <description>Geological / Structural | Low Sandstone Ridges | Ennedi East-Mourdi Sandstone Rim, NE Chad | CV 82.3 | ~2.34 km mosaic · z16 4x4 · 19.7 km clr
+Low rocky sandstone ridges separated by shallow pale drainage flats.
+Natural terrain; moderate contrast.</description>
+      <Point><coordinates>22.10999,17.26673,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[B] TI-B129F-022 — Ennedi East Diagonal Scarp &amp; Sand Slope</name>
+      <description>Geological / Structural | Diagonal Rock Scarp | Ennedi East-Mourdi Sandstone Rim, NE Chad | CV 78.3 | ~2.33 km mosaic · z16 4x4 · 13.3 km clr
+Diagonal rock rim bordered by an orange sand slope and minor washes.
+Clean natural escarpment.</description>
+      <Point><coordinates>22.71423,17.57072,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[B] TI-B129F-023 — Ennedi West Dissected Dark Plateau</name>
+      <description>Geological / Structural | Broken Sandstone Plateau | Ennedi East-Mourdi Sandstone Rim, NE Chad | CV 77.8 | ~2.34 km mosaic · z16 4x4 · 22.4 km clr
+Dark broken sandstone plateau incised by small dry gullies.
+Free of modern features.</description>
+      <Point><coordinates>22.0166,17.23525,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[B] TI-B129F-024 — Mourdi Rim Sand Plain &amp; Dark Ribs</name>
+      <description>Geological / Structural | Sandstone Rib Margin | Ennedi East-Mourdi Sandstone Rim, NE Chad | CV 76.0 | ~2.33 km mosaic · z16 4x4 · 14.4 km clr
+Broad orange sand plain flanked by dark exposed sandstone ribs.
+Natural rock-sand boundary.</description>
+      <Point><coordinates>22.6593,17.5393,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A+] TI-B129G-001 — Afar Margin Circular Eroded Basalt Dome</name>
+      <description>Geological / Structural | Radial Volcanic Dome | Danakil-Afar Basalt Margin, N Ethiopia / Djibouti | CV 72.1 | ~2.39 km mosaic · z16 4x4 · 7.3 km clr
+Prominent circular-to-radial eroded dark volcanic dome ringed by concentric flanking gullies.
+Textbook volcanic landform; zero human imprint.</description>
+      <Point><coordinates>41.25366,12.43121,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A] TI-B129G-002 — Danakil S Breached Basalt Ridge Cone</name>
+      <description>Geological / Structural | Radial Erosion Cone | Danakil-Afar Basalt Margin, N Ethiopia / Djibouti | CV 76.3 | ~2.40 km mosaic · z16 4x4 · 27.0 km clr
+Dramatic radial dendritic erosion cone and breached dark basalt ridge on a pale silt apron.
+Strong radial geometry; remote terrain.</description>
+      <Point><coordinates>40.44067,11.70603,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A] TI-B129G-003 — Afar East Dark Dome &amp; Alkali Basin Margin</name>
+      <description>Geological / Structural | Volcanic Mound &amp; Basin | Danakil-Afar Basalt Margin, N Ethiopia / Djibouti | CV 75.9 | ~2.40 km mosaic · z16 4x4 · 2.8 km clr
+Dark volcanic dome sitting starkly beside a bright pale basin rimmed by fault scarps.
+High tonal contrast; pristine.</description>
+      <Point><coordinates>41.56677,11.71141,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A-] TI-B129G-004 — Afar Margin Sinuous Basalt Gorge</name>
+      <description>Geological / Structural | Incised Volcanic Canyon | Danakil-Afar Basalt Margin, N Ethiopia / Djibouti | CV 82.6 | ~2.39 km mosaic · z16 4x4 · 17.0 km clr
+Sinuous deeply incised river canyon cutting across rugged Afar volcanic terrain.
+Clean incised bedrock channel.</description>
+      <Point><coordinates>41.38,12.21118,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A-] TI-B129G-005 — Danakil Parallel Basalt Fault Blocks</name>
+      <description>Geological / Structural | Parallel Rift Fault Scarps | Danakil-Afar Basalt Margin, N Ethiopia / Djibouti | CV 75.0 | ~2.39 km mosaic · z16 4x4 · 9.2 km clr
+Sharp parallel rift-fault scarps and incised gullies dissecting dark basaltic flows.
+Classic Afar extensional tectonics.</description>
+      <Point><coordinates>41.1438,12.42048,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A-] TI-B129G-006 — Afar Rift Branching Volcanic Valley</name>
+      <description>Geological / Structural | Y-Shaped Rift Canyon | Danakil-Afar Basalt Margin, N Ethiopia / Djibouti | CV 74.8 | ~2.39 km mosaic · z16 4x4 · 15.3 km clr
+Deep Y-shaped rift valley canyons carving sharply into an elevated volcanic plateau.
+Strong canyon depth and shadow.</description>
+      <Point><coordinates>41.12183,12.47949,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A-] TI-B129G-007 — Afar Arcuate Basalt Ridge &amp; Alluvial Fan</name>
+      <description>Geological / Structural | Curved Ridge &amp; Fan Apron | Danakil-Afar Basalt Margin, N Ethiopia / Djibouti | CV 73.8 | ~2.39 km mosaic · z16 4x4 · 16.2 km clr
+Curved caldera-like basalt ridge shedding radial alluvial fan aprons onto pale flats.
+Clean geomorphic fan-ridge contact.</description>
+      <Point><coordinates>41.4624,12.15212,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A-] TI-B129G-008 — Danakil Narrow Basalt Fault Chasm</name>
+      <description>Geological / Structural | Fault Chasm Gorge | Danakil-Afar Basalt Margin, N Ethiopia / Djibouti | CV 72.3 | ~2.39 km mosaic · z16 4x4 · 3.1 km clr
+Sharp narrow dark chasm gorge intersecting pale alluvial fan sediments.
+Tectonically controlled gorge.</description>
+      <Point><coordinates>41.21521,12.40439,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A-] TI-B129G-009 — Afar Terraced Basalt Canyon Crest</name>
+      <description>Geological / Structural | Steep Basalt Gorge | Danakil-Afar Basalt Margin, N Ethiopia / Djibouti | CV 70.9 | ~2.39 km mosaic · z16 4x4 · 11.4 km clr
+Steep-sided basalt gorge beneath a sharply terraced volcanic ridge crest.
+No roads or settlements visible.</description>
+      <Point><coordinates>41.02844,12.4634,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[B+] TI-B129G-010 — Afar Dark Basalt Flow &amp; Silt Flats</name>
+      <description>Geological / Structural | Fractured Basalt Flow Lobes | Danakil-Afar Basalt Margin, N Ethiopia / Djibouti | CV 85.6 | ~2.39 km mosaic · z16 4x4 · 19.3 km clr
+Fractured dark basalt lava flow lobes overlying bright pale silt basins.
+Natural volcanic-sediment contact.</description>
+      <Point><coordinates>40.85815,12.12526,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[B+] TI-B129G-011 — Danakil NE Fractured Basalt Pavement</name>
+      <description>Geological / Structural | Basalt Plateau &amp; Silt Pits | Danakil-Afar Basalt Margin, N Ethiopia / Djibouti | CV 80.7 | ~2.39 km mosaic · z16 4x4 · 30.9 km clr
+Fractured dark basalt plateau punctured by pale silt-filled depressions and hollows.
+Clean volcanic plateau surface.</description>
+      <Point><coordinates>41.58325,12.45267,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[B+] TI-B129G-012 — Afar Curved Terraced Scree Slope</name>
+      <description>Geological / Structural | Terraced Basalt Ridges | Danakil-Afar Basalt Margin, N Ethiopia / Djibouti | CV 80.6 | ~2.39 km mosaic · z16 4x4 · 19.0 km clr
+Curved terraced basalt ridges and scree slopes overlooking a pale wadi floor.
+Natural stepped ridge relief.</description>
+      <Point><coordinates>40.77576,12.21118,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[B+] TI-B129G-013 — Danakil NW-SE Basalt Fault Swarm</name>
+      <description>Geological / Structural | Linear Fault Fractures | Danakil-Afar Basalt Margin, N Ethiopia / Djibouti | CV 74.3 | ~2.39 km mosaic · z16 4x4 · 24.3 km clr
+Parallel linear basalt fault fractures trending northwest-southeast across dark flows.
+Clear tectonic fracture pattern.</description>
+      <Point><coordinates>40.59998,12.45803,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[B+] TI-B129G-014 — Afar E-W Tilted Basalt Ridges</name>
+      <description>Geological / Structural | Tilted Fault-Block Ridges | Danakil-Afar Basalt Margin, N Ethiopia / Djibouti | CV 73.8 | ~2.39 km mosaic · z16 4x4 · 14.1 km clr
+Parallel east-west tilted fault-block ridges cutting across rugged volcanic terrain.
+Clean extensional ridge fabric.</description>
+      <Point><coordinates>41.08887,12.40439,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[B+] TI-B129G-015 — Afar Margin Winding Basalt Wadi</name>
+      <description>Geological / Structural | Incised Volcanic Wadi | Danakil-Afar Basalt Margin, N Ethiopia / Djibouti | CV 73.5 | ~2.39 km mosaic · z16 4x4 · 9.7 km clr
+Winding incised dry wadi channel carving between dark volcanic hills.
+Remote drainage corridor.</description>
+      <Point><coordinates>41.41296,12.11989,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[B] TI-B129G-016 — Danakil Lava Field Playa Basins</name>
+      <description>Geological / Structural | Alkali Playa Pockets | Danakil-Afar Basalt Margin, N Ethiopia / Djibouti | CV 79.1 | ~2.39 km mosaic · z16 4x4 · 46.6 km clr
+Patchy pale alkali playa basins nestled inside a dark fractured basalt lava field.
+High albedo contrast, no structures.</description>
+      <Point><coordinates>41.77551,12.3722,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[B] TI-B129G-017 — Afar Diagonal Scarp &amp; Braided Fan</name>
+      <description>Geological / Structural | Fault Scarp &amp; Fan Wash | Danakil-Afar Basalt Margin, N Ethiopia / Djibouti | CV 72.2 | ~2.39 km mosaic · z16 4x4 · 29.8 km clr
+Diagonal fault scarp fronting a pale braided alluvial fan wash.
+Clean natural fan system.</description>
+      <Point><coordinates>40.87463,11.84585,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[B] TI-B129G-018 — Afar Basalt Ridge &amp; Basin Bench</name>
+      <description>Geological / Structural | Folded Volcanic Ridge | Danakil-Afar Basalt Margin, N Ethiopia / Djibouti | CV 72.0 | ~2.39 km mosaic · z16 4x4 · 3.1 km clr
+Folded dark volcanic ridge rising above a pale upper basin bench.
+Moderate relief, zero human features.</description>
+      <Point><coordinates>40.89661,12.47949,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[B] TI-B129G-019 — Danakil S Basalt Dome Toe Slope</name>
+      <description>Geological / Structural | Basalt Dome Margin | Danakil-Afar Basalt Margin, N Ethiopia / Djibouti | CV 70.1 | ~2.40 km mosaic · z16 4x4 · 30.0 km clr
+Broad dark basalt dome margin dropping cleanly onto a pale silt apron.
+Natural volcanic edge.</description>
+      <Point><coordinates>40.47913,11.68451,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[B] TI-B129G-020 — Danakil W Basalt Ridge &amp; Silt Valleys</name>
+      <description>Geological / Structural | Low Volcanic Ridges | Danakil-Afar Basalt Margin, N Ethiopia / Djibouti | CV 69.9 | ~2.39 km mosaic · z16 4x4 · 27.7 km clr
+Low-relief dark volcanic ridges separated by sparse pale silt valleys.
+Remote unmodified surface.</description>
+      <Point><coordinates>40.60547,12.38829,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A+] TI-B129H-001 — Jabal al-Awaynat Flank Deep Fault Canyons</name>
+      <description>Geological / Structural | Crystalline Massif &amp; Fault Canyons | Jabal al-Awaynat-Kufra Rim, E Libya | CV 86.4 | ~2.26 km mosaic · z16 4x4 · 121.2 km clr
+Soaring dark massif flanked by deeply incised fault canyons, sharp shadows, and golden sand tongues.
+Standout B129H find; extreme remote hyper-arid wilderness.</description>
+      <Point><coordinates>23.53821,22.51256,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A-] TI-B129H-002 — Kufra Rim Dense Sandstone Inselberg Field</name>
+      <description>Geological / Structural | Inselberg Yardang Field | Jabal al-Awaynat-Kufra Rim, E Libya | CV 75.0 | ~2.25 km mosaic · z16 4x4 · 166.1 km clr
+Dense swarm of isolated dark sandstone inselberg yardangs rising from a golden sand sheet.
+Crisp aligned wind-eroded domes.</description>
+      <Point><coordinates>23.21411,22.89768,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A-] TI-B129H-003 — Awaynat N Clustered Conical Inselbergs</name>
+      <description>Geological / Structural | Clustered Sandstone Inselbergs | Jabal al-Awaynat-Kufra Rim, E Libya | CV 65.5 | ~2.26 km mosaic · z16 4x4 · 157.2 km clr
+Clustered dark conical and elongate sandstone inselbergs emerging from rippled desert sand.
+Clean natural relief; zero tracks.</description>
+      <Point><coordinates>23.2196,22.67485,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A-] TI-B129H-004 — Kufra Rim SW-NE Streamlined Yardangs</name>
+      <description>Geological / Structural | Aligned Yardang Domes | Jabal al-Awaynat-Kufra Rim, E Libya | CV 60.7 | ~2.25 km mosaic · z16 4x4 · 176.7 km clr
+Sharp streamlined dark sandstone yardang domes aligned SW-NE across ochre sand.
+Dramatic aeolian streamlining.</description>
+      <Point><coordinates>23.15918,23.01402,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[B+] TI-B129H-005 — Awaynat N Rock Outcrops &amp; Sand Corridor</name>
+      <description>Geological / Structural | Inselbergs &amp; Sand Corridor | Jabal al-Awaynat-Kufra Rim, E Libya | CV 62.4 | ~2.26 km mosaic · z16 4x4 · 134.1 km clr
+Steep-walled dark rock outcrops framing a broad sweeping golden sand corridor.
+Clean desert inselberg cluster.</description>
+      <Point><coordinates>23.43933,22.62922,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[B+] TI-B129H-006 — Kufra Rim Diagonal Banded Shale &amp; Sand</name>
+      <description>Geological / Structural | Banded Rock Strata | Jabal al-Awaynat-Kufra Rim, E Libya | CV 49.6 | ~2.26 km mosaic · z16 4x4 · 66.3 km clr
+Diagonal banded rock strata with a narrow grey-green clay/shale seam across orange sand.
+Clear stratigraphic exposure.</description>
+      <Point><coordinates>24.1864,22.65964,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[B+] TI-B129H-007 — Kufra Rim N-S Stratified Ridge</name>
+      <description>Geological / Structural | N-S Banded Escarpment | Jabal al-Awaynat-Kufra Rim, E Libya | CV 43.6 | ~2.25 km mosaic · z16 4x4 · 77.7 km clr
+North-south banded escarpment and ridge strata cutting across ochre desert floor.
+Clean structural lineament.</description>
+      <Point><coordinates>24.45007,22.95839,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[B+] TI-B129H-008 — Awaynat W Twin Dark Inselberg Towers</name>
+      <description>Geological / Structural | Twin Sandstone Inselbergs | Jabal al-Awaynat-Kufra Rim, E Libya | CV 33.7 | ~2.26 km mosaic · z16 4x4 · 151.7 km clr
+Isolated dark twin sandstone inselbergs casting crisp shadows across a flat sand floor.
+Distinct landmark pair; pristine.</description>
+      <Point><coordinates>23.29102,22.72046,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[B] TI-B129H-009 — Kufra Rim Pale Alkali Pan Margin</name>
+      <description>Geological / Structural | Playa Pan &amp; Rock Outcrops | Jabal al-Awaynat-Kufra Rim, E Libya | CV 55.4 | ~2.25 km mosaic · z16 4x4 · 76.0 km clr
+Pale playa/alkali pan margin bordered by dark rock outcrops at the southeast corner.
+Natural desert basin edge.</description>
+      <Point><coordinates>24.41162,22.92298,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[B] TI-B129H-010 — Kufra Rim Low Curved Rock Ridges</name>
+      <description>Geological / Structural | Weathered Curved Ridges | Jabal al-Awaynat-Kufra Rim, E Libya | CV 49.1 | ~2.25 km mosaic · z16 4x4 · 75.7 km clr
+Weathered low rocky ridges curving across windblown ochre sand sheets.
+Moderate relief; clean desert.</description>
+      <Point><coordinates>24.5105,22.96345,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[B] TI-B129H-011 — Kufra Rim Curved Folded Strata Margin</name>
+      <description>Geological / Structural | Folded Rock Exposure | Jabal al-Awaynat-Kufra Rim, E Libya | CV 45.1 | ~2.25 km mosaic · z16 4x4 · 89.2 km clr
+Curved dark-and-ochre folded rock exposure rimming a flat sandy basin.
+Natural structural fold trace.</description>
+      <Point><coordinates>24.37317,23.06457,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A+] TI-B129I-001 — Karatau Ridge &amp; Incised Valley Complex</name>
+      <description>Geological / Structural | Sculpted Mountain Ridge &amp; Valley | S Kazakhstan (Kyzylkum–Karatau Foothills) | CV 97.7 | ~1.76 km × 1.76 km mosaic · z=16 optical
+Sculpted Mountain Ridge &amp; Valley in S Kazakhstan (Kyzylkum–Karatau Foothills) (visually audited z=16 Esri World_Imagery mosaic).
+Crisp parallel sculpted mountain ridges flanking an arid incised valley with zero modern infrastructure.</description>
+      <Point><coordinates>68.28552,43.88602,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A-] TI-B129I-002 — Braided Alluvial Canyon Margin</name>
+      <description>Geological / Structural | Incised Canyon &amp; Braided Wash | S Kazakhstan (Kyzylkum–Karatau Foothills) | CV 96.6 | ~1.74 km × 1.74 km mosaic · z=16 optical
+Incised Canyon &amp; Braided Wash in S Kazakhstan (Kyzylkum–Karatau Foothills) (visually audited z=16 Esri World_Imagery mosaic).
+Incised braided channel curving between smooth foothill slopes in remote Kyzylkum–Karatau margin.</description>
+      <Point><coordinates>66.84631,44.63739,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[B+] TI-B129I-003 — Branching Scrub-Lined Alluvial Channels</name>
+      <description>Geological / Structural | Incised Alluvial Channels | S Kazakhstan (Kyzylkum–Karatau Foothills) | CV 99.9 | ~1.76 km × 1.76 km mosaic · z=16 optical
+Incised Alluvial Channels in S Kazakhstan (Kyzylkum–Karatau Foothills) (visually audited z=16 Esri World_Imagery mosaic).
+Natural branching pale alluvial channels weaving between dark vegetated interfluves.</description>
+      <Point><coordinates>67.099,43.97305,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[B+] TI-B129I-004 — Terracotta Mineral Outcrop &amp; Hollow</name>
+      <description>Geological / Structural | Ochre Mineral Outcrop &amp; Basin | S Kazakhstan (Kyzylkum–Karatau Foothills) | CV 99.9 | ~1.75 km × 1.75 km mosaic · z=16 optical
+Ochre Mineral Outcrop &amp; Basin in S Kazakhstan (Kyzylkum–Karatau Foothills) (visually audited z=16 Esri World_Imagery mosaic).
+High-contrast terracotta/ochre mineral outcrop bordering a pale arid basin with no roads or farms.</description>
+      <Point><coordinates>67.099,44.31992,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[B+] TI-B129I-005 — Enclosed Foothill Playa Depression</name>
+      <description>Geological / Structural | Enclosed Foothill Playa Basin | S Kazakhstan (Kyzylkum–Karatau Foothills) | CV 99.3 | ~1.75 km × 1.75 km mosaic · z=16 optical
+Enclosed Foothill Playa Basin in S Kazakhstan (Kyzylkum–Karatau Foothills) (visually audited z=16 Esri World_Imagery mosaic).
+Small pale enclosed playa lake set amid rugged desert foothill drainage channels.</description>
+      <Point><coordinates>67.10449,44.34349,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[B] TI-B129I-006 — Meandering Pale Alluvial Channel</name>
+      <description>Geological / Structural | Alluvial Braided Channel | S Kazakhstan (Kyzylkum–Karatau Foothills) | CV 99.9 | ~1.74 km × 1.74 km mosaic · z=16 optical
+Alluvial Braided Channel in S Kazakhstan (Kyzylkum–Karatau Foothills) (visually audited z=16 Esri World_Imagery mosaic).
+Braided pale river meander scar crossing desert scrubland with natural bank morphology.</description>
+      <Point><coordinates>66.84082,44.59438,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[B] TI-B129I-007 — Dissected Rocky Foothill Wash</name>
+      <description>Geological / Structural | Dissected Foothill Wash | S Kazakhstan (Kyzylkum–Karatau Foothills) | CV 96.7 | ~1.76 km × 1.76 km mosaic · z=16 optical
+Dissected Foothill Wash in S Kazakhstan (Kyzylkum–Karatau Foothills) (visually audited z=16 Esri World_Imagery mosaic).
+Low-relief dissected rocky wash and scrubby foothill outcrops free of modern settlement.</description>
+      <Point><coordinates>66.97815,43.93746,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A+] TI-B129J-001 — Dark Folded Strata Escarpment</name>
+      <description>Geological / Structural | Folded Bedrock Escarpment | E Mongolia (Dornogovi–Khongoryn Rim) | CV 97.6 | ~1.75 km × 1.75 km mosaic · z=16 optical
+Folded Bedrock Escarpment in E Mongolia (Dornogovi–Khongoryn Rim) (visually audited z=16 Esri World_Imagery mosaic).
+High-relief dark folded bedrock ridge with layered strata and sharp shadow escarpment.</description>
+      <Point><coordinates>109.38538,44.46515,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A+] TI-B129J-002 — Parallel Linear Cuesta Fault Scarps</name>
+      <description>Geological / Structural | Parallel Cuesta Fault Scarps | E Mongolia (Dornogovi–Khongoryn Rim) | CV 92.2 | ~1.74 km × 1.74 km mosaic · z=16 optical
+Parallel Cuesta Fault Scarps in E Mongolia (Dornogovi–Khongoryn Rim) (visually audited z=16 Esri World_Imagery mosaic).
+Striking parallel linear rock scarps and cuestas cutting cleanly across dark arid plateau.</description>
+      <Point><coordinates>109.27002,44.50826,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A+] TI-B129J-003 — Golden Dendritic Canyon System</name>
+      <description>Geological / Structural | Deeply Incised Dendritic Canyons | E Mongolia (Dornogovi–Khongoryn Rim) | CV 87.1 | ~1.74 km × 1.74 km mosaic · z=16 optical
+Deeply Incised Dendritic Canyons in E Mongolia (Dornogovi–Khongoryn Rim) (visually audited z=16 Esri World_Imagery mosaic).
+Deeply incised golden-tan dendritic canyons carved dramatically into a dark desert plateau.</description>
+      <Point><coordinates>108.59985,44.64521,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A] TI-B129J-004 — Intersecting Fractured Bedrock Ridges</name>
+      <description>Geological / Structural | Fractured Bedrock Ridge System | E Mongolia (Dornogovi–Khongoryn Rim) | CV 92.4 | ~1.74 km × 1.74 km mosaic · z=16 optical
+Fractured Bedrock Ridge System in E Mongolia (Dornogovi–Khongoryn Rim) (visually audited z=16 Esri World_Imagery mosaic).
+Crisp intersecting fracture ridges and deep diagonal gullies across exposed bedrock.</description>
+      <Point><coordinates>109.64905,44.80522,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A] TI-B129J-005 — Reticulated Dark Ridge Network</name>
+      <description>Geological / Structural | Reticulated Bedrock Ridges | E Mongolia (Dornogovi–Khongoryn Rim) | CV 90.9 | ~1.75 km × 1.75 km mosaic · z=16 optical
+Reticulated Bedrock Ridges in E Mongolia (Dornogovi–Khongoryn Rim) (visually audited z=16 Esri World_Imagery mosaic).
+Sharp dark reticulated and dendritic bedrock ridges contrasting against ochre desert floor.</description>
+      <Point><coordinates>108.69873,44.28847,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A] TI-B129J-006 — Arcuate Ridge &amp; Dry Canyon Bend</name>
+      <description>Geological / Structural | Crescentic Ridge &amp; Canyon Bend | E Mongolia (Dornogovi–Khongoryn Rim) | CV 90.6 | ~1.75 km × 1.75 km mosaic · z=16 optical
+Crescentic Ridge &amp; Canyon Bend in E Mongolia (Dornogovi–Khongoryn Rim) (visually audited z=16 Esri World_Imagery mosaic).
+Rugged crescent ridges wrapping a curving dry canyon wash with bright sediment streak.</description>
+      <Point><coordinates>108.57239,44.4377,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A] TI-B129J-007 — Terracotta Dendritic Erosion Ribs</name>
+      <description>Geological / Structural | Sculpted Dendritic Erosion Ribs | E Mongolia (Dornogovi–Khongoryn Rim) | CV 89.5 | ~1.75 km × 1.75 km mosaic · z=16 optical
+Sculpted Dendritic Erosion Ribs in E Mongolia (Dornogovi–Khongoryn Rim) (visually audited z=16 Esri World_Imagery mosaic).
+Sculpted pale-terracotta dendritic ridges forming crisp parallel erosion ribs.</description>
+      <Point><coordinates>109.26453,44.37884,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A-] TI-B129J-008 — Dense Dendritic Badland Network</name>
+      <description>Geological / Structural | Dendritic Badland Dissection | E Mongolia (Dornogovi–Khongoryn Rim) | CV 91.6 | ~1.74 km × 1.74 km mosaic · z=16 optical
+Dendritic Badland Dissection in E Mongolia (Dornogovi–Khongoryn Rim) (visually audited z=16 Esri World_Imagery mosaic).
+Fine dendritic incised gully network dissecting pale sandstone plateau.</description>
+      <Point><coordinates>109.38538,44.64912,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A-] TI-B129J-009 — Sweeping Ochre Alluvial Fan</name>
+      <description>Geological / Structural | Alluvial Braided Fan | E Mongolia (Dornogovi–Khongoryn Rim) | CV 91.3 | ~1.75 km × 1.75 km mosaic · z=16 optical
+Alluvial Braided Fan in E Mongolia (Dornogovi–Khongoryn Rim) (visually audited z=16 Esri World_Imagery mosaic).
+Sweeping braided pale and ochre alluvial channels cutting across darker flats.</description>
+      <Point><coordinates>109.31396,44.39062,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A-] TI-B129J-010 — Parallel Jointed Bedrock Ridges</name>
+      <description>Geological / Structural | Jointed Linear Bedrock Ridges | E Mongolia (Dornogovi–Khongoryn Rim) | CV 90.1 | ~1.74 km × 1.74 km mosaic · z=16 optical
+Jointed Linear Bedrock Ridges in E Mongolia (Dornogovi–Khongoryn Rim) (visually audited z=16 Esri World_Imagery mosaic).
+Crisp parallel linear rock ridges displaying systematic tectonic jointing.</description>
+      <Point><coordinates>109.69849,44.79353,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A-] TI-B129J-011 — Branching Incised Massif Canyon</name>
+      <description>Geological / Structural | Incised Massif Canyon | E Mongolia (Dornogovi–Khongoryn Rim) | CV 88.1 | ~1.74 km × 1.74 km mosaic · z=16 optical
+Incised Massif Canyon in E Mongolia (Dornogovi–Khongoryn Rim) (visually audited z=16 Esri World_Imagery mosaic).
+Dark branching canyon system incised deeply into exposed rocky massif.</description>
+      <Point><coordinates>109.41284,44.73503,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A-] TI-B129J-012 — Linear Escarpment &amp; Dry Wash</name>
+      <description>Geological / Structural | Escarpment &amp; Pediment Wash | E Mongolia (Dornogovi–Khongoryn Rim) | CV 87.3 | ~1.74 km × 1.74 km mosaic · z=16 optical
+Escarpment &amp; Pediment Wash in E Mongolia (Dornogovi–Khongoryn Rim) (visually audited z=16 Esri World_Imagery mosaic).
+Prominent linear escarpment and dendritic ridges descending toward pale dry wash.</description>
+      <Point><coordinates>109.30847,44.64521,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A-] TI-B129J-013 — Feather-Patterned Plateau Dissection</name>
+      <description>Geological / Structural | Feather-Drainage Dissection | E Mongolia (Dornogovi–Khongoryn Rim) | CV 86.7 | ~1.74 km × 1.74 km mosaic · z=16 optical
+Feather-Drainage Dissection in E Mongolia (Dornogovi–Khongoryn Rim) (visually audited z=16 Esri World_Imagery mosaic).
+Dense branching feather-like drainage dissection across elevated tan plateau.</description>
+      <Point><coordinates>109.83032,44.6413,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A-] TI-B129J-014 — Sharp Diagonal Fault Scarp Ridge</name>
+      <description>Geological / Structural | Diagonal Fault Scarp | E Mongolia (Dornogovi–Khongoryn Rim) | CV 86.7 | ~1.76 km × 1.76 km mosaic · z=16 optical
+Diagonal Fault Scarp in E Mongolia (Dornogovi–Khongoryn Rim) (visually audited z=16 Esri World_Imagery mosaic).
+Sharp diagonal dark rocky fault scarp cutting cleanly across ochre basin.</description>
+      <Point><coordinates>109.55017,44.1152,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[B+] TI-B129J-015 — Ochre Dissected Ridge Complex</name>
+      <description>Geological / Structural | Dissected Ridge Complex | E Mongolia (Dornogovi–Khongoryn Rim) | CV 89.7 | ~1.74 km × 1.74 km mosaic · z=16 optical
+Dissected Ridge Complex in E Mongolia (Dornogovi–Khongoryn Rim) (visually audited z=16 Esri World_Imagery mosaic).
+Dissected ochre ridges and narrow incised valleys with natural desert relief.</description>
+      <Point><coordinates>109.30298,44.71551,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[B+] TI-B129J-016 — Linear Fault-Guided Wash</name>
+      <description>Geological / Structural | Fault-Guided Wash Channel | E Mongolia (Dornogovi–Khongoryn Rim) | CV 88.0 | ~1.74 km × 1.74 km mosaic · z=16 optical
+Fault-Guided Wash Channel in E Mongolia (Dornogovi–Khongoryn Rim) (visually audited z=16 Esri World_Imagery mosaic).
+Pale linear braided wash crossing dissected bedrock hills.</description>
+      <Point><coordinates>109.46777,44.71551,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[B+] TI-B129J-017 — Convergent Valley Gully Fan</name>
+      <description>Geological / Structural | Convergent Gully Fan | E Mongolia (Dornogovi–Khongoryn Rim) | CV 86.0 | ~1.74 km × 1.74 km mosaic · z=16 optical
+Convergent Gully Fan in E Mongolia (Dornogovi–Khongoryn Rim) (visually audited z=16 Esri World_Imagery mosaic).
+Fine dendritic gully fans converging downslope into broad arid valley.</description>
+      <Point><coordinates>109.87976,44.67647,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[B] TI-B129J-018 — Dark Basalt Outcrop Margin</name>
+      <description>Geological / Structural | Basalt Outcrop &amp; Sand Margin | E Mongolia (Dornogovi–Khongoryn Rim) | CV 95.7 | ~1.75 km × 1.75 km mosaic · z=16 optical
+Basalt Outcrop &amp; Sand Margin in E Mongolia (Dornogovi–Khongoryn Rim) (visually audited z=16 Esri World_Imagery mosaic).
+High-contrast dark rocky/basalt plain meeting pale windblown sand sheet.</description>
+      <Point><coordinates>109.64355,44.2806,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[B] TI-B129J-019 — Diagonal Dark Tectonic Trough</name>
+      <description>Geological / Structural | Linear Tectonic Trough | E Mongolia (Dornogovi–Khongoryn Rim) | CV 94.2 | ~1.75 km × 1.75 km mosaic · z=16 optical
+Linear Tectonic Trough in E Mongolia (Dornogovi–Khongoryn Rim) (visually audited z=16 Esri World_Imagery mosaic).
+Linear diagonal trough with faint pale alkali streaks in remote Dornogovi basin.</description>
+      <Point><coordinates>109.80835,44.24126,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[B] TI-B129J-020 — Arid Dissected Slope &amp; Wash</name>
+      <description>Geological / Structural | Dissected Slope &amp; Wash | E Mongolia (Dornogovi–Khongoryn Rim) | CV 86.2 | ~1.74 km × 1.74 km mosaic · z=16 optical
+Dissected Slope &amp; Wash in E Mongolia (Dornogovi–Khongoryn Rim) (visually audited z=16 Esri World_Imagery mosaic).
+Broad dry wash bordering gently dissected bedrock slopes.</description>
+      <Point><coordinates>109.70947,44.50434,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A+] TI-B129K-001 — Banded Red-Pale Strata &amp; Dune Ribs</name>
+      <description>Geological / Structural | Banded Parallel Strata &amp; Dunes | W Australia (Gibson–Little Sandy Desert Ranges) | CV 91.2 | ~2.24 km × 2.24 km mosaic · z=16 optical
+Banded Parallel Strata &amp; Dunes in W Australia (Gibson–Little Sandy Desert Ranges) (visually audited z=16 Esri World_Imagery mosaic).
+Dramatic banded parallel red and pale rock strata interwoven with longitudinal dune ribs.</description>
+      <Point><coordinates>123.04138,-23.93605,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A+] TI-B129K-002 — Arcuate Layered Sandstone Amphitheater</name>
+      <description>Geological / Structural | Curved Sandstone Escarpment | W Australia (Gibson–Little Sandy Desert Ranges) | CV 90.1 | ~2.23 km × 2.23 km mosaic · z=16 optical
+Curved Sandstone Escarpment in W Australia (Gibson–Little Sandy Desert Ranges) (visually audited z=16 Esri World_Imagery mosaic).
+Curved layered sandstone escarpment forming a bold amphitheater ridge above red dunes.</description>
+      <Point><coordinates>123.14026,-24.04145,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A+] TI-B129K-003 — Honeycomb Claypan &amp; Red Dune Network</name>
+      <description>Geological / Structural | Polygonal Claypan &amp; Dune Network | W Australia (Gibson–Little Sandy Desert Ranges) | CV 90.1 | ~2.23 km × 2.23 km mosaic · z=16 optical
+Polygonal Claypan &amp; Dune Network in W Australia (Gibson–Little Sandy Desert Ranges) (visually audited z=16 Esri World_Imagery mosaic).
+Extraordinary polygonal/honeycomb network of pale claypans enclosed by red sand ridges.</description>
+      <Point><coordinates>122.47009,-23.98123,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A] TI-B129K-004 — Dark Desert Massif &amp; Dune Margin</name>
+      <description>Geological / Structural | Desert Massif &amp; Dune Margin | W Australia (Gibson–Little Sandy Desert Ranges) | CV 93.7 | ~2.22 km × 2.22 km mosaic · z=16 optical
+Desert Massif &amp; Dune Margin in W Australia (Gibson–Little Sandy Desert Ranges) (visually audited z=16 Esri World_Imagery mosaic).
+Sharp dark rocky massif and ridge contrasting against bright red dunes and flats.</description>
+      <Point><coordinates>123.85437,-24.63703,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A] TI-B129K-005 — Arcuate Playa Shoreline Margin</name>
+      <description>Geological / Structural | Crescentic Playa Lake Margin | W Australia (Gibson–Little Sandy Desert Ranges) | CV 92.0 | ~2.23 km × 2.23 km mosaic · z=16 optical
+Crescentic Playa Lake Margin in W Australia (Gibson–Little Sandy Desert Ranges) (visually audited z=16 Esri World_Imagery mosaic).
+Curving salt-pan shoreline margin carved into red Gibson–Little Sandy desert.</description>
+      <Point><coordinates>122.92603,-24.20188,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A] TI-B129K-006 — Circular Playa Ring &amp; Sandstone Terraces</name>
+      <description>Geological / Structural | Rimmed Playa Ring &amp; Terraces | W Australia (Gibson–Little Sandy Desert Ranges) | CV 89.9 | ~2.22 km × 2.22 km mosaic · z=16 optical
+Rimmed Playa Ring &amp; Terraces in W Australia (Gibson–Little Sandy Desert Ranges) (visually audited z=16 Esri World_Imagery mosaic).
+Distinct circular pale rimmed playa depression above stepped sandstone terrace ridges.</description>
+      <Point><coordinates>123.04688,-24.67697,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A-] TI-B129K-007 — Diagonal Rocky Ridge &amp; Dune Contact</name>
+      <description>Geological / Structural | Diagonal Ridge-Dune Contact | W Australia (Gibson–Little Sandy Desert Ranges) | CV 91.0 | ~2.23 km × 2.23 km mosaic · z=16 optical
+Diagonal Ridge-Dune Contact in W Australia (Gibson–Little Sandy Desert Ranges) (visually audited z=16 Esri World_Imagery mosaic).
+Strong diagonal contact between dark rocky ridge complex and red linear dunes.</description>
+      <Point><coordinates>123.81042,-24.51714,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A-] TI-B129K-008 — Diagonal Layered Sandstone Cuesta</name>
+      <description>Geological / Structural | Layered Sandstone Cuesta | W Australia (Gibson–Little Sandy Desert Ranges) | CV 90.1 | ~2.24 km × 2.24 km mosaic · z=16 optical
+Layered Sandstone Cuesta in W Australia (Gibson–Little Sandy Desert Ranges) (visually audited z=16 Esri World_Imagery mosaic).
+Layered diagonal sandstone cuesta ridge rising above red desert floor.</description>
+      <Point><coordinates>122.82166,-23.94108,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A-] TI-B129K-009 — Curved Dark Escarpment Ridge</name>
+      <description>Geological / Structural | Arcuate Escarpment Ridge | W Australia (Gibson–Little Sandy Desert Ranges) | CV 89.8 | ~2.22 km × 2.22 km mosaic · z=16 optical
+Arcuate Escarpment Ridge in W Australia (Gibson–Little Sandy Desert Ranges) (visually audited z=16 Esri World_Imagery mosaic).
+Curved dark escarpment ridge flanking parallel red sand ridges.</description>
+      <Point><coordinates>123.00842,-24.55212,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A-] TI-B129K-010 — Sharp Linear Outcrop Ridge</name>
+      <description>Geological / Structural | Faulted Linear Outcrop Ridge | W Australia (Gibson–Little Sandy Desert Ranges) | CV 89.7 | ~2.24 km × 2.24 km mosaic · z=16 optical
+Faulted Linear Outcrop Ridge in W Australia (Gibson–Little Sandy Desert Ranges) (visually audited z=16 Esri World_Imagery mosaic).
+Prominent sharp linear ridge and faulted outcrop cutting across red dune field.</description>
+      <Point><coordinates>122.45911,-23.91597,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A-] TI-B129K-011 — Parallel Banded Cuesta Ridges</name>
+      <description>Geological / Structural | Banded Cuesta Ridges | W Australia (Gibson–Little Sandy Desert Ranges) | CV 89.6 | ~2.22 km × 2.22 km mosaic · z=16 optical
+Banded Cuesta Ridges in W Australia (Gibson–Little Sandy Desert Ranges) (visually audited z=16 Esri World_Imagery mosaic).
+Crisp parallel dark banded rocky cuesta ridges in remote sandy desert.</description>
+      <Point><coordinates>122.55249,-24.79172,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[B+] TI-B129K-012 — Mottled Laterite Outcrop Network</name>
+      <description>Geological / Structural | Reticulated Laterite Outcrops | W Australia (Gibson–Little Sandy Desert Ranges) | CV 92.7 | ~2.22 km × 2.22 km mosaic · z=16 optical
+Reticulated Laterite Outcrops in W Australia (Gibson–Little Sandy Desert Ranges) (visually audited z=16 Esri World_Imagery mosaic).
+Intricate mottled spinifex and duricrust outcrop network in red desert.</description>
+      <Point><coordinates>123.73901,-24.74683,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[B+] TI-B129K-013 — Branching Pale Laterite Drainage</name>
+      <description>Geological / Structural | Branching Laterite Drainage | W Australia (Gibson–Little Sandy Desert Ranges) | CV 92.5 | ~2.22 km × 2.22 km mosaic · z=16 optical
+Branching Laterite Drainage in W Australia (Gibson–Little Sandy Desert Ranges) (visually audited z=16 Esri World_Imagery mosaic).
+Branching pale ironstone/laterite drainage channels across red sandplain.</description>
+      <Point><coordinates>122.90405,-24.61706,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[B+] TI-B129K-014 — Dark Duricrust &amp; Red Dune Mosaic</name>
+      <description>Geological / Structural | Textured Duricrust &amp; Dune Field | W Australia (Gibson–Little Sandy Desert Ranges) | CV 92.2 | ~2.22 km × 2.22 km mosaic · z=16 optical
+Textured Duricrust &amp; Dune Field in W Australia (Gibson–Little Sandy Desert Ranges) (visually audited z=16 Esri World_Imagery mosaic).
+Dense dark scrub and rocky duricrust mosaic over red desert dunes.</description>
+      <Point><coordinates>123.80493,-24.67697,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[B+] TI-B129K-015 — High-Contrast Calcrete Rise</name>
+      <description>Geological / Structural | Exposed Calcrete &amp; Sand Rise | W Australia (Gibson–Little Sandy Desert Ranges) | CV 91.8 | ~2.23 km × 2.23 km mosaic · z=16 optical
+Exposed Calcrete &amp; Sand Rise in W Australia (Gibson–Little Sandy Desert Ranges) (visually audited z=16 Esri World_Imagery mosaic).
+Pale exposed bedrock/calcrete rise framed by red sand ridges.</description>
+      <Point><coordinates>123.01941,-23.99629,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[B+] TI-B129K-016 — Dark Meandering Drainage Channel</name>
+      <description>Geological / Structural | Meandering Desert Drainage | W Australia (Gibson–Little Sandy Desert Ranges) | CV 91.6 | ~2.22 km × 2.22 km mosaic · z=16 optical
+Meandering Desert Drainage in W Australia (Gibson–Little Sandy Desert Ranges) (visually audited z=16 Esri World_Imagery mosaic).
+Curving dark vegetated drainage channel meandering across red sandplain.</description>
+      <Point><coordinates>123.81592,-24.77177,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[B+] TI-B129K-017 — Bold Dendritic Duricrust Channels</name>
+      <description>Geological / Structural | Dendritic Duricrust Channels | W Australia (Gibson–Little Sandy Desert Ranges) | CV 91.2 | ~2.22 km × 2.22 km mosaic · z=16 optical
+Dendritic Duricrust Channels in W Australia (Gibson–Little Sandy Desert Ranges) (visually audited z=16 Esri World_Imagery mosaic).
+Dendritic pale and red drainage channels etched into duricrust terrain.</description>
+      <Point><coordinates>122.96448,-24.56211,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[B+] TI-B129K-018 — Undulating Dune-Wave Ridges</name>
+      <description>Geological / Structural | Undulating Dune-Wave Pattern | W Australia (Gibson–Little Sandy Desert Ranges) | CV 89.8 | ~2.23 km × 2.23 km mosaic · z=16 optical
+Undulating Dune-Wave Pattern in W Australia (Gibson–Little Sandy Desert Ranges) (visually audited z=16 Esri World_Imagery mosaic).
+Crisp undulating dune-ridge wave pattern with dark interdune flats.</description>
+      <Point><coordinates>122.86011,-24.29704,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[B+] TI-B129K-019 — Linear Outcrop &amp; Drainage Trend</name>
+      <description>Geological / Structural | Diagonal Outcrop &amp; Drainage | W Australia (Gibson–Little Sandy Desert Ranges) | CV 89.8 | ~2.22 km × 2.22 km mosaic · z=16 optical
+Diagonal Outcrop &amp; Drainage in W Australia (Gibson–Little Sandy Desert Ranges) (visually audited z=16 Esri World_Imagery mosaic).
+Textured rocky outcrop and drainage network aligned along diagonal trend.</description>
+      <Point><coordinates>123.62915,-24.70692,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[B+] TI-B129K-020 — Dark Dendritic Laterite Channels</name>
+      <description>Geological / Structural | Dendritic Channel Network | W Australia (Gibson–Little Sandy Desert Ranges) | CV 89.7 | ~2.22 km × 2.22 km mosaic · z=16 optical
+Dendritic Channel Network in W Australia (Gibson–Little Sandy Desert Ranges) (visually audited z=16 Esri World_Imagery mosaic).
+Branching dark drainage and laterite channels spanning red desert floor.</description>
+      <Point><coordinates>122.98645,-24.59209,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[B] TI-B129K-021 — Red Sand Ridge &amp; Pale Wash</name>
+      <description>Geological / Structural | Sand Ridge &amp; Alluvial Wash | W Australia (Gibson–Little Sandy Desert Ranges) | CV 92.4 | ~2.23 km × 2.23 km mosaic · z=16 optical
+Sand Ridge &amp; Alluvial Wash in W Australia (Gibson–Little Sandy Desert Ranges) (visually audited z=16 Esri World_Imagery mosaic).
+Red sand ridges flanking a pale alluvial wash dotted with spinifex.</description>
+      <Point><coordinates>123.83789,-24.51214,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[B] TI-B129K-022 — Terracotta Claypan Arc</name>
+      <description>Geological / Structural | Red Claypan &amp; Sandplain | W Australia (Gibson–Little Sandy Desert Ranges) | CV 90.7 | ~2.22 km × 2.22 km mosaic · z=16 optical
+Red Claypan &amp; Sandplain in W Australia (Gibson–Little Sandy Desert Ranges) (visually audited z=16 Esri World_Imagery mosaic).
+Bright terracotta claypan arc amid speckled red sandplain.</description>
+      <Point><coordinates>122.75574,-24.56711,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[B] TI-B129K-023 — Parallel Oblique Seif Dunes</name>
+      <description>Geological / Structural | Longitudinal Seif Dune Field | W Australia (Gibson–Little Sandy Desert Ranges) | CV 90.3 | ~2.23 km × 2.23 km mosaic · z=16 optical
+Longitudinal Seif Dune Field in W Australia (Gibson–Little Sandy Desert Ranges) (visually audited z=16 Esri World_Imagery mosaic).
+Parallel oblique longitudinal dunes with regular crest spacing.</description>
+      <Point><coordinates>123.01392,-24.12169,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[B] TI-B129K-024 — Branching Interdune Seif Corridors</name>
+      <description>Geological / Structural | Interlocking Seif Dunes | W Australia (Gibson–Little Sandy Desert Ranges) | CV 90.1 | ~2.23 km × 2.23 km mosaic · z=16 optical
+Interlocking Seif Dunes in W Australia (Gibson–Little Sandy Desert Ranges) (visually audited z=16 Esri World_Imagery mosaic).
+Parallel seif dunes with branching interdune sand corridors.</description>
+      <Point><coordinates>122.95898,-24.12169,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[B] TI-B129K-025 — Shadow-Banded Red Sandplain</name>
+      <description>Geological / Structural | Banded Sandplain Margin | W Australia (Gibson–Little Sandy Desert Ranges) | CV 89.7 | ~2.22 km × 2.22 km mosaic · z=16 optical
+Banded Sandplain Margin in W Australia (Gibson–Little Sandy Desert Ranges) (visually audited z=16 Esri World_Imagery mosaic).
+Gently undulating red and olive sandplain with linear shadow bands.</description>
+      <Point><coordinates>122.948,-24.72189,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[B-] TI-B129K-026 — Subtle Linear Sand Ridges</name>
+      <description>Geological / Structural | Parallel Linear Sand Ridges | W Australia (Gibson–Little Sandy Desert Ranges) | CV 90.6 | ~2.23 km × 2.23 km mosaic · z=16 optical
+Parallel Linear Sand Ridges in W Australia (Gibson–Little Sandy Desert Ranges) (visually audited z=16 Esri World_Imagery mosaic).
+Low-to-moderate contrast parallel linear sand ridges.</description>
+      <Point><coordinates>122.79419,-24.15177,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[B-] TI-B129K-027 — Diagonal Sand-Wave Terrain</name>
+      <description>Geological / Structural | Low-Relief Dune Terrain | W Australia (Gibson–Little Sandy Desert Ranges) | CV 89.8 | ~2.23 km × 2.23 km mosaic · z=16 optical
+Low-Relief Dune Terrain in W Australia (Gibson–Little Sandy Desert Ranges) (visually audited z=16 Esri World_Imagery mosaic).
+Subtle diagonal sand-wave terrain across remote Little Sandy Desert.</description>
+      <Point><coordinates>122.86011,-24.25197,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A+] TI-B129L-001 — Ringed Oval Island in Lake Gairdner Margin</name>
+      <description>Geological / Structural | Concentric Oval Playa Island | S Australia (Gawler Ranges–Lake Gairdner Margin) | CV 98.6 | ~2.07 km × 2.07 km mosaic · z=16 optical
+Concentric Oval Playa Island in S Australia (Gawler Ranges–Lake Gairdner Margin) (visually audited z=16 Esri World_Imagery mosaic).
+Concentric oval island and ringed lagoon carved into Lake Gairdner margin.</description>
+      <Point><coordinates>136.46667,-32.03602,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A+] TI-B129L-002 — Sinuous Gypsum-Rimmed Lake Islands</name>
+      <description>Geological / Structural | Sinuous Salt-Lake Islands | S Australia (Gawler Ranges–Lake Gairdner Margin) | CV 97.4 | ~2.07 km × 2.07 km mosaic · z=16 optical
+Sinuous Salt-Lake Islands in S Australia (Gawler Ranges–Lake Gairdner Margin) (visually audited z=16 Esri World_Imagery mosaic).
+Sinuous pale salt-lake islands and golden ridges flanking lake floor.</description>
+      <Point><coordinates>135.35156,-31.9941,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A+] TI-B129L-003 — Emerald Playa &amp; Scalloped Islands</name>
+      <description>Geological / Structural | Scalloped Gypsum Lake Islands | S Australia (Gawler Ranges–Lake Gairdner Margin) | CV 96.5 | ~2.07 km × 2.07 km mosaic · z=16 optical
+Scalloped Gypsum Lake Islands in S Australia (Gawler Ranges–Lake Gairdner Margin) (visually audited z=16 Esri World_Imagery mosaic).
+Emerald-and-cream Lake Gairdner floor wrapping scalloped gypsum-rimmed islands.</description>
+      <Point><coordinates>135.36255,-32.01739,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A] TI-B129L-004 — Gypsum-Rimmed Playa Inlets</name>
+      <description>Geological / Structural | Elongated Playa Inlets | S Australia (Gawler Ranges–Lake Gairdner Margin) | CV 99.1 | ~2.07 km × 2.07 km mosaic · z=16 optical
+Elongated Playa Inlets in S Australia (Gawler Ranges–Lake Gairdner Margin) (visually audited z=16 Esri World_Imagery mosaic).
+Elongated gypsum-rimmed playa inlets cutting through red Gawler woodland.</description>
+      <Point><coordinates>136.46118,-32.00808,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A] TI-B129L-005 — Transverse Golden Dune Sheet</name>
+      <description>Geological / Structural | Active Golden Dune Sheet | S Australia (Gawler Ranges–Lake Gairdner Margin) | CV 97.6 | ~2.09 km × 2.09 km mosaic · z=16 optical
+Active Golden Dune Sheet in S Australia (Gawler Ranges–Lake Gairdner Margin) (visually audited z=16 Esri World_Imagery mosaic).
+Bright golden transverse dune sheet contrasting sharply against dark flanking hills.</description>
+      <Point><coordinates>135.36804,-31.49426,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A] TI-B129L-006 — Red Desert &amp; Swirled Playa Margin</name>
+      <description>Geological / Structural | Swirled Playa Shoreline | S Australia (Gawler Ranges–Lake Gairdner Margin) | CV 97.2 | ~2.09 km × 2.09 km mosaic · z=16 optical
+Swirled Playa Shoreline in S Australia (Gawler Ranges–Lake Gairdner Margin) (visually audited z=16 Esri World_Imagery mosaic).
+Dramatic red desert shoreline meeting swirled teal-and-cream salt playa.</description>
+      <Point><coordinates>136.48865,-31.4521,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A] TI-B129L-007 — Curved Headland &amp; Salt-Lake Bay</name>
+      <description>Geological / Structural | Arcuate Playa Headland | S Australia (Gawler Ranges–Lake Gairdner Margin) | CV 96.2 | ~2.07 km × 2.07 km mosaic · z=16 optical
+Arcuate Playa Headland in S Australia (Gawler Ranges–Lake Gairdner Margin) (visually audited z=16 Esri World_Imagery mosaic).
+Arcuate salt-lake bay curving cleanly around raised textured rocky headland.</description>
+      <Point><coordinates>135.41748,-32.01739,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A-] TI-B129L-008 — Red Hills &amp; Pale Salt Shoreline</name>
+      <description>Geological / Structural | Salt Lake Margin &amp; Red Hills | S Australia (Gawler Ranges–Lake Gairdner Margin) | CV 99.3 | ~2.09 km × 2.09 km mosaic · z=16 optical
+Salt Lake Margin &amp; Red Hills in S Australia (Gawler Ranges–Lake Gairdner Margin) (visually audited z=16 Esri World_Imagery mosaic).
+Red rocky terrain meeting pale curving salt-lake shoreline.</description>
+      <Point><coordinates>135.58228,-31.47552,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A-] TI-B129L-009 — Rounded Volcanic Dome Outcrops</name>
+      <description>Geological / Structural | Gawler Volcanic Dome Outcrops | S Australia (Gawler Ranges–Lake Gairdner Margin) | CV 95.9 | ~2.08 km × 2.08 km mosaic · z=16 optical
+Gawler Volcanic Dome Outcrops in S Australia (Gawler Ranges–Lake Gairdner Margin) (visually audited z=16 Esri World_Imagery mosaic).
+Prominent dark rounded volcanic dome outcrops characteristic of Gawler Ranges.</description>
+      <Point><coordinates>135.55481,-31.9102,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[B+] TI-B129L-010 — Dark Hillslope &amp; Salt Margin</name>
+      <description>Geological / Structural | Volcanic Hill &amp; Salt Margin | S Australia (Gawler Ranges–Lake Gairdner Margin) | CV 97.8 | ~2.07 km × 2.07 km mosaic · z=16 optical
+Volcanic Hill &amp; Salt Margin in S Australia (Gawler Ranges–Lake Gairdner Margin) (visually audited z=16 Esri World_Imagery mosaic).
+Volcanic hillslopes bordering bright white salt-lake edge on southwest corner.</description>
+      <Point><coordinates>135.88989,-32.2221,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[B+] TI-B129L-011 — Narrow Winding Gypsum Creek</name>
+      <description>Geological / Structural | Winding Gypsum Channel | S Australia (Gawler Ranges–Lake Gairdner Margin) | CV 96.7 | ~2.08 km × 2.08 km mosaic · z=16 optical
+Winding Gypsum Channel in S Australia (Gawler Ranges–Lake Gairdner Margin) (visually audited z=16 Esri World_Imagery mosaic).
+Winding narrow pale salt-creek and gypsum channel incised across red terrain.</description>
+      <Point><coordinates>136.37878,-31.5645,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[B+] TI-B129L-012 — Crisp Linear Red Dune Ridges</name>
+      <description>Geological / Structural | Parallel Linear Red Dunes | S Australia (Gawler Ranges–Lake Gairdner Margin) | CV 96.6 | ~2.07 km × 2.07 km mosaic · z=16 optical
+Parallel Linear Red Dunes in S Australia (Gawler Ranges–Lake Gairdner Margin) (visually audited z=16 Esri World_Imagery mosaic).
+Crisp parallel linear red dune ridges spanning eastern Gawler margin.</description>
+      <Point><coordinates>136.51611,-31.98012,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[B+] TI-B129L-013 — Arcuate Salt-Bay Shoreline</name>
+      <description>Geological / Structural | Curved Salt-Bay Margin | S Australia (Gawler Ranges–Lake Gairdner Margin) | CV 95.7 | ~2.08 km × 2.08 km mosaic · z=16 optical
+Curved Salt-Bay Margin in S Australia (Gawler Ranges–Lake Gairdner Margin) (visually audited z=16 Esri World_Imagery mosaic).
+Dark scrubland flanking curved pale salt bays along lake rim.</description>
+      <Point><coordinates>135.31311,-31.83557,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[B] TI-B129L-014 — Dark Oval Volcanic Hillock</name>
+      <description>Geological / Structural | Isolated Volcanic Hillock | S Australia (Gawler Ranges–Lake Gairdner Margin) | CV 95.6 | ~2.07 km × 2.07 km mosaic · z=16 optical
+Isolated Volcanic Hillock in S Australia (Gawler Ranges–Lake Gairdner Margin) (visually audited z=16 Esri World_Imagery mosaic).
+Small dark oval hillock rising above flat red scrub plain.</description>
+      <Point><coordinates>135.62622,-32.01739,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[B] TI-B129L-015 — Green-Vegetated Winding Wash</name>
+      <description>Geological / Structural | Vegetated Desert Wash | S Australia (Gawler Ranges–Lake Gairdner Margin) | CV 95.3 | ~2.08 km × 2.08 km mosaic · z=16 optical
+Vegetated Desert Wash in S Australia (Gawler Ranges–Lake Gairdner Margin) (visually audited z=16 Esri World_Imagery mosaic).
+Winding green-vegetated desert wash channel traversing red plain.</description>
+      <Point><coordinates>136.43921,-31.7048,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[B] TI-B129L-016 — Vegetated Claypan Wash Margin</name>
+      <description>Geological / Structural | Claypan &amp; Wash Margin | S Australia (Gawler Ranges–Lake Gairdner Margin) | CV 95.2 | ~2.08 km × 2.08 km mosaic · z=16 optical
+Claypan &amp; Wash Margin in S Australia (Gawler Ranges–Lake Gairdner Margin) (visually audited z=16 Esri World_Imagery mosaic).
+Natural vegetated wash and claypan margin in Gawler foothills.</description>
+      <Point><coordinates>136.43372,-31.65338,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A] TI-B129M-001 — Pale Slickrock Bench &amp; Incised Meander</name>
+      <description>Geological / Structural | Meandering Sandstone Canyon | SW USA (Escalante–Capitol Reef Monocline, UT) | CV 99.9 | ~1.93 km × 1.93 km mosaic · z=16 optical
+Meandering Sandstone Canyon in SW USA (Escalante–Capitol Reef Monocline, UT) (visually audited z=16 Esri World_Imagery mosaic).
+Winding dry canyon channel cut cleanly into pale sandstone bench with crisp cliff shadows.</description>
+      <Point><coordinates>-110.84106,37.749,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A+] TI-B129M-002 — Sheer Fractured Sandstone Rim &amp; Shadow Wall</name>
+      <description>Geological / Structural | Monocline Cliff Escarpment | SW USA (Escalante–Capitol Reef Monocline, UT) | CV 99.9 | ~1.93 km × 1.93 km mosaic · z=16 optical
+Monocline Cliff Escarpment in SW USA (Escalante–Capitol Reef Monocline, UT) (visually audited z=16 Esri World_Imagery mosaic).
+Dramatic linear vertical cliff scarp with deep shadow trough and fractured caprock.</description>
+      <Point><coordinates>-110.84106,37.89653,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[B+] TI-B129M-003 — Terracotta Badland Gullies &amp; Spurs</name>
+      <description>Geological / Structural | Dissected Red-Bed Badlands | SW USA (Escalante–Capitol Reef Monocline, UT) | CV 99.9 | ~1.94 km × 1.94 km mosaic · z=16 optical
+Dissected Red-Bed Badlands in SW USA (Escalante–Capitol Reef Monocline, UT) (visually audited z=16 Esri World_Imagery mosaic).
+Branching erosional gullies carved across reddish-tan sandstone and shale slopes.</description>
+      <Point><coordinates>-111.01135,37.66208,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[B] TI-B129M-004 — Slickrock Bench Overlooking Red-Bed Canyons</name>
+      <description>Geological / Structural | Plateau Bench &amp; Rim | SW USA (Escalante–Capitol Reef Monocline, UT) | CV 99.9 | ~1.93 km × 1.93 km mosaic · z=16 optical
+Plateau Bench &amp; Rim in SW USA (Escalante–Capitol Reef Monocline, UT) (visually audited z=16 Esri World_Imagery mosaic).
+Flat caprock plateau rim transitioning to fractured slickrock and shallow canyon draws.</description>
+      <Point><coordinates>-111.48926,37.89653,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A] TI-B129M-005 — Multicolored Layered Cuesta &amp; Shale Scarps</name>
+      <description>Geological / Structural | Banded Bentonite Badlands | SW USA (Escalante–Capitol Reef Monocline, UT) | CV 99.9 | ~1.92 km × 1.92 km mosaic · z=16 optical
+Banded Bentonite Badlands in SW USA (Escalante–Capitol Reef Monocline, UT) (visually audited z=16 Esri World_Imagery mosaic).
+Alternating pale green, cream, and terracotta sedimentary bands eroded into sharp scarps.</description>
+      <Point><coordinates>-111.15967,38.26406,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A+] TI-B129M-006 — High-Relief Faceted Monocline Spurs</name>
+      <description>Geological / Structural | Folded Monocline Massif | SW USA (Escalante–Capitol Reef Monocline, UT) | CV 99.9 | ~1.93 km × 1.93 km mosaic · z=16 optical
+Folded Monocline Massif in SW USA (Escalante–Capitol Reef Monocline, UT) (visually audited z=16 Esri World_Imagery mosaic).
+Sharply dissected monocline ridge with deep shadow canyons and prominent faceted spurs.</description>
+      <Point><coordinates>-110.87402,38.04377,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[B] TI-B129M-007 — Chalky Claystone Domes &amp; Gypsum Ridges</name>
+      <description>Geological / Structural | Pale Eroded Badland Domes | SW USA (Escalante–Capitol Reef Monocline, UT) | CV 99.9 | ~1.92 km × 1.92 km mosaic · z=16 optical
+Pale Eroded Badland Domes in SW USA (Escalante–Capitol Reef Monocline, UT) (visually audited z=16 Esri World_Imagery mosaic).
+Pale eroded bentonite and gypsum domes with dendritic rills; slight high-albedo rim.</description>
+      <Point><coordinates>-110.79712,38.33735,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A-] TI-B129M-008 — Sinuous Canyon Across Red-Bed Plateau</name>
+      <description>Geological / Structural | Incised Plateau Gorge | SW USA (Escalante–Capitol Reef Monocline, UT) | CV 99.9 | ~1.93 km × 1.93 km mosaic · z=16 optical
+Incised Plateau Gorge in SW USA (Escalante–Capitol Reef Monocline, UT) (visually audited z=16 Esri World_Imagery mosaic).
+Narrow meandering canyon entrenched into layered red-brown plateau strata.</description>
+      <Point><coordinates>-111.20361,37.95719,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A] TI-B129M-009 — White &amp; Terracotta Dendritic Canyon Basin</name>
+      <description>Geological / Structural | Banded Badland Amphitheater | SW USA (Escalante–Capitol Reef Monocline, UT) | CV 99.9 | ~1.92 km × 1.92 km mosaic · z=16 optical
+Banded Badland Amphitheater in SW USA (Escalante–Capitol Reef Monocline, UT) (visually audited z=16 Esri World_Imagery mosaic).
+Intricately terraced white and red sedimentary strata carved by dendritic gullies.</description>
+      <Point><coordinates>-111.11023,38.15616,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A+] TI-B129M-010 — Classic Dendritic Mancos Badland Ribs</name>
+      <description>Geological / Structural | Ribbed Claystone Hogback | SW USA (Escalante–Capitol Reef Monocline, UT) | CV 99.9 | ~1.92 km × 1.92 km mosaic · z=16 optical
+Ribbed Claystone Hogback in SW USA (Escalante–Capitol Reef Monocline, UT) (visually audited z=16 Esri World_Imagery mosaic).
+Crisply ribbed claystone hogback slopes with dense symmetric badland rilling.</description>
+      <Point><coordinates>-110.92896,38.1907,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[B+] TI-B129M-011 — Terracotta Slickrock &amp; Joint Fractures</name>
+      <description>Geological / Structural | Desert Slickrock Domes | SW USA (Escalante–Capitol Reef Monocline, UT) | CV 99.9 | ~1.93 km × 1.93 km mosaic · z=16 optical
+Desert Slickrock Domes in SW USA (Escalante–Capitol Reef Monocline, UT) (visually audited z=16 Esri World_Imagery mosaic).
+Rounded terracotta sandstone domes crisscrossed by erosional fractures.</description>
+      <Point><coordinates>-110.60486,37.8011,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A+] TI-B129M-012 — Twin Deep Slot Canyons in Sandstone Fins</name>
+      <description>Geological / Structural | Parallel Slot Canyons | SW USA (Escalante–Capitol Reef Monocline, UT) | CV 99.9 | ~1.94 km × 1.94 km mosaic · z=16 optical
+Parallel Slot Canyons in SW USA (Escalante–Capitol Reef Monocline, UT) (visually audited z=16 Esri World_Imagery mosaic).
+Parallel dark-shadow slot canyons slicing diagonally across bright ochre sandstone fins.</description>
+      <Point><coordinates>-111.10474,37.67947,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[B+] TI-B129M-013 — Jointed Dark Sandstone Slickrock &amp; Gullies</name>
+      <description>Geological / Structural | Fractured Caprock Plateau | SW USA (Escalante–Capitol Reef Monocline, UT) | CV 99.9 | ~1.93 km × 1.93 km mosaic · z=16 optical
+Fractured Caprock Plateau in SW USA (Escalante–Capitol Reef Monocline, UT) (visually audited z=16 Esri World_Imagery mosaic).
+Heavily fractured dark-toned sandstone caprock dissected by dry desert gullies.</description>
+      <Point><coordinates>-110.90698,38.06539,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A] TI-B129M-014 — Stepped Sandstone Cliff &amp; Curved Rim</name>
+      <description>Geological / Structural | Curved Canyon Amphitheater | SW USA (Escalante–Capitol Reef Monocline, UT) | CV 99.9 | ~1.94 km × 1.94 km mosaic · z=16 optical
+Curved Canyon Amphitheater in SW USA (Escalante–Capitol Reef Monocline, UT) (visually audited z=16 Esri World_Imagery mosaic).
+Sweeping curved canyon rim with stepped sandstone benches and shadowed talus.</description>
+      <Point><coordinates>-110.87952,37.67078,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A] TI-B129M-015 — Parallel Ribbed Strata &amp; Dry Canyon Wash</name>
+      <description>Geological / Structural | Linear Monocline Fault Scarp | SW USA (Escalante–Capitol Reef Monocline, UT) | CV 99.9 | ~1.93 km × 1.93 km mosaic · z=16 optical
+Linear Monocline Fault Scarp in SW USA (Escalante–Capitol Reef Monocline, UT) (visually audited z=16 Esri World_Imagery mosaic).
+Sharp linear monocline ridge flanked by parallel tilted beds and an incised wash.</description>
+      <Point><coordinates>-110.70923,38.04809,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A-] TI-B129M-016 — Flat-Topped Badland Spurs &amp; Dry Valley</name>
+      <description>Geological / Structural | Banded Shale Mesas | SW USA (Escalante–Capitol Reef Monocline, UT) | CV 99.9 | ~1.93 km × 1.93 km mosaic · z=16 optical
+Banded Shale Mesas in SW USA (Escalante–Capitol Reef Monocline, UT) (visually audited z=16 Esri World_Imagery mosaic).
+Crisp banded shale spurs and flat-topped mesas descending into a pale dry valley.</description>
+      <Point><coordinates>-110.68176,38.00049,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A] TI-B129M-017 — Stepped Sandstone Cuesta &amp; Side Canyons</name>
+      <description>Geological / Structural | Stratified Cuesta Escarpment | SW USA (Escalante–Capitol Reef Monocline, UT) | CV 99.9 | ~1.93 km × 1.93 km mosaic · z=16 optical
+Stratified Cuesta Escarpment in SW USA (Escalante–Capitol Reef Monocline, UT) (visually audited z=16 Esri World_Imagery mosaic).
+Layered sandstone escarpment carved by deeply shadowed transverse canyons.</description>
+      <Point><coordinates>-110.67627,38.08269,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A-] TI-B129M-018 — Stepped Red-Rock Cliffs &amp; Shadow Walls</name>
+      <description>Geological / Structural | Terracotta Cliff Escarpments | SW USA (Escalante–Capitol Reef Monocline, UT) | CV 99.9 | ~1.92 km × 1.92 km mosaic · z=16 optical
+Terracotta Cliff Escarpments in SW USA (Escalante–Capitol Reef Monocline, UT) (visually audited z=16 Esri World_Imagery mosaic).
+Dramatic red-rock plateau escarpments with sheer cliff faces and dark talus shadows.</description>
+      <Point><coordinates>-111.50024,38.29856,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[B-] TI-B129M-019 — Reddish Sandstone Upland &amp; Shallow Gullies</name>
+      <description>Geological / Structural | Textured Sandstone Bench | SW USA (Escalante–Capitol Reef Monocline, UT) | CV 99.9 | ~1.94 km × 1.94 km mosaic · z=16 optical
+Textured Sandstone Bench in SW USA (Escalante–Capitol Reef Monocline, UT) (visually audited z=16 Esri World_Imagery mosaic).
+Moderately dissected reddish-ochre sandstone bench with minor branching drainages.</description>
+      <Point><coordinates>-111.46729,37.70555,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A+] TI-B129M-020 — Deep Gorge Through Banded Red &amp; Pale Strata</name>
+      <description>Geological / Structural | Entrenched Sinuous Canyon | SW USA (Escalante–Capitol Reef Monocline, UT) | CV 99.9 | ~1.92 km × 1.92 km mosaic · z=16 optical
+Entrenched Sinuous Canyon in SW USA (Escalante–Capitol Reef Monocline, UT) (visually audited z=16 Esri World_Imagery mosaic).
+Bold sinuous canyon entrenched through sharply banded terracotta and cream cliff strata.</description>
+      <Point><coordinates>-111.28052,38.277,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[B+] TI-B129M-021 — Fractured Reddish Slickrock &amp; Dry Washes</name>
+      <description>Geological / Structural | Jointed Slickrock Bench | SW USA (Escalante–Capitol Reef Monocline, UT) | CV 99.9 | ~1.93 km × 1.93 km mosaic · z=16 optical
+Jointed Slickrock Bench in SW USA (Escalante–Capitol Reef Monocline, UT) (visually audited z=16 Esri World_Imagery mosaic).
+Reddish fractured sandstone bench cut by shallow parallel desert drainages.</description>
+      <Point><coordinates>-110.61584,37.75769,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[B+] TI-B129M-022 — Fractured Sandstone Plateau &amp; Drainage</name>
+      <description>Geological / Structural | Slickrock Wash Network | SW USA (Escalante–Capitol Reef Monocline, UT) | CV 99.9 | ~1.93 km × 1.93 km mosaic · z=16 optical
+Slickrock Wash Network in SW USA (Escalante–Capitol Reef Monocline, UT) (visually audited z=16 Esri World_Imagery mosaic).
+Densely jointed sandstone slickrock sloping into a branching canyon wash network.</description>
+      <Point><coordinates>-110.96741,37.9052,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A] TI-B129M-023 — Entrenched Gorge &amp; Vertical Strata Ribs</name>
+      <description>Geological / Structural | Curving Canyon Gorge | SW USA (Escalante–Capitol Reef Monocline, UT) | CV 99.9 | ~1.92 km × 1.92 km mosaic · z=16 optical
+Curving Canyon Gorge in SW USA (Escalante–Capitol Reef Monocline, UT) (visually audited z=16 Esri World_Imagery mosaic).
+Bold curving canyon slicing cleanly past red-and-tan vertical sandstone ribs.</description>
+      <Point><coordinates>-111.12671,38.20366,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A] TI-B129M-024 — Shadowed Cliff Amphitheater &amp; Caprock</name>
+      <description>Geological / Structural | Stepped Canyon Rim | SW USA (Escalante–Capitol Reef Monocline, UT) | CV 99.9 | ~1.94 km × 1.94 km mosaic · z=16 optical
+Stepped Canyon Rim in SW USA (Escalante–Capitol Reef Monocline, UT) (visually audited z=16 Esri World_Imagery mosaic).
+Rugged stepped sandstone rim dropping into a shadowed canyon amphitheater.</description>
+      <Point><coordinates>-110.86853,37.70555,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[B+] TI-B129M-025 — Pale Cliff Strata &amp; Dry Canyon Drainage</name>
+      <description>Geological / Structural | Curved Sandstone Ridge | SW USA (Escalante–Capitol Reef Monocline, UT) | CV 99.9 | ~1.93 km × 1.93 km mosaic · z=16 optical
+Curved Sandstone Ridge in SW USA (Escalante–Capitol Reef Monocline, UT) (visually audited z=16 Esri World_Imagery mosaic).
+Curving sandstone ridgeline exposing pale bedded cliffs above a dry canyon floor.</description>
+      <Point><coordinates>-111.04431,37.99183,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A-] TI-B129N-001 — Sculpted Desert Hills &amp; Central Depression</name>
+      <description>Geological / Structural | Volcanic/Arid Hill Complex | SW USA (Black Rock–Smoke Creek Desert, NV) | CV 99.9 | ~1.85 km × 1.85 km mosaic · z=16 optical
+Volcanic/Arid Hill Complex in SW USA (Black Rock–Smoke Creek Desert, NV) (visually audited z=16 Esri World_Imagery mosaic).
+Arid eroded volcanic and badland hills framing a distinct circular saddle depression.</description>
+      <Point><coordinates>-118.62488,41.00892,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A-] TI-B129N-002 — Pale Eroded Ridge &amp; Radial Shadow Gullies</name>
+      <description>Geological / Structural | Alkali-Crusted Ridge | SW USA (Black Rock–Smoke Creek Desert, NV) | CV 99.9 | ~1.85 km × 1.85 km mosaic · z=16 optical
+Alkali-Crusted Ridge in SW USA (Black Rock–Smoke Creek Desert, NV) (visually audited z=16 Esri World_Imagery mosaic).
+Bright alkali-crusted desert ridge incised by sharp radial shadow gullies.</description>
+      <Point><coordinates>-119.22913,40.8886,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[B] TI-B129N-003 — Braided Rocky Washes &amp; Eroded Fan</name>
+      <description>Geological / Structural | Dissected Desert Bajada | SW USA (Black Rock–Smoke Creek Desert, NV) | CV 99.9 | ~1.85 km × 1.85 km mosaic · z=16 optical
+Dissected Desert Bajada in SW USA (Black Rock–Smoke Creek Desert, NV) (visually audited z=16 Esri World_Imagery mosaic).
+Alluvial bajada dissected by branching dry washes across pale desert sediment.</description>
+      <Point><coordinates>-119.33899,40.73893,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A] TI-B129N-004 — High-Relief Dark Ridge &amp; Talus Chutes</name>
+      <description>Geological / Structural | Steep Basalt Range Ridge | SW USA (Black Rock–Smoke Creek Desert, NV) | CV 99.9 | ~1.84 km × 1.84 km mosaic · z=16 optical
+Steep Basalt Range Ridge in SW USA (Black Rock–Smoke Creek Desert, NV) (visually audited z=16 Esri World_Imagery mosaic).
+Steep dark volcanic/metamorphic mountain ridge with crisp talus chutes and shadows.</description>
+      <Point><coordinates>-118.56445,41.21172,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A-] TI-B129N-005 — V-Shaped Dry Canyons &amp; Riparian Draw</name>
+      <description>Geological / Structural | Sculpted Range Spurs | SW USA (Black Rock–Smoke Creek Desert, NV) | CV 99.9 | ~1.84 km × 1.84 km mosaic · z=16 optical
+Sculpted Range Spurs in SW USA (Black Rock–Smoke Creek Desert, NV) (visually audited z=16 Esri World_Imagery mosaic).
+High-relief sculpted mountain spurs separated by V-shaped canyons and a narrow green draw.</description>
+      <Point><coordinates>-118.4436,41.28606,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[B-] TI-B129N-006 — Muted Desert Foothills &amp; Shallow Draws</name>
+      <description>Geological / Structural | Rolling Scrub Hills | SW USA (Black Rock–Smoke Creek Desert, NV) | CV 99.9 | ~1.84 km × 1.84 km mosaic · z=16 optical
+Rolling Scrub Hills in SW USA (Black Rock–Smoke Creek Desert, NV) (visually audited z=16 Esri World_Imagery mosaic).
+Low-relief rolling desert hills with weak but natural dendritic drainage texture.</description>
+      <Point><coordinates>-118.49854,41.33145,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[B+] TI-B129N-007 — Shadowed Gullies &amp; Pale Fan Margin</name>
+      <description>Geological / Structural | Rugged Range Spurs | SW USA (Black Rock–Smoke Creek Desert, NV) | CV 99.9 | ~1.84 km × 1.84 km mosaic · z=16 optical
+Rugged Range Spurs in SW USA (Black Rock–Smoke Creek Desert, NV) (visually audited z=16 Esri World_Imagery mosaic).
+Arid mountain spurs with dark shadow gullies dropping onto a pale desert fan.</description>
+      <Point><coordinates>-118.43262,41.25716,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A-] TI-B129N-008 — Rhythmic Eroded Desert Foothills</name>
+      <description>Geological / Structural | Parallel Ridge-and-Swale | SW USA (Black Rock–Smoke Creek Desert, NV) | CV 99.9 | ~1.84 km × 1.84 km mosaic · z=16 optical
+Parallel Ridge-and-Swale in SW USA (Black Rock–Smoke Creek Desert, NV) (visually audited z=16 Esri World_Imagery mosaic).
+Bold parallel ridge-and-swale foothills showing regular rhythmic erosion.</description>
+      <Point><coordinates>-118.52051,41.05864,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A+] TI-B129N-009 — High-Relief Crests &amp; Deep Shadow Canyons</name>
+      <description>Geological / Structural | Dendritic Mountain Massif | SW USA (Black Rock–Smoke Creek Desert, NV) | CV 99.9 | ~1.85 km × 1.85 km mosaic · z=16 optical
+Dendritic Mountain Massif in SW USA (Black Rock–Smoke Creek Desert, NV) (visually audited z=16 Esri World_Imagery mosaic).
+Dramatic dendritic mountain ridges with sharp crests and deeply shadowed canyon walls.</description>
+      <Point><coordinates>-118.6853,40.81381,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[B+] TI-B129N-010 — Metamorphic Outcrop &amp; Talus Apron</name>
+      <description>Geological / Structural | Pale Talus Dome &amp; Ridge | SW USA (Black Rock–Smoke Creek Desert, NV) | CV 99.9 | ~1.84 km × 1.84 km mosaic · z=16 optical
+Pale Talus Dome &amp; Ridge in SW USA (Black Rock–Smoke Creek Desert, NV) (visually audited z=16 Esri World_Imagery mosaic).
+Pale smooth talus slope wrapping a jagged dark volcanic/metamorphic ridge outcrop.</description>
+      <Point><coordinates>-118.54797,41.23651,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A-] TI-B129N-011 — Pale Badland Terraces &amp; Sinuous Channels</name>
+      <description>Geological / Structural | Dissected Lakebed Terraces | SW USA (Black Rock–Smoke Creek Desert, NV) | CV 99.9 | ~1.85 km × 1.85 km mosaic · z=16 optical
+Dissected Lakebed Terraces in SW USA (Black Rock–Smoke Creek Desert, NV) (visually audited z=16 Esri World_Imagery mosaic).
+Intricate pale eroded lacustrine terraces cut by crisp sinuous dry channels.</description>
+      <Point><coordinates>-118.94897,40.82628,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A+] TI-B129N-012 — Parallel Banded Hogback &amp; Slate Ridges</name>
+      <description>Geological / Structural | Tilted Hogback Strata | SW USA (Black Rock–Smoke Creek Desert, NV) | CV 99.9 | ~1.85 km × 1.85 km mosaic · z=16 optical
+Tilted Hogback Strata in SW USA (Black Rock–Smoke Creek Desert, NV) (visually audited z=16 Esri World_Imagery mosaic).
+Spectacular diagonally tilted hogback ridges in alternating cream, slate, and tan beds.</description>
+      <Point><coordinates>-118.6908,40.70563,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A] TI-B129N-013 — Crisp Dendritic Mountain Canyon Network</name>
+      <description>Geological / Structural | Scalloped Range Spurs | SW USA (Black Rock–Smoke Creek Desert, NV) | CV 99.9 | ~1.85 km × 1.85 km mosaic · z=16 optical
+Scalloped Range Spurs in SW USA (Black Rock–Smoke Creek Desert, NV) (visually audited z=16 Esri World_Imagery mosaic).
+Sharply scalloped mountain spurs and shadowed desert canyons in high relief.</description>
+      <Point><coordinates>-118.77869,40.7431,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[B] TI-B129N-014 — Pale Rocky Outcrops &amp; Foothill Gullies</name>
+      <description>Geological / Structural | Eroded Arid Spurs | SW USA (Black Rock–Smoke Creek Desert, NV) | CV 99.9 | ~1.85 km × 1.85 km mosaic · z=16 optical
+Eroded Arid Spurs in SW USA (Black Rock–Smoke Creek Desert, NV) (visually audited z=16 Esri World_Imagery mosaic).
+Arid eroded ridge spurs with exposed pale bedrock and shallow desert gullies.</description>
+      <Point><coordinates>-119.30603,40.85953,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[B+] TI-B129N-015 — Dark Canyon Ridge &amp; Dry Gorge</name>
+      <description>Geological / Structural | Incised Canyon Range | SW USA (Black Rock–Smoke Creek Desert, NV) | CV 99.9 | ~1.85 km × 1.85 km mosaic · z=16 optical
+Incised Canyon Range in SW USA (Black Rock–Smoke Creek Desert, NV) (visually audited z=16 Esri World_Imagery mosaic).
+Rugged dark canyon range sliced by an incised dry desert gorge.</description>
+      <Point><coordinates>-119.45984,40.79718,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[B-] TI-B129O-001 — Pale Eroded Caliche &amp; Shallow Karst Flats</name>
+      <description>Geological / Structural | Caliche Limestone Floor | N Mexico (Bolsón de Mapimí–Cuatro Ciénegas Rim) | CV 99.9 | ~2.18 km × 2.18 km mosaic · z=16 optical
+Caliche Limestone Floor in N Mexico (Bolsón de Mapimí–Cuatro Ciénegas Rim) (visually audited z=16 Esri World_Imagery mosaic).
+Pale caliche-limestone desert floor with low-relief rocky outcrops and shallow pits.</description>
+      <Point><coordinates>-103.05725,27.09336,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A] TI-B129O-002 — Sinuous Arroyo &amp; Folded Sierra Strata</name>
+      <description>Geological / Structural | Folded Limestone Ridges | N Mexico (Bolsón de Mapimí–Cuatro Ciénegas Rim) | CV 99.9 | ~2.19 km × 2.19 km mosaic · z=16 optical
+Folded Limestone Ridges in N Mexico (Bolsón de Mapimí–Cuatro Ciénegas Rim) (visually audited z=16 Esri World_Imagery mosaic).
+Prominent folded limestone ridgelines enclosing a sinuous desert canyon drainage.</description>
+      <Point><coordinates>-102.32117,26.54922,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[B+] TI-B129O-003 — Dendritic Sierra Arroyo Network</name>
+      <description>Geological / Structural | Diagonal Canyon Ridges | N Mexico (Bolsón de Mapimí–Cuatro Ciénegas Rim) | CV 99.9 | ~2.19 km × 2.19 km mosaic · z=16 optical
+Diagonal Canyon Ridges in N Mexico (Bolsón de Mapimí–Cuatro Ciénegas Rim) (visually audited z=16 Esri World_Imagery mosaic).
+Diagonal rocky limestone ridges cut by branching desert arroyos.</description>
+      <Point><coordinates>-102.60681,26.5787,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A] TI-B129O-004 — Pale Banded Mesas &amp; Sharp Shadow Scarps</name>
+      <description>Geological / Structural | Stratified Rocky Hogbacks | N Mexico (Bolsón de Mapimí–Cuatro Ciénegas Rim) | CV 99.9 | ~2.18 km × 2.18 km mosaic · z=16 optical
+Stratified Rocky Hogbacks in N Mexico (Bolsón de Mapimí–Cuatro Ciénegas Rim) (visually audited z=16 Esri World_Imagery mosaic).
+Crisp white-and-dark stratified mesas and hogbacks with sharp shadow faces.</description>
+      <Point><coordinates>-103.02979,26.91717,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A] TI-B129O-005 — Incised East-West Escarpment Wall</name>
+      <description>Geological / Structural | Linear Sierra Escarpment | N Mexico (Bolsón de Mapimí–Cuatro Ciénegas Rim) | CV 99.9 | ~2.18 km × 2.18 km mosaic · z=16 optical
+Linear Sierra Escarpment in N Mexico (Bolsón de Mapimí–Cuatro Ciénegas Rim) (visually audited z=16 Esri World_Imagery mosaic).
+Bold linear limestone escarpment slicing across dark sierra terrain with carved cliffs.</description>
+      <Point><coordinates>-102.89246,26.7407,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[B+] TI-B129O-006 — Pale Karst-Like Desert Ridges &amp; Rills</name>
+      <description>Geological / Structural | Fractured Limestone Outcrops | N Mexico (Bolsón de Mapimí–Cuatro Ciénegas Rim) | CV 99.9 | ~2.18 km × 2.18 km mosaic · z=16 optical
+Fractured Limestone Outcrops in N Mexico (Bolsón de Mapimí–Cuatro Ciénegas Rim) (visually audited z=16 Esri World_Imagery mosaic).
+Rugged pale limestone outcrops and fractured desert ridges with subtle karstic pitting.</description>
+      <Point><coordinates>-102.38159,27.22044,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A] TI-B129O-007 — Parallel Pale Gypsum/Limestone Ribs</name>
+      <description>Geological / Structural | Ribbed Limestone Ridges | N Mexico (Bolsón de Mapimí–Cuatro Ciénegas Rim) | CV 99.9 | ~2.18 km × 2.18 km mosaic · z=16 optical
+Ribbed Limestone Ridges in N Mexico (Bolsón de Mapimí–Cuatro Ciénegas Rim) (visually audited z=16 Esri World_Imagery mosaic).
+Striking parallel pale ridges separated by crisp dark shadow troughs.</description>
+      <Point><coordinates>-103.04077,27.15692,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A+] TI-B129O-008 — Parallel Gullied Olive Escarpment Wall</name>
+      <description>Geological / Structural | Ribbed Cuesta Flank | N Mexico (Bolsón de Mapimí–Cuatro Ciénegas Rim) | CV 99.9 | ~2.19 km × 2.19 km mosaic · z=16 optical
+Ribbed Cuesta Flank in N Mexico (Bolsón de Mapimí–Cuatro Ciénegas Rim) (visually audited z=16 Esri World_Imagery mosaic).
+Iconic dark-olive cuesta escarpment flank carved by uniform parallel erosional gullies.</description>
+      <Point><coordinates>-102.56836,26.5099,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[B+] TI-B129O-009 — Rocky Sierra Slopes &amp; Branching Arroyos</name>
+      <description>Geological / Structural | Dissected Limestone Hills | N Mexico (Bolsón de Mapimí–Cuatro Ciénegas Rim) | CV 99.9 | ~2.18 km × 2.18 km mosaic · z=16 optical
+Dissected Limestone Hills in N Mexico (Bolsón de Mapimí–Cuatro Ciénegas Rim) (visually audited z=16 Esri World_Imagery mosaic).
+Dissected limestone hills cut by branching dry arroyos and rocky ledges.</description>
+      <Point><coordinates>-102.31018,27.11781,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[B+] TI-B129O-010 — Textured Sierra Dome &amp; Depression</name>
+      <description>Geological / Structural | Synclinal Limestone Dome | N Mexico (Bolsón de Mapimí–Cuatro Ciénegas Rim) | CV 99.9 | ~2.18 km × 2.18 km mosaic · z=16 optical
+Synclinal Limestone Dome in N Mexico (Bolsón de Mapimí–Cuatro Ciénegas Rim) (visually audited z=16 Esri World_Imagery mosaic).
+Curved limestone bedding framing a shallow synclinal depression on scrubby sierra slopes.</description>
+      <Point><coordinates>-102.67822,26.72108,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A-] TI-B129O-011 — Concentric Rimmed Limestone Ridge</name>
+      <description>Geological / Structural | Oval Structural Outcrop | N Mexico (Bolsón de Mapimí–Cuatro Ciénegas Rim) | CV 99.9 | ~2.19 km × 2.19 km mosaic · z=16 optical
+Oval Structural Outcrop in N Mexico (Bolsón de Mapimí–Cuatro Ciénegas Rim) (visually audited z=16 Esri World_Imagery mosaic).
+Distinct concentric/looping limestone ridge framing a dark oval bedrock outcrop.</description>
+      <Point><coordinates>-103.51868,26.66219,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A-] TI-B129O-012 — Dark Limestone Scarp &amp; Ribbed Piedmont</name>
+      <description>Geological / Structural | Shadowed Escarpment Fan | N Mexico (Bolsón de Mapimí–Cuatro Ciénegas Rim) | CV 99.9 | ~2.18 km × 2.18 km mosaic · z=16 optical
+Shadowed Escarpment Fan in N Mexico (Bolsón de Mapimí–Cuatro Ciénegas Rim) (visually audited z=16 Esri World_Imagery mosaic).
+Sharp shadowed limestone escarpment descending onto a ribbed piedmont alluvial fan.</description>
+      <Point><coordinates>-103.26599,27.04934,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[B] TI-B129O-013 — Pale &amp; Olive Rocky Limestone Ridges</name>
+      <description>Geological / Structural | Dissected Sierra Slopes | N Mexico (Bolsón de Mapimí–Cuatro Ciénegas Rim) | CV 99.9 | ~2.17 km × 2.17 km mosaic · z=16 optical
+Dissected Sierra Slopes in N Mexico (Bolsón de Mapimí–Cuatro Ciénegas Rim) (visually audited z=16 Esri World_Imagery mosaic).
+Moderately dissected pale-and-olive limestone slopes with dry rills.</description>
+      <Point><coordinates>-103.1781,27.33274,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[B+] TI-B129O-014 — Pale Ridge &amp; Sinuous Desert Canyon</name>
+      <description>Geological / Structural | Curved Arroyo Escarpment | N Mexico (Bolsón de Mapimí–Cuatro Ciénegas Rim) | CV 99.9 | ~2.19 km × 2.19 km mosaic · z=16 optical
+Curved Arroyo Escarpment in N Mexico (Bolsón de Mapimí–Cuatro Ciénegas Rim) (visually audited z=16 Esri World_Imagery mosaic).
+Pale limestone ridge wrapped by a curved dry arroyo across a desert escarpment.</description>
+      <Point><coordinates>-103.21655,26.56396,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A+] TI-B129O-015 — High-Relief Rhythmic Shadow Canyons</name>
+      <description>Geological / Structural | Folded Sierra Ridges | N Mexico (Bolsón de Mapimí–Cuatro Ciénegas Rim) | CV 99.9 | ~2.19 km × 2.19 km mosaic · z=16 optical
+Folded Sierra Ridges in N Mexico (Bolsón de Mapimí–Cuatro Ciénegas Rim) (visually audited z=16 Esri World_Imagery mosaic).
+Spectacular high-relief folded limestone sierra ridges with deep rhythmic shadow canyons.</description>
+      <Point><coordinates>-102.81555,26.65237,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A+] TI-B129O-016 — Crisp Diagonal Ribbed Limestone Wall</name>
+      <description>Geological / Structural | Parallel Sierra Escarpment | N Mexico (Bolsón de Mapimí–Cuatro Ciénegas Rim) | CV 99.9 | ~2.18 km × 2.18 km mosaic · z=16 optical
+Parallel Sierra Escarpment in N Mexico (Bolsón de Mapimí–Cuatro Ciénegas Rim) (visually audited z=16 Esri World_Imagery mosaic).
+Razor-sharp parallel ribbed sierra escarpment cutting diagonally across the mosaic.</description>
+      <Point><coordinates>-103.57361,27.21556,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A] TI-B129O-017 — Deeply Shadowed Sierra Ridgeline &amp; Spurs</name>
+      <description>Geological / Structural | Serrated Canyon Spurs | N Mexico (Bolsón de Mapimí–Cuatro Ciénegas Rim) | CV 99.9 | ~2.18 km × 2.18 km mosaic · z=16 optical
+Serrated Canyon Spurs in N Mexico (Bolsón de Mapimí–Cuatro Ciénegas Rim) (visually audited z=16 Esri World_Imagery mosaic).
+Dramatic canyon spurs and serrated limestone ridgeline in steep desert shadow.</description>
+      <Point><coordinates>-102.55188,26.77994,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A] TI-B129P-001 — Curving Fish River Tributary Gorge</name>
+      <description>Geological / Structural | Incised Canyon Gorge | S Namibia (Fish River Canyon–Karas Escarpment) | CV 99.9 | ~2.16 km × 2.16 km mosaic · z=16 optical
+Incised Canyon Gorge in S Namibia (Fish River Canyon–Karas Escarpment) (visually audited z=16 Esri World_Imagery mosaic).
+Deep curving canyon gorge carved sharply into dark metamorphic plateau bedrock.</description>
+      <Point><coordinates>17.60559,-27.78563,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A] TI-B129P-002 — Winding Plateau Canyon &amp; Side Cuts</name>
+      <description>Geological / Structural | Terraced Incised Gorge | S Namibia (Fish River Canyon–Karas Escarpment) | CV 99.9 | ~2.17 km × 2.17 km mosaic · z=16 optical
+Terraced Incised Gorge in S Namibia (Fish River Canyon–Karas Escarpment) (visually audited z=16 Esri World_Imagery mosaic).
+Dramatic winding gorge cutting across terraced plateau rock with side tributary canyons.</description>
+      <Point><coordinates>17.6001,-27.61541,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A+] TI-B129P-003 — Stepped Contour Bands &amp; Sheer Gorge Rim</name>
+      <description>Geological / Structural | Concentric Canyon Terraces | S Namibia (Fish River Canyon–Karas Escarpment) | CV 99.9 | ~2.17 km × 2.17 km mosaic · z=16 optical
+Concentric Canyon Terraces in S Namibia (Fish River Canyon–Karas Escarpment) (visually audited z=16 Esri World_Imagery mosaic).
+World-class concentric stepped terraces and sweeping contour strata dropping into a sheer gorge.</description>
+      <Point><coordinates>17.29797,-27.52289,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A+] TI-B129P-004 — Monumental Stepped Cliff Amphitheater</name>
+      <description>Geological / Structural | Layered Canyon Escarpment | S Namibia (Fish River Canyon–Karas Escarpment) | CV 99.9 | ~2.17 km × 2.17 km mosaic · z=16 optical
+Layered Canyon Escarpment in S Namibia (Fish River Canyon–Karas Escarpment) (visually audited z=16 Esri World_Imagery mosaic).
+Monumental layered canyon escarpment carved into a stepped cliff amphitheater.</description>
+      <Point><coordinates>17.25952,-27.69812,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A+] TI-B129P-005 — Fish River Meander &amp; Dark Shadow Walls</name>
+      <description>Geological / Structural | Meandering Canyon Rim | S Namibia (Fish River Canyon–Karas Escarpment) | CV 99.9 | ~2.17 km × 2.17 km mosaic · z=16 optical
+Meandering Canyon Rim in S Namibia (Fish River Canyon–Karas Escarpment) (visually audited z=16 Esri World_Imagery mosaic).
+Extraordinary deeply incised meandering canyon with sheer dark walls and a green riverbed ribbon.</description>
+      <Point><coordinates>17.23206,-27.51314,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A-] TI-B129P-006 — Incised Valley &amp; Banded Escarpment</name>
+      <description>Geological / Structural | Layered Plateau Ridges | S Namibia (Fish River Canyon–Karas Escarpment) | CV 99.9 | ~2.17 km × 2.17 km mosaic · z=16 optical
+Layered Plateau Ridges in S Namibia (Fish River Canyon–Karas Escarpment) (visually audited z=16 Esri World_Imagery mosaic).
+Steep layered plateau ridges framing an incised dry valley drainage.</description>
+      <Point><coordinates>17.73743,-27.52776,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A] TI-B129P-007 — Parallel Canyon Strata &amp; Winding Scarp</name>
+      <description>Geological / Structural | Sinuous Banded Escarpment | S Namibia (Fish River Canyon–Karas Escarpment) | CV 99.9 | ~2.18 km × 2.18 km mosaic · z=16 optical
+Sinuous Banded Escarpment in S Namibia (Fish River Canyon–Karas Escarpment) (visually audited z=16 Esri World_Imagery mosaic).
+Crisp sinuous escarpment exposing parallel bedded canyon strata walls.</description>
+      <Point><coordinates>17.42981,-27.21067,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A+] TI-B129P-008 — Sweeping Concentric Canyon Floor Strata</name>
+      <description>Geological / Structural | Folded Contour Benches | S Namibia (Fish River Canyon–Karas Escarpment) | CV 99.9 | ~2.17 km × 2.17 km mosaic · z=16 optical
+Folded Contour Benches in S Namibia (Fish River Canyon–Karas Escarpment) (visually audited z=16 Esri World_Imagery mosaic).
+Spectacular sweeping concentric and folded contour strata benches above the canyon floor.</description>
+      <Point><coordinates>17.20459,-27.62514,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A+] TI-B129P-009 — Razor-Sharp Contour Terraces &amp; Cliff Drop</name>
+      <description>Geological / Structural | Stepped Rim Amphitheater | S Namibia (Fish River Canyon–Karas Escarpment) | CV 99.9 | ~2.17 km × 2.17 km mosaic · z=16 optical
+Stepped Rim Amphitheater in S Namibia (Fish River Canyon–Karas Escarpment) (visually audited z=16 Esri World_Imagery mosaic).
+Razor-sharp stepped contour terraces curving around a dramatic cliff rim amphitheater.</description>
+      <Point><coordinates>17.26501,-27.51802,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A+] TI-B129P-010 — Massive Canyon Wall &amp; Dark Shadow Depth</name>
+      <description>Geological / Structural | Curving Terraced Gorge | S Namibia (Fish River Canyon–Karas Escarpment) | CV 99.9 | ~2.17 km × 2.17 km mosaic · z=16 optical
+Curving Terraced Gorge in S Namibia (Fish River Canyon–Karas Escarpment) (visually audited z=16 Esri World_Imagery mosaic).
+Dramatic curving terraced canyon wall plunging into deep dark shadow.</description>
+      <Point><coordinates>17.29248,-27.59107,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A-] TI-B129P-011 — Pale Sandy Valley Framed by Dark Strata</name>
+      <description>Geological / Structural | Pocket Valley Cliffs | S Namibia (Fish River Canyon–Karas Escarpment) | CV 99.8 | ~2.17 km × 2.17 km mosaic · z=16 optical
+Pocket Valley Cliffs in S Namibia (Fish River Canyon–Karas Escarpment) (visually audited z=16 Esri World_Imagery mosaic).
+Contrasting pale sandy pocket valley enclosed by steep layered dark rock cliffs.</description>
+      <Point><coordinates>17.33643,-27.26928,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A] TI-B129P-012 — Shadowed Gorge Under Flat Terraced Rim</name>
+      <description>Geological / Structural | Entrenched Plateau Gorge | S Namibia (Fish River Canyon–Karas Escarpment) | CV 99.7 | ~2.17 km × 2.17 km mosaic · z=16 optical
+Entrenched Plateau Gorge in S Namibia (Fish River Canyon–Karas Escarpment) (visually audited z=16 Esri World_Imagery mosaic).
+Deep dark-shadow gorge entrenched sharply beneath a flat terraced plateau caprock.</description>
+      <Point><coordinates>17.62756,-27.6592,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A] TI-B129P-013 — Looping Terraced Hill &amp; Contour Bands</name>
+      <description>Geological / Structural | Concentric Mesa Strata | S Namibia (Fish River Canyon–Karas Escarpment) | CV 98.5 | ~2.17 km × 2.17 km mosaic · z=16 optical
+Concentric Mesa Strata in S Namibia (Fish River Canyon–Karas Escarpment) (visually audited z=16 Esri World_Imagery mosaic).
+Crisp looping concentric strata bands outlining a terraced arid mesa.</description>
+      <Point><coordinates>17.44629,-27.24486,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A+] TI-B129P-014 — Sinuous Folded Contour Strata Artistry</name>
+      <description>Geological / Structural | Swirling Banded Benches | S Namibia (Fish River Canyon–Karas Escarpment) | CV 97.7 | ~2.17 km × 2.17 km mosaic · z=16 optical
+Swirling Banded Benches in S Namibia (Fish River Canyon–Karas Escarpment) (visually audited z=16 Esri World_Imagery mosaic).
+Gorgeous sinuous swirling concentric banded strata benches across eroded bedrock.</description>
+      <Point><coordinates>17.80884,-27.47416,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[B] TI-B129P-015 — Branching Dry Gullies &amp; Subtle Ridges</name>
+      <description>Geological / Structural | Ochre Terraced Plateau | S Namibia (Fish River Canyon–Karas Escarpment) | CV 96.2 | ~2.18 km × 2.18 km mosaic · z=16 optical
+Ochre Terraced Plateau in S Namibia (Fish River Canyon–Karas Escarpment) (visually audited z=16 Esri World_Imagery mosaic).
+Textured ochre plateau cut by branching dry gullies and subtle terraced ridges.</description>
+      <Point><coordinates>17.31445,-27.0053,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[B+] TI-B129P-016 — Dry Drainage Channels &amp; Bedded Ledges</name>
+      <description>Geological / Structural | Eroded Terraced Slope | S Namibia (Fish River Canyon–Karas Escarpment) | CV 95.1 | ~2.17 km × 2.17 km mosaic · z=16 optical
+Eroded Terraced Slope in S Namibia (Fish River Canyon–Karas Escarpment) (visually audited z=16 Esri World_Imagery mosaic).
+Eroded terraced rock slope with crisp dry drainage channels.</description>
+      <Point><coordinates>17.46826,-27.63487,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A-] TI-B129P-017 — Banded Escarpment &amp; Sinuous Valley Cuts</name>
+      <description>Geological / Structural | Layered Contour Ridges | S Namibia (Fish River Canyon–Karas Escarpment) | CV 93.3 | ~2.17 km × 2.17 km mosaic · z=16 optical
+Layered Contour Ridges in S Namibia (Fish River Canyon–Karas Escarpment) (visually audited z=16 Esri World_Imagery mosaic).
+Crisp layered contour-banded ridges carved by sinuous valley cuts.</description>
+      <Point><coordinates>17.8363,-27.41079,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[B+] TI-B129P-018 — Dark Scarp Framing Pale Flat Bench</name>
+      <description>Geological / Structural | Shadow Cliff Escarpment | S Namibia (Fish River Canyon–Karas Escarpment) | CV 92.8 | ~2.17 km × 2.17 km mosaic · z=16 optical
+Shadow Cliff Escarpment in S Namibia (Fish River Canyon–Karas Escarpment) (visually audited z=16 Esri World_Imagery mosaic).
+Dark shadowed cliff escarpment bordering a pale flat plateau bench.</description>
+      <Point><coordinates>17.40784,-27.57646,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[B+] TI-B129P-019 — Shallow Stepped Benches &amp; Dark Channels</name>
+      <description>Geological / Structural | Braided Plateau Drainage | S Namibia (Fish River Canyon–Karas Escarpment) | CV 92.3 | ~2.17 km × 2.17 km mosaic · z=16 optical
+Braided Plateau Drainage in S Namibia (Fish River Canyon–Karas Escarpment) (visually audited z=16 Esri World_Imagery mosaic).
+Braided dark drainage channels weaving across shallow stepped plateau benches.</description>
+      <Point><coordinates>17.62207,-27.53263,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A-] TI-B129P-020 — Incised Escarpment Strata &amp; Side Rills</name>
+      <description>Geological / Structural | Winding Banded Contours | S Namibia (Fish River Canyon–Karas Escarpment) | CV 92.3 | ~2.17 km × 2.17 km mosaic · z=16 optical
+Winding Banded Contours in S Namibia (Fish River Canyon–Karas Escarpment) (visually audited z=16 Esri World_Imagery mosaic).
+Crisp winding banded strata contours spanning incised escarpment slopes.</description>
+      <Point><coordinates>17.75391,-27.50827,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[A-] TI-B129P-021 — Sweeping Terraced Ridge Contours</name>
+      <description>Geological / Structural | Parallel Canyon Benches | S Namibia (Fish River Canyon–Karas Escarpment) | CV 91.4 | ~2.17 km × 2.17 km mosaic · z=16 optical
+Parallel Canyon Benches in S Namibia (Fish River Canyon–Karas Escarpment) (visually audited z=16 Esri World_Imagery mosaic).
+Sweeping parallel terraced canyon benches and sinuous ridge contours.</description>
+      <Point><coordinates>17.5946,-27.39616,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>[B] TI-B129P-022 — Low Hills &amp; Subtle Stratified Rim</name>
+      <description>Geological / Structural | Pale Eroded Plateau | S Namibia (Fish River Canyon–Karas Escarpment) | CV 90.6 | ~2.16 km × 2.16 km mosaic · z=16 optical
+Pale Eroded Plateau in S Namibia (Fish River Canyon–Karas Escarpment) (visually audited z=16 Esri World_Imagery mosaic).
+Pale eroded plateau with low rocky hills and subtle terraced rims.</description>
+      <Point><coordinates>17.45178,-27.78077,0</coordinates></Point>
+    </Placemark>
   </Document>
 </kml>
